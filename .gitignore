@@ -1,1 +1,18 @@
+# Rendered video output (too large for git; produced by src/render_mov.js)
 *.mov
+
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Node
+node_modules/
+
+# Editors
+.vscode/
+.idea/
