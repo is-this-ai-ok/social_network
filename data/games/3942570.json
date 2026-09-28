@@ -1,0 +1,95 @@
+{
+  "steam_id": 3942570,
+  "title": "DARKODAI",
+  "release_date": "Sep 11, 2026",
+  "developers": [
+    "Logan TimeLierG Eberly"
+  ],
+  "publishers": [
+    "Logan TimeLierG Eberly"
+  ],
+  "contact": {
+    "support_email": "logan@timelierg.com",
+    "support_url": "https://timelierg.com/",
+    "website": null
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 199,
+    "final_price_usd_cents": 199,
+    "discount_percent": 0,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "The land was absolved, it fell to an ancient darkness, a spell cast by a mysterious force. Two beings from a pure realm of light are the only hope for this consumed land. Many adventures against the darkness await you in this small, RPG adventure known as DARKODAI!",
+    "about": "<p class=\"bb_paragraph\" >The land was absolved, it fell to an ancient darkness, a spell cast by a mysterious force. Two beings from a pure realm of light are the only hope for this consumed land. To purify and restore the land to it's former self one must collect all of the Kai Shards from each of the realm doors on the Ancestral Bridge of Kresallia. <strong>DARKODAI</strong> awaits!</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3942570/extras/d70632e40c255e4249e72b5c6a85b22e.avif?t=1789112053\" width=220 height=220 /></span></p><p class=\"bb_paragraph\" ></p><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" >Go on a quest to restore the light by collecting all of the Kai Shards in each Darkodai Door that lead to other realms, and maybe encounter a few secrets DARKODAI has to offer...</p></li><li><p class=\"bb_paragraph\" >There are many unique characters, friend and foe to meet in the darkness. Be careful who you choose to trust.</p></li><li><p class=\"bb_paragraph\" >If quests aren't what you are after then perhaps collecting a few rare items, costumes or companions is more of your style?</p></li><li><p class=\"bb_paragraph\" >James and Laura, two beings of light await your guidance, the realm will only become darker under the moonlight the longer they wait...</p></li></ul><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3942570/extras/6dba9dc6e2a292e56b672091027aa0f7.avif?t=1789112053\" width=128 height=124 /></span></p><p class=\"bb_paragraph\" ></p><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" >Or you can just go fishing...</p><p class=\"bb_paragraph\" ></p></li></ul><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3942570/extras/6691b34a24a2ae369c11ddfc7a5edc02.poster.avif?t=1789112053\" width=940 height=526 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3942570/extras/6691b34a24a2ae369c11ddfc7a5edc02.webm?t=1789112053\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3942570/extras/6691b34a24a2ae369c11ddfc7a5edc02.mp4?t=1789112053\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >DARKODAI is currently being <strong>released in chapters</strong>, over time more chapters will be added to the game. The final chapters are currently unreleased.</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >DARKODAI is powered by the <strong>RPG Maker MV</strong> engine. The in-game music is from the <strong>RPG Maker MV</strong> engine with a few original music tracks added. The trailer music as well as other specified in-game music tracks are composed by <strong>Irene Chan</strong>.</p>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3942570/e5b4df94992afd9289d2d48d9fe06daf2e05c98f/header.jpg?t=1789112053",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3942570/22120fbcfbf6a11ae6ecc61d4a2aeec12fb1ae06/ss_22120fbcfbf6a11ae6ecc61d4a2aeec12fb1ae06.1920x1080.jpg?t=1789112053",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3942570/17eee94951f5224bd5c96b177300d86b8b2a19df/ss_17eee94951f5224bd5c96b177300d86b8b2a19df.1920x1080.jpg?t=1789112053",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3942570/db1f9dc88b4475532484d405bc0cef9688f8f4c6/ss_db1f9dc88b4475532484d405bc0cef9688f8f4c6.1920x1080.jpg?t=1789112053",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3942570/cc53a73a110950de35d9937ec01ebb60ed7d9775/ss_cc53a73a110950de35d9937ec01ebb60ed7d9775.1920x1080.jpg?t=1789112053",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3942570/1fbbbdbc3bc7b8fc5307e02670d0d0313213a20f/ss_1fbbbdbc3bc7b8fc5307e02670d0d0313213a20f.1920x1080.jpg?t=1789112053",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3942570/8ac556d41a449d3ce4afff1af26f47fbcbb8b5f5/ss_8ac556d41a449d3ce4afff1af26f47fbcbb8b5f5.1920x1080.jpg?t=1789112053",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3942570/71bacdc74cb257d1f5c8f52cd06ad675d7218348/ss_71bacdc74cb257d1f5c8f52cd06ad675d7218348.1920x1080.jpg?t=1789112053",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3942570/07b1defe3acdabe8502df6fa478ed66957946765/ss_07b1defe3acdabe8502df6fa478ed66957946765.1920x1080.jpg?t=1789112053",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3942570/64ac968a6135e93533602889c682efb2688c1217/ss_64ac968a6135e93533602889c682efb2688c1217.1920x1080.jpg?t=1789112053"
+    ],
+    "trailers": [
+      {
+        "name": "DARKODAI Trailer",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/3942570/1388217704/46e750df9968314b30c8ec189908f1293a6f92f0/1766179801/dash_h264.mpd?t=1766180707",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257182393/aed545a6eeabd824d2bad019b9294f93d41925ac/movie_600x337.jpg?t=1766180707"
+      }
+    ]
+  },
+  "genres": [
+    "Adventure",
+    "Casual",
+    "Indie",
+    "RPG",
+    "Strategy"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+  },
+  "controller_support": null,
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [],
+    "notes": null
+  },
+  "required_age": 0,
+  "dlc_count": 0,
+  "reviews": {
+    "total_reviews": 2,
+    "total_positive": 2,
+    "total_negative": 0,
+    "review_score_desc": "2 user reviews",
+    "sample": [
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 29,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "matthewbuster",
+        "reviewer_profile_url": "https://steamcommunity.com/id/matthewbuster/",
+        "text": "James is a cute <3"
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 60,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "Steelpan",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561198437310678/",
+        "text": "transphobic dev\n\n10/10 would chud again"
+      }
+    ]
+  }
+}

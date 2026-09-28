@@ -1,0 +1,114 @@
+{
+  "steam_id": 5180470,
+  "title": "Shadowlight",
+  "release_date": "Sep 11, 2026",
+  "developers": [
+    "Unangwata"
+  ],
+  "publishers": [
+    "Rogue"
+  ],
+  "contact": {
+    "support_email": "Unangwata@wp.pl",
+    "support_url": null,
+    "website": null
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 499,
+    "final_price_usd_cents": 299,
+    "discount_percent": 40,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "A turn-based stealth roguelike with classic ASCII graphics where light and shadow decide who lives. Slip through procedurally generated dungeons as a thief who strikes from the dark for triple damage, dodges torch-carrying guards, and loots a manor heist — or dies in the light..",
+    "about": "<p class=\"bb_paragraph\" ><strong>The game is difficult, so play smart.<br><br>SHADOWLIGHT</strong> is a stealth-focused ASCII roguelike where light and shadow are the only things between you and the blade at your back.</p><p class=\"bb_paragraph\" >You are a thief. You came for gold, but the dungeon has other plans. Every torch a guard carries is a spotlight you must slip past; every patch of darkness is a doorway to strike from. You are not a warrior — in a fair fight you die. So never fight fair.</p><p class=\"bb_paragraph\" ><strong>The core loop:</strong> stay in shadow, stalk the torch-bearers, and strike from the dark for triple damage. The moment you step into light, every monster that can see you comes for your throat.</p><h2 class=\"bb_tag\" >Key Features</h2><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" ><strong>Stealth as survival.</strong> You're invisible in shadow and exposed in light. Backstabs deal ×3 damage — but only when your target hasn't seen you coming.</p></li><li><p class=\"bb_paragraph\" ><strong>Turn-based, grid-based combat.</strong> Every move is a decision. Move with the numeric keypad (9 directions), wait to let the dark come to you, or close a door to cut the torchlight.</p></li><li><p class=\"bb_paragraph\" ><strong>Procedurally generated depths.</strong> No two runs are the same. Descend through dungeons, a green-lit temple, a torchlit manor heist, and deep crystal caves — each with its own palette, monsters, and light rules.</p></li><li><p class=\"bb_paragraph\" ><strong>Light is a weapon and a curse.</strong> Monsters and wall torches project real light with distance falloff. Close a door, snuff a torch-bearer, or shout to drag guards into the dark — or the light.</p></li><li><p class=\"bb_paragraph\" ><strong>A heist with consequences.</strong> Slip into a manor on the hill, dodge torch-carrying guards on patrol routes, lift a locked box, and escape unseen. Get spotted and you flee empty-handed.</p></li><li><p class=\"bb_paragraph\" ><strong>Shadowmeld, Shadowsight, Shout.</strong> Meld into shadow to vanish, see through monster stealth, or bellow to draw foes — and their light — toward the sound.</p></li><li><p class=\"bb_paragraph\" ><strong>Riposte.</strong> Drop into a parry stance; turn the next blow aside and answer with a doubled strike.</p></li><li><p class=\"bb_paragraph\" ><strong>Monster abilities that fight back.</strong> Shadelings melt into shadow; the High Priest locks your limbs with Paralyze. Learn their tells or die to them.</p></li><li><p class=\"bb_paragraph\" ><strong>Crafting from the dark.</strong> Every 50 kills yields materials to forge healing potions, smoke bombs, and trap kits — at a workbench, when no enemy is watching.</p></li><li><p class=\"bb_paragraph\" ><strong>Atmospheric ASCII rendering.</strong> Filled-tile walls, scrolling camera, and a banded warm palette that makes the dungeon feel alive — and the dark feel absolute.</p></li></ul><p class=\"bb_paragraph\" >In Shadowlight, the dark is not empty. It's where you live.<br><br><u><strong>If you never played this kind of game before, here is what classic roguelike is:</strong></u></p><p class=\"bb_paragraph\" >@ represents your character. <br>You move around dungeon using numeric keyboard (1-9), which is arrows with corresponding direction + diagonal movement.<br>Moving into occupied tile makes your character attack. Monsters are represented with symbols (O is an orc).<br>1 move is 1 turn, you move then monsters.</p>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5180470/9606710d9431dd7444acbb2865898700f170800a/header.jpg?t=1789504662",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5180470/e4d8e2afe59332368aa3b5c95dce942e72fe7570/ss_e4d8e2afe59332368aa3b5c95dce942e72fe7570.1920x1080.jpg?t=1789504662",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5180470/797e3b6ed2cf89bf7e24eb2f3703e9c68cd03395/ss_797e3b6ed2cf89bf7e24eb2f3703e9c68cd03395.1920x1080.jpg?t=1789504662",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5180470/123815aabd1f4a8744fc6e6caada5b6f0abba894/ss_123815aabd1f4a8744fc6e6caada5b6f0abba894.1920x1080.jpg?t=1789504662",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5180470/10bc47479f38dd70e337387534387aa6a8caedd0/ss_10bc47479f38dd70e337387534387aa6a8caedd0.1920x1080.jpg?t=1789504662",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5180470/0a49dda9a55a000b96278dde1e347b120b6be053/ss_0a49dda9a55a000b96278dde1e347b120b6be053.1920x1080.jpg?t=1789504662",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5180470/0eafb056b108a40eb129b6927d0dbd1397c899ba/ss_0eafb056b108a40eb129b6927d0dbd1397c899ba.1920x1080.jpg?t=1789504662",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5180470/5fd06c2e77c7489a91ed8b627f164e58e2ce3081/ss_5fd06c2e77c7489a91ed8b627f164e58e2ce3081.1920x1080.jpg?t=1789504662",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5180470/ef478f2fec2f75a39aadfbd8dc5e4e53e2740415/ss_ef478f2fec2f75a39aadfbd8dc5e4e53e2740415.1920x1080.jpg?t=1789504662",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5180470/6e5e20248505bd3f3f71d569e4cef8cd2badb97a/ss_6e5e20248505bd3f3f71d569e4cef8cd2badb97a.1920x1080.jpg?t=1789504662",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5180470/4e57d55a37f959a7f97526f81eef9eda0287951f/ss_4e57d55a37f959a7f97526f81eef9eda0287951f.1920x1080.jpg?t=1789504662"
+    ],
+    "trailers": [
+      {
+        "name": "Gunpowder Pistol",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/5180470/143258742/df366147a13f7c915e6519dca142fffc4468631f/1789232236/dash_h264.mpd?t=1789232546",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257423498/866cb64436ea10a76679b7e230988963263a6a99/movie_600x337.jpg?t=1789232546"
+      },
+      {
+        "name": "Vampire Update",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/5180470/1888273251/78b9f2da87bc1b31c5f57d6bca9750633312bb7c/1788599048/dash_h264.mpd?t=1789391987",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257417724/e0907127a5b29d46fff4fb706f92661a7848875e/movie_600x337.jpg?t=1789391987"
+      },
+      {
+        "name": "Launch Trailer",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/5180470/1179254398/1ff537b630f0d926c69e672a6e0307fefda8b0fd/1788338701/dash_h264.mpd?t=1788601396",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257414552/bf47b1c13edad95c7456e3aafba641d007188a5b/movie_600x337.jpg?t=1788601396"
+      }
+    ]
+  },
+  "genres": [
+    "Adventure",
+    "Indie",
+    "RPG",
+    "Strategy"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+  },
+  "controller_support": null,
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [],
+    "notes": null
+  },
+  "required_age": 0,
+  "dlc_count": 0,
+  "reviews": {
+    "total_reviews": 3,
+    "total_positive": 3,
+    "total_negative": 0,
+    "review_score_desc": "3 user reviews",
+    "sample": [
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 132,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "s o y o n i",
+        "reviewer_profile_url": "https://steamcommunity.com/id/shdw_4sp/",
+        "text": "Honestly, I was skeptical about the visuals, but a few deaths later, I got hooked. Now THIS is a real roguelike. [b] Highly recommend. [/b]"
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 120,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "AlexCreesper",
+        "reviewer_profile_url": "https://steamcommunity.com/id/alex_creesper/",
+        "text": "The game has a rather distinctive look, as you can see from the images on its page, though if that’s the kind of thing you enjoy, you'll get some joy"
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 154,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "MineBuilder",
+        "reviewer_profile_url": "https://steamcommunity.com/id/MineBuilder_/",
+        "text": "[b]The setting is Fire, what else can I say?[/b]\n\nHave you ever tried dungeon crawling through a bunch of pixels? In this game, you have to stealth, fight, and explore dungeons made entirely out of ASCII art.\n\nThe concept is genuinely original. If you’re a fan of RPGs, give this game a chance.\n\n[code]If you read the review and liked it, don't forget to give it a thumbsup;)[h3][i]The further - The better♥️[/i][/h3][/code]"
+      }
+    ]
+  }
+}

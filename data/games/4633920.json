@@ -1,0 +1,80 @@
+{
+  "steam_id": 4633920,
+  "title": "Petrichor: Reverie Edition",
+  "release_date": "Sep 18, 2026",
+  "developers": [
+    "6six6"
+  ],
+  "publishers": [
+    "Dayless Doves"
+  ],
+  "contact": {
+    "support_email": "support@daylessdoves.com",
+    "support_url": "daylessdoves.com",
+    "website": null
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 299,
+    "final_price_usd_cents": 200,
+    "discount_percent": 33,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "Petrichor is an escape room type puzzle game that follows a fateful incident in a man's life. After an accident in the wilderness... What fate awaits him as rain falls down onto the forest below? Can you escape it?",
+    "about": "<p class=\"bb_paragraph\" ><strong>Petrichor</strong> is a short, atmospheric escape-room puzzle game about memory, fate, and a moment everything changes.  </p><p class=\"bb_paragraph\" >Justin Girard is a hobbyist hiker spending the day on the trails with his friends when an accident brings his life to a sudden standstill. As rain begins to fall, you awaken somewhere between the forest floor and something stranger... a shroud of scattered memories, buried truths, and puzzles waiting to be unraveled.</p><p class=\"bb_paragraph\" >Rest among the leaves. Search through the fragments. Solve escape-room-style puzzles to push deeper into the unknown, and discover what end awaits beyond the onset of rain.</p><p class=\"bb_paragraph\" style=\"text-align: center\"><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline crossorigin=\"anonymous\" poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4633920/extras/52ece823a253be97a46a4ef69f2c9d1f.poster.avif?t=1789740664\" ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4633920/extras/52ece823a253be97a46a4ef69f2c9d1f.webm?t=1789740664\" type=\"video/webm; codecs=vp9\"></video></span></p><p class=\"bb_paragraph\" >Originally created for a 2021 game jam, <strong>Petrichor</strong> is a spin-off of 6six6’s other works, using its fateful day to explore mystery, atmosphere, and the strange spaces between life, memory, and myth. Multiple endings await depending on what you uncover within the shroud.</p><p class=\"bb_paragraph\" ><strong>Reverie Edition</strong> enhances the original experience with new visuals, improved presentation, additional lore, and a smoother player experience.</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >The new features that will be available in the Reverie Edition final release include...</p><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" >Custom art for all the characters</p></li><li><p class=\"bb_paragraph\" >New story CGs</p></li><li><p class=\"bb_paragraph\" >New lore sprinkled through the story</p></li><li><p class=\"bb_paragraph\" >Achievements</p></li><li><p class=\"bb_paragraph\" >An improved and in-game accessible walkthrough</p></li><li><p class=\"bb_paragraph\" >UI improvements</p></li><li><p class=\"bb_paragraph\" >A mini-art book packaged with the game</p></li></ul><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >Face fate as the rain tumbles down to the forest floor. <br>Grab your fate by your own hands, and choose what future lies ahead.</p>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4633920/0b501efc140c318ee5cae09b1e8b0047c0007d63/header.jpg?t=1789740664",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4633920/9e51e36174fe35e20d7effd466cdf443ede04237/ss_9e51e36174fe35e20d7effd466cdf443ede04237.1920x1080.jpg?t=1789740664",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4633920/2bff01622d8df7f6b7164790e2017fa51f2f3ba8/ss_2bff01622d8df7f6b7164790e2017fa51f2f3ba8.1920x1080.jpg?t=1789740664",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4633920/7c35b059f21044d4f5da99afb106517998b80b35/ss_7c35b059f21044d4f5da99afb106517998b80b35.1920x1080.jpg?t=1789740664",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4633920/f573d251eac6d0d608f92533550d4cc2f72a93c3/ss_f573d251eac6d0d608f92533550d4cc2f72a93c3.1920x1080.jpg?t=1789740664",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4633920/2ea503abfa9d7b7e6f8f6ffd04de1ad07755f249/ss_2ea503abfa9d7b7e6f8f6ffd04de1ad07755f249.1920x1080.jpg?t=1789740664",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4633920/357996c9001ff6bd1f5f2aeef6a3fe6d3d8c4259/ss_357996c9001ff6bd1f5f2aeef6a3fe6d3d8c4259.1920x1080.jpg?t=1789740664"
+    ],
+    "trailers": [
+      {
+        "name": "Petrichor Pre-Release Trailer",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/4633920/1163310730/29813689fe24c35e9dc39e1dea2a44bc1af6dcd4/1784996181/dash_h264.mpd?t=1784996875",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257384862/d06b84fa2795d8fbb4989eaa534bc4e3475a88f2/movie_600x337.jpg?t=1784996875"
+      }
+    ]
+  },
+  "genres": [
+    "Adventure",
+    "Indie"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+  },
+  "controller_support": null,
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [],
+    "notes": null
+  },
+  "required_age": 0,
+  "dlc_count": 0,
+  "reviews": {
+    "total_reviews": 1,
+    "total_positive": 1,
+    "total_negative": 0,
+    "review_score_desc": "1 user reviews",
+    "sample": [
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 123,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "ElliScout",
+        "reviewer_profile_url": "https://steamcommunity.com/id/ellr16/",
+        "text": "Well written puzzle game. Congrats on getting it on Steam!"
+      }
+    ]
+  }
+}

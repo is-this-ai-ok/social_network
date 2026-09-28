@@ -1,0 +1,98 @@
+{
+  "steam_id": 3645770,
+  "title": "Nico and the Shadows",
+  "release_date": "Sep 15, 2026",
+  "developers": [
+    "Roguewind Studios"
+  ],
+  "publishers": [
+    "Roguewind Studios"
+  ],
+  "contact": {
+    "support_email": "roguewindstudios@gmail.com",
+    "support_url": null,
+    "website": null
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 199,
+    "final_price_usd_cents": 199,
+    "discount_percent": 0,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "Nico and the Shadows tells a story about a young man dealing with the afterlife and a mysterious will left by his late Aunt. Explore a spooky tale in this 2D style adventure made by RogueWind Studios.",
+    "about": "<p class=\"bb_paragraph\" ><strong>Nico and the Shadows</strong> is a light-hearted, spooky adventure game where you play as Nico, a teenage boy who has been bestowed the family mansion from Aunt M. Explore the creepy mansion and uncover an alternate world from Nico's perspective as he encounters various ethereal guests.</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3645770/extras/a7dda3b0fbd770dc496c9377048f7329.poster.avif?t=1789492708\" width=616 height=346 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3645770/extras/a7dda3b0fbd770dc496c9377048f7329.webm?t=1789492708\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3645770/extras/a7dda3b0fbd770dc496c9377048f7329.mp4?t=1789492708\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" >Meet a cast of friendly ghosts and solve unique puzzles tied to their pasts that are preventing them from moving on. </p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3645770/extras/1ea84ac1b68e6154022e8494dba63a24.avif?t=1789492708\" width=800 height=450 /></span></p><p class=\"bb_paragraph\" >Search different rooms to find Easter eggs linked to each ghost's past and personality.</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3645770/extras/b2758dd479bf74f6948c60081f008c60.poster.avif?t=1789492708\" width=616 height=346 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3645770/extras/b2758dd479bf74f6948c60081f008c60.webm?t=1789492708\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3645770/extras/b2758dd479bf74f6948c60081f008c60.mp4?t=1789492708\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" ></p><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" >Keyboard/Mouse with full Gamepad support</p></li></ul><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" >Appropriate for all age groups</p></li><li><p class=\"bb_paragraph\" >Steam achievements to unlock</p></li><li><p class=\"bb_paragraph\" >Lots of music variety</p></li></ul><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >Nico and the shadows invites you to experience a story of overcoming fear, regret and grief as you slowly realize why Aunt M wanted you to come here.</p>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3645770/a85381204f93d0e19b107edba19ef2e259fe69d1/header.jpg?t=1789492708",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3645770/3e535bdc430c8018a1aa27c349a31bcbd1c9a30d/ss_3e535bdc430c8018a1aa27c349a31bcbd1c9a30d.1920x1080.jpg?t=1789492708",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3645770/0f240ec53408443ec48328e21072d43b7839a112/ss_0f240ec53408443ec48328e21072d43b7839a112.1920x1080.jpg?t=1789492708",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3645770/256ee17a2c390e06f39c382017aa7bd2384f4aae/ss_256ee17a2c390e06f39c382017aa7bd2384f4aae.1920x1080.jpg?t=1789492708",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3645770/9a68962c11edb603d8ad8d9a00d14b3bd3ff532a/ss_9a68962c11edb603d8ad8d9a00d14b3bd3ff532a.1920x1080.jpg?t=1789492708",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3645770/fa6abe91df12bef7084c10cc7aea0a3c1b9eda5f/ss_fa6abe91df12bef7084c10cc7aea0a3c1b9eda5f.1920x1080.jpg?t=1789492708"
+    ],
+    "trailers": [
+      {
+        "name": "NicoTrailer",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/3645770/933555938/069071829ebf840bf3d66b1b9340486b825ff71c/1759863451/dash_h264.mpd?t=1760047540",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257213778/379e96e1630ebf0e8e5f5240b8522303121f1a5b/movie_600x337.jpg?t=1760047540"
+      }
+    ]
+  },
+  "genres": [
+    "Adventure",
+    "Casual",
+    "Indie"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+  },
+  "controller_support": "full",
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [],
+    "notes": null
+  },
+  "required_age": 0,
+  "dlc_count": 0,
+  "reviews": {
+    "total_reviews": 3,
+    "total_positive": 3,
+    "total_negative": 0,
+    "review_score_desc": "3 user reviews",
+    "sample": [
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 31,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "JasonK",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561198778630932/",
+        "text": "A short indie game where you play as a boy named Nico, who inherits a mansion after his aunt passes away. The mansion has a few spirits living in it, and you need to help them resolve their unfinished business so they can pass on to the other side.\n\nA pretty neat little game with a nice story and funny and interesting characters. I like the art style and the music the game has, especially Brooke's room. It was the nicest looking room and I love the music that plays in it.\nAnother game I recommend playing, and it's quite cheap too it only costs £1!"
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 39,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "ZomRoxas",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561198107798769/",
+        "text": "BEST FRICKEN GAME EVER, AMAZING STORY AND ART STYLE!!!!!"
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 89,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "Fancyboom9004",
+        "reviewer_profile_url": "https://steamcommunity.com/id/Supafancy/",
+        "text": "Very nice game. The story and characters are fun and the minigames are a good time. Love the music too"
+      }
+    ]
+  }
+}

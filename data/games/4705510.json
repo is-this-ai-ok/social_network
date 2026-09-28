@@ -1,0 +1,127 @@
+{
+  "steam_id": 4705510,
+  "title": "Happy Wheels",
+  "release_date": "Sep 21, 2026",
+  "developers": [
+    "Jim Bonacci"
+  ],
+  "publishers": [
+    "Fancy Force"
+  ],
+  "contact": {
+    "support_email": "steam-support@fancyforce.com",
+    "support_url": "https://discord.gg/happywheels",
+    "website": null
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 499,
+    "final_price_usd_cents": 499,
+    "discount_percent": 0,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "Choose your inadequately prepared racer, and disregard severe consequences in your desperate pursuit of short-lived victory.",
+    "about": "<p class=\"bb_paragraph\" >Happy Wheels is a side-scrolling, physics-based, community driven sandbox game, now (finally) available, ad-free, on Steam. Select your inadequately prepared racer, and disregard severe consequences in your desperate pursuit of short-lived victory. Choose from more than 5 million user created levels or create and share your own.</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><strong>Features</strong></p><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" >Fully featured Level Editor -- build and share your own courses</p></li><li><p class=\"bb_paragraph\" >Play new, daily user submitted levels, sorted and ranked through the interactive Level Browser</p></li><li><p class=\"bb_paragraph\" >Multiple playable characters, each with unique vehicles and underwhelming abilities</p></li><li><p class=\"bb_paragraph\" >Life ending obstacles. Lack of adequate reward. Why even do this?</p></li><li><p class=\"bb_paragraph\" ><strong><i>NEW*</i> </strong>Level Browser Select Date feature, for deep dive into ancient levels of the forgotten past</p></li><li><p class=\"bb_paragraph\" ><strong><i>NEW*</i></strong> Unsavory Steam Achievements and Stats</p></li><li><p class=\"bb_paragraph\" ><strong><i>NEW*</i></strong> Link your old Happy Wheels account to your Steam ID, auto login on multiple devices</p></li></ul><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" ><strong><i>NEW*</i></strong> Added controller support</p></li><li><p class=\"bb_paragraph\" ><i><strong>NEW*</strong></i> Download levels for offline play</p></li></ul><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" ><strong><i>NEW*</i></strong> Complete lack of ads, I don't like ads</p></li></ul><p class=\"bb_paragraph\" ></p>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4705510/acd7fedba57cc1d506f18886ae6c937f754da6c1/header.jpg?t=1790029771",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4705510/5f3e3805198aa6db2ed7d8b2282834878471e8a0/ss_5f3e3805198aa6db2ed7d8b2282834878471e8a0.1920x1080.jpg?t=1790029771",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4705510/528077b2bc970c98dd1036a6755306fe2a905fa8/ss_528077b2bc970c98dd1036a6755306fe2a905fa8.1920x1080.jpg?t=1790029771",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4705510/f1c083b29cf042e5880c847f9fc84cb36d601dde/ss_f1c083b29cf042e5880c847f9fc84cb36d601dde.1920x1080.jpg?t=1790029771",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4705510/124b6da23f37f0eb5ac8e2dcbb9001a6bc5bdcc8/ss_124b6da23f37f0eb5ac8e2dcbb9001a6bc5bdcc8.1920x1080.jpg?t=1790029771",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4705510/47673307554fd9b20b26726765968e084b5387fd/ss_47673307554fd9b20b26726765968e084b5387fd.1920x1080.jpg?t=1790029771",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4705510/b804fc475fc6bbf6a7e48e66d5f8f795fb922998/ss_b804fc475fc6bbf6a7e48e66d5f8f795fb922998.1920x1080.jpg?t=1790029771",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4705510/8f1242648504f46c6ef227214cd94f5bb99f68d9/ss_8f1242648504f46c6ef227214cd94f5bb99f68d9.1920x1080.jpg?t=1790029771",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4705510/95ab0f01083528fe934c2dbf1e895656a9ea310a/ss_95ab0f01083528fe934c2dbf1e895656a9ea310a.1920x1080.jpg?t=1790029771",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4705510/345f8f3765c66acb124423167a6a7f99cdefb1ce/ss_345f8f3765c66acb124423167a6a7f99cdefb1ce.1920x1080.jpg?t=1790029771",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4705510/5eb271ff79a7ef645644f95c88990da30dc108cc/ss_5eb271ff79a7ef645644f95c88990da30dc108cc.1920x1080.jpg?t=1790029771",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4705510/31f21c4edaa52fd335293974bf35735ddaac4110/ss_31f21c4edaa52fd335293974bf35735ddaac4110.1920x1080.jpg?t=1790029771",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4705510/26b2d9bfe068fe6296418498fa54c59d8319d6e9/ss_26b2d9bfe068fe6296418498fa54c59d8319d6e9.1920x1080.jpg?t=1790029771"
+    ],
+    "trailers": [
+      {
+        "name": "gameplay trailer",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/4705510/1477379027/3a26777c7aaf5007ada6ca4227d4795967ba3367/1789884088/dash_h264.mpd?t=1789884930",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257400170/d1c9c067f997361bc95b33ac5091d1948843372b/movie_600x337.jpg?t=1789884930"
+      }
+    ]
+  },
+  "genres": [
+    "Action",
+    "Casual",
+    "Indie",
+    "Racing"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": true
+  },
+  "controller_support": null,
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [
+      2,
+      5
+    ],
+    "notes": "Satirical cartoon violence. Players control a ragdoll character through user-generated obstacle courses and may sustain exaggerated cartoon injuries such as dismemberment and bleeding. No sexual content."
+  },
+  "required_age": 0,
+  "dlc_count": 0,
+  "reviews": {
+    "total_reviews": 1609,
+    "total_positive": 1528,
+    "total_negative": 81,
+    "review_score_desc": "Very Positive",
+    "sample": [
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 99,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "Jerk-It Josh",
+        "reviewer_profile_url": "https://steamcommunity.com/id/Flatzone/",
+        "text": "good ass game that stands the test of timeHAAAAAAAAAAAAAAAAAAAAAPPPPPPPPPP"
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 20,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "WatDo",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561198124423996/",
+        "text": "It's Happy Wheels - a gross 2d \"platformer\" made of community designed levels. It's part of an entire generations childhood. It was free for a long, long time. Now, you all need to support the person who gave you all such fond memories. Whether you made the bottle runs or simply ran them, whether you watched pewdiepie or a friend in the school library, we all know this game in some way. People who make good things deserve to be supported. It's five bucks, and it's the original, silly game. You can't go wrong."
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 68,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "Boogie",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561198443532091/",
+        "text": "Now I can relive the suffering this game caused me when I was a child. 10/10 peak game"
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 282,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "Inuki ΘΔ",
+        "reviewer_profile_url": "https://steamcommunity.com/id/eatthegloop/",
+        "text": "happy wheels makes me want to kill myself without telling anyone, and giving anyone signs i want to in the first place. But ♥♥♥♥ i love worldbuilding in happy wheels aslong as no one is copying me or doing it because im doing it"
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 77,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "Vertigo",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561199873865274/",
+        "text": "*Happy Wheels theme*"
+      }
+    ]
+  }
+}

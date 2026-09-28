@@ -1,0 +1,71 @@
+{
+  "steam_id": 5099030,
+  "title": "Vegeteamble",
+  "release_date": "Sep 12, 2026",
+  "developers": [
+    "KBTECH GAME STUDIO"
+  ],
+  "publishers": [
+    "KBTECH GAME STUDIO"
+  ],
+  "contact": {
+    "support_email": "kbtech.technology@gmail.com",
+    "support_url": "https://kbtech.com.vn",
+    "website": null
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 299,
+    "final_price_usd_cents": 299,
+    "discount_percent": 0,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "Welcome to the ultimate battle between the Fruit and hordes of monstrous invaders. Take command as a master strategist: recruit powerful fruit warriors, equip them with devastating gear, build the ultimate team, and defeat massive bosses.",
+    "about": "<p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5099030/extras/80f09ba0f5b20c50de0384cdf93bcbb1.avif?t=1789203043\" data-big-src=https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5099030/extras_big/80f09ba0f5b20c50de0384cdf93bcbb1.webp?t=1789203043 width=1560 height=846 /></span></p><h2 class=\"bb_tag\" ><strong>ABOUT VEGETEAMBLE</strong></h2><p class=\"bb_paragraph\" >Welcome to the ultimate battle between the Fruit and hordes of monstrous invaders. Take command as a master strategist: recruit powerful fruit warriors, equip them with devastating gear, build the ultimate team, and defeat massive bosses.</p><p class=\"bb_paragraph\" >Will you build a frontline of tanky Durians or assemble a backline of high-damage Eggplant Mages? The choice and strategy are entirely yours.</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5099030/extras/25f3a544a61ef0363af8e43c7bc27db0.avif?t=1789203043\" data-big-src=https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5099030/extras_big/25f3a544a61ef0363af8e43c7bc27db0.webp?t=1789203043 width=1560 height=877 /></span></p><h2 class=\"bb_tag\" ><strong>KEY FEATURES</strong></h2><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" ><strong>40+ Unique Fruit Heroes:</strong> Collect a roster of diverse warriors, each with distinct skills and combat roles.</p></li><li><p class=\"bb_paragraph\" ><strong>240+ Equipment Items:</strong> Experiment with endless item combinations and synergies to max out your team power.</p></li><li><p class=\"bb_paragraph\" ><strong>Recruit &amp; Upgrade:</strong> Build your dream lineup, upgrade hero stats, and unlock their full potential.</p></li><li><p class=\"bb_paragraph\" ><strong>Epic Boss Battles:</strong> Test your tactical builds against challenging boss encounters.</p></li><li><p class=\"bb_paragraph\" ><strong>Single-Player &amp; Co-Op Modes:</strong> Take on the challenge alone or team up with a friend.</p></li><li><p class=\"bb_paragraph\" ><strong>Supported Languages: </strong>English and Vietnamese / Tiếng Việt</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5099030/extras/53a7e654b6b873c8685b9348a9b1d571.avif?t=1789203043\" data-big-src=https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5099030/extras_big/53a7e654b6b873c8685b9348a9b1d571.webp?t=1789203043 width=1560 height=875 /></span></p><p class=\"bb_paragraph\" ></p></li></ul><h2 class=\"bb_tag\" ><strong>MULTIPLAYER / CO-OP REQUIREMENTS</strong></h2><p class=\"bb_paragraph\" ><strong><i>Important Note for Co-Op Play:</i></strong></p><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" ><strong><i>To play Co-Op Mode:</i></strong><i> You must have the <strong>Steam application running</strong> on your PC before launching the game.</i></p></li><li><p class=\"bb_paragraph\" ><strong><i>Single-Player Mode:</i></strong><i> If Steam is not running, the game will automatically launch in Single-Player mode so you can play without any issues.</i></p></li></ul>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5099030/fd082ef925e4587506e08dbf2f85c5753dee1486/header.jpg?t=1789203043",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5099030/de822b61ea7cf18c8f7af8887df6a540fe6522af/ss_de822b61ea7cf18c8f7af8887df6a540fe6522af.1920x1080.jpg?t=1789203043",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5099030/bdf29bc754ce6b80511e8296b56ee0cfccf06e7a/ss_bdf29bc754ce6b80511e8296b56ee0cfccf06e7a.1920x1080.jpg?t=1789203043",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5099030/c9edb451de28486dec2e80579578a996d1dfa5d1/ss_c9edb451de28486dec2e80579578a996d1dfa5d1.1920x1080.jpg?t=1789203043",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5099030/3daafa81bbb62eafc5288991487043589c20fb2f/ss_3daafa81bbb62eafc5288991487043589c20fb2f.1920x1080.jpg?t=1789203043",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5099030/4d4776227f563b4570c2deb577361ee07e24b60b/ss_4d4776227f563b4570c2deb577361ee07e24b60b.1920x1080.jpg?t=1789203043"
+    ],
+    "trailers": [
+      {
+        "name": "Vegeteamble Trailer English",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/5099030/197880559/08217d0b8298d092a96c9a62a8eab09ca021112c/1786596265/dash_h264.mpd?t=1787963152",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257397945/8aabd6da8dcef85933cea6289f4154a1226690d3/movie_600x337.jpg?t=1787963152"
+      }
+    ]
+  },
+  "genres": [
+    "Action",
+    "Indie",
+    "Massively Multiplayer",
+    "Strategy"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+  },
+  "controller_support": null,
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [],
+    "notes": null
+  },
+  "required_age": 0,
+  "dlc_count": 0,
+  "reviews": {
+    "total_reviews": 0,
+    "total_positive": 0,
+    "total_negative": 0,
+    "review_score_desc": "No user reviews",
+    "sample": []
+  }
+}

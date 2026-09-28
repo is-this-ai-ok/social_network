@@ -1,0 +1,70 @@
+{
+  "steam_id": 4832860,
+  "title": "Wortgewandt",
+  "release_date": "Sep 16, 2026",
+  "developers": [
+    "RealAres"
+  ],
+  "publishers": [
+    "AresWorks"
+  ],
+  "contact": {
+    "support_email": "wortgewandt-spiel@realares.de",
+    "support_url": null,
+    "website": "https://wortgewandt-spiel.de/"
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 499,
+    "final_price_usd_cents": 499,
+    "discount_percent": 0,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "Wortgewandt is a fast-paced multiplayer word game: unscramble shuffled letters to form valid words before the clock runs out. Score points, climb level after level, and chase fresh world records together with your Twitch chat.",
+    "about": "Fast, sharp, merciless: <strong>Wortgewandt</strong> is the high-speed word game where a pile of jumbled letters has to become valid words in seconds. Every round the clock is ticking, every letter counts – and a single strong word can flip the entire leaderboard.<h2 class=\"bb_tag\" >What it's about</h2>In front of you sits a set of shuffled letters, each with its own point value. Your job: build as many – and as valuable – words as you can before time runs out. Sounds easy? Under time pressure, with limited lives and a community breathing down your neck, a cozy word puzzle turns into a nail-biter.<h2 class=\"bb_tag\" >How you play</h2><ul class=\"bb_ul\"><li><strong>Untangle the letters:</strong> Instantly spot which words you can form from the tiles in front of you.<br></li><li><strong>Maximize your score:</strong> Every letter has a value – combine cleverly to squeeze out the most points.<br></li><li><strong>Beat the clock:</strong> The time bar drains relentlessly. Hesitation costs lives.<br></li><li><strong>Level after level:</strong> Rank up, unlock tougher rounds, and push your high score ever higher.</li></ul><h2 class=\"bb_tag\" >Play with your community</h2>Wortgewandt is built for streaming: connect your <strong>Twitch</strong> account and let your chat guess, cheer, and play along. Together you chase fresh <strong>world records</strong>, compete on the leaderboards, and celebrate every perfect word in real time.<h2 class=\"bb_tag\" >Features</h2><ul class=\"bb_ul\"><li>Fast rounds with instant restarts – the &quot;just one more round&quot; kind of game<br></li><li>Scoring system with individual letter values<br></li><li>Level progression, lives, and time pressure for real tension<br></li><li>World records and leaderboards for maximum competition<br></li><li>Deep Twitch integration for streamers and their viewers<br></li><li>Unlockable achievements that push you toward ever-faster rounds<br></li><li>Extensive German word lists</li></ul><h2 class=\"bb_tag\" >Who is it for?</h2>For word-puzzle fans, fast thinkers, and anyone who loves anagrams, letter scrambles, and the chase for a high score – whether solo as a reflex workout or live in front of an audience.<br><strong>Grab the letters. Prove how wortgewandt you really are.</strong>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4832860/7de94823fce4aac82e500fc02b50439d77a30159/header.jpg?t=1789578031",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4832860/bcb0550c4fe2cc6943d3fe5276f846ace924df0f/ss_bcb0550c4fe2cc6943d3fe5276f846ace924df0f.1920x1080.jpg?t=1789578031",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4832860/4c9b37227678bee8f8daee9dc4024b7b41269510/ss_4c9b37227678bee8f8daee9dc4024b7b41269510.1920x1080.jpg?t=1789578031",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4832860/96c3c53d1cac36ba0f298955854e23087b4fdb52/ss_96c3c53d1cac36ba0f298955854e23087b4fdb52.1920x1080.jpg?t=1789578031",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4832860/7ec1f756dffc8582036a81cbf3d00bf3e80fd8d8/ss_7ec1f756dffc8582036a81cbf3d00bf3e80fd8d8.1920x1080.jpg?t=1789578031",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4832860/86a4b0e750823cac869b5c02b4370afd3d751ca2/ss_86a4b0e750823cac869b5c02b4370afd3d751ca2.1920x1080.jpg?t=1789578031"
+    ],
+    "trailers": [
+      {
+        "name": "Base Video - English",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/4832860/1759732200/b5bfc4b0b417c711888880703c5935eea45325de/1788039026/dash_h264.mpd?t=1788121204",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257412298/92a3ea5ed832768bd5555de874cfa193ba0947c3/movie_600x337.jpg?t=1788121204"
+      }
+    ]
+  },
+  "genres": [
+    "Casual"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": true,
+    "linux": false
+  },
+  "controller_support": null,
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [
+      5
+    ],
+    "notes": "Wortgewandt is a text-based word game. It has no sexual content, violence, drug use, or self-harm — not in pictures and not in any story.\r\n\r\nBecause the game uses large German word lists, rude or dirty words can sometimes show up (for example, slang words with a sexual or toilet-related meaning). These only appear as plain text while you play, never as pictures, and they are not what the game is about.\r\n\r\nIn multiplayer and chat features, you may also see text written by other players. We cannot check this text before it appears."
+  },
+  "required_age": 0,
+  "dlc_count": 1,
+  "reviews": {
+    "total_reviews": 0,
+    "total_positive": 0,
+    "total_negative": 0,
+    "review_score_desc": "No user reviews",
+    "sample": []
+  }
+}

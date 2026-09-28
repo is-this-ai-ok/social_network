@@ -1,0 +1,77 @@
+{
+  "steam_id": 4968180,
+  "title": "Warrior Extraction",
+  "release_date": "Sep 16, 2026",
+  "developers": [
+    "Spring Tales"
+  ],
+  "publishers": [
+    "Spring Tales"
+  ],
+  "contact": {
+    "support_email": "springtalesgames@gmail.com",
+    "support_url": null,
+    "website": null
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 399,
+    "final_price_usd_cents": 399,
+    "discount_percent": 0,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "Survive the wave. Grab the loot. Extract — or push your luck for more. A top-down roguelite survivor with an extraction twist. Carve through undead hordes across 10 escalating waves, when the portal opens: cash out to keep your gear, or stay for richer loot and deadlier enemies.",
+    "about": "<p class=\"bb_paragraph\" >Warrior Extraction is a fast, brutal top-down survivor-extraction roguelite. Every run drops you into a cursed graveyard swarming with the undead. Auto-attacks tear through the horde while you dodge, dash, and unleash devastating active skills. Clear enough kills and survive long enough, and a portal tears open — now the real decision begins.</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >  Fight through 10 escalating waves</p><p class=\"bb_paragraph\" > From shambling hordes to stone-hurling brutes, plague carriers, and towering giants — each wave layers in deadlier foes. Wave 10 pits you against the Grave Warden, a three-phase boss that shatters the keep gate and hunts you across the field.</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >  Extract or push your luck</p><p class=\"bb_paragraph\" > When the portal opens, you choose: extract now to lock in your loot, or gamble a 30-second break to fight on for rarer rewards. Greed is punished. Nerve is rewarded.</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >  Loot that actually feels good</p><p class=\"bb_paragraph\" > Enemies drop rarity chests — and opening them is an event. Watch the reel spin, slot by slot, and pray it lands on that Mythic drop. Six rarity tiers (Uncommon → Mythic), full gear slots (chest, helmet, gloves, boots, relic), and hunt-worthy special drops like Anger of the Warden and The Shackle.</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >  Build a home between runs</p><p class=\"bb_paragraph\" > Death isn't the end. Spend gold and soul shards at your persistent base: unlock active skills, buy permanent perks at the Shard Station, upgrade gear tiers at the Upgrading Bench, trade with the merchant, and expand your territory.</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >  Build your own playstyle</p><p class=\"bb_paragraph\" > Stack in-run level-up upgrades — crit, multishot, homing orbs, electric auras, magnet range — and combine active skills for chaotic synergies. No two runs feel the same.</p><p class=\"bb_paragraph\" ></p>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4968180/c5113c48fb7c7e7d3ec7bdd6b564b7e813d697f0/header.jpg?t=1789551548",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4968180/c15ebade4c247d10ea4f095b6fe8ea46e13f43da/ss_c15ebade4c247d10ea4f095b6fe8ea46e13f43da.1920x1080.jpg?t=1789551548",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4968180/403688f0947c43a3a0218170d3dba9f07384a8ad/ss_403688f0947c43a3a0218170d3dba9f07384a8ad.1920x1080.jpg?t=1789551548",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4968180/2d82ec4766b08556389ac3de68811d7cb45c724d/ss_2d82ec4766b08556389ac3de68811d7cb45c724d.1920x1080.jpg?t=1789551548",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4968180/abfc61a902df14e9f76127718bead4377ecb62b7/ss_abfc61a902df14e9f76127718bead4377ecb62b7.1920x1080.jpg?t=1789551548",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4968180/65f5912a59515938801f218de35626054280436f/ss_65f5912a59515938801f218de35626054280436f.1920x1080.jpg?t=1789551548",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4968180/0a06a3513bf2ee9cfe7c9be3199f69fef2a24497/ss_0a06a3513bf2ee9cfe7c9be3199f69fef2a24497.1920x1080.jpg?t=1789551548",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4968180/05ca9a92f7f09019fed1cd003b46e2d6cdd3a448/ss_05ca9a92f7f09019fed1cd003b46e2d6cdd3a448.1920x1080.jpg?t=1789551548",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4968180/3dc6587e4e791c4ef6f7352fe65994cc1af1110f/ss_3dc6587e4e791c4ef6f7352fe65994cc1af1110f.1920x1080.jpg?t=1789551548",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4968180/f7756cfaaadaa6085710d16f3cc05d4fe7bab54b/ss_f7756cfaaadaa6085710d16f3cc05d4fe7bab54b.1920x1080.jpg?t=1789551548",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4968180/b7d0ba62e2680b4765822e7b03697ecacbb91579/ss_b7d0ba62e2680b4765822e7b03697ecacbb91579.1920x1080.jpg?t=1789551548"
+    ],
+    "trailers": [
+      {
+        "name": "Warrior Extraction",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/4968180/1069458271/72e9e398a59a5d8af6300ab5d10f847baf5d2069/1787442044/dash_h264.mpd?t=1788351729",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257406172/2ca5bbbaf4f640e9a1c8715ed0acd419fd7cdadf/movie_600x337.jpg?t=1788351729"
+      }
+    ]
+  },
+  "genres": [
+    "Action",
+    "Adventure",
+    "Indie",
+    "RPG",
+    "Early Access"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+  },
+  "controller_support": null,
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [],
+    "notes": null
+  },
+  "required_age": 0,
+  "dlc_count": 0,
+  "reviews": {
+    "total_reviews": 0,
+    "total_positive": 0,
+    "total_negative": 0,
+    "review_score_desc": "No user reviews",
+    "sample": []
+  }
+}

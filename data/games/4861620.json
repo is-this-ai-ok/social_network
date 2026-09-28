@@ -1,0 +1,88 @@
+{
+  "steam_id": 4861620,
+  "title": "Jigsaw Diorama: The Alchemist and the Eclipse",
+  "release_date": "Sep 15, 2026",
+  "developers": [
+    "Base Metal Games Inc."
+  ],
+  "publishers": [
+    "Base Metal Games Inc."
+  ],
+  "contact": {
+    "support_email": null,
+    "support_url": "https://www.basemetalgames.com",
+    "website": "https://www.basemetalgames.com"
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 499,
+    "final_price_usd_cents": 499,
+    "discount_percent": 0,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "A cozy jigsaw puzzle journey through a fantastical world of alchemy and astronomy. No pressure. No drama. Just puzzle pieces.",
+    "about": "<h2 class=\"bb_tag\" >The Eclipse is coming!</h2><p class=\"bb_paragraph\" >Follow the Alchemist on a gentle jigsaw puzzle journey through mountain shops, skyward stations, glass harbors, and distant islands as he prepares for the coming Eclipse. Each completed puzzle uncovers a new place, a new moment, and another piece of the path ahead.</p><p class=\"bb_paragraph\" >Play at your own pace, alone or with friends. Spread the pieces across the table, sort them into trays, gather the edges, group colors and shapes, and watch each scene slowly come together. With online co-op, multiple puzzle sizes, ambient soundscapes, helpful organizing tools, and support for your own pictures, <strong>Jigsaw Diorama</strong> is a calm, unhurried puzzle game about the pleasure of assembling something beautiful, one piece at a time.</p><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" >A cozy, relaxing jigsaw journey</p></li><li><p class=\"bb_paragraph\" >Single player, or invite friends in online co-op</p></li><li><p class=\"bb_paragraph\" >Create puzzles from your own images</p></li></ul>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4861620/c5a7d3c6e5de2995f70171ce6144f6ddd06cf9df/header.jpg?t=1789491370",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4861620/5d352c17045ebe8f4f669ff98771a4a6f123e5df/ss_5d352c17045ebe8f4f669ff98771a4a6f123e5df.1920x1080.jpg?t=1789491370",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4861620/3fbbd09b2980360149635c567619c62189213f71/ss_3fbbd09b2980360149635c567619c62189213f71.1920x1080.jpg?t=1789491370",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4861620/8e5dda420104ad2c740c8d2b7a1c0b107e9e0def/ss_8e5dda420104ad2c740c8d2b7a1c0b107e9e0def.1920x1080.jpg?t=1789491370",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4861620/c5137f8e0502c1922deb156ee21142257ca7870a/ss_c5137f8e0502c1922deb156ee21142257ca7870a.1920x1080.jpg?t=1789491370",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4861620/d1173496ff21e6f2e7dfc251b3992b6a45a01d9f/ss_d1173496ff21e6f2e7dfc251b3992b6a45a01d9f.1920x1080.jpg?t=1789491370"
+    ],
+    "trailers": [
+      {
+        "name": "Jigsaw Diorama: The Alchemist and the Eclipse",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/4861620/2069960264/ba654635905757ecbe79858073ccfd9f8942937f/1781993088/dash_h264.mpd?t=1782672913",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257362960/3fb895e06be342e713aad8e130bb3fcf52f37e89/movie_600x337.jpg?t=1782672913"
+      }
+    ]
+  },
+  "genres": [
+    "Casual",
+    "Indie"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+  },
+  "controller_support": null,
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [],
+    "notes": null
+  },
+  "required_age": 0,
+  "dlc_count": 0,
+  "reviews": {
+    "total_reviews": 2,
+    "total_positive": 2,
+    "total_negative": 0,
+    "review_score_desc": "2 user reviews",
+    "sample": [
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 238,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "Ping Is Not Great",
+        "reviewer_profile_url": "https://steamcommunity.com/id/fngkestrel/",
+        "text": "Highly enjoyable jigsaw game with a great vibe and beautiful images. Placing a piece correctly snaps down with a satisfying click. Great for just chilling and relaxing!"
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 36,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "SubstantialBird",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561198390581257/",
+        "text": "This is a nice game to play when you want to relax. The controls are natural, so it actually feels like you're putting together a jigsaw puzzle. There's a multi-player mode, so if like me, you have older relatives who enjoy puzzles but aren't usually into video games, this is something you can do together even when you're far apart."
+      }
+    ]
+  }
+}

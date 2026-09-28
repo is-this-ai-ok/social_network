@@ -1,0 +1,110 @@
+{
+  "steam_id": 5164720,
+  "title": "The Book of Revelation: Apocalypse",
+  "release_date": "Sep 11, 2026",
+  "developers": [
+    "Always Right"
+  ],
+  "publishers": [
+    "Always Right"
+  ],
+  "contact": {
+    "support_email": "jackwhiteman.tv@gmail.com",
+    "support_url": null,
+    "website": null
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 299,
+    "final_price_usd_cents": 299,
+    "discount_percent": 0,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "A dark and strong atmospheric visual novel exploring the Holy Bible´s Apocalypse through beautiful Christian art that also includes dozens of traditional prayers in Latin. Explore the visions, prophecies, symbols, the war between angels and demons, and the horrors from the final events of this world",
+    "about": "<h2 class=\"bb_tag\" >The Book of Revelation: Apocalypse</h2><p class=\"bb_paragraph\" >Experience  the end of the days with the most mysterious and horrifying part of the Holy Bible<br><br><strong>The Book of Revelation: Apocalypse</strong> is a visual journey through the biblical Book of Revelation, bringing together the Holy Scriptures, centuries of Christian art, and traditional Latin prayers in a contemplative and immersive experience.</p><h2 class=\"bb_tag\" >✦ FEATURES</h2><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" ><strong>The Book of Revelation in English and Spanish</strong></p></li><li><p class=\"bb_paragraph\" ><strong>Dozens of historical paintings and engravings</strong> depicting scenes from Revelation and Christian tradition</p></li><li><p class=\"bb_paragraph\" ><strong>Dozens of traditional prayers in Latin for your daily use</strong></p></li><li><p class=\"bb_paragraph\" >Explore the visions, prophecies, symbols, the war between angels and demons, and the final events of this world.</p></li><li><p class=\"bb_paragraph\" >A <strong>strong atmospheric visual novel experience</strong></p></li><li><p class=\"bb_paragraph\" >Discover how artists throughout history interpreted the Apocalypse through their works</p></li></ul><p class=\"bb_paragraph\" >From the <strong>Seven Seals</strong> and the <strong>Four Horsemen</strong>, to the <strong>Seven Trumpets</strong>, the fall of Babylon, and the <strong>New Jerusalem</strong>, journey through one of the most mysterious and influential books of the Holy Bible.</p>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5164720/c3155fef08aed457e76d29f0070fea1cb37019f3/header.jpg?t=1789140481",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5164720/ceaaa1d39ccb237ce2b90be67c846e8cb27dd530/ss_ceaaa1d39ccb237ce2b90be67c846e8cb27dd530.1920x1080.jpg?t=1789140481",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5164720/a9d7ded013cb1fd2fce09f4e72f136705d45aa81/ss_a9d7ded013cb1fd2fce09f4e72f136705d45aa81.1920x1080.jpg?t=1789140481",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5164720/01de8031f44b97fb190a0e6ddb9dfc9147e011d9/ss_01de8031f44b97fb190a0e6ddb9dfc9147e011d9.1920x1080.jpg?t=1789140481",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5164720/e2bec7d96114343a91f86cc4fc5d4511226b406c/ss_e2bec7d96114343a91f86cc4fc5d4511226b406c.1920x1080.jpg?t=1789140481",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5164720/4840d653fcc175363d78746bed8c018a6c8c068e/ss_4840d653fcc175363d78746bed8c018a6c8c068e.1920x1080.jpg?t=1789140481",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5164720/26b0751f980a0278546c07abc80c86b31e1813b2/ss_26b0751f980a0278546c07abc80c86b31e1813b2.1920x1080.jpg?t=1789140481",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5164720/cb850b7221f04a2e6e8afd6a4b0c65b91f3226f4/ss_cb850b7221f04a2e6e8afd6a4b0c65b91f3226f4.1920x1080.jpg?t=1789140481",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5164720/1be0bd2d65d33491adebdd4d1c91e4978c191803/ss_1be0bd2d65d33491adebdd4d1c91e4978c191803.1920x1080.jpg?t=1789140481",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5164720/e8e204302f12ac5cd391c2807539a639a82f2a9c/ss_e8e204302f12ac5cd391c2807539a639a82f2a9c.1920x1080.jpg?t=1789140481",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5164720/9663c2fbc8ec3c7a3f7fda4d79065c85af0deb95/ss_9663c2fbc8ec3c7a3f7fda4d79065c85af0deb95.1920x1080.jpg?t=1789140481",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5164720/9b85c499d6652e1bbfa8c31efc8cc1743db4121a/ss_9b85c499d6652e1bbfa8c31efc8cc1743db4121a.1920x1080.jpg?t=1789140481",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5164720/022f03225e8fc1b0344911426ea02a42bcbc0784/ss_022f03225e8fc1b0344911426ea02a42bcbc0784.1920x1080.jpg?t=1789140481",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5164720/def77e066c82d1f57c7816a6e5471b6752e43083/ss_def77e066c82d1f57c7816a6e5471b6752e43083.1920x1080.jpg?t=1789140481",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5164720/69f9eae915681c993cd85646c750f29e0be4b0b2/ss_69f9eae915681c993cd85646c750f29e0be4b0b2.1920x1080.jpg?t=1789140481",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5164720/a9fde9abce823da8ce8b1f04672727092c00bf9e/ss_a9fde9abce823da8ce8b1f04672727092c00bf9e.1920x1080.jpg?t=1789140481",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5164720/91e46ba43f68a04f0f3bb168f54f8fb57a15f0d0/ss_91e46ba43f68a04f0f3bb168f54f8fb57a15f0d0.1920x1080.jpg?t=1789140481",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5164720/ed9587cb79523d2b60b3f1fbc268f53a5913aa5d/ss_ed9587cb79523d2b60b3f1fbc268f53a5913aa5d.1920x1080.jpg?t=1789140481"
+    ],
+    "trailers": [
+      {
+        "name": "The Book of Revelation: Apocalypse TRAILER",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/5164720/2107813002/3b71f6be1dbf8f2d882c3d342fca298f0b1a2511/1787605637/dash_h264.mpd?t=1787942393",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257407599/ab745a7b4a71fa4674ec58bf88b30dc04c1a0c9f/movie_600x337.jpg?t=1787942393"
+      }
+    ]
+  },
+  "genres": [
+    "Adventure",
+    "Casual",
+    "Indie"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+  },
+  "controller_support": null,
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [],
+    "notes": null
+  },
+  "required_age": 0,
+  "dlc_count": 0,
+  "reviews": {
+    "total_reviews": 3,
+    "total_positive": 3,
+    "total_negative": 0,
+    "review_score_desc": "3 user reviews",
+    "sample": [
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 8,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "Smougda",
+        "reviewer_profile_url": "https://steamcommunity.com/id/vaquerosalvaje/",
+        "text": "Well, is just what it says, the book of revelation from the bible, but with music and pictures on the background."
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 31,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "DimeBonics1433",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561199518488665/",
+        "text": "A good game and I learned from it, and will keep going back to learn more!  Hail Jesus and God!"
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 7,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "Shugo",
+        "reviewer_profile_url": "https://steamcommunity.com/id/Kunisaki/",
+        "text": " ­"
+      }
+    ]
+  }
+}

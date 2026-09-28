@@ -1,0 +1,93 @@
+{
+  "steam_id": 4917360,
+  "title": "Meat Girl",
+  "release_date": "Sep 19, 2026",
+  "developers": [
+    "ophanimkei"
+  ],
+  "publishers": [
+    "ophanimkei"
+  ],
+  "contact": {
+    "support_email": "ophanimkei@disroot.org",
+    "support_url": "https://ophanimkei.com/",
+    "website": "https://ophanimkei.com/"
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 500,
+    "final_price_usd_cents": 500,
+    "discount_percent": 0,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "𓍊𓋼𓍊𓋼𓍊 Meat Girl is a lesbian visual novel about a girl searching for her mentally ill roommate in cold mountains filled with meat 𓍊𓋼𓍊𓋼𓍊",
+    "about": "<p class=\"bb_paragraph\" style=\"text-align: center\"></p><p class=\"bb_paragraph\" style=\"text-align: center\"><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4917360/extras/b58aab60a1323d8cf96afb9582a0b9b5.avif?t=1789853870\" width=1239 height=156 /></span> <br><br><i>Your roommate went missing several months ago.</i></p><p class=\"bb_paragraph\" style=\"text-align: center\"><i>You finally gain a conscience and go look for her.</i></p><p class=\"bb_paragraph\" style=\"text-align: center\"><i>You find someone you're not looking for.</i></p><p class=\"bb_paragraph\" style=\"text-align: center\"><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4917360/extras/0fb3c270fe414c11c52d313fc1edb286.avif?t=1789853870\" width=200 height=262 /></span></p><h2 class=\"bb_tag\" ><strong>PLOT</strong></h2><p class=\"bb_paragraph\" >Vivian has not seen her roommate for some time now. After months of being apart, it is now winter. Vivian feels guilty. She is afraid. Now it is time to go to the mountains.</p><p class=\"bb_paragraph\" >After traveling there by bus, she finds no sign of her roommate—only a girl claiming to an angel... and lots of meat.</p><h2 class=\"bb_tag\" ><strong>DETAILS</strong></h2><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" >This is a visual novel with pixel movement</p></li><li><p class=\"bb_paragraph\" >A surreal yuri experience</p></li><li><p class=\"bb_paragraph\" >While it is linear, it features two endings</p></li></ul><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" >Features a soundtrack and art book</p></li><li><p class=\"bb_paragraph\" >Around 40 minutes of playtime</p></li></ul>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4917360/6482209b1f21198c5a118706854829005b36acd0/header.jpg?t=1789853870",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4917360/c17d3c61e16d8f159abc5b76d338616daeede693/ss_c17d3c61e16d8f159abc5b76d338616daeede693.1920x1080.jpg?t=1789853870",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4917360/7481d55c9c85ed18c0678dd6a73f860cba063cea/ss_7481d55c9c85ed18c0678dd6a73f860cba063cea.1920x1080.jpg?t=1789853870",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4917360/143b42fbce708dcc9a18e7a74ccab75e599c3e16/ss_143b42fbce708dcc9a18e7a74ccab75e599c3e16.1920x1080.jpg?t=1789853870",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4917360/9312f29905b5a81dabe9d98b9d20da6d8e13a92d/ss_9312f29905b5a81dabe9d98b9d20da6d8e13a92d.1920x1080.jpg?t=1789853870",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4917360/fc1472da00fd84dca4f45d96c76eeaf37b265246/ss_fc1472da00fd84dca4f45d96c76eeaf37b265246.1920x1080.jpg?t=1789853870",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4917360/0aaff00dcc8385c928cfec799e79afa0a25beef0/ss_0aaff00dcc8385c928cfec799e79afa0a25beef0.1920x1080.jpg?t=1789853870",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4917360/25b42043c7795cb1e2b0af2e0872f931adb8ef06/ss_25b42043c7795cb1e2b0af2e0872f931adb8ef06.1920x1080.jpg?t=1789853870",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4917360/c7d1837eb2da851c6a413cfc187949bfa5ec352c/ss_c7d1837eb2da851c6a413cfc187949bfa5ec352c.1920x1080.jpg?t=1789853870",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4917360/3b62463bdb062930489ad9923e0abd2587530e6f/ss_3b62463bdb062930489ad9923e0abd2587530e6f.1920x1080.jpg?t=1789853870"
+    ],
+    "trailers": [
+      {
+        "name": "Meat Girl",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/4917360/1172506673/9b8a2148a65492cc55162c02a84819879160e3f0/1783996273/dash_h264.mpd?t=1785802958",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257376376/6725e13ba7f5ad43a60574fd7eff912eb54d3738/movie_600x337.jpg?t=1785802958"
+      }
+    ]
+  },
+  "genres": [
+    "Adventure",
+    "Casual",
+    "Indie"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+  },
+  "controller_support": null,
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [],
+    "notes": null
+  },
+  "required_age": 0,
+  "dlc_count": 0,
+  "reviews": {
+    "total_reviews": 2,
+    "total_positive": 2,
+    "total_negative": 0,
+    "review_score_desc": "2 user reviews",
+    "sample": [
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 37,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "AlexTheGay776",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561198781827010/",
+        "text": "Ophanimkei makes excellent games and stories, as always."
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 47,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "Goblincat",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561198401730502/",
+        "text": "Ophanimkei hitting it out of the park again with wonderful atmospheric and and aesthetically cool worlds, characters with compelling flaws and strong voices, and a story that is doing a lot in a small package. I hope the girls are happy wherever they are."
+      }
+    ]
+  }
+}

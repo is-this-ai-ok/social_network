@@ -1,0 +1,77 @@
+{
+  "steam_id": 4118910,
+  "title": "Ding! Pocket It!: Rogue Simulator",
+  "release_date": "Sep 9, 2026",
+  "developers": [
+    "Handcrank Workshop"
+  ],
+  "publishers": [
+    "Handcrank Workshop"
+  ],
+  "contact": {
+    "support_email": "1545747786@qq.com",
+    "support_url": null,
+    "website": null
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 499,
+    "final_price_usd_cents": 499,
+    "discount_percent": 0,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "A Roguelite deck-builder with pool-style controls. Refine your cap combos, hone your shot skills, and use “Base × Multiplier” to rack up a high score!",
+    "about": "<p class=\"bb_paragraph\" >A Roguelite deck-builder with pool-style controls. Refine your cap combos, hone your shot skills, and use “Base × Multiplier” to rack up a high score!   </p><h2 class=\"bb_tag\" >1. Core gameplay</h2><p class=\"bb_paragraph\" ><strong>Gameplay integration: not just about bottle caps, but also about the collision of strategy and randomness</strong></p><p class=\"bb_paragraph\" >This is not a simple game of bottle caps. Each round requires both physical manipulation of the bottle caps (such as angle calculation and strength control) and roguelike strategic decision-making. Different tables, randomly refreshing bottle caps, limited attempts, various boxes, and the position of the bottle caps after they enter the box all necessitate that you replan your route in each round, balancing &quot;short-term scoring&quot; with &quot;long-term construction&quot;.</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><strong>Strategic Depth: The Brain-Burning Game of Mathematics and Multipliers</strong></p><p class=\"bb_paragraph\" >The core of the game revolves around the formula &quot;Base × Multiplier&quot;. You need to apply basic mathematical logic to manage the score calculation expressions for individual bottle caps and combinations of multiple bottle caps, and build your own gameplay genre. Whether it's stacking multipliers to achieve numerical explosions or using physical simulation to design optimal striking paths, every decision directly affects the direction of the game.</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><strong>Resources and levels: Multi-dimensional gameplay for rich experiences</strong></p><p class=\"bb_paragraph\" >In addition to playing with bottle caps on the desktop, the game also incorporates a bottle cap management system. Bottle caps serve as the core resource, testing your ability to allocate resources. At the same time, innovative level challenges are interspersed, requiring a combination of operational skills and strategic thinking to overcome, breaking the monotony of single-level gameplay.</p><p class=\"bb_paragraph\" ></p><h2 class=\"bb_tag\" >2. Core Features</h2><p class=\"bb_paragraph\" ><strong>Pure fun:</strong> strip away redundant systems and focus on three core elements: &quot;operational precision&quot;, &quot;strategic game play&quot;, and &quot;desire for unknown exploration&quot;, allowing the game to return to its essence.</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><strong>Repeatability:</strong> The combination of roguelike random elements and open strategy building ensures that every game is a fresh experience, making it never get boring even after playing it a hundred times.</p><p class=\"bb_paragraph\" ></p><h2 class=\"bb_tag\" >3. Experience</h2><p class=\"bb_paragraph\" >If you are tired of games that rely on complex systems and long for a deeper joy found in simple rules, then I am working towards that. At the same time, I welcome you to create physical objects in reality and share them with your family.</p>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4118910/56a693954506c8a62dfe28fa12e982f85baf022d/header.jpg?t=1789017843",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4118910/a2907f9778c6644ca9150da74cb5b62a54239729/ss_a2907f9778c6644ca9150da74cb5b62a54239729.1920x1080.jpg?t=1789017843",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4118910/88bdcef7f93448a2e00a2d5bd6ed7437b654aa0e/ss_88bdcef7f93448a2e00a2d5bd6ed7437b654aa0e.1920x1080.jpg?t=1789017843",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4118910/d8eec345ed90c8c2a61456ce5510134fb0030a7f/ss_d8eec345ed90c8c2a61456ce5510134fb0030a7f.1920x1080.jpg?t=1789017843",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4118910/a9e14dcb607064ebef20df2b8a6bf73751c4bb72/ss_a9e14dcb607064ebef20df2b8a6bf73751c4bb72.1920x1080.jpg?t=1789017843",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4118910/ac10888dbd520248e98631846a0351ba1464fdf9/ss_ac10888dbd520248e98631846a0351ba1464fdf9.1920x1080.jpg?t=1789017843"
+    ],
+    "trailers": [
+      {
+        "name": "玩法展示v0.1.19",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/4118910/1126214162/e892788c9a1e0d5015440a45113d2009285a57ef/1773728369/dash_h264.mpd?t=1773728837",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257304791/ad1096a0db57bdd057d3c979116275b8720ffe4e/movie_600x337.jpg?t=1773728837"
+      },
+      {
+        "name": "玩法展示V0.3",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/4118910/1019364979/1d5643f68e64c290721e72594f8fe5b30e9ebdf1/1770981165/dash_h264.mpd?t=1770981707",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257286559/6e6e15f4bbe28a70eb9b4d830f4a07deb6ccd85f/movie_600x337.jpg?t=1770981707"
+      }
+    ]
+  },
+  "genres": [
+    "Casual",
+    "Indie",
+    "Simulation",
+    "Sports",
+    "Strategy"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+  },
+  "controller_support": null,
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [],
+    "notes": null
+  },
+  "required_age": 0,
+  "dlc_count": 0,
+  "reviews": {
+    "total_reviews": 0,
+    "total_positive": 0,
+    "total_negative": 0,
+    "review_score_desc": "No user reviews",
+    "sample": []
+  }
+}

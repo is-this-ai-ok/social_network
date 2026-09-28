@@ -1,0 +1,90 @@
+{
+  "steam_id": 5122800,
+  "title": "The Forlorn",
+  "release_date": "Sep 9, 2026",
+  "developers": [
+    "Kyler Pietzyk"
+  ],
+  "publishers": [
+    "Kyler Pietzyk"
+  ],
+  "contact": {
+    "support_email": "theforlorncontact@yahoo.com",
+    "support_url": null,
+    "website": null
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 99,
+    "final_price_usd_cents": 99,
+    "discount_percent": 0,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "Fight for your life through five nights (technically six) in this hand-drawn 2D game of resource-management and survival. Keep the fire lit, sharpen your sword, and fend off progressively angrier creatures in the Cursed Forest. Comes with a 4/20 mode, cryptic lore, how to draw, and many secrets!",
+    "about": "<p class=\"bb_paragraph\" >Thrown into the Cursed Forest for your past crimes, you have nothing but a fire to see and a sword to defend against the vile creatures that lurk within its shadows. You must balance combating the monsters and maintaining your tools until the end of each progressively intense night, because even a single misstep spells your doom. </p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><strong>Creatures of the Forest</strong></p><p class=\"bb_paragraph\" >Face up to four aggressive monsters, each with their own personality and attack patterns. They will show no mercy, they will not leave without force, and they will one-shot you if not careful.</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5122800/extras/7315b642b7fd9e7f1760b1df409035bb.poster.avif?t=1789162256\" width=500 height=282 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5122800/extras/7315b642b7fd9e7f1760b1df409035bb.webm?t=1789162256\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5122800/extras/7315b642b7fd9e7f1760b1df409035bb.mp4?t=1789162256\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><strong>The Lonesome Camp</strong></p><p class=\"bb_paragraph\" >As the fire fades, the darkness closes in. It is up to you to stoke the flames, sharpen your blade, and look towards the skies for whatever might be looking back. </p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5122800/extras/600263d0e12c77bdeb6362defdbcfacd.poster.avif?t=1789162256\" width=500 height=282 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5122800/extras/600263d0e12c77bdeb6362defdbcfacd.webm?t=1789162256\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5122800/extras/600263d0e12c77bdeb6362defdbcfacd.mp4?t=1789162256\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><strong>Custom Night</strong></p><p class=\"bb_paragraph\" >Beat Night 5 to enter the Custom Night, where you can scale the difficulty of each creature to your liking. Good luck in CHAOS mode though, because <strong>I</strong> can't even beat it.</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5122800/extras/6d07977ee98cc7f30e0f5558e3c1c436.poster.avif?t=1789162256\" width=500 height=298 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5122800/extras/6d07977ee98cc7f30e0f5558e3c1c436.webm?t=1789162256\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5122800/extras/6d07977ee98cc7f30e0f5558e3c1c436.mp4?t=1789162256\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><strong>Other Stuff!</strong></p><p class=\"bb_paragraph\" >Piece together the confusing lore written in my horrible handwriting, learn how to draw both the knight and creatures for your math notes, and unveil like four secrets throughout your stay in the Cursed Forest.</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline crossorigin=\"anonymous\" poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5122800/extras/b91d3d8a602857ebf340217d7fb23f7b.poster.avif?t=1789162256\" width=500 height=300 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5122800/extras/b91d3d8a602857ebf340217d7fb23f7b.mp4?t=1789162256\" type=\"video/mp4\"></video></span></p>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5122800/ed8347245257336594f0bdfc9de127b26917584f/header.jpg?t=1789162256",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5122800/f7b99b537f29deb483c63b545129055fdd30e726/ss_f7b99b537f29deb483c63b545129055fdd30e726.1920x1080.jpg?t=1789162256",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5122800/baca5fba09cacac529a245ca6ba4b7e1fd1018b3/ss_baca5fba09cacac529a245ca6ba4b7e1fd1018b3.1920x1080.jpg?t=1789162256",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5122800/5b2be46e27085bf9e3b5b91f883caf4e02033f01/ss_5b2be46e27085bf9e3b5b91f883caf4e02033f01.1920x1080.jpg?t=1789162256",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5122800/9730cb4005811cfe221cfa49540710901bff4216/ss_9730cb4005811cfe221cfa49540710901bff4216.1920x1080.jpg?t=1789162256",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5122800/a6c03d9436806d959a094f0e23ffdf56b5fe0ed5/ss_a6c03d9436806d959a094f0e23ffdf56b5fe0ed5.1920x1080.jpg?t=1789162256",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5122800/88f3a1d7b26084d8db9cb2db01fae07f174ee8e9/ss_88f3a1d7b26084d8db9cb2db01fae07f174ee8e9.1920x1080.jpg?t=1789162256"
+    ],
+    "trailers": [
+      {
+        "name": "The Forlorn Trailer",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/5122800/265896166/67c754cd63681a316f262779f7315e5ff9e1fe08/1787279171/dash_h264.mpd?t=1787766418",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257404671/ad1988aaad3244eaf65e003c8112d2b9c042f582/movie_600x337.jpg?t=1787766418"
+      }
+    ]
+  },
+  "genres": [
+    "Action",
+    "Indie",
+    "Strategy"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+  },
+  "controller_support": null,
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [],
+    "notes": null
+  },
+  "required_age": 0,
+  "dlc_count": 0,
+  "reviews": {
+    "total_reviews": 2,
+    "total_positive": 2,
+    "total_negative": 0,
+    "review_score_desc": "2 user reviews",
+    "sample": [
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 33,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "brycepietzyk",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561198786533088/",
+        "text": "This game is awesome!  Think of it as if Dark Souls, Elden Ring, and Ninja Gaiden had a baby!  Great hand drawn graphics.  Please keep up the good work on your craft and continue to develop this concept further!"
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 62,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "Metal Pipe Gaming",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561199422510886/",
+        "text": "Very good first official game. It can be a bit clunky at times but the concept is very good and execution is great, especially considering it's hand-drawn"
+      }
+    ]
+  }
+}

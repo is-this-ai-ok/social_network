@@ -1,0 +1,115 @@
+{
+  "steam_id": 4696240,
+  "title": "Birthday",
+  "release_date": "Sep 22, 2026",
+  "developers": [
+    "Chroma"
+  ],
+  "publishers": [
+    "Chroma"
+  ],
+  "contact": {
+    "support_email": "info@c-h-r-o-m-a.jp",
+    "support_url": null,
+    "website": null
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 99,
+    "final_price_usd_cents": 99,
+    "discount_percent": 0,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "A little present in the forest! A short puzzle game that can be cleared in 10-20 minutes. 🐻🎁🐺",
+    "about": "<p class=\"bb_paragraph\" ><i>A wolf has someone he wants to give a present to.</i></p><p class=\"bb_paragraph\" ><i>Yes, today is your birthday.</i></p><p class=\"bb_paragraph\" ><i>As a sign of appreciation for someone dear to him, the wolf decided to prepare presents for you.</i></p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><picture><source srcset=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4696240/extras/cc0833e22fedce38b9103698a2eb44fa.apng?t=1790159624\"><img src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4696240/extras/cc0833e22fedce38b9103698a2eb44fa.poster.avif?t=1790159624\" class=\"bb_img\" width=320 height=120 /></picture></span></p><p class=\"bb_paragraph\" >&quot;Birthday&quot; is a puzzle game where a wolf puts his heart into making a present for a bear 🎁</p><p class=\"bb_paragraph\" >It is a small game with a total of 15 stages that can be cleared in 10 to 20 minutes. Let's celebrate leisurely in the middle of the forest 🐻🐺</p>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4696240/cb887a6a3d827c2c7eeb2a64b917ba1346fde027/header.jpg?t=1790159624",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4696240/dc08a5235599b93d86d1f481478b09c4cebc1cee/ss_dc08a5235599b93d86d1f481478b09c4cebc1cee.1920x1080.jpg?t=1790159624",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4696240/132405bd439f43b7f32869cce5a3ca99826259bd/ss_132405bd439f43b7f32869cce5a3ca99826259bd.1920x1080.jpg?t=1790159624",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4696240/3c74b117fec74f3c4739f8bff92fb22064552125/ss_3c74b117fec74f3c4739f8bff92fb22064552125.1920x1080.jpg?t=1790159624",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4696240/ad35438fbb424cdde1325390a687957f494b3eb0/ss_ad35438fbb424cdde1325390a687957f494b3eb0.1920x1080.jpg?t=1790159624",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4696240/c330a9de9ce62d1bf08f1391d1602d98168f25a7/ss_c330a9de9ce62d1bf08f1391d1602d98168f25a7.1920x1080.jpg?t=1790159624"
+    ],
+    "trailers": [
+      {
+        "name": "Birthday Trailer",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/4696240/412536334/9c04a06ad9bed24200ba77be36f92cb3b7491cfb/1787572938/dash_h264.mpd?t=1788884990",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257407139/d353c9aab80723da71502712163f4b47ea10ed54/movie_600x337.jpg?t=1788884990"
+      }
+    ]
+  },
+  "genres": [
+    "Casual",
+    "Indie"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+  },
+  "controller_support": null,
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [],
+    "notes": null
+  },
+  "required_age": 0,
+  "dlc_count": 1,
+  "reviews": {
+    "total_reviews": 6,
+    "total_positive": 6,
+    "total_negative": 0,
+    "review_score_desc": "6 user reviews",
+    "sample": [
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 14,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "Pull",
+        "reviewer_profile_url": "https://steamcommunity.com/id/PullThatLevel/",
+        "text": "Incredibly charming and adorable little game, well worth the wait\n\nIf I had to give any feedback, it would be nice if in minigame 1 the leaves were a bit more clear on which does which pattern, but it's such a small nitpick that doesn't take away from the experience (as the puzzles were still really fun)\n\nStrongly recommended, especially with the Soundtrack if you can"
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 11,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "Robo_Sorcerer",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561199119426530/",
+        "text": "Very cute! Lovely game"
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 14,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "tokopo321",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561199218111374/",
+        "text": "Calm and Lovely Thx Chroma"
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 12,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "Terminus",
+        "reviewer_profile_url": "https://steamcommunity.com/id/Terminus_/",
+        "text": "Thank you Chroma"
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 14,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "Rika",
+        "reviewer_profile_url": "https://steamcommunity.com/id/RikaMundus/",
+        "text": "very short but cute!(and maybe emotional)\nI would recommend you buy the soundtrack to fully enjoy the music!!"
+      }
+    ]
+  }
+}

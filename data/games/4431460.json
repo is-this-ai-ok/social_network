@@ -1,0 +1,82 @@
+{
+  "steam_id": 4431460,
+  "title": "The Excavation: Beneath The Cathedral",
+  "release_date": "Sep 16, 2026",
+  "developers": [
+    "Wyrmfang Forge"
+  ],
+  "publishers": [
+    "Wyrmfang Forge"
+  ],
+  "contact": {
+    "support_email": "wyrmfangforge@outlook.com",
+    "support_url": "https://www.instagram.com/wyrmfangforge/",
+    "website": "https://wyrmfangforge.com"
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 199,
+    "final_price_usd_cents": 199,
+    "discount_percent": 0,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "An atmospheric first-person horror game set beneath an abandoned cathedral. Explore buried tunnels, uncover a forgotten history, solve environmental puzzles, and survive the presence awakened in the darkness.",
+    "about": "<h2 class=\"bb_tag\" ><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4431460/extras/81b1f6ca24c1e1e602418f66aac958ac.avif?t=1789550055\" width=1170 height=260 /></span></h2><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4431460/extras/b77a61341a98e7265fe628940707b3a9.avif?t=1789550055\" width=1170 height=70 /></span></p><h2 class=\"bb_tag\" ><strong>ABOUT THE GAME</strong></h2><p class=\"bb_paragraph\" >Beneath an abandoned cathedral lies an excavation site that should never have been disturbed.</p><p class=\"bb_paragraph\" >While working underground, the ground suddenly gives way and sends you into the forgotten depths below. With the route back sealed, you must find another way out—but the tunnels are not as empty as they first appear.</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4431460/extras/b77a61341a98e7265fe628940707b3a9.avif?t=1789550055\" width=1170 height=70 /></span></p><h2 class=\"bb_tag\" ><strong>DESCEND INTO THE FORGOTTEN DEPTHS</strong></h2><p class=\"bb_paragraph\" >Explore buried passageways, collapsed chambers, ancient ruins, and the sacred halls hidden beneath the cathedral. Every step takes you deeper into a place shaped by faith, secrecy, and something that was deliberately sealed away.</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4431460/extras/b77a61341a98e7265fe628940707b3a9.avif?t=1789550055\" width=1170 height=70 /></span></p><h2 class=\"bb_tag\" ><strong>UNCOVER THE TRUTH</strong></h2><p class=\"bb_paragraph\" >Scattered notes reveal what happened beneath the cathedral and why the excavation was never meant to reach this far. Search your surroundings, collect keys, and solve environmental puzzles to open the path ahead.</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4431460/extras/b77a61341a98e7265fe628940707b3a9.avif?t=1789550055\" width=1170 height=70 /></span></p><h2 class=\"bb_tag\" ><strong>SURVIVE WHAT WAS AWAKENED</strong></h2><p class=\"bb_paragraph\" >You are not alone below. Stay alert, keep moving, and remain beyond the reach of the presence stalking the darkness. There is no victory in confronting it—only survival.</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4431460/extras/b77a61341a98e7265fe628940707b3a9.avif?t=1789550055\" width=1170 height=70 /></span></p><h2 class=\"bb_tag\" ><strong>FEATURES</strong></h2><p class=\"bb_paragraph\" >• Atmospheric first-person horror<br>• Exploration through underground ruins and cathedral grounds<br>• Environmental puzzles, keys, and collectible notes<br>• Scripted encounters and pursuit sequences<br>• A compact, story-focused horror experience<br>• English and Turkish language support</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4431460/extras/b77a61341a98e7265fe628940707b3a9.avif?t=1789550055\" width=1170 height=70 /></span><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4431460/extras/e5bb6cdc53aeeb78bf5c535f556e5671.avif?t=1789550055\" width=1170 height=220 /></span></p>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4431460/4090cb2423b89c6c149a8e5545301ae62a5acfbf/header.jpg?t=1789550055",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4431460/0bb9f659d1c6cfbb3c219872009d8d97f282f0f5/ss_0bb9f659d1c6cfbb3c219872009d8d97f282f0f5.1920x1080.jpg?t=1789550055",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4431460/2cc96a595e16ee8829ab54eb0b233b56502c2945/ss_2cc96a595e16ee8829ab54eb0b233b56502c2945.1920x1080.jpg?t=1789550055",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4431460/38f666baa3c69200ef6cde08700e3871958dde8f/ss_38f666baa3c69200ef6cde08700e3871958dde8f.1920x1080.jpg?t=1789550055",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4431460/08298f121c9fc6ad3d2ecad1f6c8397bffc500ce/ss_08298f121c9fc6ad3d2ecad1f6c8397bffc500ce.1920x1080.jpg?t=1789550055",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4431460/dce29b91f3b58a4d1287feef519efd621088ab0b/ss_dce29b91f3b58a4d1287feef519efd621088ab0b.1920x1080.jpg?t=1789550055",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4431460/d3f691aeb6aef2eb8984830c325453803c07464c/ss_d3f691aeb6aef2eb8984830c325453803c07464c.1920x1080.jpg?t=1789550055",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4431460/d25a45be1250924d080a281c6baec99256d1788e/ss_d25a45be1250924d080a281c6baec99256d1788e.1920x1080.jpg?t=1789550055",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4431460/17094fbdcc2b8230aa830c00840e3e2695c872da/ss_17094fbdcc2b8230aa830c00840e3e2695c872da.1920x1080.jpg?t=1789550055"
+    ],
+    "trailers": [
+      {
+        "name": "Official Teaser Trailer",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/4431460/475840929/955c9b2fabc5cd3bc629efc158cf8c6d84ca1536/1772126875/dash_h264.mpd?t=1772128355",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257295034/ff0f2e956bea49d3f880404bcf473633c419bb3b/movie_600x337.jpg?t=1772128355"
+      }
+    ]
+  },
+  "genres": [
+    "Adventure",
+    "Indie"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+  },
+  "controller_support": null,
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [],
+    "notes": null
+  },
+  "required_age": 0,
+  "dlc_count": 0,
+  "reviews": {
+    "total_reviews": 1,
+    "total_positive": 1,
+    "total_negative": 0,
+    "review_score_desc": "1 user reviews",
+    "sample": [
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 23,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "PatriotPigeon",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561198100486584/",
+        "text": "After I place the crown it just says place the crown and wont let me progress. Still It looks really cool. Dev if you can help on if this is a glitch or If I am missing something that would be great."
+      }
+    ]
+  }
+}

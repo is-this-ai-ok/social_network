@@ -1,0 +1,97 @@
+{
+  "steam_id": 5132730,
+  "title": "ShutterOut",
+  "release_date": "Sep 15, 2026",
+  "developers": [
+    "ASJK"
+  ],
+  "publishers": [
+    "ASJK"
+  ],
+  "contact": {
+    "support_email": "asjksupport@gmail.com",
+    "support_url": null,
+    "website": null
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 399,
+    "final_price_usd_cents": 319,
+    "discount_percent": 20,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "ShutterOut is a 1-4 player co-op horror game where all kinds of threats await. Record as much as you can, and make it out alive!",
+    "about": "<p class=\"bb_paragraph\" ></p><h2 class=\"bb_tag\" ><strong>ShutterOut is a co-op horror game for up to 4 players.</strong></h2><p class=\"bb_paragraph\" > You are an investigator sent to explore dangerous places.</p><p class=\"bb_paragraph\" >Capture strange sights, document your findings, and make it out alive.</p><p class=\"bb_paragraph\" ></p><h2 class=\"bb_tag\" ><strong>RECORD</strong></h2><p class=\"bb_paragraph\" >Take pictures of wandering creatures, unexplained phenomena, and everything you find throughout the location.</p><p class=\"bb_paragraph\" >Record as much as you can.</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5132730/extras/f843a683ef24728470d150ae43adb843.poster.avif?t=1789531342\" width=426 height=240 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5132730/extras/f843a683ef24728470d150ae43adb843.webm?t=1789531342\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5132730/extras/f843a683ef24728470d150ae43adb843.mp4?t=1789531342\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" ></p><h2 class=\"bb_tag\" ><strong>SURVIVE</strong></h2><p class=\"bb_paragraph\" >The location has a variety of enemies, each hunting you in their own way.</p><p class=\"bb_paragraph\" >If you fail to learn how each one works, your investigation may end right there.</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5132730/extras/fc74361d01f6a5892b5a3d2588d42197.poster.avif?t=1789531342\" width=426 height=240 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5132730/extras/fc74361d01f6a5892b5a3d2588d42197.webm?t=1789531342\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5132730/extras/fc74361d01f6a5892b5a3d2588d42197.mp4?t=1789531342\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" ></p><h2 class=\"bb_tag\" ><strong>ESCAPE</strong></h2><p class=\"bb_paragraph\" >Your records only matter if you make it out alive.</p><p class=\"bb_paragraph\" >The location's exits are locked.</p><p class=\"bb_paragraph\" > Find what you need to escape, share information with your team, and help each other up when someone goes down.</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5132730/extras/8b5d87187851d76f5aed9cad8c479146.poster.avif?t=1789531342\" width=426 height=240 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5132730/extras/8b5d87187851d76f5aed9cad8c479146.webm?t=1789531342\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5132730/extras/8b5d87187851d76f5aed9cad8c479146.mp4?t=1789531342\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" ></p><h2 class=\"bb_tag\" ><strong>GAME FEATURES</strong></h2><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" >Online co-op for up to 4 players (Voice Chat supported)</p></li><li><p class=\"bb_paragraph\" >Normal and Hard difficulty options available</p></li><li><p class=\"bb_paragraph\" >Location layouts that change with every playthrough</p></li><li><p class=\"bb_paragraph\" >Multiple enemies and strange phenomena, each requiring a different approach</p></li><li><p class=\"bb_paragraph\" >Earn scores and investigator ranks based on the photos you capture</p></li><li><p class=\"bb_paragraph\" >Single-player mode for solo investigation</p></li></ul><p class=\"bb_paragraph\" ></p>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5132730/4e2e97b03d1df25cc0b1a675000b689b2d6c49b4/header.jpg?t=1789531342",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5132730/c583d6f86dcb4e41a1e31c7e347dd7cae9caf8a8/ss_c583d6f86dcb4e41a1e31c7e347dd7cae9caf8a8.1920x1080.jpg?t=1789531342",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5132730/1f621c2f4f361afbf9ccc528b028c06a615de833/ss_1f621c2f4f361afbf9ccc528b028c06a615de833.1920x1080.jpg?t=1789531342",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5132730/bcc3aa530b07b1906a8488a210e738e78de0525c/ss_bcc3aa530b07b1906a8488a210e738e78de0525c.1920x1080.jpg?t=1789531342",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5132730/d1d522226440ef5ac1863fe8ca665d53165ec223/ss_d1d522226440ef5ac1863fe8ca665d53165ec223.1920x1080.jpg?t=1789531342",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5132730/6b5057dffbf9a2a4f2bdfea16809703ca2c96ca0/ss_6b5057dffbf9a2a4f2bdfea16809703ca2c96ca0.1920x1080.jpg?t=1789531342",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5132730/ace8b9355a13e14a626e87fbc18c48ac2f429b9a/ss_ace8b9355a13e14a626e87fbc18c48ac2f429b9a.1920x1080.jpg?t=1789531342",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5132730/74ae902be8b5dd0f9797e41f423e1ed6661b9df4/ss_74ae902be8b5dd0f9797e41f423e1ed6661b9df4.1920x1080.jpg?t=1789531342",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5132730/e81e9ab44904e7f3dae126e79896a3f7211093fc/ss_e81e9ab44904e7f3dae126e79896a3f7211093fc.1920x1080.jpg?t=1789531342",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5132730/a2f4970eb21005722e4001a6ae249145fc8cf53a/ss_a2f4970eb21005722e4001a6ae249145fc8cf53a.1920x1080.jpg?t=1789531342",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5132730/74a167c540ba7b0880f4e668ba50900de7b488ba/ss_74a167c540ba7b0880f4e668ba50900de7b488ba.1920x1080.jpg?t=1789531342",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5132730/773d73e449bfca22acea666b09752108af49ba39/ss_773d73e449bfca22acea666b09752108af49ba39.1920x1080.jpg?t=1789531342"
+    ],
+    "trailers": [
+      {
+        "name": "ShutterOut Trailer",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/5132730/662681998/bf9df3606744b73087beb63eb429bbd15de578fb/1787682079/dash_h264.mpd?t=1788202169",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257408376/f25b326719416dfb6f45c8c242f83286cb557d94/movie_600x337.jpg?t=1788202169"
+      }
+    ]
+  },
+  "genres": [
+    "Adventure",
+    "Indie"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+  },
+  "controller_support": null,
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [
+      2,
+      5
+    ],
+    "notes": "Bloodstains are present on enemies and throughout the map, and the game includes scenes in which the player is killed by monsters."
+  },
+  "required_age": 0,
+  "dlc_count": 0,
+  "reviews": {
+    "total_reviews": 2,
+    "total_positive": 2,
+    "total_negative": 0,
+    "review_score_desc": "2 user reviews",
+    "sample": [
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 44,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "Casa BluntskyTTV",
+        "reviewer_profile_url": "https://steamcommunity.com/id/SMOKINGKUSHSPANKINTUSH/",
+        "text": "love the concept, definitely gave me a few good scares basic horror game worth the few bucks it cost would reccomend getting it for a quick night of scares with friends that mannequin sure got me terrified"
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 90,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "Jotaro",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561199230041623/",
+        "text": "mid"
+      }
+    ]
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "steam_id": 3940000,
+  "title": "Backyard Defenders",
+  "release_date": "Sep 13, 2026",
+  "developers": [
+    "Theodore Hauenstein"
+  ],
+  "publishers": [
+    "Mitomjo Studios"
+  ],
+  "contact": {
+    "support_email": "contact@backyarddefenders.com",
+    "support_url": "https://backyarddefenders.com/",
+    "website": "https://backyarddefenders.com/"
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 499,
+    "final_price_usd_cents": 299,
+    "discount_percent": 40,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "Defend your picnic against hungry bugs in a tower defense game built around trying again. Place six kinds of defenders, earn sugar, and face powerful bosses. Keep your permanent research after defeat, strengthen your next run, and push further into the swarm. No in-game purchases.",
+    "about": "<h2 class=\"bb_tag\" >Protect the picnic. Learn from defeat. Come back stronger.</h2><p class=\"bb_paragraph\" >Backyard Defenders is a single-player tower defense game where hungry insects turn an afternoon picnic into a fight for survival. Build your defenses across a 15-by-7 battlefield, spend earned sugar on upgrades, and decide which threats to stop first.</p><h2 class=\"bb_tag\" >Six ways to defend your backyard</h2><ul class=\"bb_ul\"><li><strong>Salt Shaker:</strong> Damage groups of nearby bugs.<br></li><li><strong>Bug Zapper:</strong> Chain lightning between enemies.<br></li><li><strong>Water Sprinkler:</strong> Push enemies back with water attacks.<br></li><li><strong>Spider Web:</strong> Slow passing enemies and improve its effect with upgrades.<br></li><li><strong>Fly Swatter:</strong> Strike nearby enemies with heavy melee attacks.<br></li><li><strong>Water Balloon:</strong> Hit groups with splash damage and slowing effects.</li></ul><h2 class=\"bb_tag\" >Every run funds the next</h2><p class=\"bb_paragraph\" >Waves grow stronger, and surviving your first boss takes preparation. Earn a separate research fund as you play, then spend it on permanent upgrades to your economy and defenders. Defeat ends the run, but your research carries forward. Experiment with new layouts and return with a stronger starting position.</p><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3940000/extras/42ebeb959c69a86279db1610fb20d8ac.avif?t=1789307652\" alt=\"Research Lab showing permanent defender damage, attack speed, range and health upgrades, their Research Sugar costs, and economy research below.\" data-big-src=https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3940000/extras_big/42ebeb959c69a86279db1610fb20d8ac.avif?t=1789307652 width=1560 height=878 /></span><h2 class=\"bb_tag\" >Face five boss types</h2><p class=\"bb_paragraph\" >Take on the Ant Empress, Beetle Titan, Spider Weaver, Moth Oracle and Locust Storm. Each brings its own abilities. A boss that reaches the picnic ends your run.</p><h2 class=\"bb_tag\" >Earn your progress through play</h2><p class=\"bb_paragraph\" >All sugar is earned in the game. There are no in-game purchases. Unlock six Steam achievements and use Steam Cloud to carry your account's saved progress between Windows PCs. Runs save at wave checkpoints; exiting during a wave resumes from its starting checkpoint.</p>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3940000/a75b55a30957817bc54a06e273fb02a2218a522c/header.jpg?t=1789307652",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3940000/188a9cdce006d7abf17347dbe96cc503a5b977db/ss_188a9cdce006d7abf17347dbe96cc503a5b977db.1920x1080.jpg?t=1789307652",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3940000/98f5c063ec2ceb35cb3832f365d5de85e24b61e4/ss_98f5c063ec2ceb35cb3832f365d5de85e24b61e4.1920x1080.jpg?t=1789307652",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3940000/68c475d368eac7dda3fd7617f81e0f108bd62bf0/ss_68c475d368eac7dda3fd7617f81e0f108bd62bf0.1920x1080.jpg?t=1789307652",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3940000/84fc9b435e50ef891aa90b6490a9b0677e1816c1/ss_84fc9b435e50ef891aa90b6490a9b0677e1816c1.1920x1080.jpg?t=1789307652",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3940000/795c53936bb34fc7870bcbadba1b3fc833102c32/ss_795c53936bb34fc7870bcbadba1b3fc833102c32.1920x1080.jpg?t=1789307652"
+    ],
+    "trailers": [
+      {
+        "name": "Backyard Defenders Trailer",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/3940000/1046512459/2064523d17fff591986d76aad4a7f491798ce6c2/1754612734/dash_h264.mpd?t=1755014790",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257180056/188a9cdce006d7abf17347dbe96cc503a5b977db/movie_600x337.jpg?t=1755014790"
+      }
+    ]
+  },
+  "genres": [
+    "Casual",
+    "Indie",
+    "RPG",
+    "Strategy"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+  },
+  "controller_support": null,
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [],
+    "notes": null
+  },
+  "required_age": 0,
+  "dlc_count": 0,
+  "reviews": {
+    "total_reviews": 3,
+    "total_positive": 3,
+    "total_negative": 0,
+    "review_score_desc": "3 user reviews",
+    "sample": [
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 57,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "Cuddles Arcade",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561198012144104/",
+        "text": "All hail to the bug zapper! I didn't like this TD until I discovered the bug zapper. Individual towers are upgradeable, as well as the roguelite aspect for all your defenses.. Fun once you discover the bug zapper. Otherwise, you'll refund the game in 10 minutes. Research makes your bug zappers ultra powerful. I'll admit, I like to win. Also, the bugs start eating the ice quickly once you progress, so you'll have to use upgraded spiderwebs. I had fun.\n\nhttps://steamcommunity.com/groups/towerdefensegamesrated"
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 29,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "Dad's Gaming Addiction",
+        "reviewer_profile_url": "https://steamcommunity.com/id/dadsgamingaddiction/",
+        "text": "https://youtu.be/_RaUrSoJ6Bs"
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 24,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "PANIC!",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561198181056415/",
+        "text": "Love it!"
+      }
+    ]
+  }
+}

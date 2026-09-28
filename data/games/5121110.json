@@ -1,0 +1,73 @@
+{
+  "steam_id": 5121110,
+  "title": "MEMEOLOGY CLUB",
+  "release_date": "Sep 22, 2026",
+  "developers": [
+    "Zaver_Games"
+  ],
+  "publishers": [
+    "Zaver_Games"
+  ],
+  "contact": {
+    "support_email": "makszaver5@gmail.com",
+    "support_url": null,
+    "website": null
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 500,
+    "final_price_usd_cents": 425,
+    "discount_percent": 15,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "FOR 3-6 PLAYERS Play from anywhere in the world. Get together online, talk with built-in voice chat, and laugh like you're all sitting at the same table.",
+    "about": "<h2 class=\"bb_tag\" >WHAT IS THIS</h2><p class=\"bb_paragraph\" >A situation card appears on everyone's screen. You have 30 seconds to choose a video meme from your hand — the one that answers it best, or the one that's so wrong it's perfect.</p><p class=\"bb_paragraph\" >Then everyone watches all the answers, one by one. Then everyone votes anonymously. Then someone can't stop laughing.</p><h2 class=\"bb_tag\" >HOW A ROUND WORKS</h2><p class=\"bb_paragraph\" >- A situation appears — 30 seconds on the clock</p><p class=\"bb_paragraph\" >- Each player picks a video meme from their hand</p><p class=\"bb_paragraph\" >- All chosen memes play back, one after another</p><p class=\"bb_paragraph\" >- Everyone votes for the best answer, anonymously</p><p class=\"bb_paragraph\" >- Points are counted, a new round begins</p><h2 class=\"bb_tag\" >NO TWO GAMES ARE THE SAME</h2><p class=\"bb_paragraph\" >The same situation hits differently depending on who's at the table and what's in their hand. The joke isn't in the card — it's in the room.</p><p class=\"bb_paragraph\" >Choose the match length: 10, 20 or 30 situations.</p><h2 class=\"bb_tag\" >THE ROOM</h2><p class=\"bb_paragraph\" >A dark room. A round table. Pendant lamps overhead. Screens showing whatever someone just decided was the right answer.</p><h2 class=\"bb_tag\" >FOR 3-6 PLAYERS</h2><p class=\"bb_paragraph\" >Play from anywhere in the world. Get together online, talk with built-in voice chat, and laugh like you're all sitting at the same table.</p><p class=\"bb_paragraph\" > </p>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5121110/f00b8acc756f1fe7d0a68c86721837a953e4df07/header.jpg?t=1790095917",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5121110/6ffacb2eaa56da18272df931bf5b7e2c15ecc174/ss_6ffacb2eaa56da18272df931bf5b7e2c15ecc174.1920x1080.jpg?t=1790095917",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5121110/ac54b206e4f4df608d7db6417251fe59870dc966/ss_ac54b206e4f4df608d7db6417251fe59870dc966.1920x1080.jpg?t=1790095917",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5121110/6030a12c95e14c0add94a76b603e1064b351c147/ss_6030a12c95e14c0add94a76b603e1064b351c147.1920x1080.jpg?t=1790095917",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5121110/78ffd83da8fa478c69116b5550785e434bab1414/ss_78ffd83da8fa478c69116b5550785e434bab1414.1920x1080.jpg?t=1790095917",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5121110/919392cef78ef92973fefa39d993d1b60ed0c3c4/ss_919392cef78ef92973fefa39d993d1b60ed0c3c4.1920x1080.jpg?t=1790095917",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5121110/1ebbd7a9831ef15ae114171231bd061c4bb662a1/ss_1ebbd7a9831ef15ae114171231bd061c4bb662a1.1920x1080.jpg?t=1790095917"
+    ],
+    "trailers": [
+      {
+        "name": "Trailer",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/5121110/1470233569/0219a30db20bd3bb83c9be6143daf6441f575356/1789071133/dash_h264.mpd?t=1789073576",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257401161/2b8e7965fbe512a35a16e141a4cef3f1caf03dbc/movie_600x337.jpg?t=1789073576"
+      }
+    ]
+  },
+  "genres": [
+    "Casual",
+    "Indie",
+    "Massively Multiplayer"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+  },
+  "controller_support": null,
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [
+      5
+    ],
+    "notes": "Some of the video memes in this game contain profanity and adult humor. There is no violence, gore, sexual or explicit content."
+  },
+  "required_age": 0,
+  "dlc_count": 0,
+  "reviews": {
+    "total_reviews": 0,
+    "total_positive": 0,
+    "total_negative": 0,
+    "review_score_desc": "No user reviews",
+    "sample": []
+  }
+}

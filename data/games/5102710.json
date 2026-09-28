@@ -1,0 +1,85 @@
+{
+  "steam_id": 5102710,
+  "title": "BTR Ringfall",
+  "release_date": "Sep 15, 2026",
+  "developers": [
+    "ALFA Games"
+  ],
+  "publishers": [
+    "ALFA Games"
+  ],
+  "contact": {
+    "support_email": "info@alfaotomotiv.com",
+    "support_url": null,
+    "website": null
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 499,
+    "final_price_usd_cents": 424,
+    "discount_percent": 15,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "BTR Ringfall is a tactical lane-based tower defense game. Deploy 7 unique elemental operatives across 5 battle lanes, manage Ring Energy, unleash powerful abilities, and combine your operatives to create devastating elemental reactions and defend the Ring.",
+    "about": "<h2 class=\"bb_tag\" >Defend the Ring. Command the Elements.</h2><p class=\"bb_paragraph\" ><strong>BTR Ringfall</strong> is a lane-based tower defense strategy game where every decision matters. Build your squad, position seven elemental operatives across five battle lanes, and protect the Ring from relentless enemy waves.</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5102710/extras/ab9668d79156abab6afef8d3e0a849c3.avif?t=1789537903\" data-big-src=https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5102710/extras_big/ab9668d79156abab6afef8d3e0a849c3.avif?t=1789537903 width=1560 height=878 /></span></p><h2 class=\"bb_tag\" >BUILD YOUR SQUAD. CONTROL THE LANES.</h2><p class=\"bb_paragraph\" >Command 7 unique elemental operatives: Ice, Time, Portal, Lightning, Telekinesis, Darkness, and Fire. Defend across 5 battle lanes in fast, tactical wave-based battles.</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5102710/extras/18aeceebf0719091e6ef5814d3825154.avif?t=1789537903\" data-big-src=https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5102710/extras_big/18aeceebf0719091e6ef5814d3825154.avif?t=1789537903 width=1560 height=878 /></span></p><h2 class=\"bb_tag\" >COMBINE ELEMENTS. CHANGE THE BATTLE.</h2><p class=\"bb_paragraph\" >Choose the right fighter for every threat, manage Ring Energy, unleash powerful abilities, and combine compatible operatives to trigger devastating elemental reactions. From frozen battlefields to blazing infernos, each mission demands smart positioning, timing, and tactical control.</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5102710/extras/63d274f464c7bcc8516665092a09bd29.avif?t=1789537903\" data-big-src=https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5102710/extras_big/63d274f464c7bcc8516665092a09bd29.avif?t=1789537903 width=1560 height=878 /></span></p><h2 class=\"bb_tag\" >Features</h2><ul class=\"bb_ul\"><li>Use special abilities, ultimate powers, and energy management to turn the tide.</li><li>Create powerful two-operative elemental combos with unique visual effects and battlefield impact.</li><li>Upgrade your squad through dedicated Attack and Defense skill trees.</li><li>Fight through a story-driven campaign across diverse locations and enemy factions.</li><li>Take on Endless mode and see how long your defense can hold.</li><li>Play with mouse and keyboard or controller support.</li></ul><p class=\"bb_paragraph\" ><strong>The Ring is your last line of defense. Hold the lanes. Master the elements. Survive the fall.</strong></p>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5102710/8b50a0233f85bedca100983c754e130a38a8b916/header.jpg?t=1789537903",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5102710/dbde54b94d0c12c21f4585dfa555848475320173/ss_dbde54b94d0c12c21f4585dfa555848475320173.1920x1080.jpg?t=1789537903",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5102710/833d4708d88eb0b052148f5e9ed5f6ed18c800e3/ss_833d4708d88eb0b052148f5e9ed5f6ed18c800e3.1920x1080.jpg?t=1789537903",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5102710/ed4f21b27f4f890e4bcd08754b9a69ad55620d62/ss_ed4f21b27f4f890e4bcd08754b9a69ad55620d62.1920x1080.jpg?t=1789537903",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5102710/51686e183d819bf01c1a3128982efaa54628b832/ss_51686e183d819bf01c1a3128982efaa54628b832.1920x1080.jpg?t=1789537903",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5102710/993f058dc7cd563bfb29abaf0ad9a26b2e81cc76/ss_993f058dc7cd563bfb29abaf0ad9a26b2e81cc76.1920x1080.jpg?t=1789537903",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5102710/4f8194d193752c92555874a1316f6d62c8e1344e/ss_4f8194d193752c92555874a1316f6d62c8e1344e.1920x1080.jpg?t=1789537903",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5102710/3585c30760286e619bf432094d33d0f2ae126dd8/ss_3585c30760286e619bf432094d33d0f2ae126dd8.1920x1080.jpg?t=1789537903",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5102710/9883034aeec81e8d98596bace42c0f33888ae54c/ss_9883034aeec81e8d98596bace42c0f33888ae54c.1920x1080.jpg?t=1789537903",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5102710/f46d89aa70b8fc68dc458a63308687fde6979dda/ss_f46d89aa70b8fc68dc458a63308687fde6979dda.1920x1080.jpg?t=1789537903"
+    ],
+    "trailers": [
+      {
+        "name": "BTR Ringfall – Official Gameplay Trailer",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/5102710/724710637/b2356466f276ad5a133bd8d3bcb24b0790264c4f/1786559814/dash_h264.mpd?t=1787724148",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257397488/e46865e55a712ccacc5f6079ff0814adf0619489/movie_600x337.jpg?t=1787724148"
+      }
+    ]
+  },
+  "genres": [
+    "Action",
+    "Casual",
+    "Indie",
+    "Strategy"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+  },
+  "controller_support": null,
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [],
+    "notes": null
+  },
+  "required_age": 0,
+  "dlc_count": 0,
+  "reviews": {
+    "total_reviews": 1,
+    "total_positive": 1,
+    "total_negative": 0,
+    "review_score_desc": "1 user reviews",
+    "sample": [
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 14,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "Omnivera",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561198267155487/",
+        "text": "BTR Ringfall is a fun and challenging game with a simple concept that becomes more strategic as you progress. The gameplay is easy to understand, but managing your choices and surviving each encounter keeps things interesting.\n\nI especially liked the atmosphere and the overall progression. It has that “one more run” feeling where you want to try again and improve your strategy.\n\nDefinitely worth giving a try if you enjoy indie games with strategy, progression, and challenging gameplay."
+      }
+    ]
+  }
+}

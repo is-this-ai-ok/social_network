@@ -1,0 +1,64 @@
+{
+  "steam_id": 5044770,
+  "title": "The Death Game Report",
+  "release_date": "Sep 1, 2026",
+  "developers": [
+    "shu3"
+  ],
+  "publishers": [
+    "shu3"
+  ],
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 399,
+    "final_price_usd_cents": 399,
+    "discount_percent": 0,
+    "is_full_price_under_5": true
+  },
+  "genres": [
+    "Adventure",
+    "Casual",
+    "Indie"
+  ],
+  "runtime": {
+    "steamspy": null,
+    "reviewer_playtime_proxy": {
+      "source": "data/reviews/5044770.json",
+      "sample_size": 1122,
+      "average_hours": 3.9,
+      "median_hours": 3.4,
+      "min_hours": 0.2,
+      "max_hours": 52.8,
+      "caveat": "total playtime logged at time of review, not a confirmed completion time"
+    }
+  },
+  "contact": {
+    "support_email": "shu3321@gmail.com",
+    "support_url": null,
+    "website": "https://www.shu3no.site/products/drepo/"
+  },
+  "description": {
+    "short": "Identify how every participant in the death game died, and submit your report.",
+    "about": "<h2 class=\"bb_tag\" >&quot;Submit your report. Immediately.&quot;</h2><br>The Bureau of Records handed you a single task: restore the complete record of the death game held on a remote island a few days ago, and submit a report.<br><br>All that remains are the records the dead left behind in their final moments, and a single terminal.<br>Your job is to restore those records one by one, and bring to light the truth of every death on the island.<br><br><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5044770/extras/glitch_wide?t=1789541823\" /></span><h2 class=\"bb_tag\" >About the Game</h2>You work at a single, aging terminal.<br><br>Type in a record name to restore a broken record, and read the memory the victim left behind in their final moments.<br>Cross-reference the clues scattered through the record against the student roster and the island map, and work out the cause, the weapon, and the culprit for each death, one at a time.<br><br>Every time three correct reports line up, they're confirmed.<br>With each one you fill in, the remaining records connect to one another and the shape of the next death begins to emerge.<br><br><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5044770/extras/confirm_stamp?t=1789541823\" /></span><br><br><ul class=\"bb_ul\"><li>Your only clues: the victims' records, the student roster, and the island map<br></li><li>Identify and report the cause, the weapon, and the culprit for every student<br></li><li>A hint system for when you get stuck<br></li><li>Around 5 hours to complete</li></ul><h2 class=\"bb_tag\" >Streaming &amp; Let's Plays</h2>Streaming and Let's Plays are welcome, whether you're an individual or a company, and monetization is fine.<br>If you can, we'd appreciate it if you'd include this store page's URL in your video description."
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5044770/4ff95c9098db8140c41380056e29b55ab7c5f851/header.jpg?t=1789541823",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5044770/fac04b79065279817735e86ea8e9bc1e11dec23a/ss_fac04b79065279817735e86ea8e9bc1e11dec23a.1920x1080.jpg?t=1789541823",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5044770/1826a6ee82bdebf2d13bcdc72f5d8c9a9b873b14/ss_1826a6ee82bdebf2d13bcdc72f5d8c9a9b873b14.1920x1080.jpg?t=1789541823",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5044770/637f4f476f78076efd1517219af4911ee54bff36/ss_637f4f476f78076efd1517219af4911ee54bff36.1920x1080.jpg?t=1789541823",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5044770/f81b9ffe65fb3b6dcb708e1c8042d871126061ad/ss_f81b9ffe65fb3b6dcb708e1c8042d871126061ad.1920x1080.jpg?t=1789541823",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5044770/5323831ebb91d4d6f633bd1e80855bbfeae927e9/ss_5323831ebb91d4d6f633bd1e80855bbfeae927e9.1920x1080.jpg?t=1789541823",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5044770/411ef9d52dbea587c22210c1f1abd2313e4d1a26/ss_411ef9d52dbea587c22210c1f1abd2313e4d1a26.1920x1080.jpg?t=1789541823",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5044770/9852d019cf2fd14d7bf937b76eeee606508d66b4/ss_9852d019cf2fd14d7bf937b76eeee606508d66b4.1920x1080.jpg?t=1789541823"
+    ],
+    "trailers": [
+      {
+        "name": "Trailer",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/5044770/1500343369/a3da437b24e312d95829c7cb1c3ea032823f9659/1786250629/dash_h264.mpd?t=1786863347",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257394784/18f0bf760431210c067f4da40ab744800da138f7/movie_600x337.jpg?t=1786863347"
+      }
+    ]
+  },
+  "tags": {}
+}

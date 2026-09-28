@@ -1,0 +1,112 @@
+{
+  "steam_id": 4531320,
+  "title": "Gambit Loop",
+  "release_date": "Sep 10, 2026",
+  "developers": [
+    "Delirium Tremens Games"
+  ],
+  "publishers": [
+    "Delirium Tremens Games"
+  ],
+  "contact": {
+    "support_email": "deliriumtremensgameshelp@gmail.com",
+    "support_url": null,
+    "website": null
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 499,
+    "final_price_usd_cents": 424,
+    "discount_percent": 15,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "An Idle Strategy RPG where your brain does the heavy lifting. Program your hero's actions using tactical conditions, unlock 300+ active and passive skills, and watch your perfect build destroy hordes of enemies.",
+    "about": "<h2 class=\"bb_tag\" >Your hero fights. You think.</h2><br>Gambit Loop is an idler auto-battler RPG built around one idea: what if you could program exactly how your hero behaves in combat? Before each run, you set up conditional rules. Things like &quot;if my HP drops below 30%, cast Heal&quot; or &quot;if there's a Boss and I have enough mana, go for Final Judgment&quot;. Then you watch it all play out.<br><br>It's less about reflexes and more about reading a situation, anticipating problems, and building a setup that handles whatever the dungeon throws at you.<br><br><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4531320/extras/7bb07ef9d740f470cea87d705d8a3007.avif?t=1789026786\" width=780 height=120 /></span><br><br>The Gambit system is your toolkit. Combine conditions (HP thresholds, enemy types, buff status) with any action in your kit to build a decision tree that executes automatically. No two runs feel the same: small tweaks to the order of your rules can completely change how a fight goes.<br><br><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4531320/extras/55827e0512b332a2c54ae40ec3e6c9bd.avif?t=1789026786\" width=780 height=120 /></span><br><br><ul class=\"bb_ul\"><li> <strong>Warrior:</strong> Paladin (tank &amp; sustain), Berzerker (burst damage), Hunter (traps &amp; bleeds)<br></li><li> <strong>Mage:</strong> Fire (AoE burn), Ice (freeze &amp; control), Thunder (chain lightning)<br></li><li> <strong>Thief:</strong> Assassin (burst + execute), Archer (range &amp; pierce), Dancer (evasion &amp; debuffs)<br></li><li> 300+ active and passive skills spread across a deep talent tree</li></ul><br><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4531320/extras/f4620418a0ef5ff9e54e63d285deea52.avif?t=1789026786\" width=780 height=120 /></span><br><br><ul class=\"bb_ul\"><li> 100+ floors across 20+ biomes, each with their own enemy pool and boss encounters<br></li><li> 193 enemies in total, including elite variants with dangerous affixes<br></li><li> Bosses that force you to rethink your gambit setup mid-run</li></ul><br><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4531320/extras/08a8ffe15e4f20929deb67784d2b4660.avif?t=1789026786\" width=780 height=120 /></span><br><br><ul class=\"bb_ul\"><li> Gear ranging from Common to Legendary rarity<br></li><li> Set bonuses that reward building around a theme<br></li><li> Unique items with game-changing special effects<br></li><li> Steam Achievements, Cloud Saves and Steam Deck support</li></ul><br>If you've ever wished Final Fantasy XII's gambit system had its own game, this is it."
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4531320/44b7ec95fbc5d7ced73f4425d5eb0c1883c78c7e/header.jpg?t=1789026786",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4531320/0fb937c1490ad18f1afc74782f036552e93684b2/ss_0fb937c1490ad18f1afc74782f036552e93684b2.1920x1080.jpg?t=1789026786",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4531320/32120f67aa1371d2be77cc07de95e51a3327894c/ss_32120f67aa1371d2be77cc07de95e51a3327894c.1920x1080.jpg?t=1789026786",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4531320/4dfce2bcdcf0724ec8afcf267d87f4c6da5727d5/ss_4dfce2bcdcf0724ec8afcf267d87f4c6da5727d5.1920x1080.jpg?t=1789026786",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4531320/55124b8b2aed72accd3e1bc737ccaf1cc0d5fe7e/ss_55124b8b2aed72accd3e1bc737ccaf1cc0d5fe7e.1920x1080.jpg?t=1789026786",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4531320/021680cd21449946329b291f3e5573f4d997f0bc/ss_021680cd21449946329b291f3e5573f4d997f0bc.1920x1080.jpg?t=1789026786",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4531320/f9a357672ec343056a3de0bcdb228511a02bf75b/ss_f9a357672ec343056a3de0bcdb228511a02bf75b.1920x1080.jpg?t=1789026786",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4531320/4e1a427df269899d6ee8639588f1028c10702713/ss_4e1a427df269899d6ee8639588f1028c10702713.1920x1080.jpg?t=1789026786",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4531320/fb9a564f26c320192f74027eedc62fc7dae20e4b/ss_fb9a564f26c320192f74027eedc62fc7dae20e4b.1920x1080.jpg?t=1789026786",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4531320/c44dcb22ce6bb96b212c7a9827fafdcc54ca24d1/ss_c44dcb22ce6bb96b212c7a9827fafdcc54ca24d1.1920x1080.jpg?t=1789026786"
+    ],
+    "trailers": [
+      {
+        "name": "Trailer EN",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/4531320/1945832107/7c294922a9efa59f2218a646b54f8000499e76b7/1787212568/dash_h264.mpd?t=1787215881",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257403815/4e0d56cce4fd89ade6a18fc31538b2e7e73d1a56/movie_600x337.jpg?t=1787215881"
+      }
+    ]
+  },
+  "genres": [
+    "Casual",
+    "Indie",
+    "RPG",
+    "Strategy"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": true
+  },
+  "controller_support": null,
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [],
+    "notes": null
+  },
+  "required_age": 0,
+  "dlc_count": 1,
+  "reviews": {
+    "total_reviews": 4,
+    "total_positive": 2,
+    "total_negative": 2,
+    "review_score_desc": "4 user reviews",
+    "sample": [
+      {
+        "voted_up": false,
+        "playtime_at_review_minutes": 2110,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "Idle & Incremental Lovers",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561198103890170/",
+        "text": "Idle & Incremental Lovers doesn't recommend Gambit Loop:\n[i] While the base idea is pretty cool, tinkering with your build is minimal in practice. Watch your hero grind his way through the floors and let the braindead \"numbers go up\" incremental play itself :-( [/i]\n+ The \"program your hero's actions using tactical conditions\" is actually well implemented, easy to understand and to use.\n+/- Each piece of loot has many characteristics, there is a combat simulation system, a companion system... It's all nice and good, but the gameplay loop for me was just \"wait, click randomly some upgrades, equip the best loot, wait again\". I very rarely got to change my tactical conditions, yet it's supposed to be the main reason why you choose to play the game.\n- There are indeed 300+ active and passive skills, but you only use one third of the talent tree cause you have to choose one of the three classes at the start of the game. Furthermore, a lot of these upgrades are repeated across the skill tree.\n- Main problem of the game is probably that it mixes two things that contradict each other. Gambit system equal puzzle solving (equal brain), and incremental/idler equal wait and get stronger (equal no brain). So I loved the concept on paper, but I totally get why it didn't work. Why would I use my brainpower when I can just go watch a TV show, come back and outpower rather than outsmart adversity?\n*I would have told an infinite loop joke. But you’d never hear the end of it.*\nFound this review helpful? Give it a thumb up and follow my curator page for more Idle & Incremental game recommendations :\n[url=https://store.steampowered.com/curator/46077092-Idle-Incremental-Lovers/]Idle & Incremental Lovers Curator page[/url]"
+      },
+      {
+        "voted_up": false,
+        "playtime_at_review_minutes": 2366,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "Mnasyllus",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561199435993248/",
+        "text": "The game has a decent premise but it's lacking everywhere.  Gambit's are the whole point but with a single unit and access to only one skill tree with that unit you quickly max out the tree and only need maybe 3 gambits.  The gambits don't allow (yet?) you to set up properly, either because they just don't work or because it's lacking something that should be implemented and wasn't.  For instance, I wanted to make a Gambit for when an enemy has Reflect (an instant suicide as a mage) so that I attack it. there's a gambit that will allow you to act \"when an enemy has reflect\" but you can't set it up to target that unit.  Another was a gambit that went off based on debuffs.  however it WILL NOT change to the Freeze debuff and just defaults to ANY, making a spell that specifically wants freeze affected opponents not nearly as useful.  And then there's the uniques - automatically locked and unable to change that default. they're ENTIRELY USELESS and clutter up your inventory. You have to unlock each one individually to sell them and it's incredibly tedious!\r\nI wanted to love this game but it's in need of so much work!  A full party, Something beyond the main \"loop\" and more user friendly interfaces."
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 30,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "Loȝan",
+        "reviewer_profile_url": "https://steamcommunity.com/id/losian/",
+        "text": "Overall first impressions are decently positive, there's definitely a lot of little clean-up that could be done: a bunch of tooltip appear to be in French or pop up in weird places (i.e. when selling the sell button is nowhere near the item you right-clicked), some of the UI is a bit confusing and some information is a little lacking (it mentions 'Combo' a bunch for Thief but I don't see where to see what your combo is, nor a tooltip or UI elemental explaining when/how it's gained, max, etc.) but at the same time a decent amount of stuff is pretty well explained and represented, so I'd hope/imagine much of it is just oversights/bugs. It's definitely idle-ish but with the angle of setting up triggers and conditions for various abilities and a decent bit of build options - I'd say there's something pretty decent here with the potential for some pretty cool stuff if they keep building on it!"
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 470,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "JPGR",
+        "reviewer_profile_url": "https://steamcommunity.com/id/Elruflon22/",
+        "text": "The game is what I've been looking for in a semi-idle game.\n\nIt's rough around the edges right now but still allows you to express your theorycrafted builds and gambits.\nThe combat and animations are decent enough that you wouldn't really get bored, very reminiscent to a modern sprite-based FF."
+      }
+    ]
+  }
+}

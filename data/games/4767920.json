@@ -1,0 +1,70 @@
+{
+  "steam_id": 4767920,
+  "title": "Friendly Fire",
+  "release_date": "Sep 13, 2026",
+  "developers": [
+    "HuntForge"
+  ],
+  "publishers": [
+    "HuntForge"
+  ],
+  "contact": {
+    "support_email": "huntforge431241@gmail.com",
+    "support_url": null,
+    "website": null
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 299,
+    "final_price_usd_cents": 239,
+    "discount_percent": 20,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "Survive 20 minutes against waves of ever-evolving enemies. Upgrading your weapons is inevitable — but what if those weapons also hurt you?",
+    "about": "<p class=\"bb_paragraph\" >Friendly Fire is a bullet hell survivor with a twist.</p><p class=\"bb_paragraph\" >You'll need to survive 20 minutes against waves of enemies — but your </p><p class=\"bb_paragraph\" >greatest threat might be your own weapons.</p><p class=\"bb_paragraph\" >You can choose from many turrets, each with different strengths. The </p><p class=\"bb_paragraph\" >stronger the weapon, the bigger the danger to yourself. Your turrets </p><p class=\"bb_paragraph\" >don't care who they hit — every bullet that lands on you deals damage. </p><p class=\"bb_paragraph\" >Your only ways to survive: movement, dash, and a shield with limited </p><p class=\"bb_paragraph\" >durability.</p><p class=\"bb_paragraph\" >────────────────</p><p class=\"bb_paragraph\" >[Core Mechanics]</p><p class=\"bb_paragraph\" >  • Your turrets are double-edged — every bullet can hurt you</p><p class=\"bb_paragraph\" >  • Shield system — block and reflect friendly fire, with bonus </p><p class=\"bb_paragraph\" >    damage on deflected shots</p><p class=\"bb_paragraph\" >  • Dash through bullet hell — invincible while dashing</p><p class=\"bb_paragraph\" >  • Stronger weapons = greater self-damage risk</p><p class=\"bb_paragraph\" >[Content]</p><p class=\"bb_paragraph\" >  • 24 turrets in EA — machine gun, sniper, shotgun, mortar, laser, </p><p class=\"bb_paragraph\" >    homing missile, flamethrower, black hole, sawblade, mine, gatling, </p><p class=\"bb_paragraph\" >    spike trap, echo, parasite shot, railgun, volley, harpoon, plasma, </p><p class=\"bb_paragraph\" >    tuning fork, catapult, drill, caltrop, burning ground, boomerang</p><p class=\"bb_paragraph\" >  • 22 turret upgrades — crit, pierce, ricochet, burn, freeze, </p><p class=\"bb_paragraph\" >    execute, overheat mode, and more</p><p class=\"bb_paragraph\" >  • 50+ player perks — death totem, lifeline, golden time, chain hit, </p><p class=\"bb_paragraph\" >    violent reflection, orbital shield, and more</p><p class=\"bb_paragraph\" >  • 11 enemy types — tanks, swarms, chargers, splitters, suicide </p><p class=\"bb_paragraph\" >    bombers, summoners, and more</p><p class=\"bb_paragraph\" >  • 5 characters — Average Joe, Live Round Purist, Laser Purist, </p><p class=\"bb_paragraph\" >    AoE Specialist, Defensive Build — each with unique bonuses and penalties</p><p class=\"bb_paragraph\" >  • 21 meta upgrades — convert kills into permanent boosts: health, </p><p class=\"bb_paragraph\" >    armor, weapon damage, enemy count, and more</p><p class=\"bb_paragraph\" >  • 3 difficulties — Easy / Normal / Hard</p><p class=\"bb_paragraph\" >────────────────</p><p class=\"bb_paragraph\" >[Endless Mode]</p><p class=\"bb_paragraph\" >  • After surviving 20 minutes, choose to continue the challenge</p><p class=\"bb_paragraph\" >  • Enemy HP and damage caps removed — push your skills to the limit</p><p class=\"bb_paragraph\" >────────────────</p><p class=\"bb_paragraph\" >[Supported Languages]</p><p class=\"bb_paragraph\" >  • English, Traditional Chinese, Simplified Chinese, Japanese, </p><p class=\"bb_paragraph\" >    Korean, French, German, Spanish (Spain), Italian, </p><p class=\"bb_paragraph\" >    Portuguese (Brazil), Russian, Polish</p>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4767920/433309afd302c26491c9b3bb153f38c10e6f5189/header.jpg?t=1789319474",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4767920/a549d7a8c3bc1cb4980676bf4c712b13d55ff98e/ss_a549d7a8c3bc1cb4980676bf4c712b13d55ff98e.1920x1080.jpg?t=1789319474",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4767920/ffa8589214e03d204dd1890e130c614ab4696de7/ss_ffa8589214e03d204dd1890e130c614ab4696de7.1920x1080.jpg?t=1789319474",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4767920/1a201d6a3fcefcf9975dc7562cf30788d96db30e/ss_1a201d6a3fcefcf9975dc7562cf30788d96db30e.1920x1080.jpg?t=1789319474",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4767920/881ae9b52b5f4c6d5f51ab96bfe2be1e127d5058/ss_881ae9b52b5f4c6d5f51ab96bfe2be1e127d5058.1920x1080.jpg?t=1789319474",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4767920/c4cad88f13eabefd4dac19e403dc0f12702fe07c/ss_c4cad88f13eabefd4dac19e403dc0f12702fe07c.1920x1080.jpg?t=1789319474"
+    ],
+    "trailers": [
+      {
+        "name": "Friendly Fire - EA Trailer",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/4767920/313485679/08e78e4b2f2146fa784801d541f777ed6ab98f0f/1779451350/dash_h264.mpd?t=1780070255",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257340930/3fb125d575e24fd968578bf98632715cdcdb99a5/movie_600x337.jpg?t=1780070255"
+      }
+    ]
+  },
+  "genres": [
+    "Action",
+    "Casual",
+    "Indie"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+  },
+  "controller_support": null,
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [],
+    "notes": null
+  },
+  "required_age": 0,
+  "dlc_count": 0,
+  "reviews": {
+    "total_reviews": 0,
+    "total_positive": 0,
+    "total_negative": 0,
+    "review_score_desc": "No user reviews",
+    "sample": []
+  }
+}

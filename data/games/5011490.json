@@ -1,0 +1,69 @@
+{
+  "steam_id": 5011490,
+  "title": "Arrow Card Arena (箭域卡戰)",
+  "release_date": "Sep 15, 2026",
+  "developers": [
+    "Ludendria Studio"
+  ],
+  "publishers": [
+    "Ludendria Studio"
+  ],
+  "contact": {
+    "support_email": "contactus@ludendria.com",
+    "support_url": null,
+    "website": "https://www.ludendria.com/"
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 299,
+    "final_price_usd_cents": 299,
+    "discount_percent": 0,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "Plan every move in Arrow Card Arena, a turn-based card strategy game with solo and local two-player modes. Build a six-card deck, master fixed arrows and elemental advantages, and conquer 15 tactical stages, boss battles, and a timed New Game Plus mode.",
+    "about": "<p class=\"bb_paragraph\" >Arrow Card Arena is a turn-based card strategy game featuring both single-player gameplay and local two-player battles. Choose your cards, read their arrow directions, and master elemental advantages and counterattacks to defeat your opponent on the board.</p><p class=\"bb_paragraph\" >【ARROWS DETERMINE ATTACK AND DEFENSE】</p><p class=\"bb_paragraph\" >Every card has arrows pointing in fixed directions. When you place a card on the board, its arrows determine which adjacent positions it can attack. If an enemy card still has Energy remaining, it may immediately counterattack, so consider every move carefully.</p><p class=\"bb_paragraph\" >【ELEMENTAL ADVANTAGES】</p><p class=\"bb_paragraph\" >Fire, Water, and Wood counter one another:</p><p class=\"bb_paragraph\" >・Fire beats Wood</p><p class=\"bb_paragraph\" >・Wood beats Water</p><p class=\"bb_paragraph\" >・Water beats Fire</p><p class=\"bb_paragraph\" >Using the right elemental advantage makes your attacks more effective, but a poorly planned placement can turn the tide of battle in an instant.</p><p class=\"bb_paragraph\" >【15-STAGE SINGLE-PLAYER CAMPAIGN】</p><p class=\"bb_paragraph\" >Take on 15 increasingly challenging stages featuring a variety of enemies, stage bosses, and a final boss. Each stage follows a best-of-three format, with the first side to win two rounds claiming victory.</p><p class=\"bb_paragraph\" >【LOCAL TWO-PLAYER BATTLES】</p><p class=\"bb_paragraph\" >Challenge a friend in local multiplayer. Each player chooses a character and cards before using arrow directions, elemental advantages, and different strategies to compete on the same computer.</p><p class=\"bb_paragraph\" >【BUILD YOUR DECK】</p><p class=\"bb_paragraph\" >Build a six-card deck to suit your strategy, choosing from different arrow directions, elements, and Energy values. Defeat bosses to unlock special cards and introduce new tactical options to your deck.</p><p class=\"bb_paragraph\" >【GAME FEATURES】</p><p class=\"bb_paragraph\" >・Single-player turn-based card battles</p><p class=\"bb_paragraph\" >・Local two-player battle mode</p><p class=\"bb_paragraph\" >・Fixed-arrow attacks and counterattacks</p><p class=\"bb_paragraph\" >・Fire, Water, and Wood elemental advantages</p><p class=\"bb_paragraph\" >・15-stage single-player campaign and boss battles</p><p class=\"bb_paragraph\" >・Six-card deck building</p><p class=\"bb_paragraph\" >・Best-of-three stage rules</p><p class=\"bb_paragraph\" >・Interactive tutorial</p><p class=\"bb_paragraph\" >・Autosave and three manual save slots</p><p class=\"bb_paragraph\" >・Available in Traditional Chinese, Simplified Chinese, and English</p><p class=\"bb_paragraph\" >・A more challenging timed New Game Plus mode after completing the game</p>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5011490/014a7243961d01fbd11d253f85649ea3ad8c7572/header.jpg?t=1789524010",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5011490/980ad9ee6e22d3f1ff3edd50f107c30ec6e249e2/ss_980ad9ee6e22d3f1ff3edd50f107c30ec6e249e2.1920x1080.jpg?t=1789524010",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5011490/0cb05dda828af566b59d11831bce63e6042bbea5/ss_0cb05dda828af566b59d11831bce63e6042bbea5.1920x1080.jpg?t=1789524010",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5011490/731df5b633a0101000f034559057ce01078da223/ss_731df5b633a0101000f034559057ce01078da223.1920x1080.jpg?t=1789524010",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5011490/6abaf430f824d1deb8740c68f3a120bd455ce511/ss_6abaf430f824d1deb8740c68f3a120bd455ce511.1920x1080.jpg?t=1789524010",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5011490/d7dc976ad952e48024442931f42839ca42dc1f67/ss_d7dc976ad952e48024442931f42839ca42dc1f67.1920x1080.jpg?t=1789524010"
+    ],
+    "trailers": [
+      {
+        "name": "Gameplay Trailer",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/5011490/1379888004/18a729acee580c3da7c6c2a69ae663853fe05e80/1787023623/dash_h264.mpd?t=1787024645",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257384288/73d88dfbc5b845a733dcecb0a8467141215d2178/movie_600x337.jpg?t=1787024645"
+      }
+    ]
+  },
+  "genres": [
+    "Casual",
+    "Strategy"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+  },
+  "controller_support": null,
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [],
+    "notes": null
+  },
+  "required_age": 0,
+  "dlc_count": 1,
+  "reviews": {
+    "total_reviews": 0,
+    "total_positive": 0,
+    "total_negative": 0,
+    "review_score_desc": "No user reviews",
+    "sample": []
+  }
+}

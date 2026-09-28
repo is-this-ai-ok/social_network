@@ -1,0 +1,82 @@
+{
+  "steam_id": 4458500,
+  "title": "Aeonfall",
+  "release_date": "Sep 22, 2026",
+  "developers": [
+    "Neuralnet LLC"
+  ],
+  "publishers": [
+    "Neuralnet LLC"
+  ],
+  "contact": {
+    "support_email": "neuralgamesstudios@gmail.com",
+    "support_url": "https://www.aeonfall.com/",
+    "website": "https://www.aeonfall.com/"
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 199,
+    "final_price_usd_cents": 149,
+    "discount_percent": 25,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "Command the Unwoven—heroes erased from history—in a tactical 2D Roguelite where every turn shifts the battlefield. Lead your squad through a fractured Greek timeline to dismantle the Loom of Fate and dethrone a paranoid King of the Gods.",
+    "about": "<h2 class=\"bb_tag\" ><strong>REWEAVE THE BATTLEFIELD</strong></h2><p class=\"bb_paragraph\" >Zeus, the Pariah King, has shattered the Loom of Fate to escape a prophecy of his own demise. You command <strong>The Unwoven</strong>: anomalies with no threads for the Fates to cut. Traverse the Astral Tunnel, a splintered mosaic of Ancient Greece, to confront the gods who erased you from existence.</p><h2 class=\"bb_tag\" ><strong>MASTER THE PHALANX ROTATION</strong></h2><p class=\"bb_paragraph\" >Combat is a dance of spatial strategy. In our unique <strong>3 v Many Phalanx System</strong>, every action has a consequence:</p><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" ><strong>Temporal Rotation:</strong> Heroes cycle <strong>Forward</strong> (Back → Mid → Front) while enemies shift <strong>Backward</strong>. Positioning isn't just a choice; it’s an inevitability.</p></li><li><p class=\"bb_paragraph\" ><strong>Stance Specialization:</strong> Unleash the raw power of the <strong>Apex (Front)</strong>, command the battlefield from the <strong>Nexus (Mid)</strong>, or sustain your team as the <strong>Anchor (Back)</strong>.</p></li><li><p class=\"bb_paragraph\" ><strong>Tactical Synergies:</strong> Exploit enemy vulnerabilities to trigger <strong>Golden Synergies</strong>, dealing massive multiplier damage by combining the right hero in the right slot at the right time.</p></li></ul><h2 class=\"bb_tag\" ><strong>PERMANENT ASCENSION</strong></h2><p class=\"bb_paragraph\" >Death is not the end; it is a return to the <strong>Temple of Time</strong>. Use the spoils of your journey to strengthen your account-wide legacy:</p><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" ><strong>Role Mastery:</strong> Earn permanent XP for your Vanguards, Tacticians, and Rearguards, scaling their power across all future runs.</p></li><li><p class=\"bb_paragraph\" ><strong>The Vault of Relics:</strong> Recover blueprints to forge and upgrade ancient artifacts that grant starting shields, adrenaline boosts, and game-breaking tactical edges.</p></li><li><p class=\"bb_paragraph\" ><strong>Blessings of the Zodiac:</strong> Hunt the 12 secret Zodiac bosses to claim their permanent, stackable blessings. Restore color to the Mosaic of Stars and achieve god-slaying power.</p></li></ul><h2 class=\"bb_tag\" ><strong>YOUR CHOICES SHAPE THE LOOM</strong></h2><p class=\"bb_paragraph\" >Experience a <strong>Chained Narrative System</strong> where your decisions in the Astral Tunnel carry weight. Encounter the Moirai (The Fates) in high-stakes events where a choice that might demand a heavy price—or offer a miraculous payoff—at the <strong>Last</strong> <strong>Fate Node.</strong></p><h2 class=\"bb_tag\" ><strong>THE LOOM REQUIRES YOUR THREAD</strong></h2><p class=\"bb_paragraph\" >Aeonfall is a labor of love by a small team of myth-obsessed developers. Every <strong>Wishlist</strong> and <strong>Follow</strong> sends a ripple through the timeline, helping us bring the full vision of the Unwoven to life.</p><p class=\"bb_paragraph\" ><strong>Wishlist now to stay updated on new Hero reveals, Zodiac previews, and the impending fall of Olympus.</strong></p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4458500/extras/35f53dc9b5a90b9cd6a05c3566c17456.avif?t=1790082447\" width=600 height=198 /></span></p>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4458500/561278cdec3acc0eb7909290794a8de810aa09ba/header.jpg?t=1790082447",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4458500/d524909573827ee9c9980fa2a38456da254101fe/ss_d524909573827ee9c9980fa2a38456da254101fe.1920x1080.jpg?t=1790082447",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4458500/e9ca3c24aba9a1c35d650de5b739a923a3b7c60e/ss_e9ca3c24aba9a1c35d650de5b739a923a3b7c60e.1920x1080.jpg?t=1790082447",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4458500/7edfe5a28648ab5a53f720581d5824cb321ecec5/ss_7edfe5a28648ab5a53f720581d5824cb321ecec5.1920x1080.jpg?t=1790082447",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4458500/949dcdd59de623cd153fb50da5e9a3c246ef6997/ss_949dcdd59de623cd153fb50da5e9a3c246ef6997.1920x1080.jpg?t=1790082447",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4458500/a3807c488873ecb7b42c36f8a7ffee5c1b938311/ss_a3807c488873ecb7b42c36f8a7ffee5c1b938311.1920x1080.jpg?t=1790082447",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4458500/9a44d3259cc3a7ecfbb76a09c593692de4a04d16/ss_9a44d3259cc3a7ecfbb76a09c593692de4a04d16.1920x1080.jpg?t=1790082447"
+    ],
+    "trailers": [
+      {
+        "name": "Aeonfall - Trailer",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/4458500/865816629/6c3594a897af61117d72b1e3903f4d8f89f5f0e4/1772081500/dash_h264.mpd?t=1788227458",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257294691/8f57e93f0616b9b4ab487c940f754b44c42d1272/movie_600x337.jpg?t=1788227458"
+      }
+    ]
+  },
+  "genres": [
+    "Indie",
+    "RPG",
+    "Strategy",
+    "Early Access"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+  },
+  "controller_support": null,
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [],
+    "notes": null
+  },
+  "required_age": 0,
+  "dlc_count": 0,
+  "reviews": {
+    "total_reviews": 1,
+    "total_positive": 1,
+    "total_negative": 0,
+    "review_score_desc": "1 user reviews",
+    "sample": [
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 468,
+        "written_during_early_access": true,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "hpatel0718",
+        "reviewer_profile_url": "https://steamcommunity.com/id/hpsharks/",
+        "text": "Honestly, I'm really enjoying Aeonfall so far! The combat feels super solid and responsive, which isn't always a given for Early Access games. On top of that, the art style is absolutely gorgeous. You can tell the devs put a lot of care into the foundation here. Really excited to see where they take this in future updates. Def worth checking out!"
+      }
+    ]
+  }
+}

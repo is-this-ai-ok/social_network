@@ -1,0 +1,77 @@
+{
+  "steam_id": 4951670,
+  "title": "Escape From Lab",
+  "release_date": "Sep 11, 2026",
+  "developers": [
+    "P.E.G"
+  ],
+  "publishers": [
+    "P.E.G"
+  ],
+  "contact": {
+    "support_email": "perfectescapegame@gmail.com",
+    "support_url": "https://peg-dev.com/support.html",
+    "website": "https://peg-dev.com/"
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 199,
+    "final_price_usd_cents": 199,
+    "discount_percent": 0,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "Use cutting-edge laboratory equipment to solve challenging puzzles and escape from a black laboratory. A puzzle game that rewards logical thinking and careful deduction.",
+    "about": "<p class=\"bb_paragraph\" >Use cutting-edge laboratory equipment to solve challenging puzzles and escape from a laboratory that forces you to conduct research!</p><p class=\"bb_paragraph\" >This is a puzzle game set in a laboratory where research is mandatory.</p><p class=\"bb_paragraph\" >Your choices may lead to a surprising ending…</p><h2 class=\"bb_tag\" ><strong>Features</strong></h2><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" >Hints are available if you get stuck.</p></li><li><p class=\"bb_paragraph\" >Medium-to-high difficulty puzzles that reward logical thinking.</p></li><li><p class=\"bb_paragraph\" >Includes sound effects.</p></li><li><p class=\"bb_paragraph\" >Very little exploration is required.</p></li><li><p class=\"bb_paragraph\" >Gather information, organize the clues, and use logical reasoning to solve each puzzle. Please note that the game contains a significant amount of text.</p></li></ul><h2 class=\"bb_tag\" ><strong>Estimated Play Time</strong></h2><p class=\"bb_paragraph\" >15–60 minutes</p><p class=\"bb_paragraph\" ></p><h2 class=\"bb_tag\" ><strong>Streaming &amp; Video Content</strong></h2><p class=\"bb_paragraph\" >You are welcome to stream, record, and upload gameplay videos of this game. Monetized videos and livestreams are also allowed.</p><p class=\"bb_paragraph\" ></p><h2 class=\"bb_tag\" ><strong>Sound Effects</strong></h2><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" >Sound Effect Lab</p></li></ul>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4951670/72d7516fad00e8ee30731d6a0f3ccb879638c1f1/header.jpg?t=1789204333",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4951670/cb721866a948da3490fbf072948c9d82a96ca2ea/ss_cb721866a948da3490fbf072948c9d82a96ca2ea.1920x1080.jpg?t=1789204333",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4951670/0bd19257125241c3a8b7811b469efa7a6e95502a/ss_0bd19257125241c3a8b7811b469efa7a6e95502a.1920x1080.jpg?t=1789204333",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4951670/8d254d878232b664ce029db3660a5d1c1b5f914f/ss_8d254d878232b664ce029db3660a5d1c1b5f914f.1920x1080.jpg?t=1789204333",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4951670/267fa8f24d391e94ef40acbb0cf9ff4ccec49b20/ss_267fa8f24d391e94ef40acbb0cf9ff4ccec49b20.1920x1080.jpg?t=1789204333",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4951670/f0adcb043aed2ff1af5b17224c70f6b5bb6d42e6/ss_f0adcb043aed2ff1af5b17224c70f6b5bb6d42e6.1920x1080.jpg?t=1789204333",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4951670/23329e4d638083fcdbafa1d4d5d964f749551c5f/ss_23329e4d638083fcdbafa1d4d5d964f749551c5f.1920x1080.jpg?t=1789204333",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4951670/f22a4a3b110b315a3b49524ccfaed27befe4212f/ss_f22a4a3b110b315a3b49524ccfaed27befe4212f.1920x1080.jpg?t=1789204333"
+    ],
+    "trailers": [
+      {
+        "name": "紹介動画_en",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/4951670/767399017/5c18da5481d88ee5acbaf36d6680709fad852c35/1788759671/dash_h264.mpd?t=1788759858",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257411661/988d7673796b64145eff0f8dc9b0ccd5b271e004/movie_600x337.jpg?t=1788759858"
+      },
+      {
+        "name": "予告動画_en",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/4951670/1809656265/5ba4c49d09c731ec07e14639e79041b079716817/1784782967/dash_h264.mpd?t=1784851364",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257380731/cb721866a948da3490fbf072948c9d82a96ca2ea/movie_600x337.jpg?t=1784851364"
+      }
+    ]
+  },
+  "genres": [
+    "Adventure",
+    "Indie",
+    "Strategy"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": true,
+    "linux": false
+  },
+  "controller_support": null,
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [],
+    "notes": null
+  },
+  "required_age": 0,
+  "dlc_count": 0,
+  "reviews": {
+    "total_reviews": 0,
+    "total_positive": 0,
+    "total_negative": 0,
+    "review_score_desc": "No user reviews",
+    "sample": []
+  }
+}

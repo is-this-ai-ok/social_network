@@ -1,0 +1,91 @@
+{
+  "steam_id": 4563910,
+  "title": "The Bow: Ultimate weapon",
+  "release_date": "Sep 15, 2026",
+  "developers": [
+    "Nomad Ukiki"
+  ],
+  "publishers": [
+    "Nomad Ukiki"
+  ],
+  "contact": {
+    "support_email": "sunwook957@gmail.com",
+    "support_url": null,
+    "website": null
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 499,
+    "final_price_usd_cents": 399,
+    "discount_percent": 20,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "A top-down shooter incremental game where you defeat enemies, sell loot, unlock powerful upgrades, defeat bosses for special items, and shape your own combat build through steady progression.",
+    "about": "<p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4563910/extras/b2ffe1d1b951cd291518a22520d6c769.avif?t=1789471757\" width=1280 height=720 /></span></p><p class=\"bb_paragraph\" >The Bow: Ultimate weapon is a top-down incremental shooter where you defeat enemies, collect loot, sell what you gather, and grow stronger with the resources you earn.</p><p class=\"bb_paragraph\" >Loot from battle is more than a simple reward.</p><p class=\"bb_paragraph\" >Return to town, sell your loot, invest in various upgrades, and challenge stronger enemies and higher stages.</p><p class=\"bb_paragraph\" ></p><h2 class=\"bb_tag\" >Defeat enemies and collect loot<br><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4563910/extras/4752ee62895088ed64e502a539492c95.poster.avif?t=1789471757\" width=1170 height=500 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4563910/extras/4752ee62895088ed64e502a539492c95.webm?t=1789471757\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4563910/extras/4752ee62895088ed64e502a539492c95.mp4?t=1789471757\" type=\"video/mp4\"></video></span></h2><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >Defeat enemies in each stage and collect the loot they drop.</p><p class=\"bb_paragraph\" >Each enemy drops different kinds of loot! Stronger enemies drop more valuable items.</p><p class=\"bb_paragraph\" >Defeat them and fill your backpack to the brim. But be careful—if you die, you may lose the loot you collected.</p><p class=\"bb_paragraph\" ></p><h2 class=\"bb_tag\" >Sell your loot!<br><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4563910/extras/bcf6fb0b25ae39c7d89036ce099e7623.poster.avif?t=1789471757\" width=1170 height=500 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4563910/extras/bcf6fb0b25ae39c7d89036ce099e7623.webm?t=1789471757\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4563910/extras/bcf6fb0b25ae39c7d89036ce099e7623.mp4?t=1789471757\" type=\"video/mp4\"></video></span></h2><p class=\"bb_paragraph\" >Sell the loot you collected from enemies at the shop.</p><p class=\"bb_paragraph\" >Different masks have different sale prices! The money you earn from sales is stored in the vault.</p><p class=\"bb_paragraph\" >More valuable loot may take longer to sell. You can increase your selling speed through upgrades.</p><p class=\"bb_paragraph\" ></p><h2 class=\"bb_tag\" >Collect your gold!<br><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4563910/extras/b017cfa2fcdf87537cc10759ed6a8113.poster.avif?t=1789471757\" width=1170 height=500 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4563910/extras/b017cfa2fcdf87537cc10759ed6a8113.webm?t=1789471757\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4563910/extras/b017cfa2fcdf87537cc10759ed6a8113.mp4?t=1789471757\" type=\"video/mp4\"></video></span></h2><p class=\"bb_paragraph\" >The money earned from selling loot is stored in the vault.</p><p class=\"bb_paragraph\" >Withdraw your gold!</p><p class=\"bb_paragraph\" ></p><h2 class=\"bb_tag\" >Become even stronger</h2><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4563910/extras/6e978ccae8841e77f74ab56feb557fa0.poster.avif?t=1789471757\" width=1170 height=500 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4563910/extras/6e978ccae8841e77f74ab56feb557fa0.webm?t=1789471757\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4563910/extras/6e978ccae8841e77f74ab56feb557fa0.mp4?t=1789471757\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" >Use the gold earned from selling loot to purchase various upgrades and strengthen your player.</p><p class=\"bb_paragraph\" >Then you can defeat even stronger enemies and earn even more loot and gold.</p><p class=\"bb_paragraph\" ></p><h2 class=\"bb_tag\" >Defeat bosses<br><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4563910/extras/f9630d8558c11ebab58e11ee6004f1a4.poster.avif?t=1789471757\" width=1170 height=500 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4563910/extras/f9630d8558c11ebab58e11ee6004f1a4.webm?t=1789471757\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4563910/extras/f9630d8558c11ebab58e11ee6004f1a4.mp4?t=1789471757\" type=\"video/mp4\"></video></span></h2><p class=\"bb_paragraph\" >Defeat bosses with unique attack patterns.</p><p class=\"bb_paragraph\" >Defeating bosses unlocks the next stages and rewards you with special currency for unique upgrades.</p><p class=\"bb_paragraph\" >As you progress, bosses will drop special items when defeated.</p><p class=\"bb_paragraph\" >These items unlock new systems and special features.</p><p class=\"bb_paragraph\" >Whether you improve your attack power, boost your growth efficiency, or build around specific abilities,</p><p class=\"bb_paragraph\" >your choices will change how you fight and how your progression unfolds.</p><p class=\"bb_paragraph\" ></p><h2 class=\"bb_tag\" >Learn skills using special currency</h2><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4563910/extras/8d4ae344c18e4fc34c10662075226585.poster.avif?t=1789471757\" width=1170 height=500 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4563910/extras/8d4ae344c18e4fc34c10662075226585.webm?t=1789471757\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4563910/extras/8d4ae344c18e4fc34c10662075226585.mp4?t=1789471757\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" >You can learn skills using special currency dropped by enemies.</p><p class=\"bb_paragraph\" >Use skills to defeat enemies more easily.</p><p class=\"bb_paragraph\" ></p><h2 class=\"bb_tag\" >The hidden final boss</h2><p class=\"bb_paragraph\" >Complete the ultimate upgrades, find the hidden boss, and bring peace back to the island.</p><p class=\"bb_paragraph\" ></p><h2 class=\"bb_tag\" >Key Features</h2><p class=\"bb_paragraph\" >Intuitive and satisfying top-down shooting combat with a bow</p><p class=\"bb_paragraph\" >An incremental progression loop: defeat enemies → collect loot → sell → upgrade</p><p class=\"bb_paragraph\" >Create your own build by combining various upgrades</p><p class=\"bb_paragraph\" >Unlock special items and special features by defeating bosses</p><p class=\"bb_paragraph\" >A sense of growth as you face increasingly stronger enemies and bosses</p><p class=\"bb_paragraph\" >Defeat enemies, sell your loot, and claim greater power.</p><p class=\"bb_paragraph\" >Then complete your own ultimate bow build.</p>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4563910/fe4f6e7a81f2d092a7a1014322200cd3378e1203/header.jpg?t=1789471757",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4563910/9c38a545cf6001fdf41f27851a81e0a6474c107e/ss_9c38a545cf6001fdf41f27851a81e0a6474c107e.1920x1080.jpg?t=1789471757",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4563910/322a7a4ac50b14aba29f970fc9aff23cd6a8bd2b/ss_322a7a4ac50b14aba29f970fc9aff23cd6a8bd2b.1920x1080.jpg?t=1789471757",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4563910/f974819e907b3d9ff0740b609e5f477162915abe/ss_f974819e907b3d9ff0740b609e5f477162915abe.1920x1080.jpg?t=1789471757",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4563910/966005536d4634d82b3c668c0f22981a08f71235/ss_966005536d4634d82b3c668c0f22981a08f71235.1920x1080.jpg?t=1789471757",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4563910/b0480d1aa64792611900a76d99ccd960c5e8edf1/ss_b0480d1aa64792611900a76d99ccd960c5e8edf1.1920x1080.jpg?t=1789471757",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4563910/2858f43884d65275a83109826fe7f7425e95355e/ss_2858f43884d65275a83109826fe7f7425e95355e.1920x1080.jpg?t=1789471757"
+    ],
+    "trailers": [
+      {
+        "name": "The Bow Release Trailer",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/4563910/412727412/7fa336d85d731aebdaf0908a0f4b1d2b158f5182/1788270360/dash_h264.mpd?t=1788271264",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257414795/500f20cdeada7efccb58dc31ac7cdeacc2a429dc/movie_600x337.jpg?t=1788271264"
+      }
+    ]
+  },
+  "genres": [
+    "Action",
+    "Adventure",
+    "Casual",
+    "Indie"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+  },
+  "controller_support": null,
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [],
+    "notes": null
+  },
+  "required_age": 0,
+  "dlc_count": 0,
+  "reviews": {
+    "total_reviews": 2,
+    "total_positive": 1,
+    "total_negative": 1,
+    "review_score_desc": "2 user reviews",
+    "sample": [
+      {
+        "voted_up": false,
+        "playtime_at_review_minutes": 290,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "Sebastian",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561198085326093/",
+        "text": "Short but very satisfying game. Worth its price.\nUpdate: I found game breaking bug. I wrote to devs about it but they never answer or fixed a bug. This is why I changed my review to \"Not recommended\"."
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 229,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "SdNA_NL",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561198038617788/",
+        "text": "Short, but sweet. Well done with the power increases."
+      }
+    ]
+  }
+}

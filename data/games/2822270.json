@@ -1,0 +1,139 @@
+{
+  "steam_id": 2822270,
+  "title": "VR # AVOID",
+  "release_date": "Sep 11, 2026",
+  "developers": [
+    "s0trax994"
+  ],
+  "publishers": [
+    "s0trax994"
+  ],
+  "contact": {
+    "support_email": "s0trax994@proton.me",
+    "support_url": null,
+    "website": null
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 499,
+    "final_price_usd_cents": 349,
+    "discount_percent": 30,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "AVOID THE GRID",
+    "about": "<strong>VR # AVOID</strong> is a short but intense game in which you have to physically avoid the ever-accelerating grid for as long as you can. By collecting objects while doing so, you can earn additional points and temporarily decrease the grid speed.<br><br><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2822270/extras/4a1130ab3a9fcf24007f19135dfed282.poster.avif?t=1789168337\" width=480 height=270 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2822270/extras/4a1130ab3a9fcf24007f19135dfed282.webm?t=1789168337\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2822270/extras/4a1130ab3a9fcf24007f19135dfed282.mp4?t=1789168337\" type=\"video/mp4\"></video></span><br><br>The grid speed increases over time to a certain speed cap while the grid gap decreases to a certain cap (different per difficulty level).<br><br><strong>You have a maximum of 10 health.<br>If you hit a grid with your controller or VR headset, you will lose 3 health for each hit.<br>If you successfully avoid a grid, you will restore 1 health.<br><br>If you collect a small orb you get 10 points.<br>If you collect a color-changing orb, the grid speed decreases instantly and increases again over time (different per difficulty level), and the color theme will change.<br><br>The score system is based on avoided grids, points and current health.<br><br>There are several beatable different difficulties (grid spawn based and the harder ones spawn more difficult grids with holes) and one endless soft capped mode which is not meant to be beaten (it gets too fast but give it a try, see how far you can get).</strong><br><br><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2822270/extras/d39b6950dfbd64842f19ee7490a9f6d5.poster.avif?t=1789168337\" width=480 height=270 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2822270/extras/d39b6950dfbd64842f19ee7490a9f6d5.webm?t=1789168337\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2822270/extras/d39b6950dfbd64842f19ee7490a9f6d5.mp4?t=1789168337\" type=\"video/mp4\"></video></span><br><br>- Different difficulties with own local highscores for a challenge.<br>- Choose from plenty different songs to play with.<br>- Ability to decrease the saturation for better vision clarity.<br><br>- Three different environments to choose from<br><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2822270/extras/f7bd83c67fc1add5527f510e91cf7bb1.poster.avif?t=1789168337\" width=480 height=270 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2822270/extras/f7bd83c67fc1add5527f510e91cf7bb1.webm?t=1789168337\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2822270/extras/f7bd83c67fc1add5527f510e91cf7bb1.mp4?t=1789168337\" type=\"video/mp4\"></video></span><br><br><br>- Optional spectator or stream cameras: first-person better fov and third-person view from behind."
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2822270/header.jpg?t=1789168337",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2822270/ss_a04c40b085862dc75070a836f40e5aa7c67b35b5.1920x1080.jpg?t=1789168337",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2822270/ss_015487c34d940903928cf4aeec60712c18ba456a.1920x1080.jpg?t=1789168337",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2822270/ss_f4edcccbb146fd20ab2eb1fc055c0a415333a908.1920x1080.jpg?t=1789168337",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2822270/ss_47f23caee970cb199438b451fb359522243133ca.1920x1080.jpg?t=1789168337",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2822270/ss_49c15f5462893d514e3564a3e9144767d42f2a83.1920x1080.jpg?t=1789168337",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2822270/ss_f0b220f1971bd1eac6f042901bc71ba0ba4a6cd0.1920x1080.jpg?t=1789168337",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2822270/ss_9a2493d6c8b9b81ded290ac88035bcb752f3a443.1920x1080.jpg?t=1789168337",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2822270/ss_4a06e1289edf36a5104e71f3ca17e39813416f62.1920x1080.jpg?t=1789168337",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2822270/ss_75a084b2834d45aebffad20a4d8dd2a56a981a12.1920x1080.jpg?t=1789168337"
+    ],
+    "trailers": [
+      {
+        "name": "VR # AVOID",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/2822270/660129/9fdc455ff6f1845bd6518827caed77c2f90b1f67/1750944691/dash_h264.mpd?t=1713561775",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256999743/movie.293x165.jpg?t=1713561775"
+      }
+    ]
+  },
+  "genres": [
+    "Action",
+    "Sports"
+  ],
+  "tags": {
+    "VR": 129,
+    "Sports": 123,
+    "Arcade": 120,
+    "Hex Grid": 117,
+    "Action": 112,
+    "Psychedelic": 106,
+    "Procedural Generation": 101,
+    "Cyberpunk": 95,
+    "Colorful": 93,
+    "Abstract": 88,
+    "Sci-fi": 86,
+    "Mystery": 84,
+    "Atmospheric": 81,
+    "Futuristic": 78,
+    "Linear": 68,
+    "Singleplayer": 65,
+    "Experience": 50,
+    "Early Access": 48,
+    "Short": 27
+  },
+  "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+  },
+  "controller_support": null,
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [],
+    "notes": null
+  },
+  "required_age": 0,
+  "dlc_count": 0,
+  "reviews": {
+    "total_reviews": 6,
+    "total_positive": 5,
+    "total_negative": 1,
+    "review_score_desc": "6 user reviews",
+    "sample": [
+      {
+        "voted_up": false,
+        "playtime_at_review_minutes": 6,
+        "written_during_early_access": true,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "VR HERO",
+        "reviewer_profile_url": "https://steamcommunity.com/id/michaelcawood/",
+        "text": "Too simplistic... not enough to it."
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 22,
+        "written_during_early_access": true,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "BOLL",
+        "reviewer_profile_url": "https://steamcommunity.com/id/BOLL7708/",
+        "text": "This will murder your legs, well it did mine, I hope for zombie legs in the morning. Good times!"
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 28,
+        "written_during_early_access": true,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "FastLawyer",
+        "reviewer_profile_url": "https://steamcommunity.com/id/FastLawyer/",
+        "text": "[h1]Experienced on the Meta Quest 3[/h1]\n\nYou can view my gameplay here: https://youtu.be/fanjH1FsYjw\n\n[u]This is a neutral recommendation.[/u] So I can't really do a proper review for this game because I frankly had to tap out after about 30 minutes of gameplay in 2 days. There's no way I can play in the higher difficulties being a middle-aged gamer. \n\nThe good news is that you can totally play in the lower difficulties as long as you're in semi-decent shape. If you can move around okay like me, then you can do the easier difficulties. I could do up to level 5 difficulty. However, after that I just couldn't really keep up anymore. \n\nThis is a simple game. It's basically an endless runner / tunneler / hole in the wall game. You move up or down, left or right avoiding the obstacle and trying to catch the glowing orb. Things start out slowly, but the intensity picks up pretty soon. There are several original tracks. You can play in either normal or intense mode. There are 10 difficulty levels. \n\nGame is running on the Unity Engine. On my RTX 3080, I was getting mostly 72 fps. I did not experience any issues or bugs. There are no graphical settings however, other than the \"intensity\" mode which means more washed neon colors. There is height calibration as well so it shouldn't be too hard to reach up or get down. \n\nMy biggest complaint about the game is that it is pretty repetitive. It needs more variety in the gameplay (look at Linea VR for inspiration). I would also suggest maybe the dev can add breaks in between the dodging and add like a punching out mode in between or a shoot the targets in between. There also needs to be more visual variety (not just looking at the same tunnel with different color tones). Maybe also a way to keep up with your career workout progress.\n\n[b]Rate ?/10.[/b]\n\n[quote]Please note: I received a free Steam key through the Steam Curator Connect program. If you enjoyed my review, please consider joining my Steam Curator group [url=https://steamcommunity.com/groups/Oculus_WMR]Oculus Rift Reviews.[/url][/quote]"
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 12,
+        "written_during_early_access": true,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "Lemcott",
+        "reviewer_profile_url": "https://steamcommunity.com/id/lemcott/",
+        "text": "highly worth checking out as a fun way to exercise, would love to see more elements and challenges flesh it out as a game.\n\nCould easily become the Super Hexagon of VR."
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 68,
+        "written_during_early_access": true,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "Rainbow Robin",
+        "reviewer_profile_url": "https://steamcommunity.com/id/RainbowRobin/",
+        "text": "It's exactly what it says on the tin: it's a VR game where you avoid the walls.\n\nThe mechanics are explained roughly on the wall behind you. To go in depth:\n\nYou pick your difficulty level. You have a headset and two hands. You dodge the walls (called \"grids\") that come at you to the best of your ability. You start with 10 life, each wall dodged heals one (up to your maximum of 10), each time you hit a wall you lose 3 life (per item you hit the wall with - so if a wall hits both hands and your face, you lose 9 life, but if it grazes your hand you lose only 3). \n\nEach wall dodged is 10 points. Hitting the wall with anything loses 3 points. There are two dots you can collect. The unshiny one just gives you 10 points if you use your hand to collect it. The rainbow shiny one slows the walls down - without this powerup, the walls speed up very fast and it becomes hard to dodge, so you really need that powerup.\n\nEach difficulty has a maximum number of grids, and so a maximum number of points; the maximum score is 700 for every 50 grids (so the first two maps have a maximum score of 700). There is a skull difficulty, and the dev seems to think it is impossible to clear (it probably has some ridiculously high cap in practice, he says it's softcapped based on how hard it gets.)\n\nThe game provides an excellent workout, for those who play these game for fitness purposes.\n\nThere's exactly one comparable game to my knowledge, which is Linea VR; essentially this game without the \"grabbing\" aspect and with a different theme (Swedish chiptunes vs. 90's vector graphics). I'm going to compare.\n\nIn Linea there is a progression (unlocking each level after beating the previous one), achievements, and (most importantly) meaningfully different patterns. The graphics are cleaner - red on white/black is excellent for dodging. However, some of the patterns Linea throws at you are extremely difficult to dodge, and there's a certain level in the middle of the game which may well be a wall to many people. The gameplay is very \"binary\" - you either dodged the wall or you didn't, but the speed never cranks up, turning it into a slog. There's also no calibration, which makes the game meaningfully different for people of different heights - 3 inches of height either way drastically changes your gameplay experience, and the end result is that you wind up with tall people in the reviews complaining about back pain because they're bending over to get at the right height. The interface is intuitive, but it forces you to walk up to the menu and click. The game instakills you if you walk outside the regular play area.\n\nHere, the entire game is thrown at you at once (although it is early access, this may change) - this means that you have no sense of progress, but also there's no hard walls preventing you from playing anything else. There's only a couple of meaningfully different patterns, but what is there can clearly always be dodged (except perhaps for the level the dev acknowledges is likely impossible). The graphics are dirtier but more fun. Gameplay is more forgiving - you can hit a wall and recover - but simultaneously more urgent (it is hard to recover from missing the rainbow dot) and after some amount of increased intensity you simply cannot progress until you get better. Calibration can be cheesed, but it also keeps differently-tall people from either hurting their back or being shut out of the game entirely. The interface is...a little poor, but you have the point/shoot option. You can walk outside the regular play area without getting punished immediately, but you'll lose fast because the geometry of the walls extends outwards in that direction beyond their hitbox.\n\nIt seems as if the dev looked at the other, dominant game like this and decided to go completely in the other direction on a lot of questionable choices. This is sometimes good and sometimes bad. The end result is a game of similar quality to its competitor - and its competitor is good. However, for people whose height is shorter than 5'6\" or taller than 6'0\", the calibration feature this game has makes less likely to cause lasting physical pain than Linea; as someone who is on the taller end of that, I must recommend this game above similar games for that reason alone. The $1 price difference in favor of this game is negligible, but calibration is a big deal.\n\nThis game currently lacks global scoreboards. This is right at this stage of Early Access, but I hope to see them implemented in a few months.\n\n(Note: I'd originally left feedback in the community hub, but a patch addressed the worst parts of it - the dev seems responsive to feedback, which is very good for an Early Access game)."
+      }
+    ]
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "steam_id": 4342670,
+  "title": "The Rallying Ball",
+  "release_date": "Sep 13, 2026",
+  "developers": [
+    "Damian Michalski"
+  ],
+  "publishers": [
+    "Damian Michalski"
+  ],
+  "contact": {
+    "support_email": "originalveneno@gmail.com",
+    "support_url": null,
+    "website": null
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 299,
+    "final_price_usd_cents": 299,
+    "discount_percent": 0,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "Roll into action in The Rallying Ball! Dodge lava, obstacles and hostile balls, use powerful abilities and race through challenging tracks. Explore the map, overcome obstacles and see how far you can roll!",
+    "about": "<h2 class=\"bb_tag\" >ABOUT THIS GAME</h2><p class=\"bb_paragraph\" >Welcome to a world where speed, precision, and quick reflexes are everything!</p><p class=\"bb_paragraph\" ><strong>The Rallying Ball</strong> is a dynamic arcade game in which you control a rolling ball through dangerous tracks filled with lava, obstacles, and hostile enemies.</p><p class=\"bb_paragraph\" >Roll your way through challenging levels, avoid deadly hazards, overcome enemy lava balls, and use powerful abilities to help you reach the finish.</p><h2 class=\"bb_tag\" >FEATURES</h2><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" >Fast-paced arcade gameplay focused on skill and reflexes</p></li><li><p class=\"bb_paragraph\" >Challenging tracks filled with obstacles and deadly lava</p></li><li><p class=\"bb_paragraph\" >Hostile lava balls standing in your way</p></li><li><p class=\"bb_paragraph\" >Special abilities to help you overcome difficult sections</p></li><li><p class=\"bb_paragraph\" >Increasingly challenging levels that test your precision and timing</p></li><li><p class=\"bb_paragraph\" >Easy to understand, but difficult to master</p></li></ul><p class=\"bb_paragraph\" >Can you conquer every dangerous track and become the ultimate rallying ball?</p>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4342670/5dcf3904c7a0059231337405828e84230988577b/header.jpg?t=1789297269",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4342670/6240ba6670a6e1e4c661d0e0907d340550c50140/ss_6240ba6670a6e1e4c661d0e0907d340550c50140.1920x1080.jpg?t=1789297269",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4342670/346332e134e27f89af432d13ea2f9ef8b9109513/ss_346332e134e27f89af432d13ea2f9ef8b9109513.1920x1080.jpg?t=1789297269",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4342670/5fc7ed456edcc23ea86f37553644383c1ba4db55/ss_5fc7ed456edcc23ea86f37553644383c1ba4db55.1920x1080.jpg?t=1789297269",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4342670/1d02354f312cf013e626e05799a018d440923d12/ss_1d02354f312cf013e626e05799a018d440923d12.1920x1080.jpg?t=1789297269",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4342670/a14ed7229c2a604733aebf5375e59946f464fbb1/ss_a14ed7229c2a604733aebf5375e59946f464fbb1.1920x1080.jpg?t=1789297269",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4342670/18f2f3db146e03f0399e5482351ee403c8454bad/ss_18f2f3db146e03f0399e5482351ee403c8454bad.1920x1080.jpg?t=1789297269",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4342670/65d1ed249ef41418c027277281e72e9acc4dcc4f/ss_65d1ed249ef41418c027277281e72e9acc4dcc4f.1920x1080.jpg?t=1789297269",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4342670/8814c513b3e8341af5a42317f0cb52440eb5bf98/ss_8814c513b3e8341af5a42317f0cb52440eb5bf98.1920x1080.jpg?t=1789297269",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4342670/1ef0aedab1ec7fd8d9c4d4a05733a1804cb678cd/ss_1ef0aedab1ec7fd8d9c4d4a05733a1804cb678cd.1920x1080.jpg?t=1789297269"
+    ],
+    "trailers": [
+      {
+        "name": "The Rallying Ball Trailer",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/4342670/549178245/54ba1f16a85587cfc19c6ebb3ed731743f993a3b/1787598648/dash_h264.mpd?t=1788101859",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257407499/7c3a35bc5381a853bc80d46537794fa73582695e/movie_600x337.jpg?t=1788101859"
+      }
+    ]
+  },
+  "genres": [
+    "Action",
+    "Indie",
+    "Racing"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+  },
+  "controller_support": null,
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [],
+    "notes": null
+  },
+  "required_age": 0,
+  "dlc_count": 0,
+  "reviews": {
+    "total_reviews": 0,
+    "total_positive": 0,
+    "total_negative": 0,
+    "review_score_desc": "No user reviews",
+    "sample": []
+  }
+}

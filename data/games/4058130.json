@@ -1,0 +1,82 @@
+{
+  "steam_id": 4058130,
+  "title": "Battleships Simulator",
+  "release_date": "Sep 14, 2026",
+  "developers": [
+    "Hard Shark Games"
+  ],
+  "publishers": [
+    "Hard Shark Games"
+  ],
+  "contact": {
+    "support_email": "hardsharkgames.contact@gmail.com",
+    "support_url": null,
+    "website": null
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 499,
+    "final_price_usd_cents": 299,
+    "discount_percent": 40,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "Battleships Simulator puts you in command of mighty ships—strike, sink your opponent, and claim victory! Feel the thrill of naval battles and outsmart your foe in intense, turn-based war action!",
+    "about": "<p class=\"bb_paragraph\" ><strong>Battleships Simulator puts you in command of mighty ships—strike, sink your opponent, and claim victory! Feel the thrill of naval battles and outsmart your foe in intense, turn-based war action!</strong></p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4058130/extras/149ee8e760685cd2bdc225c0071b2e69.poster.avif?t=1789405482\" width=600 height=242 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4058130/extras/149ee8e760685cd2bdc225c0071b2e69.webm?t=1789405482\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4058130/extras/149ee8e760685cd2bdc225c0071b2e69.mp4?t=1789405482\" type=\"video/mp4\"></video></span></p><h2 class=\"bb_tag\" >About Battleships Simulator</h2><p class=\"bb_paragraph\" >Battleships Simulator puts you in command of a fleet in a turn-based naval war. Play on grid-based boards, choose from up to 5 ships, and engage in player-versus-player matches full of strategic planning and tense moments.</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4058130/extras/ea91b605da221a5cdf93db1d635c900b.poster.avif?t=1789405482\" width=600 height=242 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4058130/extras/ea91b605da221a5cdf93db1d635c900b.webm?t=1789405482\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4058130/extras/ea91b605da221a5cdf93db1d635c900b.mp4?t=1789405482\" type=\"video/mp4\"></video></span></p><h2 class=\"bb_tag\" >Key Features</h2><p class=\"bb_paragraph\" >Attack your opponent, sink their ships, and claim control of the battlefield. With quick, casual matches designed for fun and strategy, Battleships Simulator delivers thrilling naval combat that keeps every turn exciting.</p>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4058130/db20a43e2e0e31b7a6df8fd4f50de8e279e50901/header.jpg?t=1789405482",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4058130/d1474c81fd767f168fcb947a9a283c30446980dc/ss_d1474c81fd767f168fcb947a9a283c30446980dc.1920x1080.jpg?t=1789405482",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4058130/cea700f3dcf1b36d8b56eb22306730e304d888be/ss_cea700f3dcf1b36d8b56eb22306730e304d888be.1920x1080.jpg?t=1789405482",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4058130/ecfe2888017c798b412dbebaa9649827908fb6f4/ss_ecfe2888017c798b412dbebaa9649827908fb6f4.1920x1080.jpg?t=1789405482",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4058130/85ce8d251328acbfff40e669a9412ffaa18d8888/ss_85ce8d251328acbfff40e669a9412ffaa18d8888.1920x1080.jpg?t=1789405482",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4058130/b8fbe6717e7fe1f00ffcd95d8f87971694a8e206/ss_b8fbe6717e7fe1f00ffcd95d8f87971694a8e206.1920x1080.jpg?t=1789405482"
+    ],
+    "trailers": [
+      {
+        "name": "Official Trailer",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/4058130/860473459/24efab493e211a113de4014f4614e14b1bb2551c/1758717124/dash_h264.mpd?t=1764149207",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257205422/a81549bb2d9097151470fbfafa816e140cbec669/movie_600x337.jpg?t=1764149207"
+      }
+    ]
+  },
+  "genres": [
+    "Casual",
+    "Indie",
+    "Simulation",
+    "Strategy",
+    "Early Access"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+  },
+  "controller_support": null,
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [],
+    "notes": null
+  },
+  "required_age": 0,
+  "dlc_count": 0,
+  "reviews": {
+    "total_reviews": 1,
+    "total_positive": 0,
+    "total_negative": 1,
+    "review_score_desc": "1 user reviews",
+    "sample": [
+      {
+        "voted_up": false,
+        "playtime_at_review_minutes": 14,
+        "written_during_early_access": true,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "MAGE",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561197979460900/",
+        "text": "No instructions. Controls suck. No options to play against ai. youhave to play both players no single player. Waste of three bucks"
+      }
+    ]
+  }
+}

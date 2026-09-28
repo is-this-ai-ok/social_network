@@ -1,0 +1,72 @@
+{
+  "steam_id": 5123300,
+  "title": "Hustle Hard: Westchester",
+  "release_date": "Sep 16, 2026",
+  "developers": [
+    "NandoWorks"
+  ],
+  "publishers": [
+    "NandoWorks"
+  ],
+  "contact": {
+    "support_email": "fernando@nandoworks.com",
+    "support_url": "https://nandoworks.com/",
+    "website": "https://nandoworks.com/"
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 399,
+    "final_price_usd_cents": 399,
+    "discount_percent": 0,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "Build a risky night-to-night hustle across Westchester County in a fast crime-economy strategy game. Ride buses, work shifting markets, manage debt and heat, build gang and contact reputation, and survive long enough to pay what you owe.",
+    "about": "<p class=\"bb_paragraph\" >Hustle Hard: Westchester is a compact, run-based street economy strategy game inspired by classic buy-low, sell-high crime sims. You start each run with borrowed money, a small bag, and a county full of risky opportunities.</p><p class=\"bb_paragraph\" >Travel by bus between Westchester towns from 3 PM to 4 AM, watch the local markets, manage your heat, and decide who to trust before the night eats your money, your stash, or your whole run.</p><p class=\"bb_paragraph\" >Every decision has pressure behind it. A cheap score might come with bad attention. A lender might offer easier starting terms, then punish you harder if you fall behind. Local reputation can open better spots, but the wrong people can drag you into worse trouble.</p><p class=\"bb_paragraph\" >The goal is simple: survive the run, pay what you owe, and finish with enough money to make the leaderboard.</p><p class=\"bb_paragraph\" >FEATURES</p><p class=\"bb_paragraph\" >• Fast 30-day default runs built for replayability.</p><p class=\"bb_paragraph\" >• 10 Westchester towns and cities with roughly 50 local stops.</p><p class=\"bb_paragraph\" >• Dynamic buy/sell markets with limited local supply.</p><p class=\"bb_paragraph\" >• Town-specific bargain spots so a broke run can still claw back.</p><p class=\"bb_paragraph\" >• Debt pressure, daily interest, lender identity, and lender-specific consequences.</p><p class=\"bb_paragraph\" >• Crew career progression with higher-paying Associate, Trusted, and Inner Circle jobs.</p><p class=\"bb_paragraph\" >• Individual contact relationships that unlock payout bonuses and exclusive jobs.</p><p class=\"bb_paragraph\" >• Heat, risk, county reputation, town reputation, and relationship pressure.</p><p class=\"bb_paragraph\" >• Random arrival, street, NPC, market, and nightbreak events.</p><p class=\"bb_paragraph\" >• Capacity upgrades with tradeoffs like extra suspicion and robbery risk.</p><p class=\"bb_paragraph\" >• Local save/load support and local leaderboards.</p><p class=\"bb_paragraph\" >• Desktop app build with keyboard-friendly controls.</p>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5123300/781babf965cad5599160a3de4a623c759b7eb10b/header.jpg?t=1789609259",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5123300/36a0ea52b9cf478c682c637d4168605f83cf4dff/ss_36a0ea52b9cf478c682c637d4168605f83cf4dff.1920x1080.jpg?t=1789609259",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5123300/dfab5474424d5c49d8a2b8e676992e74608ad77b/ss_dfab5474424d5c49d8a2b8e676992e74608ad77b.1920x1080.jpg?t=1789609259",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5123300/48ab59fbff87b3142a1f6126d0adaf15660b53fb/ss_48ab59fbff87b3142a1f6126d0adaf15660b53fb.1920x1080.jpg?t=1789609259",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5123300/b2117cb965b59f4cfb097914511006a0973eb425/ss_b2117cb965b59f4cfb097914511006a0973eb425.1920x1080.jpg?t=1789609259",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5123300/590b49e9d55b17683656f7dbf869d8da80525d36/ss_590b49e9d55b17683656f7dbf869d8da80525d36.1920x1080.jpg?t=1789609259",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5123300/f4b815f756f5fdaff18a37b500c62ee89e3f3d95/ss_f4b815f756f5fdaff18a37b500c62ee89e3f3d95.1920x1080.jpg?t=1789609259"
+    ],
+    "trailers": [
+      {
+        "name": "Official Gameplay Trailer",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/5123300/464920743/9dff50d34e87e252e45b7d357ce422e9ef46322b/1787926343/dash_h264.mpd?t=1788406878",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257411270/a9c5c6fa6d8b02c03d0d4fa116d87d26d4a9ff8a/movie_600x337.jpg?t=1788406878"
+      }
+    ]
+  },
+  "genres": [
+    "Simulation",
+    "Strategy"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+  },
+  "controller_support": null,
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [
+      5
+    ],
+    "notes": "Contains mature fictional crime themes, illegal drug references and trafficking mechanics, alcohol use, simulated dice gambling, robbery, intimidation, injury, death outcomes, debt pressure, and dark humor. Violence is described through text and interface events; there is no graphic gore. No nudity or sexual content."
+  },
+  "required_age": 0,
+  "dlc_count": 0,
+  "reviews": {
+    "total_reviews": 0,
+    "total_positive": 0,
+    "total_negative": 0,
+    "review_score_desc": "No user reviews",
+    "sample": []
+  }
+}

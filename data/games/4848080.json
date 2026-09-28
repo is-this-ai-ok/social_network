@@ -1,0 +1,82 @@
+{
+  "steam_id": 4848080,
+  "title": "仙路漫漫",
+  "release_date": "Sep 11, 2026",
+  "developers": [
+    "Fengshi Games"
+  ],
+  "publishers": [
+    "Fengshi Games"
+  ],
+  "contact": {
+    "support_email": "gzhzsunyu@hotmail.com",
+    "support_url": null,
+    "website": null
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 260,
+    "final_price_usd_cents": 195,
+    "discount_percent": 25,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "Endless Immortal Path is a Xianxia text adventure centered on cultivation and world salvation.",
+    "about": "<p class=\"bb_paragraph\" ><strong>◆ Forge Your Own Path – Free Attribute Allocation</strong> Each level-up grants you Cultivation Points to invest in four core attributes: <strong>Constitution, Comprehension, Willpower, and Fortune</strong>.</p><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" ><strong>Constitution</strong> – Affects physical toughness and health pool.</p></li><li><p class=\"bb_paragraph\" ><strong>Comprehension</strong> – Influences skill learning speed and cultivation efficiency.</p></li><li><p class=\"bb_paragraph\" ><strong>Willpower</strong> – Strengthens spiritual resilience and helps you remain calm in desperate situations.</p></li><li><p class=\"bb_paragraph\" ><strong>Fortune</strong> – Affects the chance of random encounters and the burst potential of critical strikes.</p></li></ul><p class=\"bb_paragraph\" >Will you become an indestructible body cultivator, a spell cultivator versed in the Five Elements, or a soul cultivator driven by unshakable will? Every point you allocate shapes a path that is uniquely your own.</p><p class=\"bb_paragraph\" ><strong>◆ Know Thyself – Detailed Character Panel</strong> Open the <strong>Character Details</strong> screen to review your exact stats and, more importantly, all <strong>passive attributes</strong> currently active. Understanding every buff and debuff is essential to staying ahead on the path to greatness.</p><p class=\"bb_paragraph\" ><strong>◆ Arm Yourself – Flexible Equipment Slots</strong> Your gear is an extension of your power. The robust equipment system offers multiple ways to enhance combat effectiveness:</p><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" ><strong>Weapons &amp; Armor</strong> – Boost offense and defense.</p></li><li><p class=\"bb_paragraph\" ><strong>Accessories</strong> – Provide unique passive effects.</p></li><li><p class=\"bb_paragraph\" ><strong>Three Artifact Slots</strong> – Carry your bonded divine artifacts and turn the tide of battle.</p></li></ul><p class=\"bb_paragraph\" ><strong>◆ The Art of Letting Go – Inventory Management</strong> The path of cultivation is paved with treasures, but your <strong>Storage Pouch has limited space</strong>. You must decide what to keep and what to discard:</p><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" >When the pouch is full, you cannot acquire new items.</p></li><li><p class=\"bb_paragraph\" >Sell unwanted or low‑level gear promptly – not only does it free up room, but it also provides valuable currency for other needs.</p></li></ul><p class=\"bb_paragraph\" ><strong>◆ Cultivate While Idle – Skill Training Queue</strong> Combat isn’t the only way to grow stronger. When you have a corresponding <strong>skill manual</strong> in your Storage Pouch, you can place it into the <strong>Skill Cultivation Queue</strong>. Your character will automatically practice and master the technique over time, even while resting in safe areas – allowing steady progress without constant micromanagement.</p><p class=\"bb_paragraph\" ><strong>◆ Walk Together – Companion System</strong> No one reaches the peak alone. Through the <strong>Companion Details</strong> interface. you can examine your allies’ detailed attributes and combat skill path.</p><p class=\"bb_paragraph\" >Understanding their strengths and weaknesses is key to forming the perfect party and overcoming challenges that no single cultivator could face alone.</p>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4848080/4723deb6f20eb1a8e17789e6d6e13b9746a15ac8/header.jpg?t=1789450464",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4848080/cc8e9fad718049e0d43ba7ef87d0cade9981edca/ss_cc8e9fad718049e0d43ba7ef87d0cade9981edca.1920x1080.jpg?t=1789450464",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4848080/872dfb99ff2ad8be353d2ab38a6c63471e325564/ss_872dfb99ff2ad8be353d2ab38a6c63471e325564.1920x1080.jpg?t=1789450464",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4848080/e71d968df1efba1cc7fb3a07341e193bcc1e0588/ss_e71d968df1efba1cc7fb3a07341e193bcc1e0588.1920x1080.jpg?t=1789450464",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4848080/b5881863ddc519c6ae8e0ce0b3f5c68638efbb12/ss_b5881863ddc519c6ae8e0ce0b3f5c68638efbb12.1920x1080.jpg?t=1789450464",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4848080/dd36f11598755a23a2ebcea07fd7d2e7ffd4d80a/ss_dd36f11598755a23a2ebcea07fd7d2e7ffd4d80a.1920x1080.jpg?t=1789450464",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4848080/00278ddf44ad49d001fd97a7b626aa870bfef336/ss_00278ddf44ad49d001fd97a7b626aa870bfef336.1920x1080.jpg?t=1789450464",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4848080/72b4bbd9fd34a078a96efa2721f3868737e58db8/ss_72b4bbd9fd34a078a96efa2721f3868737e58db8.1920x1080.jpg?t=1789450464"
+    ],
+    "trailers": [
+      {
+        "name": "PV",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/4848080/1921407147/796d1987eb991c8bb05f7e893baa569b15abefe5/1786245739/dash_h264.mpd?t=1786245876",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257394759/1656a10de9b2f81156819de2e80c1f90d439606a/movie_600x337.jpg?t=1786245876"
+      }
+    ]
+  },
+  "genres": [
+    "Indie",
+    "RPG",
+    "Strategy"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+  },
+  "controller_support": null,
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [],
+    "notes": null
+  },
+  "required_age": 0,
+  "dlc_count": 0,
+  "reviews": {
+    "total_reviews": 1,
+    "total_positive": 0,
+    "total_negative": 1,
+    "review_score_desc": "1 user reviews",
+    "sample": [
+      {
+        "voted_up": false,
+        "playtime_at_review_minutes": 38,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "triplextremesnowboarder",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561198024018839/",
+        "text": "Game is too slow and boring; the texts load too slowly; item management only loads up when you're doing a quest and not when you're back in the sect. I don't understand why the character levels up every fight and just everything doesn't make sense."
+      }
+    ]
+  }
+}

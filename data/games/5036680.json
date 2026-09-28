@@ -1,0 +1,94 @@
+{
+  "steam_id": 5036680,
+  "title": "Visual Novel: Golden Hostage",
+  "release_date": "Sep 10, 2026",
+  "developers": [
+    "GiBar"
+  ],
+  "publishers": [
+    "RoBot"
+  ],
+  "contact": {
+    "support_email": "robot72@yandex.ru",
+    "support_url": null,
+    "website": null
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 99,
+    "final_price_usd_cents": 69,
+    "discount_percent": 30,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "&quot;Bang, Bubble, and Enema&quot; is a dark comedy and crime thriller about three losers whose lives are derailed over one wild night. A drunken security guard, a fugitive plastic surgeon, and a depressed millionaire rich kidnapper plot a bizarre kidnapping that turns into an absurd road movie with chases.",
+    "about": "<p class=\"bb_paragraph\" >A routine night shift for security guard Vovan ends in disaster. He's fired over the phone, without even a hearing, while the millionaire owner's son attempts suicide right by the pool. The attempt fails in the most absurd way, but it's this very night that brings together four desperate people with nothing left to lose.</p><p class=\"bb_paragraph\" >Vovan was discarded as a lost cause after ten years of service. Fugitive plastic surgeon Anatoly is being sought by creditors and a vengeful client. Natalya, the cook, will be killed if she doesn't pay off the family debts. And Eduard is a broken, wealthy heir, despised by his own father who has no intention of saving him. When life has driven everyone into a corner, a mad plan is hatched: kidnap Eduard himself and demand a ransom from his father, the millionaire Konstantin. After all, his reputation is worth more than his own son. Thus begins an absurd crime road movie through the Russian outback. A stolen pink van with the sign &quot;Seductive Balls,&quot; roadside motels, a gunsmith with a cross around his neck, abandoned farms, chases, and explosions. And most unexpectedly, Eduard is ecstatic. For the first time in his life, he's been kidnapped, called names, and forced to truly live. For the first time, he feels needed.</p><p class=\"bb_paragraph\" >But Konstantin has long arms and deep pockets. He's not used to paying and not used to losing, and anyone he meets is ready to sell out the heroes for a percentage. And only the three losers themselves—Vovan &quot;Bang,&quot; Anatoly &quot;Bubble,&quot; and Eduard &quot;Enema&quot;—gradually transform from random travel companions into the semblance of a family none of them ever had. Will they be able to outwit the millionaire and reach the end—or will another mistake leave them nothing but a rusty van on the side of the road?</p><p class=\"bb_paragraph\" >This is an interactive dark comedy—a text-based quest where you read the story and make decisions for the characters.</p><p class=\"bb_paragraph\" >At key moments, you face a choice: calmly explain everything or offer a bribe, kidnap the heir or retreat, trust a shady character or flee.</p><p class=\"bb_paragraph\" >Each decision leads either further along the plot or to a fatal dead end with absurd and brutal credits, where the characters die, go to prison, or disappear without a trace.</p><p class=\"bb_paragraph\" >A branching plot with multiple forks and endings—from catastrophic failures to an open ending.</p><p class=\"bb_paragraph\" >Lively, sharp dialogue and crude black humor accompany you throughout.</p><p class=\"bb_paragraph\" >Your choices determine who survives and who becomes just an urban legend. Don't screw it up.</p>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5036680/1fcc88a3ad94a6300d3c3aeb4c92ece9373e354f/header.jpg?t=1789056904",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5036680/9e21cc646d188e96e827014a509a1cf880f32ee3/ss_9e21cc646d188e96e827014a509a1cf880f32ee3.1920x1080.jpg?t=1789056904",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5036680/4d655a29af4060ce787d83273c36663f14fa8aa4/ss_4d655a29af4060ce787d83273c36663f14fa8aa4.1920x1080.jpg?t=1789056904",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5036680/f6b19414e751f3d5b99a4da9870367923b970f72/ss_f6b19414e751f3d5b99a4da9870367923b970f72.1920x1080.jpg?t=1789056904",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5036680/3b072475ad33f981eb5dc04553b01e70e99026c1/ss_3b072475ad33f981eb5dc04553b01e70e99026c1.1920x1080.jpg?t=1789056904",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5036680/61bd2f0c803e49d2640c76f6fc331e2c9d81aa51/ss_61bd2f0c803e49d2640c76f6fc331e2c9d81aa51.1920x1080.jpg?t=1789056904",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5036680/90b7bf72a4e3dba189a5c520aae2305409f785f3/ss_90b7bf72a4e3dba189a5c520aae2305409f785f3.1920x1080.jpg?t=1789056904",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5036680/eabb0dde47a73b2a275c9aea0fc79cef08b32d39/ss_eabb0dde47a73b2a275c9aea0fc79cef08b32d39.1920x1080.jpg?t=1789056904",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5036680/242ea8e8cfc3e868d1f15546d81266549b7cd89f/ss_242ea8e8cfc3e868d1f15546d81266549b7cd89f.1920x1080.jpg?t=1789056904",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5036680/f2d6f32ab24b0fed0f63baad40aac84d594ffd43/ss_f2d6f32ab24b0fed0f63baad40aac84d594ffd43.1920x1080.jpg?t=1789056904",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5036680/91881d094cd82f5131cd5febf45f1bf2021d45dc/ss_91881d094cd82f5131cd5febf45f1bf2021d45dc.1920x1080.jpg?t=1789056904",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5036680/b0d0540a8b4c8c3018600241056c96fee77742ce/ss_b0d0540a8b4c8c3018600241056c96fee77742ce.1920x1080.jpg?t=1789056904",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5036680/75db51a7f080814d676d517b32604217550ae95a/ss_75db51a7f080814d676d517b32604217550ae95a.1920x1080.jpg?t=1789056904",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5036680/af476ab05ac1e88af07de0818152fe6f825404c7/ss_af476ab05ac1e88af07de0818152fe6f825404c7.1920x1080.jpg?t=1789056904",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5036680/31d973f07cfe2f50c08880ddd94481fbb514b21b/ss_31d973f07cfe2f50c08880ddd94481fbb514b21b.1920x1080.jpg?t=1789056904"
+    ],
+    "trailers": [
+      {
+        "name": "Visual Novel: Golden Hostage",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/5036680/1155184044/fd1b8a3d7da886208fc49932117b04605a1459f9/1785410639/dash_h264.mpd?t=1785933002",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257388337/9df510af6aba024eed5aee442e93c196471fc29a/movie_600x337.jpg?t=1785933002"
+      }
+    ]
+  },
+  "genres": [
+    "Action",
+    "Adventure",
+    "Casual",
+    "Indie",
+    "RPG"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+  },
+  "controller_support": null,
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [
+      2,
+      5
+    ],
+    "notes": "This game is intended exclusively for an adult audience (18+). We recommend exercising discretion.\r\n\r\nThe game contains scenes of smoking, as well as depictions of weapons and alcohol. It also features scenes of murder and dismemberment, including acts of extreme violence.\r\nSet in a harsh and ruthless criminal underworld, the game exposes players to graphic violence—including bloodshed, the use of weapons, killings, and interrogations involving physical force—as well as scenes of suicide. The narrative also addresses themes of alcohol and sedative use and includes encounters with characters suffering from drug addiction.\r\n\r\nAll characters involved in adult-oriented scenes are fictional and are depicted as being at least 21 years of age."
+  },
+  "required_age": 0,
+  "dlc_count": 0,
+  "reviews": {
+    "total_reviews": 1,
+    "total_positive": 1,
+    "total_negative": 0,
+    "review_score_desc": "1 user reviews",
+    "sample": [
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 150,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "onni",
+        "reviewer_profile_url": "https://steamcommunity.com/id/valueyourtime/",
+        "text": "Trying to outsmart a ruthless millionaire while managing three total losers keeps every branch tense. Solid story-driven ride from start to finish!"
+      }
+    ]
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "steam_id": 4779430,
+  "title": "Chess Pawn",
+  "release_date": "Sep 11, 2026",
+  "developers": [
+    "Tomasz Gorski"
+  ],
+  "publishers": [
+    "Tomasz Gorski"
+  ],
+  "contact": {
+    "support_email": "tomaszgorski25@gmail.com",
+    "support_url": null,
+    "website": null
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 199,
+    "final_price_usd_cents": 199,
+    "discount_percent": 0,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "Chess Pawn is a fun puzzle-platformer in which the hero dreams of becoming a king. Your goal is to claim the royal crown, but along the way you’ll have to eliminate the competition… by knocking your opponents off the board.",
+    "about": "<p class=\"bb_paragraph\" style=\"text-align: center\"><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4779430/extras/ef9cd44a7affe0883103853c74568588.avif?t=1789190322\" width=132 height=108 /></span></p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" style=\"text-align: center\"><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4779430/extras/98e60dc9a6a90e77c339f62aa60d66a3.webp?t=1789190322\" width=335 height=27 /></span></p><p class=\"bb_paragraph\" style=\"text-align: center\"><strong>Chess Pawn</strong> is a fun puzzle-platformer in which the hero dreams of becoming a king. Your goal is to claim the royal crown, but along the way you’ll have to eliminate the competition… by knocking your opponents off the board.</p><p class=\"bb_paragraph\" style=\"text-align: center\"></p><p class=\"bb_paragraph\" style=\"text-align: center\"><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline crossorigin=\"anonymous\" poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4779430/extras/700ca2312882d8cf04795c776112f8ce.poster.avif?t=1789190322\" width=320 height=178 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4779430/extras/700ca2312882d8cf04795c776112f8ce.webm?t=1789190322\" type=\"video/webm; codecs=vp9\"></video></span></p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" style=\"text-align: center\"><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4779430/extras/47b20f2d427b389005517afcce129f54.webp?t=1789190322\" width=191 height=27 /></span></p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" style=\"text-align: center\"><strong>The game features 99 handcrafted</strong> levels filled with logic puzzles, traps, and interactive mechanics. Use teleporters, buttons, special tiles, and many other objects to outsmart your opponents and find your path to victory.<br>The game features a relaxing soundtrack and a retro CRT visual effect that enhance its nostalgic atmosphere.</p><p class=\"bb_paragraph\" style=\"text-align: center\"></p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" style=\"text-align: center\"> </p><p class=\"bb_paragraph\" style=\"text-align: center\"><span class=\"bb_img_ctn\"><picture><source srcset=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4779430/extras/782cca3ce52ad9b6826621880004cb00.webp?t=1789190322\"><img src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4779430/extras/782cca3ce52ad9b6826621880004cb00.poster.avif?t=1789190322\" class=\"bb_img\" width=409 height=333 /></picture></span> </p><p class=\"bb_paragraph\" style=\"text-align: center\">Spread the word to your friends, family, allies… and even your enemies. <br><strong>Claim the King’s Crown and prove yourself worthy of the throne. </strong></p><p class=\"bb_paragraph\" style=\"text-align: center\"><strong></strong></p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ></p>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4779430/93fff35a9e974d3b6b711ff545996b803f37156a/header.jpg?t=1789190322",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4779430/2acf824d2bcb7b3f7461ae097fe7275040ad748a/ss_2acf824d2bcb7b3f7461ae097fe7275040ad748a.1920x1080.jpg?t=1789190322",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4779430/3d4076d95d286de7e19c637b4124749b171ab4a3/ss_3d4076d95d286de7e19c637b4124749b171ab4a3.1920x1080.jpg?t=1789190322",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4779430/282cc9cd5e3aa229e6b251ee537478d4dd97ee16/ss_282cc9cd5e3aa229e6b251ee537478d4dd97ee16.1920x1080.jpg?t=1789190322",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4779430/31d67e7373d603a237f4717536d3cbb1c3744d46/ss_31d67e7373d603a237f4717536d3cbb1c3744d46.1920x1080.jpg?t=1789190322",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4779430/c9a7d64e1e9e28299cccccb197f6021f7ea29b4d/ss_c9a7d64e1e9e28299cccccb197f6021f7ea29b4d.1920x1080.jpg?t=1789190322"
+    ],
+    "trailers": [
+      {
+        "name": "Chess Pawn Trailer ",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/4779430/807159036/5bb93aea91de744da1d3575ecf57529d154ef500/1788689860/dash_h264.mpd?t=1788690499",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257343061/3a8b36e876a58271e128eba29c7845a508fb6376/movie_600x337.jpg?t=1788690499"
+      },
+      {
+        "name": "Chess Pawn Gameplay",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/4779430/1818409930/466e57469559e76547c0b40698c689b84302e109/1788650499/dash_h264.mpd?t=1788682415",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257394446/f056cee02f344a15120454ae0267942107b4de74/movie_600x337.jpg?t=1788682415"
+      }
+    ]
+  },
+  "genres": [
+    "Casual",
+    "Indie",
+    "Strategy"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+  },
+  "controller_support": null,
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [],
+    "notes": null
+  },
+  "required_age": 0,
+  "dlc_count": 0,
+  "reviews": {
+    "total_reviews": 1,
+    "total_positive": 1,
+    "total_negative": 0,
+    "review_score_desc": "1 user reviews",
+    "sample": [
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 5,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "Maciejos",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561198078299304/",
+        "text": "Very cosy and relaxing little game with nice retro aesthetic. I like the subtle screen curvature imitating a CRT tube, it gives the game a nice nostalgic feel. The gameplay is simple to pick up but the puzzles gradually become more interesting as new mechanics are introduced. A perfect game to chill with for a while."
+      }
+    ]
+  }
+}

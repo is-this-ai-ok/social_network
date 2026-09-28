@@ -1,0 +1,80 @@
+{
+  "steam_id": 5140820,
+  "title": "The Night Shift",
+  "release_date": "Sep 14, 2026",
+  "developers": [
+    "thetaa7"
+  ],
+  "publishers": [
+    "thetaa7"
+  ],
+  "contact": {
+    "support_email": "gipsytheta@gmail.com",
+    "support_url": null,
+    "website": null
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 255,
+    "final_price_usd_cents": 255,
+    "discount_percent": 0,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "You're the 14th observer at an isolated NOAA weather outpost. Thirteen names came before yours on the duty roster. A text-driven horror mystery — three branching routes, ten endings, one night at Station 13 that never reads the same way twice.",
+    "about": "<strong>Station 13. November 27th, 1984. 02:43 AM.</strong><br><br>You're Cole Ashford — twenty-eight, three months into your first remote posting as a NOAA meteorology engineer. Your partner left days ago on a family emergency; his replacement was due yesterday. The blizzard arrived instead.<br><br>The duty roster taped to the break room wall lists thirteen names going back to 1976. Yours is the fourteenth, and it's the only one still written in pen.<br><br>Then the radio catches a signal it shouldn't — 108.7 MHz, dead air until tonight. The seismograph logs a spike thirty meters directly under your chair, in solid bedrock. And somewhere in the sub-levels, Door Four has a sign on it that just says not to open it. No further explanation given.<br><br><strong>The Night Shift</strong> is a text-driven horror mystery told entirely through the terminal of a 1980s weather station. Every choice branches the night down one of three routes — and what's waiting at the end of each one is never the same story twice.<br><br><strong>FEATURES</strong><br><ul class=\"bb_ul\"><li> Three branching routes and ten distinct endings — no single night shows you the whole picture<br></li><li> A station that's actually alive: real-time seismograph, thermal camera, shortwave radio, and a hypothermia meter that does not forgive carelessness<br></li><li> Thirteen predecessors, each with their own dossier — identify them one clue at a time<br></li><li> Fourteen personal cassette tapes, recorded by the observer who had this desk before you<br></li><li> An idle mode that turns your own screen into a surveillance tape — watching you as much as you're watching it<br></li><li> A full 1983 phosphor-green CRT terminal mode, for the complete archival read<br></li><li> Fully playable on a controller, with 10 language localizations</li></ul><br>Thirteen people worked this post before you. Every one of them left a name on that wall.<br><br>Not all of them left a note explaining why they stopped.<br><br><strong>The station is still transmitting. Somebody should probably answer.</strong><br>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5140820/7e7ab97739545ccb3261bc479659547d58663af5/header.jpg?t=1789407182",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5140820/462e4a6671508e680f57428259bf4b4314bce748/ss_462e4a6671508e680f57428259bf4b4314bce748.1920x1080.jpg?t=1789407182",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5140820/adf7cdc3d7a26c1c80d9fa38de2a190007d6299c/ss_adf7cdc3d7a26c1c80d9fa38de2a190007d6299c.1920x1080.jpg?t=1789407182",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5140820/b8d1b4906aea0096dba963b86687c79c39e77879/ss_b8d1b4906aea0096dba963b86687c79c39e77879.1920x1080.jpg?t=1789407182",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5140820/add66b0bfa011ec3e4a4fd6375a57b191823aea5/ss_add66b0bfa011ec3e4a4fd6375a57b191823aea5.1920x1080.jpg?t=1789407182",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5140820/2250b1c596a3e151f0fd7929b89384437b70687c/ss_2250b1c596a3e151f0fd7929b89384437b70687c.1920x1080.jpg?t=1789407182",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5140820/fcf18bcb4afd92398572fc0a039aa95d5480b4e0/ss_fcf18bcb4afd92398572fc0a039aa95d5480b4e0.1920x1080.jpg?t=1789407182",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5140820/736abdd32ec452cf41bd296cb56e17fc4869a9d5/ss_736abdd32ec452cf41bd296cb56e17fc4869a9d5.1920x1080.jpg?t=1789407182"
+    ],
+    "trailers": [
+      {
+        "name": "The Night Shift — Official Trailer",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/5140820/1933758819/de1628799545dc9ece17b5bf1d4e0e5322e39819/1787264078/dash_h264.mpd?t=1788177734",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257404493/f46b5204edcbe931a79ba703f2a61da1c27a09d0/movie_600x337.jpg?t=1788177734"
+      }
+    ]
+  },
+  "genres": [
+    "Adventure"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+  },
+  "controller_support": null,
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [],
+    "notes": null
+  },
+  "required_age": 0,
+  "dlc_count": 0,
+  "reviews": {
+    "total_reviews": 1,
+    "total_positive": 1,
+    "total_negative": 0,
+    "review_score_desc": "1 user reviews",
+    "sample": [
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 824,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "Ascension",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561198105325176/",
+        "text": "Instead of looking for one finish, try to finish game more than once and collect information about lore. So enjoyment will be a lot while you are discovering the secrets and connecting pieces to each other."
+      }
+    ]
+  }
+}

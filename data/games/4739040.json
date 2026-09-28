@@ -1,0 +1,123 @@
+{
+  "steam_id": 4739040,
+  "title": "DISCIPLINE SIMULATOR",
+  "release_date": "Sep 20, 2026",
+  "developers": [
+    "DISCIPLINE SIMULATOR"
+  ],
+  "publishers": [
+    "ASI Games"
+  ],
+  "contact": {
+    "support_email": "contact.disciplinesimulator@tuta.com",
+    "support_url": null,
+    "website": null
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 499,
+    "final_price_usd_cents": 424,
+    "discount_percent": 15,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "🔥 UP TO 8-PLAYER HARDCORE DISCIPLINE SIMULATOR!!! 💪 Build power at max speed and WIN! Upload your target pics, use gadgets, and wreck faces in insane massive brawls! Dominate, sweat, and become the ABSOLUTE GOD OF DISCIPLINE!!! 😈",
+    "about": "<h2 class=\"bb_tag\" ><strong>🤯🔥 PURE HARDCORE ACTION!!!</strong></h2><p class=\"bb_paragraph\" >YOUR ACCURACY BECOMES A WEAPON OF MASS DESTRUCTION!!! ANNIHILATE ENEMIES IN DUELS OR DESATE TOTAL CARNAGE IN MASSIVE BRAWLS!!! NO MERCY!!! JUST SWEAT AND ABSOLUTE DISCIPLINE!!!</p><h2 class=\"bb_tag\" ><strong>🦾👽 IMPORT YOUR BROS!!!</strong></h2><p class=\"bb_paragraph\" >PLAY AS ANYONE!!! UPLOAD YOUR CUSTOM SKINS AND KEEP SHOOTING RELENTLESSLY!!! CHOOSE YOUR PACE AND TEAR THIS REALITY TO SHREDS!!!</p><h2 class=\"bb_tag\" ><strong>🖼️🎯 UPLOAD YOUR OWN MOTIVATION!!!</strong></h2><p class=\"bb_paragraph\" >TIRED OF BASIC TARGETS?! APPLY DISCIPLINE TO ANYTHING THAT TRIGGERS YOU!!! A PICTURE OF A NEW POWER DRILL?! BLUEPRINTS FOR A CEMENT MIXER OR A GIANT PIGEON?! WE DON'T EVEN CARE!!!</p><h2 class=\"bb_tag\" ><strong>📈💪 UPGRADE YOUR DISCIPLINE!!!</strong></h2><p class=\"bb_paragraph\" >GET YOUR WEAPON COMPLETELY KITTED OUT USING GADGETS!!! MAKE YOUR SHOTS HARDER!!! FASTER!!! MORE ACCURATE!!! TEMPORARILY BECOME A GOD TO YOUR OPPONENTS!!!</p><h2 class=\"bb_tag\" ><strong>⚔️🌐 TOTAL MULTIPLAYER DISCIPLINE (2 TO 8 PLAYERS)</strong></h2><p class=\"bb_paragraph\" >DEATHMATCH: From intense 1v1 standoffs to hardcore eight-player chaos. Every man for himself!</p><p class=\"bb_paragraph\" >TEAM DEATHMATCH (Squad up): Unite with your bros! Dozens of guns, one goal, a hail of gunfire, and total chaos!</p><p class=\"bb_paragraph\" >ONLINE MATCHES: Jump into random lobbies and humiliate strangers with your flawless speed and precision!</p><p class=\"bb_paragraph\" >🛑⚠️ PICK A MAP AND START SHOOTING IN THE WILDEST LOCATIONS!!!</p><h2 class=\"bb_tag\" ><strong>📋🔥 FACTS ABOUT YOUR NEW ADDICTION:</strong></h2><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" >BRUTAL PVP AND ONLINE CO-OP UNTIL YOUR HEART STOPS!!!</p></li><li><p class=\"bb_paragraph\" >COMPLETE FREEDOM OF IMAGINATION: UPLOAD YOUR TARGET PICS AND OPEN FIRE DIRECTLY ON THEM!!!</p></li><li><p class=\"bb_paragraph\" >UPGRADES ON A COSMIC SCALE!!!</p></li><li><p class=\"bb_paragraph\" >TONS OF INTENSE LOCATIONS FOR HARDCORE BATTLES IN EXTREME CONDITIONS!!!</p></li></ul>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4739040/15d6fa18870221184e10caf28bbc88dd12aba2af/header.jpg?t=1789916676",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4739040/92cbaa1227351d5a9bb0cbc8cd403e929d7decb1/ss_92cbaa1227351d5a9bb0cbc8cd403e929d7decb1.1920x1080.jpg?t=1789916676",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4739040/83c2e363f11bc82ce001646acccb763871eff669/ss_83c2e363f11bc82ce001646acccb763871eff669.1920x1080.jpg?t=1789916676",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4739040/bb28665c6dd1700d266f17979e53efda4728ed74/ss_bb28665c6dd1700d266f17979e53efda4728ed74.1920x1080.jpg?t=1789916676",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4739040/620a46540a76446bde6b0526c6966d8ff1e6a7a1/ss_620a46540a76446bde6b0526c6966d8ff1e6a7a1.1920x1080.jpg?t=1789916676",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4739040/a43da509daf2f91158d3bf2e6568facd34e18cf5/ss_a43da509daf2f91158d3bf2e6568facd34e18cf5.1920x1080.jpg?t=1789916676"
+    ],
+    "trailers": [
+      {
+        "name": "DISCIPLINE SIMULATOR TEASER",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/4739040/1727709359/4993cccce253a7f89787fd7c88e106ec21fba535/1780336517/dash_h264.mpd?t=1780338799",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257347784/63d74befa1c568e7420903a2c7a3f730d8f71b2d/movie_600x337.jpg?t=1780338799"
+      }
+    ]
+  },
+  "genres": [
+    "Action",
+    "Adventure",
+    "Casual",
+    "Simulation",
+    "Sports",
+    "Strategy",
+    "Free To Play"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+  },
+  "controller_support": null,
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [
+      1,
+      5
+    ],
+    "notes": null
+  },
+  "required_age": 0,
+  "dlc_count": 0,
+  "reviews": {
+    "total_reviews": 75,
+    "total_positive": 65,
+    "total_negative": 10,
+    "review_score_desc": "Very Positive",
+    "sample": [
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 37,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "B0QQ",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561199122553486/",
+        "text": "So ♥♥♥♥♥♥♥ peak"
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 23,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "Marti",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561198959235469/",
+        "text": "i like THE GAM"
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 24,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "Chiki Boy",
+        "reviewer_profile_url": "https://steamcommunity.com/id/vexinax/",
+        "text": "the game is not optimized very well i was getting 100fps on VERY LOW graphics, there is a big delay when you wanna release it and the game gets boring after sometime but the matchmaking is fast and the song is good."
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 12,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "eagle",
+        "reviewer_profile_url": "https://steamcommunity.com/id/callipici/",
+        "text": "i spent 2k dollars on a pc just to play this wonderful amazing 10/10 game.\nrecommend it to everyone who needs that bit of aura in him"
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 73,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "KillaFr_",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561199564764886/",
+        "text": "me when ponk and guning + furry baddie + ph on 2nd monitor + rule three four on 3nd monitor: +69420342637641787482781980928038 aura those who knows 💀 *pure aura*"
+      }
+    ]
+  }
+}

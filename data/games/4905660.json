@@ -1,0 +1,80 @@
+{
+  "steam_id": 4905660,
+  "title": "Catskill Mine: 10,000ft Below",
+  "release_date": "Sep 18, 2026",
+  "developers": [
+    "Alexander Velichkov",
+    "Jason Platte"
+  ],
+  "publishers": [
+    "Alexander Velichkov",
+    "Jason Platte"
+  ],
+  "contact": {
+    "support_email": "nolinkstudio@gmail.com",
+    "support_url": null,
+    "website": null
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 249,
+    "final_price_usd_cents": 249,
+    "discount_percent": 0,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "A single-player horror game set in a decrepit roadside mine attraction. Descend to uncover the mine's dark history, and find a way to escape from the lurking horrors within.",
+    "about": "<p class=\"bb_paragraph\" >Catskill Mine is single-player horror game set in a decrepit roadside mine attraction. Descend to uncover the mine's dark history, and find a way to escape from the lurking horrors within.<br><br><strong>Key Features</strong></p><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" >Ride a rickety elevator deeper underground while the shaft, hazards, and strange encounters change around you.</p></li><li><p class=\"bb_paragraph\" >Your light and safety are tied to limited battery power. Push your luck, buy upgrades, or risk being stranded in the dark.</p></li><li><p class=\"bb_paragraph\" >A stalking creature hunts through the mine. Listen, watch, and use your tools before it reaches you.</p></li><li><p class=\"bb_paragraph\" >Shop system to buy items to aid your descent.</p></li><li><p class=\"bb_paragraph\" >Each descent is compact and replayable, with achievements/trophies rewarding speed, restraint, greed, and completion.</p></li><li><p class=\"bb_paragraph\" >Radio calls, elevator noise, sonar, darkness, and sudden silence all matter. The mine is as much heard as seen.</p></li></ul><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><strong>Health Notice: </strong>Catskill Mine features flashing lights and visual sequences. If you are sensitive to strobe effects or prone to photosensitive seizures, please play with caution.</p>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4905660/88784193183af61d0c4a87817e88744624b84c90/header.jpg?t=1790037008",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4905660/2c27e9522c01eeef538d764e9544d1aab55676a2/ss_2c27e9522c01eeef538d764e9544d1aab55676a2.1920x1080.jpg?t=1790037008",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4905660/ef3dcc2dbdbce932359db895b1eed1a77ac82c7a/ss_ef3dcc2dbdbce932359db895b1eed1a77ac82c7a.1920x1080.jpg?t=1790037008",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4905660/160649386144760e140e5a31834711384278a7ba/ss_160649386144760e140e5a31834711384278a7ba.1920x1080.jpg?t=1790037008",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4905660/9b2b9013616311beb83afbb93dbbc062e5f9c872/ss_9b2b9013616311beb83afbb93dbbc062e5f9c872.1920x1080.jpg?t=1790037008",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4905660/014f2665325a2dbd277bef9d2fb4c6b4573b7c43/ss_014f2665325a2dbd277bef9d2fb4c6b4573b7c43.1920x1080.jpg?t=1790037008"
+    ],
+    "trailers": [
+      {
+        "name": "Gameplay Trailer",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/4905660/1668185686/e483be74ea2e1bba73e8e5f12b7276bbcaf0d0f5/1787074624/dash_h264.mpd?t=1787074964",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257402506/4fa2dbb26ca0f2dbef2b4a7198d02b5a86d430b6/movie_600x337.jpg?t=1787074964"
+      }
+    ]
+  },
+  "genres": [
+    "Adventure"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": true,
+    "linux": false
+  },
+  "controller_support": null,
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [],
+    "notes": null
+  },
+  "required_age": 0,
+  "dlc_count": 0,
+  "reviews": {
+    "total_reviews": 1,
+    "total_positive": 1,
+    "total_negative": 0,
+    "review_score_desc": "1 user reviews",
+    "sample": [
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 18,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "NinoDad",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561198809708103/",
+        "text": "Fire"
+      }
+    ]
+  }
+}

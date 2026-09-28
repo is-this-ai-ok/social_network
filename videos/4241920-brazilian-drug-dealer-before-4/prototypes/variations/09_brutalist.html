@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>09 Plain Brutalist — 4241920</title>
+<link rel="stylesheet" href="deck.css">
+<style>
+  /* An indie dev's personal site: black Times on off-white, one left margin, no motion.
+     Every click is a hard cut — words appear, or get underlined, instantly. */
+  #stage {
+    --paper: #f1efe9;
+    --ink: #111;
+    --m: 8cqw;                                     /* the one left margin everything hangs from */
+    font-family: "Times New Roman", Times, serif;
+    color: var(--ink); background: var(--paper);
+  }
+  .scene { background: var(--paper); }
+  .scene > * { position: absolute; left: var(--m); right: var(--m); margin: 0; font-weight: 400; }
+
+  .head { top: 5cqh; display: flex; justify-content: space-between; font-size: 4.4cqw; }
+
+  /* ---------- intro ---------- */
+  .five { top: 17cqh; font-size: 18.4cqw; line-height: 1; letter-spacing: -.02em; }
+  .drop { top: 47cqh; }
+  .drop p { margin: 0 0 2.4cqh; font-size: 7.4cqw; line-height: 1.1; }
+  .drop h1 { margin: 0; font-size: 13.6cqw; line-height: .98; font-weight: 400; letter-spacing: -.02em; }
+  .drop .date { margin-top: 2.6cqh; font-size: 4.4cqw; }
+
+  /* ---------- trailer ---------- */
+  .clip video#video { background: var(--paper); }
+  .say { bottom: 69.5cqh; font-size: 8cqw; line-height: 1.12; }
+  .say [data-at] { position: absolute; left: 0; right: 0; bottom: 0; }
+  .fig { top: 68.2cqh; font-size: 4cqw; line-height: 1.35; }
+  .fig i { font-style: italic; }
+
+  /* ---------- outro ---------- */
+  .list { top: 15cqh; list-style: none; padding: 0; font-size: 9.4cqw; line-height: 1.08; }
+  .list li { margin-bottom: 3cqh; }
+  .list .step:not(.on) { visibility: visible; }
+  .list .step.on { text-decoration: underline; text-decoration-thickness: .9cqw; text-underline-offset: 1.5cqw; text-decoration-skip-ink: none; }
+  .price { top: 40cqh; font-size: 30cqw; line-height: 1; letter-spacing: -.03em; }
+  .price:not(.on) { display: none; }
+  #outro:has(.price.on) > :not(.price) { display: none; }
+</style>
+</head>
+<body>
+<div id="stage">
+
+  <!-- INTRO — "You've got $5 a month for games." / "And this fiver just dropped." -->
+  <section class="scene" id="intro">
+    <div class="head"><span>fiver</span><span>Sep 2026</span></div>
+    <p class="five step">$5 a month.</p>
+    <div class="drop step">
+      <p>This one just dropped.</p>
+      <h1>Brazilian Drug Dealer Before&nbsp;4</h1>
+      <div class="date">Sep 16, 2026.</div>
+    </div>
+  </section>
+
+  <!-- TRAILER — PLACEHOLDER captions: swap in your own lines + timings (seconds from clip start). -->
+  <section class="scene clip" id="trailer">
+    <video id="video" src="../../trailer.mp4" preload="auto" playsinline></video>
+    <div class="head"><span>fiver</span><span>Sep 2026</span></div>
+    <div class="say">
+      <div data-at="0.3" data-until="3.3">It&rsquo;s a Quake-engine<br>boomer shooter.</div>
+      <div data-at="3.3" data-until="6.6">The movement is<br>&ldquo;really well balanced.&rdquo;</div>
+      <div data-at="6.6">24 hours logged<br>on launch day.</div>
+    </div>
+    <div class="fig">Fig. 1. <i>Brazilian Drug Dealer Before 4</i><br>Joeveno, 2026. Trailer, 0:10&ndash;0:20.</div>
+  </section>
+
+  <!-- OUTRO — "Go to Steam. Search '…'. Wishlist it, cart it, and for $4.49 buy it." -->
+  <section class="scene" id="outro">
+    <div class="head"><span>fiver</span><span>Sep 2026</span></div>
+    <ol class="list">
+      <li>Go to <span class="step">Steam</span>.</li>
+      <li><span class="step">Search</span> &ldquo;Brazilian Drug Dealer Before&nbsp;4.&rdquo;</li>
+      <li><span class="step">Wishlist</span> it.</li>
+      <li><span class="step">Cart</span> it.</li>
+      <li>Buy it.</li>
+    </ol>
+    <p class="price step">$4.49.</p>
+  </section>
+
+</div>
+<script src="deck.js"></script>
+</body>
+</html>

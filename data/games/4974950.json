@@ -1,0 +1,72 @@
+{
+  "steam_id": 4974950,
+  "title": "WATT FUR? Animal Power Plant",
+  "release_date": "Sep 16, 2026",
+  "developers": [
+    "Mimosa Works"
+  ],
+  "publishers": [
+    "Mimosa Works"
+  ],
+  "contact": {
+    "support_email": "mimosaworks.info@gmail.com",
+    "support_url": null,
+    "website": null
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 499,
+    "final_price_usd_cents": 499,
+    "discount_percent": 0,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "Hire animals, put them to work, generate electricity, and sell it. But animals are not generators. Will you prioritize profit or protect their well-being? Run your small power plant and uncover why they came to work here.",
+    "about": "<h2 class=\"bb_tag\" >Why do animals come to work at a power plant?</h2><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >The air is thick with the smell of oil. Harsh conditions. Grueling physical labor.This power plant is not the kind of place anyone would willingly choose to work.So why have these animals ended up here?</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><picture><source srcset=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4974950/extras/762da773ac7df97e03982048747692f1.gif?t=1789544292\"><img src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4974950/extras/762da773ac7df97e03982048747692f1.poster.avif?t=1789544292\" class=\"bb_img\" /></picture></span>　<span class=\"bb_img_ctn\"><picture><source srcset=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4974950/extras/39dad4938c47f1043f0577a4372878bc.apng?t=1789544292\"><img src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4974950/extras/39dad4938c47f1043f0577a4372878bc.poster.avif?t=1789544292\" class=\"bb_img\" width=64 height=64 /></picture></span></p><p class=\"bb_paragraph\" ></p><h2 class=\"bb_tag\" >What kind of game is it?</h2><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >WATT FUR? — Animal Power Plant is a casual idle management game about running a power plant staffed by animals. Keep an eye on your power plant while you play other games, work, or study.</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >Generate electricity. Sell it. Make a profit. It sounds simple. But the choice is yours: build a harsher workplace for bigger profits, or manage it with care and create a place where the animals are satisfied.</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >As your power plant grows, you will slowly uncover why these animals came to work here.</p><p class=\"bb_paragraph\" ></p><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" >Hire animals and welcome them to your power plant</p></li><li><p class=\"bb_paragraph\" >Balance power generation and rest to prevent burnout</p></li><li><p class=\"bb_paragraph\" >Invest in facilities to strengthen your operation</p></li><li><p class=\"bb_paragraph\" >Put profits first—or put the animals’ satisfaction first</p></li><li><p class=\"bb_paragraph\" >Discover why the animals work here</p></li></ul><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><picture><source srcset=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4974950/extras/660189c07ee1b504988c645e9a988c60.apng?t=1789544292\"><img src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4974950/extras/660189c07ee1b504988c645e9a988c60.poster.avif?t=1789544292\" class=\"bb_img\" width=128 height=128 /></picture></span></p>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4974950/eb761c1ff600d825bdad59a15f5088b846c1f2ed/header.jpg?t=1789544292",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4974950/641ae80084bd9648bcfbbdeaaa75d69620591891/ss_641ae80084bd9648bcfbbdeaaa75d69620591891.1920x1080.jpg?t=1789544292",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4974950/28878a37bde183c6ddece01254459581d71d8388/ss_28878a37bde183c6ddece01254459581d71d8388.1920x1080.jpg?t=1789544292",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4974950/c1fecb6f18c0b9efd109102d2bda96859da07c26/ss_c1fecb6f18c0b9efd109102d2bda96859da07c26.1920x1080.jpg?t=1789544292",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4974950/57f049b30b06e397d7d9367568df06090e39668b/ss_57f049b30b06e397d7d9367568df06090e39668b.1920x1080.jpg?t=1789544292",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4974950/5a7a760dc80971c5c4d4a8ed89572ae95f567223/ss_5a7a760dc80971c5c4d4a8ed89572ae95f567223.1920x1080.jpg?t=1789544292",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4974950/d093c60ef63e73daf9795fc89c2328f7275be305/ss_d093c60ef63e73daf9795fc89c2328f7275be305.1920x1080.jpg?t=1789544292",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4974950/2a6cd21334f74ebcf6811f606f4593808052a6b0/ss_2a6cd21334f74ebcf6811f606f4593808052a6b0.1920x1080.jpg?t=1789544292"
+    ],
+    "trailers": [
+      {
+        "name": "Launch Trailer",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/4974950/2107904461/3b2170069d6a50851c22780951b3d4afbce1dd5c/1787889383/dash_h264.mpd?t=1788398282",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257380766/f905d07fbd4b86fc328e5589905a643973976703/movie_600x337.jpg?t=1788398282"
+      }
+    ]
+  },
+  "genres": [
+    "Casual",
+    "Indie",
+    "Simulation"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+  },
+  "controller_support": null,
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [],
+    "notes": null
+  },
+  "required_age": 0,
+  "dlc_count": 0,
+  "reviews": {
+    "total_reviews": 0,
+    "total_positive": 0,
+    "total_negative": 0,
+    "review_score_desc": "No user reviews",
+    "sample": []
+  }
+}

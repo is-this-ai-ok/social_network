@@ -1,0 +1,89 @@
+{
+  "steam_id": 4840130,
+  "title": "Astrosaurox",
+  "release_date": "Sep 13, 2026",
+  "developers": [
+    "Ferulox Studios"
+  ],
+  "publishers": [
+    "Ferulox Studios"
+  ],
+  "contact": {
+    "support_email": "feruloxstudiosnew@gmail.com",
+    "support_url": "https://store.steampowered.com/curator/44039281",
+    "website": null
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 299,
+    "final_price_usd_cents": 197,
+    "discount_percent": 34,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "Astrosaurox is a tribute to the videogames of the late 70s and early 80s. Pilot an Astrosaurox tank and battle the space mafia. Depending on your age, either discover or relive the challenge, fun, and addictive nature of those classic games. Beat your highscore in solo or co-op mode.",
+    "about": "<p class=\"bb_paragraph\" >Astrosaurox is a tribute to the video games of the late 70s and early 80s. Pilot an Astrosaurox tank and battle the space mafia. Depending on your age, either discover or relive the challenge, fun, and addictive nature of those classic games. Beat your high score in solo or co-op mode.</p><p class=\"bb_paragraph\" >*   Various basic enemies.</p><p class=\"bb_paragraph\" >*   Bosses.</p><p class=\"bb_paragraph\" >*   Pixel art graphics.</p><p class=\"bb_paragraph\" >*   Precise gameplay, using either a keyboard or an Xbox-compatible controller.</p><p class=\"bb_paragraph\" >*   Classic shoot-'em-up genre.</p><p class=\"bb_paragraph\" >*   High score.</p><p class=\"bb_paragraph\" >*   Solo and co-op.</p>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4840130/6c3a3e5afb4631e4107bb2039bff52c50f2ee930/header.jpg?t=1789374332",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4840130/6c52e36ec327f58f5f602e66780ff485c210055f/ss_6c52e36ec327f58f5f602e66780ff485c210055f.1920x1080.jpg?t=1789374332",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4840130/6ee13b79684669b41ec065746cc7ffce0141695d/ss_6ee13b79684669b41ec065746cc7ffce0141695d.1920x1080.jpg?t=1789374332",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4840130/afb725036d7c2f24fe2e97ce3a89c0bc43c3077f/ss_afb725036d7c2f24fe2e97ce3a89c0bc43c3077f.1920x1080.jpg?t=1789374332",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4840130/0cdd38f1c36e99f078af7247df491dfb125c65e5/ss_0cdd38f1c36e99f078af7247df491dfb125c65e5.1920x1080.jpg?t=1789374332",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4840130/5d63096061ce873dd440be08a73066744df4c79f/ss_5d63096061ce873dd440be08a73066744df4c79f.1920x1080.jpg?t=1789374332"
+    ],
+    "trailers": [
+      {
+        "name": "Astrosaurox trailer",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/4840130/1017830778/f2ebc4227e189f43e64322ee8a92b7207d68e1df/1787379853/dash_h264.mpd?t=1787972977",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257405666/d218c626c89f883606f65644d3aa3289838d9f05/movie_600x337.jpg?t=1787972977"
+      }
+    ]
+  },
+  "genres": [
+    "Action",
+    "Adventure",
+    "Indie"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+  },
+  "controller_support": "full",
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [],
+    "notes": null
+  },
+  "required_age": 0,
+  "dlc_count": 1,
+  "reviews": {
+    "total_reviews": 2,
+    "total_positive": 2,
+    "total_negative": 0,
+    "review_score_desc": "2 user reviews",
+    "sample": [
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 47,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "janner66",
+        "reviewer_profile_url": "https://steamcommunity.com/id/janner66/",
+        "text": "I've played a few Ferulox Games and they all stick to the same principle of having a simple retro feel with addictive gameplay. I would say this is the best game they have produced so far but  probably the most difficult too. It's one of those games where you have so much to think about whether it's enemies rushing you, enemies floating around, enemies changing platforms or obstructions forcing you to change lanes. You need eyes in the back of your head. If you enjoy simple games where the main challenge is dodging and shooting and needing fast reactions to survive then this might be a good time waster for you. \n\nPiloting an Astrosaurox tank around the grid, you can fire upwards, downwards and horizontally, but constant firing will burn out your  weapon and requires a cooling down period. You can also move from platform to platform to collect gems that defeated enemies have dropped and it is this temptation that usually gets you killed. If you can survive a wave then you are met by a boss who you must defeat to continue. \n\nMovement is smooth, and there are no issues with the controls. Changing lanes requires you to press up along with a gamepad button which takes a while to get used to, but because you can fire upwards then this is necessary to distinguish the two. The game is quite difficult, and because you only have three lives and no continue, then games can be over very quickly and you start again from level one. I would like to see some way of changing the difficulty, even if it is giving you five lives instead of three, or introducing a continue, because I wanted to see later levels but was unable to get passed the second boss. \n\nThese kinds of games remind me of playing games in my childhood so I think they have successfully replicated an authentic arcade game from that period and managed to make it addictive, although a little too difficult for me. If you like a challenge then give it a go. \n\n[quote]Thank you for reading my review. If you enjoyed it, please leave a like and follow[url=https://store.steampowered.com/curator/32732116-IndieGems/]  [b]IndieGems[/b] [/url] for more reviews like this one. We also have a [url=https://www.youtube.com/@IndieGems2][b]YouTube channel[/b][/url] if you would rather see game play footage with reviews. [/quote]"
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 99,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "Sosich",
+        "reviewer_profile_url": "https://steamcommunity.com/id/sosich24/",
+        "text": "This is a simple retro arcade game where you control a tank and shoot at an endless stream of enemies. The playing field consists of several lanes that move from the right side of the screen to the left. You can freely jump between the lanes without any restrictions, although you need to watch out for spikes placed across certain sections. Other than changes in texture and the occasional spikes, the lanes do not offer much variety. Your tank also remains completely under your control instead of moving along with the lanes.\n\nThe controls are straightforward, with only a jump button and a fire button. The fire button can be held down for continuous shooting, but the weapon eventually needs to cool down. You have to release the button and wait a few seconds before firing again. If the gun overheats, it becomes unusable for a short time, leaving you vulnerable to enemy attacks. Fortunately, the gun can fire in all four directions and has a decent range, making combat feel reasonably fair and giving you a good chance to clear enemies out of your path.\n\nThere are only a handful of enemy types, although their appearances change throughout the game. One type is a flying enemy that can move freely between lanes and reach almost anywhere on the screen. Another usually stays on a single lane but can jump to the lane above or below it at any moment. The third type remains on one lane but quickly speeds toward you once it notices your tank. While the enemy variety is limited, each type requires a slightly different approach.\n\nThe main objective is to survive long enough for the environment to change. Eventually, all of the regular enemies disappear and a boss appears. Bosses move around the screen in unpredictable patterns and fire bullets in seemingly random directions. Defeating one allows you to progress to the next stage, where you face another boss. This continues for several more stages, with each one introducing new challenges.\n\nLater stages add new enemy types, such as robots that can only be defeated from two specific directions. The bosses also become more interesting, often having a surprise attack or movement pattern to keep you on your toes. Unfortunately, the scoring system feels almost pointless. There does not seem to be much reason to collect points, and as far as I can tell, they do not provide extra lives or any other meaningful advantage. This is especially disappointing because you only have three lives to get through all of the bosses."
+      }
+    ]
+  }
+}

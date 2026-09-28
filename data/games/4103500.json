@@ -1,0 +1,118 @@
+{
+  "steam_id": 4103500,
+  "title": "Football Club Inside",
+  "release_date": "Sep 10, 2026",
+  "developers": [
+    "Vladimir Pliashkun"
+  ],
+  "publishers": [
+    "Vladimir Pliashkun"
+  ],
+  "contact": {
+    "support_email": null,
+    "support_url": "https://vladimirplyashkun.github.io/",
+    "website": "https://vladimirplyashkun.github.io/"
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 399,
+    "final_price_usd_cents": 399,
+    "discount_percent": 0,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "Lead a small football club through one unforgettable season. Make tough choices, face the media, manage morale and ambition — every decision shapes your story in this cinematic, story-driven football management drama.",
+    "about": "<p class=\"bb_paragraph\" ><strong>Football Club Inside</strong> </p><p class=\"bb_paragraph\" >Every decision shapes your story. </p><p class=\"bb_paragraph\" >Take control of a struggling lower-league football club and lead it through one unforgettable season — where your words, choices, and values matter as much as your tactics. </p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" > Choose your manager — a young visionary, an old-school veteran, or a charismatic outsider — then pick your starting club and begin your rise from the bottom of the football world.</p><p class=\"bb_paragraph\" >In <strong>Football Club Inside</strong>, you’re not just managing numbers — you’re managing people, pressure, and belief.</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" > 🎮 <strong>Gameplay Features</strong></p><p class=\"bb_paragraph\" >⚽ <u>Story-Rich Football Management</u> </p><p class=\"bb_paragraph\" >Experience a football narrative told through cinematic cutscenes, dialogue, and meaningful decisions. Every word, promise, or press statement affects your club’s morale, finances, reputation, and fan support.</p><p class=\"bb_paragraph\" > 👥 <u>Choices That Matter</u>  </p><p class=\"bb_paragraph\" >Handle player conflicts, training intensity, injuries, or scandals. Decide who to trust — the board, the fans, or your players. Your actions ripple through the season, unlocking multiple possible endings. </p><p class=\"bb_paragraph\" >🏟️ <u>Emotional Football World</u>   </p><p class=\"bb_paragraph\" >Feel the highs of victory and the pressure of defeat in a grounded, character-driven story about ambition, loyalty, and belief.  </p><p class=\"bb_paragraph\" >🧠 <u>Tactical Decisions on and off the Pitch</u>  </p><p class=\"bb_paragraph\" >Plan your approach before each match, make key calls during AI-simulated games, and adapt to unexpected events that challenge your leadership. </p><p class=\"bb_paragraph\" >🏆 <u>Multiple Endings</u>  </p><p class=\"bb_paragraph\" >Your leadership defines the story. Will you achieve promotion, hold the club together, or face an early dismissal?</p>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4103500/327ff7ce4bad75a4fab6afc3908245fddd81c155/header.jpg?t=1789761334",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4103500/319cece9dd7834119576bbfe6b969dbf25d3532c/ss_319cece9dd7834119576bbfe6b969dbf25d3532c.1920x1080.jpg?t=1789761334",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4103500/c2dfa9b37ca90e58a93eec9d7b0e69ec2c6cd14c/ss_c2dfa9b37ca90e58a93eec9d7b0e69ec2c6cd14c.1920x1080.jpg?t=1789761334",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4103500/f66d30f145b20627c7b4ef2f95e1a86de9e03e9a/ss_f66d30f145b20627c7b4ef2f95e1a86de9e03e9a.1920x1080.jpg?t=1789761334",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4103500/6dd9000798e8df8afc92d9d0aec36d20bdbc97d8/ss_6dd9000798e8df8afc92d9d0aec36d20bdbc97d8.1920x1080.jpg?t=1789761334",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4103500/952c2021db09b3b720cda42ed0e8c746f4144a68/ss_952c2021db09b3b720cda42ed0e8c746f4144a68.1920x1080.jpg?t=1789761334",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4103500/a6ce8042d28b816d2587a75294dead43c9527812/ss_a6ce8042d28b816d2587a75294dead43c9527812.1920x1080.jpg?t=1789761334",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4103500/ab9cd73506591bac7186ae8efbe95e0f6e327b4f/ss_ab9cd73506591bac7186ae8efbe95e0f6e327b4f.1920x1080.jpg?t=1789761334",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4103500/872645ee79f68b1b6540c92c79cc977694042e11/ss_872645ee79f68b1b6540c92c79cc977694042e11.1920x1080.jpg?t=1789761334",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4103500/447de4fd00c5638519ce1c492e410e4f2d9960ad/ss_447de4fd00c5638519ce1c492e410e4f2d9960ad.1920x1080.jpg?t=1789761334"
+    ],
+    "trailers": [
+      {
+        "name": "Gameplay Trailer",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/4103500/717479083/019c2c56c23a7edbe395f797ee7ba9f87c22537e/1781352816/dash_h264.mpd?t=1781353344",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257357848/99a6e9a9c682ea57afc3605fb8291fe0256a5e66/movie_600x337.jpg?t=1781353344"
+      },
+      {
+        "name": "Trailer 2",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/4103500/525296970/8462ea6e942099b3e35da28e3123c55a9d97c09b/1789761145/dash_h264.mpd?t=1789761333",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257428779/71b7b487a226eed77bd73789cc08e6320d371e28/movie_600x337.jpg?t=1789761333"
+      }
+    ]
+  },
+  "genres": [
+    "Adventure",
+    "Indie",
+    "Sports"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+  },
+  "controller_support": "full",
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [
+      5
+    ],
+    "notes": "This is a narrative football management game that deals with serious adult themes. The story is told through dialogue scenes between matches.\r\n\r\nCorruption and crime: The story involves corruption in professional football, including illicit payments and attempts to improperly influence matches. The player may be given the option to take part in such schemes. This conduct is presented critically and carries consequences within the story.\r\n\r\nAlcohol: Several scenes take place in bars, restaurants and a nightclub, where characters are shown holding alcoholic drinks. One scene implies a character has been drinking heavily the previous night. There is no depiction of alcohol abuse, addiction, or drinking by minors.\r\n\r\nRomance: An optional storyline lets the player pursue a romantic relationship with an adult colleague. It contains mild sexual innuendo, and one scene implies that an encounter takes place off screen. No sexual activity is depicted or described, and there is no nudity. Some characters wear revealing clothing. This game contains no sexual assault or non-consensual sexual content, no self-harm or suicide, no illegal drug use, and no graphic violence."
+  },
+  "required_age": 0,
+  "dlc_count": 0,
+  "reviews": {
+    "total_reviews": 4,
+    "total_positive": 3,
+    "total_negative": 1,
+    "review_score_desc": "4 user reviews",
+    "sample": [
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 198,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "Flopp",
+        "reviewer_profile_url": "https://steamcommunity.com/id/Floppzzy/",
+        "text": "Lovely first season. One missed opportunity taking it beyond the first date :("
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 178,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "Rafinator",
+        "reviewer_profile_url": "https://steamcommunity.com/id/Rafa1801/",
+        "text": "good"
+      },
+      {
+        "voted_up": false,
+        "playtime_at_review_minutes": 290,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "marchaydnsamuels",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561198078856783/",
+        "text": "Really bad ai voice acting. No idea who scored. No idea what position anyone plays as the bio's say whatever position you have them in. Story that ignores that you changed your mind and decided to play a play you said you wasn't going to play. Really wanted to like this but unfortunately it's just ai slop"
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 967,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "_Andyyy_",
+        "reviewer_profile_url": "https://steamcommunity.com/id/TheAndylorian/",
+        "text": "Why you should buy this:\n1) Its the only Visual Novel about football management  out there.\n2) Its very good\n3) Sound effects are very good and well done. Voices not so much.\n4)its very cheap.\n5) Lots of playtime (around 15 hours per play through)\nNegatives\n1) skip button doesent work very well\n2)you cant skip cutscenes\n3) some cutscenes are too long/slow\n4) Substitutions are not very intuitive, once you replace a player on a match you cant cancel the substitution in anyway, the player who was on the field is no longer to be found anywhere. So one mistake and you are done for."
+      }
+    ]
+  }
+}

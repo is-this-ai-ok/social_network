@@ -1,0 +1,80 @@
+{
+  "steam_id": 5003040,
+  "title": "Aura Farmer 67",
+  "release_date": "Sep 10, 2026",
+  "developers": [
+    "saBOR Gamedev"
+  ],
+  "publishers": [
+    "saBOR Gamedev"
+  ],
+  "contact": {
+    "support_email": "fabio.rodriguez@gmail.com",
+    "support_url": null,
+    "website": null
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 300,
+    "final_price_usd_cents": 300,
+    "discount_percent": 0,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "A humorous incremental clicker about farming Aura, buying absurd upgrades, and turning an ordinary gym-goer into a cosmic entity. Click, automate your farm, rebirth stronger, and keep progressing even while you are offline.",
+    "about": "<h2 class=\"bb_tag\" style=\"text-align: center\"><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5003040/extras/d31a68e7f770cd4368c9b724effc4930.avif?t=1789056018\" data-big-src=https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5003040/extras_big/d31a68e7f770cd4368c9b724effc4930.avif?t=1789056018 width=1560 height=878 /></span><br><br><br>Start as a regular bodybuilder<br><br><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5003040/extras/95ed01030a8d6d53a742a16ecd3bc664.avif?t=1789056018\" width=719 height=456 /></span></h2><h2 class=\"bb_tag\" style=\"text-align: center\">AURA FARM</h2><h2 class=\"bb_tag\" style=\"text-align: center\"><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5003040/extras/48e21a5a63aaf579fd64d980d50e87a4.avif?t=1789056018\" width=320 height=151 /></span></h2><h2 class=\"bb_tag\" style=\"text-align: center\">Upgrade</h2><h2 class=\"bb_tag\" style=\"text-align: center\"><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5003040/extras/5d7fccfacfbba78971e5aa584064be28.avif?t=1789056018\" width=819 height=1111 /></span>SHINE<br><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5003040/extras/bb375b600bf532f41b6034027609a510.avif?t=1789056018\" width=602 height=559 /></span></h2>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5003040/2a0a663b798b740fbfa3cfb5a280030b7681af38/header.jpg?t=1789056018",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5003040/d6f55bd0fc7d3264b383b58bbd4c5273110ecfb2/ss_d6f55bd0fc7d3264b383b58bbd4c5273110ecfb2.1920x1080.jpg?t=1789056018",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5003040/3171aec0fe77a739cc29d5584f118a4d2a5f0899/ss_3171aec0fe77a739cc29d5584f118a4d2a5f0899.1920x1080.jpg?t=1789056018",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5003040/dbde27e51dbcc8419cdbd4d2f6a199c4fa4e7c48/ss_dbde27e51dbcc8419cdbd4d2f6a199c4fa4e7c48.1920x1080.jpg?t=1789056018",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5003040/d8369dacb2538b7adb71930058fc0c0ea6ed9c00/ss_d8369dacb2538b7adb71930058fc0c0ea6ed9c00.1920x1080.jpg?t=1789056018",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5003040/873df80c7c08f50638d2a787b5b83e05dc602215/ss_873df80c7c08f50638d2a787b5b83e05dc602215.1920x1080.jpg?t=1789056018"
+    ],
+    "trailers": [
+      {
+        "name": "Aura Farmer 67 trailer",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/5003040/273891619/dd7d26a5589295dafd504a7bdb8a8a151fbca017/1785606998/dash_h264.mpd?t=1786128774",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257390021/7e3056849faeae32a5577d5b9ef010ba3a0ae59b/movie_600x337.jpg?t=1786128774"
+      }
+    ]
+  },
+  "genres": [
+    "Casual",
+    "Indie",
+    "Simulation"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+  },
+  "controller_support": null,
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [],
+    "notes": null
+  },
+  "required_age": 0,
+  "dlc_count": 0,
+  "reviews": {
+    "total_reviews": 1,
+    "total_positive": 0,
+    "total_negative": 1,
+    "review_score_desc": "1 user reviews",
+    "sample": [
+      {
+        "voted_up": false,
+        "playtime_at_review_minutes": 40,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "Yoober",
+        "reviewer_profile_url": "https://steamcommunity.com/id/Yoober/",
+        "text": "🕹️ Gameplay: ⭐\n📖 Story: ⭐\n🎨 Visuals: ⭐\n🎵 Music: ⭐\n🔄 Replayability: ⭐\n❤️ Enjoyment: ⭐\n\nAura Farmer 67 is one of the worst and boring games I have played. There is no gameplay, and the upgrades feel completely pointless. You don't really work towards anything that feels worthwhile, and even the rebirths barely have any impact. It barely qualifies as a game.\n\nThere is no story at all, and the visuals are just boring AI slop without any real personality. The \"music\" is even worse: it's basically an irritating looping sound effect that I wouldn't even consider music. The store page also states that it was made with AI...\n\nThere is absolutely no reason for me to ever play Aura Farmer 67 again. I am refunding it, and I definitely wouldn't recommend it.\n\nI understand that this game is just a meme but there is just nothing here...\n\n⭐ Overall Rating: 1/5"
+      }
+    ]
+  }
+}

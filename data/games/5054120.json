@@ -1,0 +1,72 @@
+{
+  "steam_id": 5054120,
+  "title": "Kumatopia",
+  "release_date": "Sep 11, 2026",
+  "developers": [
+    "Chaotactics"
+  ],
+  "publishers": [
+    "Chaotactics"
+  ],
+  "contact": {
+    "support_email": "chaotactics-support.cryptic148@slmail.me",
+    "support_url": "https://chaotactics.ct.ws/",
+    "website": "https://chaotactics.ct.ws/"
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 399,
+    "final_price_usd_cents": 399,
+    "discount_percent": 0,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "A cozy offline pet adventure where you care for your Kuma, grow fruits, earn JUBs, play minigames, collect treasures, challenge boss - Bloomblastic, and chill in the relaxing world.",
+    "about": "<p class=\"bb_paragraph\" >Welcome to <strong>Kumatopia</strong>, a cozy offline single-player adventure where every day brings something new!</p><p class=\"bb_paragraph\" >Care for your adorable Kuma companion as you explore a charming world filled with different rare collectibles, relaxing activities, and rewarding progression.</p><p class=\"bb_paragraph\" >Grow fruit with magic seed in your own garden, harvest random fruits, earn coins through mini-games, and upgrade your trusty boomerang to challenge the powerful boss - Bloomblastic. Relax in the park to discover random freebies, unlock beautiful music and rare collectibles.</p><p class=\"bb_paragraph\" >Whether you're aiming to complete your collection, improve your equipment, or simply unwind after a long day, Kumatopia offers a relaxing adventure designed to be enjoyed at your own pace.</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5054120/extras/464520bcdc708f1877594e4a37f33af1.poster.avif?t=1789297058\" width=640 height=980 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5054120/extras/464520bcdc708f1877594e4a37f33af1.webm?t=1789297058\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5054120/extras/464520bcdc708f1877594e4a37f33af1.mp4?t=1789297058\" type=\"video/mp4\"></video></span></p>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5054120/b854f8852f7bfb593a797a5340c00ec5b8b4d745/header.jpg?t=1789297058",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5054120/f16573505337e4691c395fb05011a6233962b9b1/ss_f16573505337e4691c395fb05011a6233962b9b1.1920x1080.jpg?t=1789297058",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5054120/54f451a1bd556413d19f08932fbf926f86186288/ss_54f451a1bd556413d19f08932fbf926f86186288.1920x1080.jpg?t=1789297058",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5054120/0c176af100d9f8f26716867b289fba958f95215c/ss_0c176af100d9f8f26716867b289fba958f95215c.1920x1080.jpg?t=1789297058",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5054120/9884718917dec2e79bb07de454af4e51fa49c132/ss_9884718917dec2e79bb07de454af4e51fa49c132.1920x1080.jpg?t=1789297058",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5054120/747d4daee076331070639bff5521d6f31b0ee2f6/ss_747d4daee076331070639bff5521d6f31b0ee2f6.1920x1080.jpg?t=1789297058",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5054120/e6107a4419260c74559578989203e708d37c78cf/ss_e6107a4419260c74559578989203e708d37c78cf.1920x1080.jpg?t=1789297058"
+    ],
+    "trailers": [
+      {
+        "name": "Kumatopia Trailer",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/5054120/2026779573/b1c173239fbbe1c9d57b93522743431afe579895/1786460813/dash_h264.mpd?t=1787508110",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257396617/9a95247df944f4934ed6fc983a3ce387a438b567/movie_600x337.jpg?t=1787508110"
+      }
+    ]
+  },
+  "genres": [
+    "Action",
+    "Casual",
+    "Indie",
+    "Simulation"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+  },
+  "controller_support": null,
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [],
+    "notes": null
+  },
+  "required_age": 0,
+  "dlc_count": 3,
+  "reviews": {
+    "total_reviews": 0,
+    "total_positive": 0,
+    "total_negative": 0,
+    "review_score_desc": "No user reviews",
+    "sample": []
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "steam_id": 5043500,
+  "title": "That Level Again 3",
+  "release_date": "Sep 15, 2026",
+  "developers": [
+    "IamTagir"
+  ],
+  "publishers": [
+    "IamTagir"
+  ],
+  "contact": {
+    "support_email": "nurkhametovtagir@gmail.com",
+    "support_url": null,
+    "website": null
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 299,
+    "final_price_usd_cents": 299,
+    "discount_percent": 0,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "TLA3 is a 2D puzzle platformer where paying attention matters more than reflexes. Every level hides a trick, and the hints are written right on the walls — reading them is the easy part, understanding them isn't. Experiment, fail, and find the solutions most players walk straight past",
+    "about": "<p class=\"bb_paragraph\" >LEFT LEFT RIGHT RIGHT JUMP JUMP</p><p class=\"bb_paragraph\" >TLA3 is the third game in the series of puzzle platformers.</p><p class=\"bb_paragraph\" >This time it's one long level</p><p class=\"bb_paragraph\" >That's the big change from the previous games. It's now a single large connected level you walk through from start to finish.</p><p class=\"bb_paragraph\" >Read the signs</p><p class=\"bb_paragraph\" >Almost everything is solved through something the game already told you.</p><p class=\"bb_paragraph\" >Think outside the box</p><p class=\"bb_paragraph\" >Half the solutions live outside what platformers have trained you to do.</p><p class=\"bb_paragraph\" >Standalone levels</p><p class=\"bb_paragraph\" >Alongside the main route there are a few standalone levels.</p><p class=\"bb_paragraph\" >Secrets</p><p class=\"bb_paragraph\" >There are hidden places, concealed messages and easter eggs along the way — including some for anyone who played the first two games.</p><p class=\"bb_paragraph\" >A full run takes about an hour.</p><p class=\"bb_paragraph\" >Recommended if you like puzzles with a catch and games that mess with your expectations. And for anyone who finished the first two games and wants more.</p>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5043500/f1087259c92e30855fae5a088a8da44392f16789/header.jpg?t=1789492700",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5043500/9c1e9661aa8d9d77d66399028c355999e6ed7521/ss_9c1e9661aa8d9d77d66399028c355999e6ed7521.1920x1080.jpg?t=1789492700",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5043500/6b0ea6f0abc9e12396f1e9233a94553de7bb2093/ss_6b0ea6f0abc9e12396f1e9233a94553de7bb2093.1920x1080.jpg?t=1789492700",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5043500/6e5252ff0ec993fe0f5842cd331ee27219c3d231/ss_6e5252ff0ec993fe0f5842cd331ee27219c3d231.1920x1080.jpg?t=1789492700",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5043500/4380a84cf0723d535fd7e30e2d2ba871f67e50fb/ss_4380a84cf0723d535fd7e30e2d2ba871f67e50fb.1920x1080.jpg?t=1789492700",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5043500/d6a491c7145c0dd8e3072689755742c10691611b/ss_d6a491c7145c0dd8e3072689755742c10691611b.1920x1080.jpg?t=1789492700"
+    ],
+    "trailers": [
+      {
+        "name": "That Level Again 3",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/5043500/1216058679/6f6ad8df04941930f7171daf6c8721e677ac4ab3/1788700270/dash_h264.mpd?t=1788700823",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257418364/632d179e814a985edf4173678d6468a8f8e3e9d9/movie_600x337.jpg?t=1788700823"
+      }
+    ]
+  },
+  "genres": [
+    "Casual",
+    "Indie"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+  },
+  "controller_support": null,
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [],
+    "notes": null
+  },
+  "required_age": 0,
+  "dlc_count": 0,
+  "reviews": {
+    "total_reviews": 1,
+    "total_positive": 1,
+    "total_negative": 0,
+    "review_score_desc": "1 user reviews",
+    "sample": [
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 13,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "Шүрәле",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561198033313795/",
+        "text": "Well obviously I like this game. But I'm very surprised that there are still people who play it with pleasure! Thank you"
+      }
+    ]
+  }
+}

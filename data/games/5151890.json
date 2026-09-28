@@ -1,0 +1,81 @@
+{
+  "steam_id": 5151890,
+  "title": "In The Vroms In Clones",
+  "release_date": "Sep 14, 2026",
+  "developers": [
+    "Lucas Jardeu"
+  ],
+  "publishers": [
+    "Lucas Jardeu"
+  ],
+  "contact": {
+    "support_email": "lucas-20111994@hotmail.com",
+    "support_url": null,
+    "website": null
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 159,
+    "final_price_usd_cents": 98,
+    "discount_percent": 38,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "A police officer finds himself trapped in a strange cycle upon arriving at the station. Rooms, conversations, and events repeat endlessly. Whenever he walks through a door, he returns to the same spot.",
+    "about": "<p class=\"bb_paragraph\" >A police officer finds himself trapped in a strange cycle upon arriving at the station. Rooms, conversations, and events repeat endlessly. Every time he walks through a door, he returns to the same spot, encountering subtle anomalies in reality. His challenge is to unravel the mystery behind the cycle and find a way to escape the infinite loop. Designed as a casual distraction, the game features horror elements, character dialogue, music, and mild jump scares. It does not feature intentional horror sequences or interactive enemies; the main focus is spotting differences in the environment across repeated iterations—essentially a &quot;spot the difference&quot; game. The game hints at a story unfolding within the setting, but since it is a loop, this narrative thread never progresses and simply repeats itself; the priority remains identifying environmental variations.</p><p class=\"bb_paragraph\" >Gameplay involves walking, jumping, and interacting with notes and doors in the environment; it can be played using only a mouse and keyboard. Although developed by a Brazilian, the game is entirely in English, featuring both voice acting and subtitles.</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5151890/extras/2eca370d23f8d0304ed74eea6b214d5a.poster.avif?t=1789396700\" width=894 height=240 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5151890/extras/2eca370d23f8d0304ed74eea6b214d5a.webm?t=1789396700\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5151890/extras/2eca370d23f8d0304ed74eea6b214d5a.mp4?t=1789396700\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5151890/extras/49ccb8d67c3a4a358d9537363da917a7.avif?t=1789396700\" width=462 height=174 /></span></p><p class=\"bb_paragraph\" ></p>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5151890/0bbe746d3be4b3de2ad34c13895ff98039b32387/header.jpg?t=1789396700",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5151890/120d76bcfd25a3101cb414e2361dd6315ab6ceec/ss_120d76bcfd25a3101cb414e2361dd6315ab6ceec.1920x1080.jpg?t=1789396700",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5151890/ac5785b8845111961377cffc174b947def33e67e/ss_ac5785b8845111961377cffc174b947def33e67e.1920x1080.jpg?t=1789396700",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5151890/7554f38b6745a2035210d91abd80c5a269a1ec2f/ss_7554f38b6745a2035210d91abd80c5a269a1ec2f.1920x1080.jpg?t=1789396700",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5151890/7d07b8c4cd5336af3cd64ecdf29a01d3dee59ea4/ss_7d07b8c4cd5336af3cd64ecdf29a01d3dee59ea4.1920x1080.jpg?t=1789396700",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5151890/d7ae30fd914d53264fa15540da48b8130402f7ca/ss_d7ae30fd914d53264fa15540da48b8130402f7ca.1920x1080.jpg?t=1789396700"
+    ],
+    "trailers": [
+      {
+        "name": "In The Vroms In Clones Trailer",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/5151890/125818854/68c186ce722adc3856b41abab5094a54bdde9925/1787300652/dash_h264.mpd?t=1788230660",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257404889/94ee9f7cab7f5ca748391c0d252fd721222196a2/movie_600x337.jpg?t=1788230660"
+      },
+      {
+        "name": "music",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/5151890/2018093776/b2ca9a1ae5d98ab762e739aca2d43280975d5cf0/1787627869/dash_h264.mpd?t=1788230661",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257407797/35ccee9ec1af5915c4f418be90534410e5cc581c/movie_600x337.jpg?t=1788230661"
+      },
+      {
+        "name": "desenvolvedor",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/5151890/1637522909/bf4748bdfb16e8d052ca178bb77592c41640580d/1787362363/dash_h264.mpd?t=1788230662",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257405590/1caf9150e0972cd36abf45ffcd7ea1f222bcc77e/movie_600x337.jpg?t=1788230662"
+      }
+    ]
+  },
+  "genres": [
+    "Indie"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+  },
+  "controller_support": null,
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [
+      2,
+      5
+    ],
+    "notes": "The game features psychological violence that may lead to suicide; it does not contain sexual acts, sexual scenes, or nudity."
+  },
+  "required_age": 0,
+  "dlc_count": 2,
+  "reviews": {
+    "total_reviews": 0,
+    "total_positive": 0,
+    "total_negative": 0,
+    "review_score_desc": "No user reviews",
+    "sample": []
+  }
+}

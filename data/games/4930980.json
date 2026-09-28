@@ -1,0 +1,116 @@
+{
+  "steam_id": 4930980,
+  "title": "Garage: Tidy Up!",
+  "release_date": "Sep 16, 2026",
+  "developers": [
+    "Cat Company Limited"
+  ],
+  "publishers": [
+    "Cat Company Limited"
+  ],
+  "contact": {
+    "support_email": "cream.team.game@gmail.com",
+    "support_url": null,
+    "website": null
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 499,
+    "final_price_usd_cents": 399,
+    "discount_percent": 20,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "Garage: Tidy Up! is a cozy first-person organizing simulator where you restore order in a messy auto workshop. Sort tools, parts, paint cans, fasteners, license plates, and garage supplies into their proper places, upgrade your skills, and turn chaos into the perfect dream garage.",
+    "about": "<p class=\"bb_paragraph\" ><strong>Garage Tidy Up</strong> is a cozy first-person organizing simulator about bringing order back to a chaotic auto workshop.</p><p class=\"bb_paragraph\" >A once-perfect garage has turned into a disaster. Wrenches are on the floor, sockets are mixed with paint cans, wires are hiding under tires, and nobody knows where the 10 mm socket went.</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4930980/extras/c52049442549feee80ea67aa54b65ce8.poster.avif?t=1790029853\" width=1170 height=658 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4930980/extras/c52049442549feee80ea67aa54b65ce8.webm?t=1790029853\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4930980/extras/c52049442549feee80ea67aa54b65ce8.mp4?t=1790029853\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" ><i>Your job is simple: pick up every misplaced item, find the correct work zone, and put everything back where it belongs.</i></p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4930980/extras/9bf9441da37deaffb5dc112c9de498ab.poster.avif?t=1790029853\" width=1170 height=658 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4930980/extras/9bf9441da37deaffb5dc112c9de498ab.webm?t=1790029853\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4930980/extras/9bf9441da37deaffb5dc112c9de498ab.mp4?t=1790029853\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" ><strong>Key Features:</strong></p><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" >A cozy first-person organizing simulator set in a detailed auto workshop</p></li><li><p class=\"bb_paragraph\" >Sort tools, parts, tires, paints, wires, equipment, and garage supplies</p></li><li><p class=\"bb_paragraph\" >Multiple work zones with their own item categories and storage logic</p></li><li><p class=\"bb_paragraph\" >Watch a chaotic workshop slowly transform into a clean dream garage</p></li><li><p class=\"bb_paragraph\" >Unlock upgrades for carrying, searching, highlighting, movement, and efficiency</p></li><li><p class=\"bb_paragraph\" >No pressure, no rush — organize the garage at your own pace</p></li><li><p class=\"bb_paragraph\" >Clean industrial atmosphere with workbenches, tool walls, shelves, lights, ventilation, and garage equipment</p></li></ul><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4930980/extras/e443a65cfe3b7ae47c486fe74a4c4b33.poster.avif?t=1790029853\" width=1170 height=658 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4930980/extras/e443a65cfe3b7ae47c486fe74a4c4b33.webm?t=1790029853\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4930980/extras/e443a65cfe3b7ae47c486fe74a4c4b33.mp4?t=1790029853\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" ></p>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4930980/131d31a674b1a1b2af89cf218743e7f741350d49/header.jpg?t=1790029853",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4930980/2bc83e92971bb09db917103e356df82374e8ca97/ss_2bc83e92971bb09db917103e356df82374e8ca97.1920x1080.jpg?t=1790029853",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4930980/3dcfe0340a513af0d8782a7b83985d59a1ffc6b8/ss_3dcfe0340a513af0d8782a7b83985d59a1ffc6b8.1920x1080.jpg?t=1790029853",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4930980/433ca177199428727ac17ce38e8237147d2d66a5/ss_433ca177199428727ac17ce38e8237147d2d66a5.1920x1080.jpg?t=1790029853",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4930980/d6c118862b28ba8dc532fcf201f9d5b548dce393/ss_d6c118862b28ba8dc532fcf201f9d5b548dce393.1920x1080.jpg?t=1790029853",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4930980/ae7902df6b6907a3633c8f17b306d9eb907e127f/ss_ae7902df6b6907a3633c8f17b306d9eb907e127f.1920x1080.jpg?t=1790029853",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4930980/df39db3282bdd9a2c00cdb6a88c8ec3207a0142a/ss_df39db3282bdd9a2c00cdb6a88c8ec3207a0142a.1920x1080.jpg?t=1790029853"
+    ],
+    "trailers": [
+      {
+        "name": "GarageTidyUp",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/4930980/504903744/b87021fea7827482e3e52c001c44aed382b24453/1787197897/dash_h264.mpd?t=1787198755",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257403672/b6265ff8f8da1b9235eff063ae09bbca0408619b/movie_600x337.jpg?t=1787198755"
+      }
+    ]
+  },
+  "genres": [
+    "Indie",
+    "Simulation"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+  },
+  "controller_support": null,
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [],
+    "notes": null
+  },
+  "required_age": 0,
+  "dlc_count": 0,
+  "reviews": {
+    "total_reviews": 18,
+    "total_positive": 13,
+    "total_negative": 5,
+    "review_score_desc": "Mostly Positive",
+    "sample": [
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 239,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "𝓌𝒾𝓁𝒹𝓎 ♥",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561198356584495/",
+        "text": "silly little sote game, little bad quality but good to keep yourself busy and your mind in practice ^^ i really like this even tho its smol and silly"
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 201,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "GrantedLoki27",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561198224366092/",
+        "text": "its a fun game"
+      },
+      {
+        "voted_up": false,
+        "playtime_at_review_minutes": 31,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "Carrie Smattick",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561198033250280/",
+        "text": "This game needs a lot of work. Walking around in circles trying to figure out where boxes go, there are no markers, signs, hover over every single shelf and still cannot find it. What i assume are paint labels on the ground, no instruction on how to use them. Uninstallling and asking for a refund."
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 625,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "tab.pritchard",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561199654345755/",
+        "text": "Arr a new achievemnet after i just finished. Anyways i like this game was relaxing well mostly, my mouse would randomly go threw what i had in my hand, sometimes u press the shelf it didnt place the product then sometime did weird visual ♥♥♥♥ at the shelf. If u throw something down behind something there is a key im thinking f ( it on the screen down the bottom) that got it out for me. Happy sorting."
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 449,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "Gamingshep2026",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561199500823073/",
+        "text": "I was very excited for this game. First off, there’s not a lot of flashy screens. The graphics were done very well to present the shiny tools and wrenches. A lot of the work is in the back room behind the curtain, that can be glitchy so just be aware. You will be hunting boxes and paint cans, license plates. I did enjoy it. There was a feeling of satisfaction looking at the garage and seeing it organized. I recommend with a 5 out of 10"
+      }
+    ]
+  }
+}

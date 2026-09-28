@@ -1,0 +1,79 @@
+{
+  "steam_id": 4994340,
+  "title": "Free Time Puzzle",
+  "release_date": "Sep 16, 2026",
+  "developers": [
+    "Ring Gate Studios"
+  ],
+  "publishers": [
+    "Ring Gate Studios"
+  ],
+  "contact": {
+    "support_email": "puzzle_support@ringgatestudios.com",
+    "support_url": null,
+    "website": "https://ringgatestudios.com/free_time_puzzle.html"
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 99,
+    "final_price_usd_cents": 99,
+    "discount_percent": 0,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "Beautiful photography from artist Dray Potts. Enjoy these simple puzzles when you have a few minutes to relax and unwind.",
+    "about": "<p class=\"bb_paragraph\" >Square pieces instead of jigsaw shapes, makes for a cozy and relaxing experience. Reset your nervous system and zone out.</p><p class=\"bb_paragraph\" >42 puzzle images, each available with 6 levels of difficulty, so you can enjoy each of them at the challenge level you prefer. </p><h2 class=\"bb_tag\" ><strong>About the Puzzle Images</strong></h2><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" >Real photographs by artist Dray Potts</p></li><li><p class=\"bb_paragraph\" >From locations across the western United States</p></li><li><p class=\"bb_paragraph\" >No AI, no stock photos.</p></li><li><p class=\"bb_paragraph\" >Each image includes a description of the objects and locations</p></li></ul><h2 class=\"bb_tag\" ><strong>Other Features</strong></h2><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" >14 Achievements to collect</p></li><li><p class=\"bb_paragraph\" >Soundtrack features a selection of songs by composer Alex Coldfire</p></li><li><p class=\"bb_paragraph\" >Choose your difficulty from 6 levels of pieces - 20, 36, 64, 100, 180, 300</p></li><li><p class=\"bb_paragraph\" >Background color selection</p></li></ul>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4994340/5cf8c2dafd01d84d16424dbc06a564fc9574d313/header.jpg?t=1789606939",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4994340/b867f4d3003a81178292a636c47ae5161327e4c2/ss_b867f4d3003a81178292a636c47ae5161327e4c2.1920x1080.jpg?t=1789606939",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4994340/9ab8b630fdb8ec5d549a8b00e8d0a553eeb30680/ss_9ab8b630fdb8ec5d549a8b00e8d0a553eeb30680.1920x1080.jpg?t=1789606939",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4994340/3e2ed3e8fa92052a2e15eb1ebbfdfc8f5656c973/ss_3e2ed3e8fa92052a2e15eb1ebbfdfc8f5656c973.1920x1080.jpg?t=1789606939",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4994340/f13f18fa0b36780d87624372191957d53f73814a/ss_f13f18fa0b36780d87624372191957d53f73814a.1920x1080.jpg?t=1789606939",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4994340/76ff8acd8717b2ba24ab91141120ef6405f6e6ed/ss_76ff8acd8717b2ba24ab91141120ef6405f6e6ed.1920x1080.jpg?t=1789606939"
+    ],
+    "trailers": [
+      {
+        "name": "Gameplay 1",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/4994340/430066205/554c94ef33994d994c6f9918b0fcafc91abfb065/1788875469/dash_h264.mpd?t=1788875810",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257419927/f49ed8e39e5777bdbccb982a950d0bfabba0be25/movie_600x337.jpg?t=1788875810"
+      }
+    ]
+  },
+  "genres": [
+    "Casual",
+    "Strategy"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+  },
+  "controller_support": null,
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [],
+    "notes": null
+  },
+  "required_age": 0,
+  "dlc_count": 0,
+  "reviews": {
+    "total_reviews": 1,
+    "total_positive": 1,
+    "total_negative": 0,
+    "review_score_desc": "1 user reviews",
+    "sample": [
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 551,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "uzetaab",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561198017035413/",
+        "text": "Fun jigsaw puzzle game. I like using it to keep my hands busy when I'm talking on the phone."
+      }
+    ]
+  }
+}

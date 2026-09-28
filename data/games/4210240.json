@@ -1,0 +1,97 @@
+{
+  "steam_id": 4210240,
+  "title": "WomboCombo",
+  "release_date": "Sep 18, 2026",
+  "developers": [
+    "wannabe"
+  ],
+  "publishers": [
+    "wannabe"
+  ],
+  "contact": {
+    "support_email": "officialrobert.espina9627@gmail.com",
+    "support_url": "https://discord.gg/9kTGJVZBrZ",
+    "website": "https://www.youtube.com/@gamewombocombo/shorts"
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 399,
+    "final_price_usd_cents": 299,
+    "discount_percent": 25,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "Become the hero in this fast-paced incremental roguelike game! Show off your reaction skills to your Overlord, earn massive gold, stack game-breaking upgrades, and forge powerful combos to survive relentless enemy waves.",
+    "about": "<p class=\"bb_paragraph\" ><strong>WomboCombo</strong> is a short but unique incremental roguelike where you impress your Overlord to hoard endless gold, build game-breaking combos, and defend the sacred temple!   <br> </p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4210240/extras/66ce8c55f4df86a4b83bffa5a4dd79e5.poster.avif?t=1789868454\" width=1170 height=658 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4210240/extras/66ce8c55f4df86a4b83bffa5a4dd79e5.webm?t=1789868454\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4210240/extras/66ce8c55f4df86a4b83bffa5a4dd79e5.mp4?t=1789868454\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" >  <br>Flex your reaction skills to hoard massive gold coins! </p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4210240/extras/a6398a0485c38e7fcce2254219da2ae4.poster.avif?t=1789868454\" width=1170 height=658 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4210240/extras/a6398a0485c38e7fcce2254219da2ae4.webm?t=1789868454\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4210240/extras/a6398a0485c38e7fcce2254219da2ae4.mp4?t=1789868454\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><strong>Features</strong></p><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" >Chill gameplay with built-in auto-attack!</p></li><li><p class=\"bb_paragraph\" >It's a roguelike, but you can continue your last run.</p></li><li><p class=\"bb_paragraph\" >Numbers go up.</p></li><li><p class=\"bb_paragraph\" >Test your luck.</p></li><li><p class=\"bb_paragraph\" >Experiment with distinct weapons and deep build variety!</p></li><li><p class=\"bb_paragraph\" >Replay value.</p></li><li><p class=\"bb_paragraph\" >Cute pets that empower you every run and help you gather loot!</p></li><li><p class=\"bb_paragraph\" >Equippable wings that grant unique power stats.</p></li><li><p class=\"bb_paragraph\" >A short, cozy, and achievable roguelike experience!</p></li></ul><p class=\"bb_paragraph\" ></p>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4210240/abc747802c1621b68e9dcc332328eb778edcc1e1/header.jpg?t=1789868454",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4210240/6e0e838f71c380795bc38070632ed63bd45a24ea/ss_6e0e838f71c380795bc38070632ed63bd45a24ea.1920x1080.jpg?t=1789868454",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4210240/9b5397bbcc14eadd91e02235718cea45d87f49ce/ss_9b5397bbcc14eadd91e02235718cea45d87f49ce.1920x1080.jpg?t=1789868454",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4210240/299f46b9420075c113f7a47257368ea644d5763b/ss_299f46b9420075c113f7a47257368ea644d5763b.1920x1080.jpg?t=1789868454",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4210240/25d6470e6d7dfb6900633596b6cfe6d8c51b4a1c/ss_25d6470e6d7dfb6900633596b6cfe6d8c51b4a1c.1920x1080.jpg?t=1789868454",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4210240/ee31dfaec04c41fb7c30de64f41748862808de92/ss_ee31dfaec04c41fb7c30de64f41748862808de92.1920x1080.jpg?t=1789868454",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4210240/0efa8b890e6cdb83c5bf423a88cd09cf4281a1f4/ss_0efa8b890e6cdb83c5bf423a88cd09cf4281a1f4.1920x1080.jpg?t=1789868454",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4210240/515886e6ca747d194142e35799b60d34611227fe/ss_515886e6ca747d194142e35799b60d34611227fe.1920x1080.jpg?t=1789868454",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4210240/75a642195e10df763c9d6ecfd8043775d8b30a44/ss_75a642195e10df763c9d6ecfd8043775d8b30a44.1920x1080.jpg?t=1789868454"
+    ],
+    "trailers": [
+      {
+        "name": "1.0 Launch Trailer",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/4210240/51595895/e848c4fc510757608c56252bd09e3e80670a46c0/1789867347/dash_h264.mpd?t=1789868447",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257429526/956a331960acfddb7f61797961a70920dee0a543/movie_600x337.jpg?t=1789868447"
+      },
+      {
+        "name": "Official Announcement Trailer",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/4210240/123556426/82e65bb8d729ae2d446ca58a9cc59d9c2a326e05/1788576278/dash_h264.mpd?t=1788576840",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257403104/3dda6c50fd8228c9c4210dbfdc8609cc3abaf553/movie_600x337.jpg?t=1788576840"
+      }
+    ]
+  },
+  "genres": [
+    "Action",
+    "Casual",
+    "Indie"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": true
+  },
+  "controller_support": "full",
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [],
+    "notes": null
+  },
+  "required_age": 0,
+  "dlc_count": 0,
+  "reviews": {
+    "total_reviews": 2,
+    "total_positive": 2,
+    "total_negative": 0,
+    "review_score_desc": "2 user reviews",
+    "sample": [
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 46,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "shycodelix",
+        "reviewer_profile_url": "https://steamcommunity.com/id/shycodelix/",
+        "text": "10/10. Came for the roguelike gameplay, stayed because I accidentally started training for a local Dance Dance Revolution tournament. My eyes are dodging bullets, my hands are combo-ing, and my feet are doing the Electric Slide on their own. Absolutely unhinged, highly recommend."
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 131,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "krishakeitoff",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561199063323560/",
+        "text": "So much fun! As a casual gamer, this is 100% worth your time and money. I love strategizing my builds, and the dopamine rush from surviving the mob swarms is top-tier."
+      }
+    ]
+  }
+}

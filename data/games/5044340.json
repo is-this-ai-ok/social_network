@@ -1,0 +1,70 @@
+{
+  "steam_id": 5044340,
+  "title": "Aura Farming Simulator",
+  "release_date": "Sep 9, 2026",
+  "developers": [
+    "ShortStackStudio"
+  ],
+  "publishers": [
+    "ShortStackStudio"
+  ],
+  "contact": {
+    "support_email": "shortstackstudio@outlook.com",
+    "support_url": null,
+    "website": null
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 199,
+    "final_price_usd_cents": 199,
+    "discount_percent": 0,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "Test your speed, farm your Aura, and claim the #1 spot on the global leaderboards! Aura Farming Simulator is a fast-paced 3D arcade score-attacker. Score as much Aura as possible, level up, and customize your character in this addictive reflex challenge!",
+    "about": "<h2 class=\"bb_tag\" ><strong>BUILD YOUR LEVEL. EXTEND YOUR TIME. MAX OUT YOUR AURA.</strong></h2><p class=\"bb_paragraph\" >Welcome to <strong>Aura Farming Simulator</strong>, the ultimate high-speed 3D arcade challenge where quick reflexes, fast fingers, and strategic level progression reign supreme.</p><p class=\"bb_paragraph\" >Jump straight into the action, customize your character, and prove you have what it takes to climb to the top of the global leaderboards!</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5044340/extras/68432d7a1d55ea8587114ffeed9b80e4.poster.avif?t=1789002365\" width=800 height=166 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5044340/extras/68432d7a1d55ea8587114ffeed9b80e4.webm?t=1789002365\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5044340/extras/68432d7a1d55ea8587114ffeed9b80e4.mp4?t=1789002365\" type=\"video/mp4\"></video></span></p><h2 class=\"bb_tag\" ><strong>GAME FEATURES:</strong></h2><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" ><strong>⚡ Dynamic Time-Attack Gameplay:</strong> Start with short, intense runs and farm as much Aura as you can. The higher your Player Level, the more time you get per run to build massive point combos!</p></li><li><p class=\"bb_paragraph\" ><strong>📈 Level &amp; XP Progression:</strong> Every single point of Aura you farm converts directly into XP. Level up your account to unlock longer run timers and dominate the competition.</p></li><li><p class=\"bb_paragraph\" ><strong>🎨 Unlockable Customization &amp; Drip:</strong> Show off your progress! Earn XP, level up, and unlock a growing collection of unique 3D gear, helmets, color schemes, and accessories to fully style your character.</p></li><li><p class=\"bb_paragraph\" ><strong>🏆 Dual Global Leaderboards:</strong> Compete against players worldwide on two distinct rankings: <strong>Highest Score in a Single Run</strong> and <strong>Highest Overall Player Level</strong>.</p></li><li><p class=\"bb_paragraph\" ><strong>🔥 Highly Addictive Replayability:</strong> Easy to pick up, impossible to put down. Every run brings you closer to your next level, longer playtime, and higher record scores.</p></li></ul><p class=\"bb_paragraph\" ><i>Level up, extend your time, and show the world how much Aura you can farm!</i></p>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5044340/1abd49160bd2701c0a84e345da615eb9dddb0477/header.jpg?t=1789002365",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5044340/01a514c574d3c5e961c13ea25a4d42fb76e5a105/ss_01a514c574d3c5e961c13ea25a4d42fb76e5a105.1920x1080.jpg?t=1789002365",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5044340/09c714accf01012d93ea19dd0585c7cf83af867e/ss_09c714accf01012d93ea19dd0585c7cf83af867e.1920x1080.jpg?t=1789002365",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5044340/2bfb599df233488a849c0151ac87f075f5b5d5ab/ss_2bfb599df233488a849c0151ac87f075f5b5d5ab.1920x1080.jpg?t=1789002365",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5044340/07d5f1ba0fc66e7ab2640d65b3701e8c8154ad4e/ss_07d5f1ba0fc66e7ab2640d65b3701e8c8154ad4e.1920x1080.jpg?t=1789002365",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5044340/fb379107f8794b0400f2a6accfe2b89b3f73fdbe/ss_fb379107f8794b0400f2a6accfe2b89b3f73fdbe.1920x1080.jpg?t=1789002365"
+    ],
+    "trailers": [
+      {
+        "name": "Official Gameplay Trailer",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/5044340/1133841730/3a53979bb96e2144aa066f57a00dbbf99f8a178e/1787374423/dash_h264.mpd?t=1787455608",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257405644/5a20448b84dd6070ce2a3cc48dbf2aa7f8d0111e/movie_600x337.jpg?t=1787455608"
+      }
+    ]
+  },
+  "genres": [
+    "Casual",
+    "Indie",
+    "Simulation"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+  },
+  "controller_support": null,
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [],
+    "notes": null
+  },
+  "required_age": 0,
+  "dlc_count": 0,
+  "reviews": {
+    "total_reviews": 0,
+    "total_positive": 0,
+    "total_negative": 0,
+    "review_score_desc": "No user reviews",
+    "sample": []
+  }
+}

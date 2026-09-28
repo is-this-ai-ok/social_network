@@ -1,0 +1,74 @@
+{
+  "steam_id": 4577980,
+  "title": "The Last of RAM",
+  "release_date": "Sep 10, 2026",
+  "developers": [
+    "Warkuda"
+  ],
+  "publishers": [
+    "Warkuda Games"
+  ],
+  "contact": {
+    "support_email": "warcudagames@gmail.com",
+    "support_url": null,
+    "website": null
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 399,
+    "final_price_usd_cents": 319,
+    "discount_percent": 20,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "A fast-paced parkour FPS where movement is survival. Break into secure facilities, fight through enemies, and keep moving or die trying.",
+    "about": "<h2 class=\"bb_tag\" >THE LAST OF RAM</h2><p class=\"bb_paragraph\" >Your memory is your weapon.<br>And you’ll have to kill for it.</p><p class=\"bb_paragraph\" >The Last Of RAM is a fast-paced FPS where movement is the only way to survive.</p><p class=\"bb_paragraph\" >Break into high-security data centers, take down everything in your path, and steal what matters most — RAM.<br>No cover. No downtime. Just speed, reaction, and constant pressure.</p><p class=\"bb_paragraph\" >If you stop, you’re dead.<br><br><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4577980/extras/a4a1b3204bc4e6d3465074dcb1813615.poster.avif?t=1789073427\" width=780 height=250 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4577980/extras/a4a1b3204bc4e6d3465074dcb1813615.webm?t=1789073427\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4577980/extras/a4a1b3204bc4e6d3465074dcb1813615.mp4?t=1789073427\" type=\"video/mp4\"></video></span></p><h2 class=\"bb_tag\" >CORE GAMEPLAY</h2><p class=\"bb_paragraph\" >Built around speed and relentless flow:</p><p class=\"bb_paragraph\" >— run, jump, and wall-run<br>— dash, slide, and use ziplines<br>— combine gunplay with melee combat<br>— make split-second decisions under pressure</p><p class=\"bb_paragraph\" >Core loop:<br>movement → combat → platforming → objective → escape<br><br><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4577980/extras/ddd69fe618a328146fb974be0d14db44.poster.avif?t=1789073427\" width=780 height=250 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4577980/extras/ddd69fe618a328146fb974be0d14db44.webm?t=1789073427\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4577980/extras/ddd69fe618a328146fb974be0d14db44.mp4?t=1789073427\" type=\"video/mp4\"></video></span></p><h2 class=\"bb_tag\" >WEAPONS</h2><p class=\"bb_paragraph\" >Choose how you fight:</p><p class=\"bb_paragraph\" >— Pistol — precision and control<br>— Shotgun — devastating at close range<br>— Automatic rifle — versatile and fast<br>— Knife — speed and risk<br>— Katana — aggressive close combat<br><br><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4577980/extras/a2c4fe519fc353f44cbad0df1a51209e.poster.avif?t=1789073427\" width=780 height=250 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4577980/extras/a2c4fe519fc353f44cbad0df1a51209e.webm?t=1789073427\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4577980/extras/a2c4fe519fc353f44cbad0df1a51209e.mp4?t=1789073427\" type=\"video/mp4\"></video></span></p><h2 class=\"bb_tag\" >ENEMIES</h2><p class=\"bb_paragraph\" >Each type pushes you harder:</p><p class=\"bb_paragraph\" >— Drones — airborne pressure, never letting you stop<br>— Androids — balanced combat units<br>— Heavy units — slow, durable, and deadly</p><p class=\"bb_paragraph\" >Mistakes are not forgiven.<br><br><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4577980/extras/0a66f17e83186d5ad77f64e5305de0f2.poster.avif?t=1789073427\" width=780 height=250 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4577980/extras/0a66f17e83186d5ad77f64e5305de0f2.webm?t=1789073427\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4577980/extras/0a66f17e83186d5ad77f64e5305de0f2.mp4?t=1789073427\" type=\"video/mp4\"></video></span></p><h2 class=\"bb_tag\" >ABILITIES</h2><p class=\"bb_paragraph\" >Enhance your movement and combat:</p><p class=\"bb_paragraph\" >— time slowdown<br>— improved mobility<br>— enhanced jumps and dashes</p><p class=\"bb_paragraph\" >These are tools, not a safety net.<br><br><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4577980/extras/d6ad3201798313c79f658088f325205b.poster.avif?t=1789073427\" width=780 height=250 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4577980/extras/d6ad3201798313c79f658088f325205b.webm?t=1789073427\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4577980/extras/d6ad3201798313c79f658088f325205b.mp4?t=1789073427\" type=\"video/mp4\"></video></span></p><h2 class=\"bb_tag\" >FEATURES</h2><p class=\"bb_paragraph\" >— fast-paced FPS focused on movement<br>— parkour seamlessly integrated into combat<br>— short, intense experience (1–2 hours)<br>— satirical techno setting<br>— skill-based, aggressive gameplay<br><br><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4577980/extras/4723e0067788e1f94fbf4f81248bd200.poster.avif?t=1789073427\" width=1170 height=374 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4577980/extras/4723e0067788e1f94fbf4f81248bd200.webm?t=1789073427\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4577980/extras/4723e0067788e1f94fbf4f81248bd200.mp4?t=1789073427\" type=\"video/mp4\"></video></span></p><h2 class=\"bb_tag\" >WHAT THIS GAME IS ABOUT</h2><p class=\"bb_paragraph\" >Hardware prices skyrocketed.<br>RAM became more valuable than ever.</p><p class=\"bb_paragraph\" >You go where it still exists.<br>And you take it.</p><p class=\"bb_paragraph\" >No matter the cost.</p>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4577980/ff677c793afdddb3585c6cc3e38d587921c9fe52/header.jpg?t=1789073427",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4577980/6a64388d515d337333bb6c52acf1f14d4ed3f5af/ss_6a64388d515d337333bb6c52acf1f14d4ed3f5af.1920x1080.jpg?t=1789073427",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4577980/fabefb8f6b07e0de3a5846c0a04a859b027e6d8e/ss_fabefb8f6b07e0de3a5846c0a04a859b027e6d8e.1920x1080.jpg?t=1789073427",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4577980/a2677e3500926110d7f9bcfcebc19c1778956c67/ss_a2677e3500926110d7f9bcfcebc19c1778956c67.1920x1080.jpg?t=1789073427",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4577980/82eea62e03d08bd6d48e2721e2f619088e8ae1dd/ss_82eea62e03d08bd6d48e2721e2f619088e8ae1dd.1920x1080.jpg?t=1789073427",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4577980/65bfa86f0eba2122003cff5eca04c5483796116d/ss_65bfa86f0eba2122003cff5eca04c5483796116d.1920x1080.jpg?t=1789073427",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4577980/5b3649c97252ca655347a3d76d8ed235d11d06a4/ss_5b3649c97252ca655347a3d76d8ed235d11d06a4.1920x1080.jpg?t=1789073427",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4577980/cf79c1cf1a851ae738f08527fae35990b25b12b3/ss_cf79c1cf1a851ae738f08527fae35990b25b12b3.1920x1080.jpg?t=1789073427",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4577980/34080e721918f3ff6502ba44d50582d123e695c8/ss_34080e721918f3ff6502ba44d50582d123e695c8.1920x1080.jpg?t=1789073427",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4577980/f7cba244aec1755ec729ce2811387d7a431dbfa2/ss_f7cba244aec1755ec729ce2811387d7a431dbfa2.1920x1080.jpg?t=1789073427"
+    ],
+    "trailers": [
+      {
+        "name": "The Last Of RAM Demo Trailer",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/4577980/721186262/d997ee512c614afc02797ad9193181a55f7d9732/1786368891/dash_h264.mpd?t=1786369755",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257322979/d2a696ee44042cf9e8f5c9efd8e271aa85e20d92/movie_600x337.jpg?t=1786369755"
+      }
+    ]
+  },
+  "genres": [
+    "Action",
+    "Adventure",
+    "Indie"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": true,
+    "linux": false
+  },
+  "controller_support": "full",
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [],
+    "notes": null
+  },
+  "required_age": 0,
+  "dlc_count": 0,
+  "reviews": {
+    "total_reviews": 0,
+    "total_positive": 0,
+    "total_negative": 0,
+    "review_score_desc": "No user reviews",
+    "sample": []
+  }
+}

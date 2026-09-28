@@ -1,0 +1,87 @@
+{
+  "steam_id": 4921590,
+  "title": "KasMind",
+  "release_date": "Sep 14, 2026",
+  "developers": [
+    "kgrdev"
+  ],
+  "publishers": [
+    "kgrdev"
+  ],
+  "contact": {
+    "support_email": "developkgr@gmail.com",
+    "support_url": null,
+    "website": null
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 199,
+    "final_price_usd_cents": 199,
+    "discount_percent": 0,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "The most lawless taunt-em-up has arrived! Smack them with a paper fan, then mock them while they're down, mock them from a distance, mock them out of pure spite — spam taunts and victory is yours. &quot;So... how does it feel?&quot;",
+    "about": "<h2 class=\"bb_tag\" ><strong>This Game Has Zero Sportsmanship</strong></h2><h2 class=\"bb_tag\" ><strong>Overview</strong></h2><p class=\"bb_paragraph\" >KasMind is a 1v1 competitive game like no other — one where you compete entirely through <strong>taunting</strong>. Landing a hit only creates an opening. It won't win you the match. The real winner is whoever seizes that opening and taunts their opponent into the ground. In most competitive games, taunting is a taboo move. Here, <strong>taunting is literally how you win.</strong> Yeah, we know. Ugly, right?</p><h2 class=\"bb_tag\" ><strong>Simple to Learn, Surprisingly Deep</strong></h2><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" >Just 4 buttons to move, attack, and taunt — pick it up in seconds</p></li><li><p class=\"bb_paragraph\" >Land a hit to knock your opponent down</p></li><li><p class=\"bb_paragraph\" >Taunt them while they're down</p></li><li><p class=\"bb_paragraph\" >Taunt them again the moment you create distance</p></li><li><p class=\"bb_paragraph\" >Get desperate and taunt out of pure spite as the clock runs out</p></li><li><p class=\"bb_paragraph\" >30-second rounds, best of 3 wins the match</p></li></ul><p class=\"bb_paragraph\" >Simple rules, deep decision-making: do you taunt the instant you land a hit, or hold back and create space first? Can you read your opponent's next move before they make it?</p><h2 class=\"bb_tag\" ><strong>A Cast Full of Personality</strong></h2><p class=\"bb_paragraph\" >Movement speed, attack range, attack speed, taunt recovery time — every character has different stats and their own unique taunt lines. Find the one that matches your playstyle.</p><h2 class=\"bb_tag\" ><strong>Build Your Own Taunter</strong></h2><p class=\"bb_paragraph\" > Pick your favorite 8 lines out of 100+ taunt lines to put together your own signature taunt set, and play as the character you built.</p><h2 class=\"bb_tag\" ><strong>Multiple Ways to Play</strong></h2><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" ><strong>Vs. CPU</strong>: Choose from 3 difficulty levels</p></li><li><p class=\"bb_paragraph\" ><strong>Local Multiplayer</strong>: Gather a friend around one screen for some heated trash talk</p></li><li><p class=\"bb_paragraph\" ><strong>Online Multiplayer</strong>: Taunt players from around the world</p></li><li><p class=\"bb_paragraph\" ><strong>Room Mode</strong>: Open a room for up to 8 people, with the host picking who faces off next — perfect for streams</p></li></ul><h2 class=\"bb_tag\" ><strong>Let's Plays / Streaming</strong></h2><p class=\"bb_paragraph\" >You're welcome to record Let's Plays and stream this game freely. Monetization (ad revenue, tips/donations, memberships, etc.) is also completely fine.</p><p class=\"bb_paragraph\" >That said, we'd appreciate it if you could include a link/URL to this game's store page in your video description or similar.</p>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4921590/f9a14a1df9c1fdda7ff7fd67021a5c2c3374f97a/header.jpg?t=1789398010",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4921590/c14d1b94f3535b6c630fc93a11442f320e4d7c5e/ss_c14d1b94f3535b6c630fc93a11442f320e4d7c5e.1920x1080.jpg?t=1789398010",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4921590/4109add7d19fe499454814740a048a955fb36521/ss_4109add7d19fe499454814740a048a955fb36521.1920x1080.jpg?t=1789398010",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4921590/8a88bb71effb56b53a67776d96a191bfee82565a/ss_8a88bb71effb56b53a67776d96a191bfee82565a.1920x1080.jpg?t=1789398010",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4921590/3f17b913f8845231a5c0ac514c0c9de7e689c5bb/ss_3f17b913f8845231a5c0ac514c0c9de7e689c5bb.1920x1080.jpg?t=1789398010",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4921590/5d63a4bd9ca12a29f7c30c1f373f5a7a8d31e18b/ss_5d63a4bd9ca12a29f7c30c1f373f5a7a8d31e18b.1920x1080.jpg?t=1789398010"
+    ],
+    "trailers": [
+      {
+        "name": "KasMind",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/4921590/811541864/3a9c144a57c3555dfe66535ca5a6b43a02c3b02c/1787151845/dash_h264.mpd?t=1787152336",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257403245/d4adc065968ee6a206c47ce3c9dfaea9e879970c/movie_600x337.jpg?t=1787152336"
+      }
+    ]
+  },
+  "genres": [
+    "Action"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+  },
+  "controller_support": "full",
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [],
+    "notes": null
+  },
+  "required_age": 0,
+  "dlc_count": 0,
+  "reviews": {
+    "total_reviews": 2,
+    "total_positive": 2,
+    "total_negative": 0,
+    "review_score_desc": "2 user reviews",
+    "sample": [
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 305,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "Bort",
+        "reviewer_profile_url": "https://steamcommunity.com/id/bortram/",
+        "text": "This should be at EVO."
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 164,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "lnerl",
+        "reviewer_profile_url": "https://steamcommunity.com/id/lnerl/",
+        "text": "허~접 개발자♥ 이런 불량한 걸 게임이라고 만든 거야~?♥\n매칭도 허접들밖에 없어서 계속 티배깅하게 되잖아♥ 완전 최악♥\n연말에 「함께하면 더 재밌어」 어워즈 노미네이션 받을 준비나 해♥"
+      }
+    ]
+  }
+}

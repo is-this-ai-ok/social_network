@@ -1,0 +1,81 @@
+{
+  "steam_id": 2735030,
+  "title": "Haunted Shift",
+  "release_date": "Sep 14, 2026",
+  "developers": [
+    "HowdyCrocGames"
+  ],
+  "publishers": [
+    "HowdyCrocGames"
+  ],
+  "contact": {
+    "support_email": "howdycrocgames@gmail.com",
+    "support_url": null,
+    "website": null
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 399,
+    "final_price_usd_cents": 399,
+    "discount_percent": 0,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "Haunted Shift is a horror FPP game where you play as a security guard in a mine and discover that Slavic legends are coming to life. Manage your equipment, perform your duties, and survive six tension-filled nights.",
+    "about": "<p class=\"bb_paragraph\" ><strong>Haunted Shift</strong> is a <strong>narrative horror game</strong> where you work as a security guard performing your duties at a facility. However, not everything during your shift can be logically explained. <strong>Survive 6 days</strong> at the facility by making good decisions!</p><h2 class=\"bb_tag\" >Game Description </h2><p class=\"bb_paragraph\" >Security guard <strong>Matt</strong> gets transferred to protect the FORCE mine in Poland that's being shut down by the government. While performing his duties, he realizes that not everything is as it should be.</p><p class=\"bb_paragraph\" >As Matt, you <strong>manage equipment, note current objectives, patrol the area, protect the facility, and perform routine security guard tasks</strong>. However, during this process, our protagonist realizes that <strong>not everything in Slavic mythology is made up</strong>.</p><h2 class=\"bb_tag\" >Gameplay </h2><p class=\"bb_paragraph\" >The game features single-player gameplay in FPP mode. It includes a simple inventory system, task journal, psyche level, shooting mechanics, and much more. Interact with various objects using collected items.</p><p class=\"bb_paragraph\" >The key is surviving the night to be able to play the next one with the next day of the story. Control your mental state and perform your work duties to complete the game.</p><p class=\"bb_paragraph\" >Fans of puzzles, easter eggs, and achievement hunters will also be satisfied with the gameplay.</p><h2 class=\"bb_tag\" >Game Features</h2><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" ><strong>Graphics</strong>: The game has been in development for many months using original models and map layout. Enhanced with graphics reminiscent of the transition between 5th and 6th generation consoles.</p></li><li><p class=\"bb_paragraph\" ><strong>Gameplay</strong>: First-person perspective gameplay that allows for deep immersion to better experience the horror genre.</p></li><li><p class=\"bb_paragraph\" ><strong>Sound Design</strong>: Subtle sounds that help you get into the atmosphere of the gameplay.</p></li><li><p class=\"bb_paragraph\" ><strong>Horror</strong>: Good horror requires proper tension maintenance throughout its duration. We've limited the use of primitive jumpscares to a minimum.</p></li><li><p class=\"bb_paragraph\" ><strong>Unique Story</strong>: Are you tired of another game about stalkers or demons in houses? Haunted Shift will offer you a somewhat different experience!</p></li></ul>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2735030/b1220fc52d10590a87fbd21d30b308ef7310b795/header.jpg?t=1789388322",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2735030/e4c8499e1ab457aa9f8a6adcebdc25e2d1604313/ss_e4c8499e1ab457aa9f8a6adcebdc25e2d1604313.1920x1080.jpg?t=1789388322",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2735030/0ee1c1aa6129d5ed175bc14540039f810411263d/ss_0ee1c1aa6129d5ed175bc14540039f810411263d.1920x1080.jpg?t=1789388322",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2735030/ea9c12529f09be8c1c2bdf184da7cb7e37972d5b/ss_ea9c12529f09be8c1c2bdf184da7cb7e37972d5b.1920x1080.jpg?t=1789388322",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2735030/dab979ce29c7262ca2d9c27630c74ec1cb19b2ef/ss_dab979ce29c7262ca2d9c27630c74ec1cb19b2ef.1920x1080.jpg?t=1789388322",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2735030/a2bc0b987d89280559b97a90028e8db45cd95574/ss_a2bc0b987d89280559b97a90028e8db45cd95574.1920x1080.jpg?t=1789388322"
+    ],
+    "trailers": [
+      {
+        "name": "Haunted Shift - Official Trailer",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/2735030/872303883/4acc9b663d039f5dd100d4f64af685192e9535d9/1786409572/dash_h264.mpd?t=1786410268",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257374326/79fbd07d299f5eaae98ba075b39db64c59de2bb7/movie_600x337.jpg?t=1786410268"
+      }
+    ]
+  },
+  "genres": [
+    "Indie"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+  },
+  "controller_support": null,
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [
+      2,
+      5
+    ],
+    "notes": "Animal cruelty, death, blood, cruelty."
+  },
+  "required_age": 0,
+  "dlc_count": 0,
+  "reviews": {
+    "total_reviews": 1,
+    "total_positive": 0,
+    "total_negative": 1,
+    "review_score_desc": "1 user reviews",
+    "sample": [
+      {
+        "voted_up": false,
+        "playtime_at_review_minutes": 37,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "Ziggylata",
+        "reviewer_profile_url": "https://steamcommunity.com/id/Ziggylata/",
+        "text": "Doesn't work, softlocks very early."
+      }
+    ]
+  }
+}

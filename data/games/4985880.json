@@ -1,0 +1,69 @@
+{
+  "steam_id": 4985880,
+  "title": "Sudoku",
+  "release_date": "Sep 14, 2026",
+  "developers": [
+    "Sand Games"
+  ],
+  "publishers": [
+    "Sand Games"
+  ],
+  "contact": {
+    "support_email": "acezhu1024@163.com",
+    "support_url": null,
+    "website": null
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 499,
+    "final_price_usd_cents": 499,
+    "discount_percent": 0,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "A casual Sudoku game that lets you draw out your reasoning on the board.",
+    "about": "Work through 100 classic Sudoku puzzles, ranging in difficulty from Easy to Master. Draw freely on the board to visualize your reasoning as you solve. No ads or in-app purchases.<br><br><strong>Key Features:</strong><br><br><ul class=\"bb_ul\"><li> Color cells and possible numbers, and draw lines between them to keep track of your reasoning right on the board<br></li><li> Find a challenge that suits you with difficulty ratings based on solving techniques. Built-in puzzles, puzzles you enter, and randomly generated puzzles all use the same standard<br></li><li> Have the game generate more puzzles at your chosen difficulty, with six levels from Easy to Grandmaster<br></li><li> Progress saves automatically, so you can take a break and pick up where you left off<br></li><li> Play entirely offline — no internet connection required<br></li><li> Use small numbers to mark what could go in each cell, or choose to have the game list them at the start or remove ruled-out possibilities as you fill in numbers<br></li><li> Highlight matching numbers across the board to make them easier to find and compare<br></li><li> Turn on optional warnings to spot repeated numbers in the same row, column, or 3×3 box<br></li><li> Undo a mistaken action, or restore an action you just undid<br></li><li> If you're unsure about a number you've entered, check whether it's correct, up to five times per puzzle<br></li><li> Play with mouse or keyboard, whichever feels more comfortable<br></li><li> Bring Sudoku puzzles you've found into the game by entering them by hand or pasting their text<br></li><li> Keep puzzles in your own groups, give them names and descriptions, and arrange them however you like<br></li><li> Write down your thoughts on each puzzle, and see your fastest time and how many times you've solved it<br></li><li> Copy a puzzle, or your current numbers and pencil marks, as text to send to others for discussion</li></ul>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4985880/c29da83e00ffacac750b4d4d1747b9c8ffcee235/header.jpg?t=1789388815",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4985880/77dea22a0965d878ef843dc4c15d41a3df4676e2/ss_77dea22a0965d878ef843dc4c15d41a3df4676e2.1920x1080.jpg?t=1789388815",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4985880/8bff63b6a1598fb6dd4c554c83d9a420e6ab5c2c/ss_8bff63b6a1598fb6dd4c554c83d9a420e6ab5c2c.1920x1080.jpg?t=1789388815",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4985880/9ea96f7c2283964965d39e7a7a31d5354b4985bc/ss_9ea96f7c2283964965d39e7a7a31d5354b4985bc.1920x1080.jpg?t=1789388815",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4985880/a0dc91453a4257436d6aced359b137a4dc9aebbc/ss_a0dc91453a4257436d6aced359b137a4dc9aebbc.1920x1080.jpg?t=1789388815",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4985880/7e595fbe9cce72af9f273a551a88b12fef264221/ss_7e595fbe9cce72af9f273a551a88b12fef264221.1920x1080.jpg?t=1789388815"
+    ],
+    "trailers": [
+      {
+        "name": "Gameplay Trailer",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/4985880/1748997407/2f358d1af87e86e9384e1bf9e88937ddaff6323d/1789029462/dash_h264.mpd?t=1789029995",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257382941/053d0a26e96ec5d16d8c088d9ef68df2a8d65c4f/movie_600x337.jpg?t=1789029995"
+      }
+    ]
+  },
+  "genres": [
+    "Casual",
+    "Indie"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+  },
+  "controller_support": null,
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [],
+    "notes": null
+  },
+  "required_age": 0,
+  "dlc_count": 0,
+  "reviews": {
+    "total_reviews": 0,
+    "total_positive": 0,
+    "total_negative": 0,
+    "review_score_desc": "No user reviews",
+    "sample": []
+  }
+}

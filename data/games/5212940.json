@@ -1,0 +1,116 @@
+{
+  "steam_id": 5212940,
+  "title": "Bunker Tidy Up",
+  "release_date": "Sep 23, 2026",
+  "developers": [
+    "Tovarishch Games"
+  ],
+  "publishers": [
+    "PlayWay S.A."
+  ],
+  "contact": {
+    "support_email": "tovarishch.games@gmail.com",
+    "support_url": null,
+    "website": null
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 499,
+    "final_price_usd_cents": 399,
+    "discount_percent": 20,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "Bunker Tidy Up is a relaxing game about organizing a bunker. Arrange 17,437 supplies on shelves, categorize resources, and relax!",
+    "about": "Bunker Tidy Up is a meditative game about organizing a space without rushing or pressure. No timers, no panic — just you, the shelves, and thousands of items that need to find their place.<br><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5212940/extras/064a7d68c03c3a02e762246267873497.poster.avif?t=1790175092\" width=640 height=360 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5212940/extras/064a7d68c03c3a02e762246267873497.webm?t=1790175092\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5212940/extras/064a7d68c03c3a02e762246267873497.mp4?t=1790175092\" type=\"video/mp4\"></video></span><br><br>Features:<br><ul class=\"bb_ul\"><li>🕰️ Relaxing gameplay with no timers or stress — play at your own pace<br></li><li>📦 Dozens of supply categories: food, medicine, tools, books<br></li><li>🗄️ More than 100 unique items to sort, each with its own logic for placement<br></li><li>🎨 Cozy, detailed graphics with pleasant sound design<br></li><li>🧩 Simple mechanics accessible to players of all skill levels — perfect for both newcomers and genre fans</li></ul>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5212940/e6310fac2a938ac4c3bf360060748b9d6034709d/header.jpg?t=1790175092",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5212940/e4502280f33a3158f6d257c1d7de6fff4c38d6c7/ss_e4502280f33a3158f6d257c1d7de6fff4c38d6c7.1920x1080.jpg?t=1790175092",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5212940/2c487ed658685d5add12cd36066eeec09ad6f3ac/ss_2c487ed658685d5add12cd36066eeec09ad6f3ac.1920x1080.jpg?t=1790175092",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5212940/f8e2ae120d05b14cdf6887c983f5559833b24083/ss_f8e2ae120d05b14cdf6887c983f5559833b24083.1920x1080.jpg?t=1790175092",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5212940/38aa3183edb04415b282d6c1cd894c1b7d4ebcd9/ss_38aa3183edb04415b282d6c1cd894c1b7d4ebcd9.1920x1080.jpg?t=1790175092",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5212940/0542b15afd6cb591d81ad21ce5709b616df15b5b/ss_0542b15afd6cb591d81ad21ce5709b616df15b5b.1920x1080.jpg?t=1790175092",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5212940/0294c3d0eae56993986d37861f3e0416c09fe705/ss_0294c3d0eae56993986d37861f3e0416c09fe705.1920x1080.jpg?t=1790175092"
+    ],
+    "trailers": [
+      {
+        "name": "Announcement trailer",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/5212940/197522105/f1b86fc2d2010586aa4e74c7a7bc857748d26b26/1789114003/dash_h264.mpd?t=1789114381",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257416777/2b7e709e19e64429a9afcaca28560d0db5969057/movie_600x337.jpg?t=1789114381"
+      }
+    ]
+  },
+  "genres": [
+    "Casual",
+    "Simulation"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+  },
+  "controller_support": "full",
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [],
+    "notes": null
+  },
+  "required_age": 0,
+  "dlc_count": 0,
+  "reviews": {
+    "total_reviews": 9,
+    "total_positive": 7,
+    "total_negative": 2,
+    "review_score_desc": "9 user reviews",
+    "sample": [
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 237,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "JoshGoWrite",
+        "reviewer_profile_url": "https://steamcommunity.com/id/joshgowrite/",
+        "text": "Yes. This is very good."
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 286,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "Castout",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561197973037427/",
+        "text": "Chill game! Needs expansions was able to finish first run in less than 5 hours"
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 210,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "pooks",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561198083750463/",
+        "text": "One of the better tidy up games in my opinion. The skills feel rewarding."
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 477,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "Matt Zion",
+        "reviewer_profile_url": "https://steamcommunity.com/id/MattZion/",
+        "text": "It's a fun relaxing sorting game. Important reminder in order to get points for powers you need to complete shelves. Took me a bit to figure that out. It's really solid. 4 out of 5."
+      },
+      {
+        "voted_up": false,
+        "playtime_at_review_minutes": 30,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "Valar Morghulis",
+        "reviewer_profile_url": "https://steamcommunity.com/id/AAMehdawi/",
+        "text": "Spending all this time without a single upgrade is ridiculous and stupid... 451 items sorted and 0 upgrade points? LOL, until this is fixed, I cannot recommend this."
+      }
+    ]
+  }
+}

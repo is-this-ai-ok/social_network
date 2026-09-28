@@ -1,0 +1,69 @@
+{
+  "steam_id": 5134170,
+  "title": "Runner Gunner",
+  "release_date": "Sep 18, 2026",
+  "developers": [
+    "JoyForge Games"
+  ],
+  "publishers": [
+    "JoyForge Games"
+  ],
+  "contact": {
+    "support_email": null,
+    "support_url": "https://store.steampowered.com/curator/46267195",
+    "website": null
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 499,
+    "final_price_usd_cents": 349,
+    "discount_percent": 30,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "Race through the streets in this third-person action runner, dodging obstacles or shooting them out of your way. Collect points, purchase powerful upgrades, and optimize your run to beat your high score. Can you make it to the top of the leaderboard?",
+    "about": "<p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5134170/extras/389a66c1553bfb4a7990b7f548173668.avif?t=1789725587\" data-big-src=https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5134170/extras_big/389a66c1553bfb4a7990b7f548173668.avif?t=1789725587 width=1560 height=200 /></span></p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" style=\"text-align: center\"><u><strong>Choose your runner!</strong></u></p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5134170/extras/0e9b6dcd1669e33eec2e807a611d9b1b.poster.avif?t=1789725587\" width=1170 height=658 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5134170/extras/0e9b6dcd1669e33eec2e807a611d9b1b.webm?t=1789725587\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5134170/extras/0e9b6dcd1669e33eec2e807a611d9b1b.mp4?t=1789725587\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" style=\"text-align: center\">Get ready for your run. Choose your character’s appearance and the color of your weapon before you try to beat your high score in the next run.</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" style=\"text-align: center\"><u><strong>Unlock new outfits!</strong></u></p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5134170/extras/98ab7e925bdaeedc37b3b8b4bcb8c51d.poster.avif?t=1789725587\" width=1170 height=658 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5134170/extras/98ab7e925bdaeedc37b3b8b4bcb8c51d.webm?t=1789725587\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5134170/extras/98ab7e925bdaeedc37b3b8b4bcb8c51d.mp4?t=1789725587\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" style=\"text-align: center\">During a run, you can find coins that you can use in the claw machine to get new outfits.</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" style=\"text-align: center\"><u><strong>Buy upgrades!</strong></u></p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5134170/extras/296a111be8b14aabed63bf2e2867c309.poster.avif?t=1789725587\" width=1170 height=658 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5134170/extras/296a111be8b14aabed63bf2e2867c309.webm?t=1789725587\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5134170/extras/296a111be8b14aabed63bf2e2867c309.mp4?t=1789725587\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" style=\"text-align: center\">With the points you earn after a run, you can buy useful upgrades in the shop that will help you far surpass your previous high scores.</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" style=\"text-align: center\"><u><strong>Beat your high score!</strong></u></p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5134170/extras/52f114a3ea3767fe5b431b950c7bd5fe.poster.avif?t=1789725587\" width=1170 height=658 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5134170/extras/52f114a3ea3767fe5b431b950c7bd5fe.webm?t=1789725587\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5134170/extras/52f114a3ea3767fe5b431b950c7bd5fe.mp4?t=1789725587\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" style=\"text-align: center\">Skillfully dodge obstacles and shoot everything that moves! Choose the upgrade that suits you and your playstyle to improve your performance. Defeat various powerful elite enemies to earn even more points.</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" style=\"text-align: center\">Show what you’re made of and fight your way to the top of the leaderboard!</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" style=\"text-align: center\"><strong>And now -&gt; RUN!</strong></p>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5134170/a28f28b7feb1eae88dcec8f5e11e74aff767fc98/header.jpg?t=1789725587",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5134170/1d5406d933c47f6af38c41f65da489831c7fcdf1/ss_1d5406d933c47f6af38c41f65da489831c7fcdf1.1920x1080.jpg?t=1789725587",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5134170/38af1688c53566294d5b523d1352355b39129560/ss_38af1688c53566294d5b523d1352355b39129560.1920x1080.jpg?t=1789725587",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5134170/9d7de20f8baef146351ae5da4d8e66866afe2a6d/ss_9d7de20f8baef146351ae5da4d8e66866afe2a6d.1920x1080.jpg?t=1789725587",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5134170/17db019401cf4c88d638d9bbc0895be376300470/ss_17db019401cf4c88d638d9bbc0895be376300470.1920x1080.jpg?t=1789725587",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5134170/d5f0e8b86bdda9de597adb08dcc8c1d17ec13f44/ss_d5f0e8b86bdda9de597adb08dcc8c1d17ec13f44.1920x1080.jpg?t=1789725587"
+    ],
+    "trailers": [
+      {
+        "name": "RunnerGunner Trailer",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/5134170/516788494/071f30ffac8fbafbe68ee00819a49a5f38010a2d/1787987845/dash_h264.mpd?t=1788457270",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257411903/2ddacfab54cddb5cca8da44051f0ae07ae3202f1/movie_600x337.jpg?t=1788457270"
+      }
+    ]
+  },
+  "genres": [
+    "Action",
+    "Casual"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+  },
+  "controller_support": null,
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [],
+    "notes": null
+  },
+  "required_age": 0,
+  "dlc_count": 0,
+  "reviews": {
+    "total_reviews": 0,
+    "total_positive": 0,
+    "total_negative": 0,
+    "review_score_desc": "No user reviews",
+    "sample": []
+  }
+}

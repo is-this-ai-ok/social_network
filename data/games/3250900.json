@@ -1,0 +1,94 @@
+{
+  "steam_id": 3250900,
+  "title": "Stack Epoch",
+  "release_date": "Sep 11, 2026",
+  "developers": [
+    "StonegrassStudio"
+  ],
+  "publishers": [
+    "StonegrassStudio"
+  ],
+  "contact": {
+    "support_email": "StackEpoch@proton.me",
+    "support_url": null,
+    "website": null
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 399,
+    "final_price_usd_cents": 399,
+    "discount_percent": 0,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "Stack Epoch is a settlement-building card game. Stack cards to gather resources, construct buildings, and battle various creatures. Stack character cards on trees to get wood. Combine wood with other cards to craft huts and expand your territory!",
+    "about": "<p class=\"bb_paragraph\" ><strong>&quot;Stack Epoch&quot;</strong> is a village-building card game where you stack cards to gather resources, construct buildings, and battle various creatures.</p><p class=\"bb_paragraph\" >Stack character cards onto tree cards to produce wood. Villagers can use wood alongside other cards to craft wooden huts and expand their own territory.</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3250900/extras/4905c9dbd00b7e1e7c65dab3dec35bba.poster.avif?t=1789150194\" width=564 height=240 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3250900/extras/4905c9dbd00b7e1e7c65dab3dec35bba.webm?t=1789150194\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3250900/extras/4905c9dbd00b7e1e7c65dab3dec35bba.mp4?t=1789150194\" type=\"video/mp4\"></video></span></p><h2 class=\"bb_tag\" >Combat</h2><p class=\"bb_paragraph\" >Combat triggers automatically when characters encounter hostile creatures. You will fight off monsters such as goblins, wolves, and vultures.</p><p class=\"bb_paragraph\" >Equip your villagers with weapons or team up multiple characters to enhance your party's combat prowess.</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3250900/extras/0103816b9abbead651b23e2b224963da.poster.avif?t=1789150194\" width=564 height=240 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3250900/extras/0103816b9abbead651b23e2b224963da.webm?t=1789150194\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3250900/extras/0103816b9abbead651b23e2b224963da.mp4?t=1789150194\" type=\"video/mp4\"></video></span></p><h2 class=\"bb_tag\" >Selling Cards</h2><p class=\"bb_paragraph\" >Excess cards can be sold for coins, which can then be used to purchase themed card packs.</p><p class=\"bb_paragraph\" >Card packs contain multiple cards categorized into themes like Building, Cooking, and Agriculture to help expand your territory.</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3250900/extras/a453b06ec71a4090f7d2f8241a346428.poster.avif?t=1789150194\" width=564 height=240 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3250900/extras/a453b06ec71a4090f7d2f8241a346428.webm?t=1789150194\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3250900/extras/a453b06ec71a4090f7d2f8241a346428.mp4?t=1789150194\" type=\"video/mp4\"></video></span></p><h2 class=\"bb_tag\" >Food &amp; Survival Mechanics</h2><p class=\"bb_paragraph\" >At the end of each round, food must be supplied to all characters. If reserves run low, villagers will starve or even perish—so be sure to stock up on ample rations.</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3250900/extras/27aafcb7abecceb1e13d623c43f0682a.poster.avif?t=1789150194\" width=564 height=240 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3250900/extras/27aafcb7abecceb1e13d623c43f0682a.webm?t=1789150194\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3250900/extras/27aafcb7abecceb1e13d623c43f0682a.mp4?t=1789150194\" type=\"video/mp4\"></video></span></p><h2 class=\"bb_tag\" >Idea Cards</h2><p class=\"bb_paragraph\" >Collect Idea Cards to unlock brand-new crafting recipes and learn how to create even more items.</p><p class=\"bb_paragraph\" >E.g., Bone ×2 + Stick = Bone Club</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3250900/extras/77b888254ba737d8ea229cb4163c4320.poster.avif?t=1789150194\" width=564 height=240 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3250900/extras/77b888254ba737d8ea229cb4163c4320.webm?t=1789150194\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3250900/extras/77b888254ba737d8ea229cb4163c4320.mp4?t=1789150194\" type=\"video/mp4\"></video></span></p>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3250900/ef98bef0da93b22ced618ee84e2a93590e1c7a1a/header.jpg?t=1789150194",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3250900/025b261fa0cd52f98236b58fb84922f967a4f2d3/ss_025b261fa0cd52f98236b58fb84922f967a4f2d3.1920x1080.jpg?t=1789150194",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3250900/35335e74087ff4aaed0e0e9a14d65370d2d69abf/ss_35335e74087ff4aaed0e0e9a14d65370d2d69abf.1920x1080.jpg?t=1789150194",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3250900/9ffb1880e2a9beacca6601efbd2265eb1c14abaa/ss_9ffb1880e2a9beacca6601efbd2265eb1c14abaa.1920x1080.jpg?t=1789150194",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3250900/7170b6e67305f406ccce9d1d93efca2e934b0b35/ss_7170b6e67305f406ccce9d1d93efca2e934b0b35.1920x1080.jpg?t=1789150194",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3250900/8f74ea85e052a4e2230d6811eabd8942724955c7/ss_8f74ea85e052a4e2230d6811eabd8942724955c7.1920x1080.jpg?t=1789150194",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3250900/cf1e62880aee093b281d1ba6860652d42718946f/ss_cf1e62880aee093b281d1ba6860652d42718946f.1920x1080.jpg?t=1789150194",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3250900/991282da0ece288282b6f55b6124a49e8e42dd70/ss_991282da0ece288282b6f55b6124a49e8e42dd70.1920x1080.jpg?t=1789150194",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3250900/64e2b4ec6e398e2038534216ad8c20169f927c41/ss_64e2b4ec6e398e2038534216ad8c20169f927c41.1920x1080.jpg?t=1789150194",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3250900/dd5e56fe456c8ab63edd9d626b95f787366877b7/ss_dd5e56fe456c8ab63edd9d626b95f787366877b7.1920x1080.jpg?t=1789150194",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3250900/ea1ad218f3e1e5f8f3c461d8eec069d86e5062f2/ss_ea1ad218f3e1e5f8f3c461d8eec069d86e5062f2.1920x1080.jpg?t=1789150194"
+    ],
+    "trailers": [
+      {
+        "name": "玩法展示",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/3250900/822236677/66333a61fe687bafac11d8aa40270d411403eef3/1787406914/dash_h264.mpd?t=1787567666",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257405858/3bbbd93730762641779ea836bf665cb867ae12b7/movie_600x337.jpg?t=1787567666"
+      }
+    ]
+  },
+  "genres": [
+    "Casual",
+    "Indie",
+    "Simulation"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+  },
+  "controller_support": "full",
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [],
+    "notes": null
+  },
+  "required_age": 0,
+  "dlc_count": 0,
+  "reviews": {
+    "total_reviews": 2,
+    "total_positive": 2,
+    "total_negative": 0,
+    "review_score_desc": "2 user reviews",
+    "sample": [
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 296,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "Matic3d",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561198053908821/",
+        "text": "Expected slop, found a quite enjoyable game. Don't worry about translations, with only a few unimportant exceptions everything has been translated completely to English and the game is easy to understand and play. Good game loop, game has enough depth and purpose to be addictive. Much of the game involves learning various crafting combinations while regularly rolling RNG style hoping to get key elements used to gradually build up a community, arm them, and advance technology. It has the addictiveness of pachinko or slots with enough elements of RPG and crafting trees to be a solid game worth far more than the few bucks they ask. A hidden gem. I have nothing at all to do with the devs, just a player who took a chance and found a game a dev put real effort into worth considering. Cheers."
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 295,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "vyraka",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561198030022691/",
+        "text": "This is a fun little game! I picked it up because there aren't many card games out there that allow character customization. Once I started playing, my first session ran 5 hours. Definitely got more enjoyment out of this game than I have other games that are more expensive.\n\nFrom what I've seen of my gametime, 95% of the game is in English. There were three spots that were not translated: the raw fish card, the iron mine card, and Traveling Merchant arrival. It wasn't too hard to figure them out though.\n\nOf course, there is RNG, but that's to be expected - it's a card game after all!\n\nI definitely recommend this game if you have a low budget, and are looking for a colony sim card game! \n\nThe only suggestion for the Developer would be to give us the ability to name our starting characters. There are many options for the appearance, but I did not see any way to rename my character. It's okay though. It's still a good game!"
+      }
+    ]
+  }
+}

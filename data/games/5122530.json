@@ -1,0 +1,103 @@
+{
+  "steam_id": 5122530,
+  "title": "Water Sort:Alchemy",
+  "release_date": "Sep 13, 2026",
+  "developers": [
+    "FWGames"
+  ],
+  "publishers": [
+    "FWGames"
+  ],
+  "contact": {
+    "support_email": "3880496202@qq.com",
+    "support_url": null,
+    "website": null
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 299,
+    "final_price_usd_cents": 239,
+    "discount_percent": 20,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "Sort colorful liquids, solve relaxing puzzles, and enjoy the satisfying flow of alchemy. Water Sort: Alchemy is a polished 3D water-sorting puzzle game featuring beautiful glass bottles, smooth pouring animations, and hundreds of handcrafted challenges.",
+    "about": "<h2 class=\"bb_tag\" >About This Game</h2><p class=\"bb_paragraph\" ><strong>Water Sort: Alchemy</strong> is a relaxing 3D liquid-sorting puzzle game set in a warm and mysterious alchemy workshop.</p><p class=\"bb_paragraph\" >Pour colorful liquids between glass bottles, separate each color, and restore order to every flask. The rules are simple to understand, but each new puzzle requires careful planning as the number of bottles, colors, and obstacles increases.</p><p class=\"bb_paragraph\" >Enjoy the satisfying motion of flowing liquids, polished glass visuals, and a calm puzzle experience designed to be played at your own pace.</p><h2 class=\"bb_tag\" >Simple Rules, Satisfying Puzzles</h2><p class=\"bb_paragraph\" >Your goal is simple: sort the liquids until every bottle contains only one color.</p><p class=\"bb_paragraph\" >You may pour liquid into another bottle when:</p><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" >The destination bottle has enough space.</p></li><li><p class=\"bb_paragraph\" >The top liquid color matches.</p></li><li><p class=\"bb_paragraph\" >Or the destination bottle is empty.</p></li></ul><p class=\"bb_paragraph\" >A single wrong move can block your solution, so think ahead and find the correct pouring order.</p><h2 class=\"bb_tag\" >A Relaxing Alchemy Workshop</h2><p class=\"bb_paragraph\" >Solve puzzles surrounded by glass bottles, colorful potions, warm lighting, and the atmosphere of a cozy alchemy laboratory.</p><p class=\"bb_paragraph\" >Every pour is presented in full 3D, with smooth bottle movement and colorful layered liquids that make sorting satisfying to watch as well as solve.</p><h2 class=\"bb_tag\" >Hundreds of Levels</h2><p class=\"bb_paragraph\" >Progress through a large collection of puzzles with gradually increasing difficulty.</p><p class=\"bb_paragraph\" >Early levels are designed for relaxing play, while later puzzles require more planning, more colors, and increasingly complex bottle arrangements.</p><p class=\"bb_paragraph\" >Whether you want to solve a few quick puzzles or spend a long session mastering difficult stages, there is always another flask waiting to be sorted.</p><h2 class=\"bb_tag\" >Play at Your Own Pace</h2><p class=\"bb_paragraph\" >There are no advertisements, energy systems, forced purchases, or mobile-style interruptions.</p><p class=\"bb_paragraph\" >Buy the game once and enjoy the complete puzzle experience whenever you want.</p><p class=\"bb_paragraph\" >Use undo and restart options whenever you need them, experiment with different solutions, and take as much time as you like.</p><h2 class=\"bb_tag\" >Features</h2><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" >Relaxing water-sorting puzzle gameplay</p></li><li><p class=\"bb_paragraph\" >Fully 3D glass bottles and colorful liquids</p></li><li><p class=\"bb_paragraph\" >Smooth and satisfying pouring animations</p></li><li><p class=\"bb_paragraph\" >Hundreds of progressively challenging levels</p></li><li><p class=\"bb_paragraph\" >Simple controls and easy-to-understand rules</p></li><li><p class=\"bb_paragraph\" >Undo and restart functions</p></li><li><p class=\"bb_paragraph\" >A warm alchemy-inspired visual style</p></li><li><p class=\"bb_paragraph\" >No advertisements</p></li><li><p class=\"bb_paragraph\" >No energy system</p></li><li><p class=\"bb_paragraph\" >No microtransactions</p></li><li><p class=\"bb_paragraph\" >A complete premium puzzle experience</p></li></ul><p class=\"bb_paragraph\" >Sort every color, fill every flask, and become a master of liquid alchemy.</p>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5122530/9facee25dd6fb224e5d937420bc2de6b1f96fe98/header.jpg?t=1789816843",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5122530/aba83a451e4e068221a878d255f8932d8cc42206/ss_aba83a451e4e068221a878d255f8932d8cc42206.1920x1080.jpg?t=1789816843",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5122530/708750bffa27a00f8a3b4a7c9b134cf5440095a2/ss_708750bffa27a00f8a3b4a7c9b134cf5440095a2.1920x1080.jpg?t=1789816843",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5122530/e4bfc52338944aacba789b0acafb21ce2c30f764/ss_e4bfc52338944aacba789b0acafb21ce2c30f764.1920x1080.jpg?t=1789816843",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5122530/f40c3585709e56555fad5de76793099cdcc1778c/ss_f40c3585709e56555fad5de76793099cdcc1778c.1920x1080.jpg?t=1789816843",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5122530/a3baea9bbaf5420b71488696d61701af9f3e639b/ss_a3baea9bbaf5420b71488696d61701af9f3e639b.1920x1080.jpg?t=1789816843",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5122530/3ca95c553067fddb8cfc91cd73857925dcc8ae14/ss_3ca95c553067fddb8cfc91cd73857925dcc8ae14.1920x1080.jpg?t=1789816843",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5122530/eb6ceb2c5c5c83572ec63fbc864f4aaa384669a5/ss_eb6ceb2c5c5c83572ec63fbc864f4aaa384669a5.1920x1080.jpg?t=1789816843",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5122530/b3419e296a7d908cef86c033d635de7dea3463f2/ss_b3419e296a7d908cef86c033d635de7dea3463f2.1920x1080.jpg?t=1789816843",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5122530/eb89a00eb06fd149b892c3fd09ac65c53cf23ff5/ss_eb89a00eb06fd149b892c3fd09ac65c53cf23ff5.1920x1080.jpg?t=1789816843"
+    ],
+    "trailers": [
+      {
+        "name": "gameplay",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/5122530/1312749699/f62d41d95717e9faae9ef50170c2e31f3a9559d3/1787412015/dash_h264.mpd?t=1787413670",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257405924/edd4b3302ae12be9b742b6a39c3e662ef2e9588c/movie_600x337.jpg?t=1787413670"
+      }
+    ]
+  },
+  "genres": [
+    "Casual",
+    "Indie",
+    "Simulation",
+    "Strategy"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": true,
+    "linux": false
+  },
+  "controller_support": null,
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [],
+    "notes": null
+  },
+  "required_age": 0,
+  "dlc_count": 0,
+  "reviews": {
+    "total_reviews": 3,
+    "total_positive": 2,
+    "total_negative": 1,
+    "review_score_desc": "3 user reviews",
+    "sample": [
+      {
+        "voted_up": false,
+        "playtime_at_review_minutes": 234,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "cybervantyz",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561198093608714/",
+        "text": "Bleak, uninventive and absolutely empty time killer\nVisuals are bad, music is terrible, sounds are disgusting\n\"Solving\" this \"puzzles\" is 100% guessing game, no brain involved or required\nPick this game only if you absolutely hate yourself, your life, your wife, your family, your dog, your God and your country. Otherwise you will find a million better things to waste your time on"
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 56,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "★ Hot Star ★",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561198033858464/",
+        "text": "I always love this type of game but the mobile ones are obnoxiously filled with forced ads and pay-to-win stuff.\ntried the damn roblox free version, i hate roblox, stupid chat overlay I cant get rid of easily.\nI'd rather buy this on sale to enjoy the game.\ni play this when im multitasking. the victory sound can be very annoying as you keep hearing it each stage. I turn off the music after awhile haha."
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 108,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "Reinetor",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561197970319302/",
+        "text": "Decent time waster for the price. Only thing I would recommend is a different \"victory\" sound. Thing starts to haunt you after awhile. Music isn't bad if you don't mind repetitiveness. All in all, I'll kill a few hours with it."
+      }
+    ]
+  }
+}

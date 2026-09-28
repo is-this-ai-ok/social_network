@@ -1,0 +1,107 @@
+{
+  "steam_id": 5146840,
+  "title": "Game Store Cleanup",
+  "release_date": "Sep 15, 2026",
+  "developers": [
+    "PulseyCS"
+  ],
+  "publishers": [
+    "DeerFox Studios"
+  ],
+  "contact": {
+    "support_email": "deerfoxpublishing@gmail.com",
+    "support_url": null,
+    "website": null
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 499,
+    "final_price_usd_cents": 499,
+    "discount_percent": 0,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "A cozy-chaotic first-person sim about restocking a wrecked game store. Sort every scattered item back onto its correct shelf and watch a total mess become a tidy, ready-to-open shop again.",
+    "about": "<h2 class=\"bb_tag\" ><strong>Restock the shop. Restore the order. Reopen the doors.</strong></h2><p class=\"bb_paragraph\" >A wrecked game store, a mountain of scattered merchandise, and nobody but you to put it right. A first-person cleanup sim where you pick up, sort, and shelve every last item until chaos becomes a showroom-ready shop.</p><h2 class=\"bb_tag\" >HOW IT PLAYS</h2><p class=\"bb_paragraph\" >Scan the wreckage. Mini figures, dice cases, video game cartridges, card boxes and more are strewn across the floor.</p><p class=\"bb_paragraph\" >Sort by category. Every item belongs somewhere — the right platform, the right genre, the right shelf. Read the label, find its home.</p><p class=\"bb_paragraph\" >Shelve and face. A place for every item, an item in every place..</p><p class=\"bb_paragraph\" >Open for business. Clean up this disaster for the love of the game.</p><h2 class=\"bb_tag\" >FEATURES</h2><p class=\"bb_paragraph\" >Multiple store layouts with a wide variety of items and categories to sort through</p><p class=\"bb_paragraph\" >Thousands of items, hundreds of categories, hundreds of shelves </p><p class=\"bb_paragraph\" >Progression: each item restored to its place pushes you along a progression route. Unlock larger inventory and helpful abilities to speed you along your journey.</p><p class=\"bb_paragraph\" >A wide ranging lo-fi soundtrack built for long, calm sorting sessions</p><h2 class=\"bb_tag\" >MORE TO COME</h2><p class=\"bb_paragraph\" >Our current build comes with a single RPG Game Store, with plans to add a Video Game and Sports Store -- with unique items, layouts, and abilities! -- already underway. </p>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5146840/25382fb0afd3b017180477e7fc0d4418a976b71d/header.jpg?t=1789479177",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5146840/ef310123d790f00364891ead914e2ae5e7714efd/ss_ef310123d790f00364891ead914e2ae5e7714efd.1920x1080.jpg?t=1789479177",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5146840/8146aab6d1bea8db690c2c9ea541769d5f5af48a/ss_8146aab6d1bea8db690c2c9ea541769d5f5af48a.1920x1080.jpg?t=1789479177",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5146840/a804300c4a4da1ee9f7b4bd6678c48209ccb548c/ss_a804300c4a4da1ee9f7b4bd6678c48209ccb548c.1920x1080.jpg?t=1789479177",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5146840/25f75b851a1fb294b6a8ac276b253b1600b4ed9a/ss_25f75b851a1fb294b6a8ac276b253b1600b4ed9a.1920x1080.jpg?t=1789479177",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5146840/718d652e16d753c73bd377e64c00067f57242e16/ss_718d652e16d753c73bd377e64c00067f57242e16.1920x1080.jpg?t=1789479177",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5146840/4736a3f4d89765dd680016b532b480699c136350/ss_4736a3f4d89765dd680016b532b480699c136350.1920x1080.jpg?t=1789479177"
+    ],
+    "trailers": [
+      {
+        "name": "GameStoreCleanupTrailer",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/5146840/1110612599/7c36eeca7db49ee25c5e7bb22f36c4af971bdb1d/1787263328/dash_h264.mpd?t=1788271988",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257404487/141835ab548911b9c93f0d386481d0e45e280fa8/movie_600x337.jpg?t=1788271988"
+      }
+    ]
+  },
+  "genres": [
+    "Casual",
+    "Simulation"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+  },
+  "controller_support": null,
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [],
+    "notes": null
+  },
+  "required_age": 0,
+  "dlc_count": 1,
+  "reviews": {
+    "total_reviews": 4,
+    "total_positive": 4,
+    "total_negative": 0,
+    "review_score_desc": "4 user reviews",
+    "sample": [
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 295,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "foxfurr505",
+        "reviewer_profile_url": "https://steamcommunity.com/id/FoxfurrOrChef/",
+        "text": "1000/10 would vibe out to again, chill music and made by human paws? I'm in!!!!!"
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 363,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "AnarchyAhoy",
+        "reviewer_profile_url": "https://steamcommunity.com/id/sovietzombi/",
+        "text": "Loved this ! Very cozy cleanup with lots of chill music to pick from while doing so <3 Excited to see new levels !!"
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 350,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "Chaos_Akuma",
+        "reviewer_profile_url": "https://steamcommunity.com/id/chaos_akuma/",
+        "text": "Satisfying and very comfy! I normally avoid games like this but my OCD took over and I couldn't stop until I put everything back in it's place. It's such a fun vibe! I can't wait for more levels! ♥"
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 206,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "CoatiVT",
+        "reviewer_profile_url": "https://steamcommunity.com/id/CoatiVT/",
+        "text": "Super cozy game that made me hyperfocus for 3 hours while i procrastinated and didnt get anything done for half the day\nSo I'd say it did it's job very cute game i like it :3\n"
+      }
+    ]
+  }
+}

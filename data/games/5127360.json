@@ -1,0 +1,73 @@
+{
+  "steam_id": 5127360,
+  "title": "Clickoire",
+  "release_date": "Sep 13, 2026",
+  "developers": [
+    "JJMWorld"
+  ],
+  "publishers": [
+    "JJMWorld"
+  ],
+  "contact": {
+    "support_email": "support@clickoire.com",
+    "support_url": "http://clickoire.com/",
+    "website": "https://clickoire.com"
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 199,
+    "final_price_usd_cents": 199,
+    "discount_percent": 0,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "Carefully guide your cursor to capture valuable resources. Each ten-second cycle becomes an ever-growing conquest in this mostly click-free incremental challenge game. 42 upgrades affect play style and power. Exploit hazards and traps, and then restart with lasting New Game Plus upgrades.",
+    "about": "<p class=\"bb_paragraph\" >Clickoire is a mostly click-free incremental challenge that requires precise positioning, avoiding hazards, and turning every ten-second cycle into greater power.</p><p class=\"bb_paragraph\" >Guide the cursor over the right cluster at the right moment to capture valuable resources. Spend the resulting points on an expansive upgrade tree. Each purchase changes the board's pace, patterns and profit potential.</p><h2 class=\"bb_tag\" >Build a Better Run</h2><p class=\"bb_paragraph\" >By expanding your cursor radius or increasing its charge rate or unlocking richer resources, you accelerate how quickly you earn points to upgrade your gameplay. With 42 upgrades spread across synergistic or conflicting lanes, create the build that best suits your playstyle.</p><h2 class=\"bb_tag\" >Choose Your Strategy</h2><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" >A wider cursor captures more at once.</p></li><li><p class=\"bb_paragraph\" >A faster-charging cursor captures more often.</p></li><li><p class=\"bb_paragraph\" >Cluster resources together for big collections.</p></li><li><p class=\"bb_paragraph\" >Scatter resources and let Cleanup scoop them up when the turn ends.</p></li><li><p class=\"bb_paragraph\" >A smaller cursor lets you snipe hazards for extra bounties.</p></li><li><p class=\"bb_paragraph\" >Careful positioning lets you capture multiple targets at once.</p></li><li><p class=\"bb_paragraph\" >Traps convert passive resources into rewards.</p></li><li><p class=\"bb_paragraph\" >Stack escalating bonuses during longer sessions.</p></li><li><p class=\"bb_paragraph\" >Special contracts reshape your priorities.</p></li></ul><h2 class=\"bb_tag\" >Start Again, Stronger</h2><p class=\"bb_paragraph\" >At the end of your playthrough (or at key checkpoints), begin a New Game Plus run to start over with extra power. Rebuild faster, push farther and faster, and explore upgrade combinations and synergies that require different strategies.</p><p class=\"bb_paragraph\" >Experimentation, timing, and patience provide a host of methods to make every ten seconds count.</p>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5127360/a04789600616fd7d4a6b6af6bf41b0835be1b0b0/header.jpg?t=1789494782",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5127360/e67d826a42e610d5bdedc230ad6efe412e5c87c2/ss_e67d826a42e610d5bdedc230ad6efe412e5c87c2.1920x1080.jpg?t=1789494782",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5127360/09dd51c96c534eddd3848466e8e753ebf4766979/ss_09dd51c96c534eddd3848466e8e753ebf4766979.1920x1080.jpg?t=1789494782",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5127360/25ad1168837560e71d6cd069b263e8a19e71b5ff/ss_25ad1168837560e71d6cd069b263e8a19e71b5ff.1920x1080.jpg?t=1789494782",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5127360/321a66e300eb7b01bba76b750d5aa451589c2d1c/ss_321a66e300eb7b01bba76b750d5aa451589c2d1c.1920x1080.jpg?t=1789494782",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5127360/252ff08e3ff969a9a64e0bddbcdb22661293dd0a/ss_252ff08e3ff969a9a64e0bddbcdb22661293dd0a.1920x1080.jpg?t=1789494782",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5127360/1b8a2eee13968e478731816dcb29af261c78b97e/ss_1b8a2eee13968e478731816dcb29af261c78b97e.1920x1080.jpg?t=1789494782",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5127360/40edf996b923780c844aa40251ebc96bf6490bcb/ss_40edf996b923780c844aa40251ebc96bf6490bcb.1920x1080.jpg?t=1789494782",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5127360/94308a078fbaef7bfa2c4c9403485087f8196024/ss_94308a078fbaef7bfa2c4c9403485087f8196024.1920x1080.jpg?t=1789494782"
+    ],
+    "trailers": [
+      {
+        "name": "Gameplay",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/5127360/962788674/3257911e9443adf68f5bf4ddbbdf5de16d8b7c67/1789494231/dash_h264.mpd?t=1789494781",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257402695/3fa70004e5f32067dc171eb2b75a6722aa953f8b/movie_600x337.jpg?t=1789494781"
+      }
+    ]
+  },
+  "genres": [
+    "Casual",
+    "Indie",
+    "Strategy"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+  },
+  "controller_support": null,
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [],
+    "notes": null
+  },
+  "required_age": 0,
+  "dlc_count": 0,
+  "reviews": {
+    "total_reviews": 0,
+    "total_positive": 0,
+    "total_negative": 0,
+    "review_score_desc": "No user reviews",
+    "sample": []
+  }
+}

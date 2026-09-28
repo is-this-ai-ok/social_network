@@ -1,0 +1,70 @@
+{
+  "steam_id": 4488970,
+  "title": "Fossil Bound",
+  "release_date": "Sep 21, 2026",
+  "developers": [
+    "Fossil Studios"
+  ],
+  "publishers": [
+    "Fossil Studios"
+  ],
+  "contact": {
+    "support_email": "support@fossilstudios.co",
+    "support_url": null,
+    "website": "https://fossilstudios.co/"
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 299,
+    "final_price_usd_cents": 299,
+    "discount_percent": 0,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "Brush away the dust and find the missing piece. Excavate prehistoric fossils, bring each discovery home, and build a museum across three galleries. Upgrade your field kit, follow research leads, and complete fifteen exhibits in a single-player collecting adventure.",
+    "about": "<h2 class=\"bb_tag\" >A glimpse of bone. A museum full of discoveries.</h2>Your first find is a small part of something extraordinary. Work it free from the stone, brush away the remaining sediment, and bring it home. Fit each discovery to its museum support and watch an ancient animal take shape.<h2 class=\"bb_tag\" >Work with the stone</h2>Start at Desert Flats, where you can work around a deposit on the ground and move into a closer view for delicate recovery. Both views follow the same specimen and the work you've already done. Later regions bring different excavation conditions and deposits to investigate.<br><br>Use broad strikes, a fine chisel and a brush to uncover fossil parts. Careful work preserves condition. Optional guided aiming and brushing offer extra help, while upgraded tools make your field kit more capable.<h2 class=\"bb_tag\" >Find the missing piece</h2>Explore seven regions and collect 122 fossil parts and groups across fifteen prehistoric species. Research your discoveries, pursue missing pieces, and use spare specimens to fund the next expedition. Meet the townspeople, fulfil requests, collect minerals, and improve your equipment and transport.<h2 class=\"bb_tag\" >Make the galleries your own</h2>Build exhibits across First Discoveries, the Hall of Giants, and Ocean &amp; Sky. Inspect individual pieces, choose display lighting and plinth finishes, and add fern or stone decorations at fitted positions. Improve visitor facilities as your collection grows.<h2 class=\"bb_tag\" >Welcome the town</h2>Complete six exhibits, represent all three galleries, and open the Volcanic Basin route to earn your museum's Grand Opening. Keep exploring afterward to finish the remaining exhibits, research and collection milestones.<br><br>Fossil Bound is a single-player fossil-collecting adventure with painted environments and no combat. Expeditions still involve energy, equipment and resources; optional assistance lets you choose how much help you want with excavation.<br><br><ul class=\"bb_ul\"><li>Seven regions, fifteen prehistoric species, and 122 collectible parts and groups<br></li><li>Hands-on fossil recovery, with ground excavation and close inspection at Desert Flats<br></li><li>Three museum galleries with fitted mounts and per-exhibit display choices<br></li><li>Research leads, town requests, equipment and transport upgrades<br></li><li>A campaign Grand Opening followed by optional full-collection play<br></li><li>Rebindable controls, adjustable text size, and optional excavation assistance</li></ul>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4488970/a1b81302d8c7315586d16e727a1900e604cc1be0/header.jpg?t=1790053484",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4488970/faecf1406a60d4f00ce5ef6d406fea98371f81db/ss_faecf1406a60d4f00ce5ef6d406fea98371f81db.1920x1080.jpg?t=1790053484",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4488970/a79800e434c94d7e583bb0ce3f3b7dad8dacf9aa/ss_a79800e434c94d7e583bb0ce3f3b7dad8dacf9aa.1920x1080.jpg?t=1790053484",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4488970/0fe98cdf4c26f50d0cc10bd2260c9237990348ad/ss_0fe98cdf4c26f50d0cc10bd2260c9237990348ad.1920x1080.jpg?t=1790053484",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4488970/4f3b51de694e29d9268170d73f042d65f6447d9d/ss_4f3b51de694e29d9268170d73f042d65f6447d9d.1920x1080.jpg?t=1790053484",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4488970/6f3f8e46560cd306a311dc3e7557ffc2baba921d/ss_6f3f8e46560cd306a311dc3e7557ffc2baba921d.1920x1080.jpg?t=1790053484",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4488970/73ebb78c72be03d99c1288deba4d78d4e203f380/ss_73ebb78c72be03d99c1288deba4d78d4e203f380.1920x1080.jpg?t=1790053484",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4488970/39cb1b6958e26bed2699a02e0254fbe852fa9844/ss_39cb1b6958e26bed2699a02e0254fbe852fa9844.1920x1080.jpg?t=1790053484"
+    ],
+    "trailers": [
+      {
+        "name": "Fossil Bound 1.0 — Excavation and Museum Gameplay",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/4488970/387416461/2970aa7dd68241d386aee7973f1108aa5a25e2be/1790051821/dash_h264.mpd?t=1790052903",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257429656/ef0eb8b374a64466cb881ee10bff08201d288a17/movie_600x337.jpg?t=1790052903"
+      }
+    ]
+  },
+  "genres": [
+    "Simulation"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": true,
+    "linux": true
+  },
+  "controller_support": "full",
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [],
+    "notes": null
+  },
+  "required_age": 0,
+  "dlc_count": 0,
+  "reviews": {
+    "total_reviews": 0,
+    "total_positive": 0,
+    "total_negative": 0,
+    "review_score_desc": "No user reviews",
+    "sample": []
+  }
+}

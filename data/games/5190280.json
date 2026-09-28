@@ -1,0 +1,69 @@
+{
+  "steam_id": 5190280,
+  "title": "LUCK IT",
+  "release_date": "Sep 16, 2026",
+  "developers": [
+    "HuntForge"
+  ],
+  "publishers": [
+    "HuntForge"
+  ],
+  "contact": {
+    "support_email": "huntforge431241@gmail.com",
+    "support_url": null,
+    "website": null
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 499,
+    "final_price_usd_cents": 399,
+    "discount_percent": 20,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "The classic Star Battle puzzle. Place one four-leaf clover in every row, every column and every colored region — and never two side by side, not even diagonally. 500 levels, a daily challenge and an endless mode.",
+    "about": "<p class=\"bb_paragraph\" >LUCK IT is the classic Star Battle puzzle — the same kind you know from LinkedIn's daily Queens. Stars become four-leaf clovers; the rules are identical.</p><p class=\"bb_paragraph\" >How to play</p><p class=\"bb_paragraph\" >The board is divided into irregular colored regions. Plant clovers so that all four of these are true:</p><p class=\"bb_paragraph\" >One clover in every row</p><p class=\"bb_paragraph\" >One clover in every column</p><p class=\"bb_paragraph\" >One clover in every colored region</p><p class=\"bb_paragraph\" >No two clovers may touch — not side by side, not even corner to corner</p><p class=\"bb_paragraph\" >Right-click an empty square to mark it with an X, so you can keep track of the positions you have ruled out.</p><p class=\"bb_paragraph\" >Every board has exactly one solution, and every solution can be reached by pure deduction. You will never have to guess.</p><p class=\"bb_paragraph\" >Modes</p><p class=\"bb_paragraph\" >Campaign — 500 levels</p><p class=\"bb_paragraph\" >Boards grow from 5×5 to 9×9, and the reasoning grows with them: from a single square forced into place, to region confinement, to set exclusion. Clear a level for bronze, finish with half the clock left for silver, and 70% left for gold.</p><p class=\"bb_paragraph\" >Endless</p><p class=\"bb_paragraph\" >A constant supply of puzzles, every one of them new. Solve for as long as you like.</p><p class=\"bb_paragraph\" >Relax — no clock</p><p class=\"bb_paragraph\" >The same puzzles with the timer removed. Sit with a hard board for twenty minutes if you want to.</p><p class=\"bb_paragraph\" >Daily Challenge</p><p class=\"bb_paragraph\" >One board a day, and everyone in the world solves the same one.</p><p class=\"bb_paragraph\" >Also included</p><p class=\"bb_paragraph\" >60 achievements — 30 tiered medal goals plus 30 one-offs</p><p class=\"bb_paragraph\" >12 languages, fully translated interface</p><p class=\"bb_paragraph\" >A warm paper-and-ink art style with hand-drawn clovers</p><p class=\"bb_paragraph\" >Hints when you are stuck, and an undo that goes back 300 moves</p><p class=\"bb_paragraph\" >Plays offline. Steam is only needed to sync achievements.</p>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5190280/5c8cdb77f3fc4171eb901d48fb2e5c0654f7e46d/header.jpg?t=1789547999",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5190280/63168268d40de4bf63efc685a4d1c2478aa0fe88/ss_63168268d40de4bf63efc685a4d1c2478aa0fe88.1920x1080.jpg?t=1789547999",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5190280/d909f9fcd4d96b275a02b477ce745773d01326b8/ss_d909f9fcd4d96b275a02b477ce745773d01326b8.1920x1080.jpg?t=1789547999",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5190280/c9224632a91a9e8c9b9bd0daf137a4bf76e2e105/ss_c9224632a91a9e8c9b9bd0daf137a4bf76e2e105.1920x1080.jpg?t=1789547999",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5190280/d9aab90a3efd51afb76d00ce6b777d4eae41c67a/ss_d9aab90a3efd51afb76d00ce6b777d4eae41c67a.1920x1080.jpg?t=1789547999",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5190280/f8f1452b283e6cb3241d1ba1c8db7e2a5f63ec86/ss_f8f1452b283e6cb3241d1ba1c8db7e2a5f63ec86.1920x1080.jpg?t=1789547999"
+    ],
+    "trailers": [
+      {
+        "name": "MAIN",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/5190280/757253922/b2a305d48b40a4db054d71488a50b97e75db62f7/1787918843/dash_h264.mpd?t=1788404955",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257411128/f2db208a5933bac06c7ae1caae8c29bdd2823c10/movie_600x337.jpg?t=1788404955"
+      }
+    ]
+  },
+  "genres": [
+    "Casual",
+    "Indie"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+  },
+  "controller_support": null,
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [],
+    "notes": null
+  },
+  "required_age": 0,
+  "dlc_count": 0,
+  "reviews": {
+    "total_reviews": 0,
+    "total_positive": 0,
+    "total_negative": 0,
+    "review_score_desc": "No user reviews",
+    "sample": []
+  }
+}

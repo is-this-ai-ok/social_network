@@ -1,0 +1,93 @@
+{
+  "steam_id": 4989780,
+  "title": "After Work",
+  "release_date": "Sep 10, 2026",
+  "developers": [
+    "Wenvio"
+  ],
+  "publishers": [
+    "Wenvio"
+  ],
+  "contact": {
+    "support_email": "team@wenvio.bg",
+    "support_url": null,
+    "website": null
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 299,
+    "final_price_usd_cents": 269,
+    "discount_percent": 10,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "The workday is over. It's time to go home. But a familiar way out begins to lead somewhere unfamiliar. After Work is a short, atmospheric first-person journey into increasingly strange and dreamlike places.",
+    "about": "<p class=\"bb_paragraph\" ><strong>Your workday is over. It's time to go home.</strong><br>You leave work and make your way through the parking garage. It should be an ordinary end to an ordinary day.</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><strong>After Work</strong> is a short, atmospheric first-person exploration game focused on observation, environmental storytelling, and a growing sense of uncertainty.</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4989780/extras/182514d27c5feaf1fd3addb21f7fb3d9.poster.avif?t=1790097256\" width=1170 height=658 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4989780/extras/182514d27c5feaf1fd3addb21f7fb3d9.webm?t=1790097256\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4989780/extras/182514d27c5feaf1fd3addb21f7fb3d9.mp4?t=1790097256\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >As familiar spaces gradually give way to something stranger and more dreamlike, the journey becomes open to interpretation. There is no single story telling you what everything means — pay attention to what you see, and make your own sense of where the path is taking you.</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >There are no enemies to fight and no complex puzzles to solve. Explore at your own pace, pay attention to your surroundings, and find your way forward.</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4989780/extras/3adfb9e4282e6fda13d865d87fec9c62.poster.avif?t=1790097256\" width=1170 height=658 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4989780/extras/3adfb9e4282e6fda13d865d87fec9c62.webm?t=1790097256\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4989780/extras/3adfb9e4282e6fda13d865d87fec9c62.mp4?t=1790097256\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><strong>Features</strong></p><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" >A short, focused first-person experience</p></li><li><p class=\"bb_paragraph\" >Atmospheric exploration through detailed environments</p></li><li><p class=\"bb_paragraph\" >An abstract, dreamlike journey open to interpretation</p></li><li><p class=\"bb_paragraph\" >Environmental storytelling with minimal dialogue</p></li><li><p class=\"bb_paragraph\" >A linear journey designed to be experienced at your own pace</p></li><li><p class=\"bb_paragraph\" >An experience built around atmosphere, curiosity, and the unknown</p></li></ul>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4989780/e19d38783687fdf8349636666ab1201a1799f8ff/header.jpg?t=1790097256",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4989780/38cd737ab8c1745cae664def7623258eca47c125/ss_38cd737ab8c1745cae664def7623258eca47c125.1920x1080.jpg?t=1790097256",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4989780/fe54065e55142699c87497157c0659f6c851b8a1/ss_fe54065e55142699c87497157c0659f6c851b8a1.1920x1080.jpg?t=1790097256",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4989780/c83b09d1904e42d43d6343e511b36dcf458afbd2/ss_c83b09d1904e42d43d6343e511b36dcf458afbd2.1920x1080.jpg?t=1790097256",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4989780/eac21d491379f8f7adb91eb21cd041641cdfd5bf/ss_eac21d491379f8f7adb91eb21cd041641cdfd5bf.1920x1080.jpg?t=1790097256",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4989780/f1f6803e97e1087a5483e387aa4ad1d2fb21bf31/ss_f1f6803e97e1087a5483e387aa4ad1d2fb21bf31.1920x1080.jpg?t=1790097256",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4989780/ec854687c8e386cf71fa0ea2e90f1b6099d19f2f/ss_ec854687c8e386cf71fa0ea2e90f1b6099d19f2f.1920x1080.jpg?t=1790097256",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4989780/dde31ee85a222b74c3ff6aaae2f8857abd463feb/ss_dde31ee85a222b74c3ff6aaae2f8857abd463feb.1920x1080.jpg?t=1790097256",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4989780/25766a6a1c26394b08c95b857be543c1793a9593/ss_25766a6a1c26394b08c95b857be543c1793a9593.1920x1080.jpg?t=1790097256",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4989780/ed9e5e775dda595e10bab7886d57ef85c1667b4c/ss_ed9e5e775dda595e10bab7886d57ef85c1667b4c.1920x1080.jpg?t=1790097256",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4989780/50f2c70779821315003375f8d6d05f44c110665d/ss_50f2c70779821315003375f8d6d05f44c110665d.1920x1080.jpg?t=1790097256"
+    ],
+    "trailers": [
+      {
+        "name": "Official Trailer",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/4989780/106843273/7b4f543210c911c69b06b035b0bb84f00969efd9/1786810920/dash_h264.mpd?t=1787293662",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257400188/5481c9957a000fb66b01fb1626325ddce003f577/movie_600x337.jpg?t=1787293662"
+      }
+    ]
+  },
+  "genres": [
+    "Adventure",
+    "Indie"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+  },
+  "controller_support": null,
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [],
+    "notes": null
+  },
+  "required_age": 0,
+  "dlc_count": 0,
+  "reviews": {
+    "total_reviews": 2,
+    "total_positive": 1,
+    "total_negative": 1,
+    "review_score_desc": "2 user reviews",
+    "sample": [
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 41,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "Johnny GhostWiz YT",
+        "reviewer_profile_url": "https://steamcommunity.com/id/johnnyghostwiz/",
+        "text": "I just beat the game. A pretty cool backrooms horror game where you walk around haunted parking garages, pool rooms and pipe dream levels. A fun game and cool"
+      },
+      {
+        "voted_up": false,
+        "playtime_at_review_minutes": 32,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "Spud",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561198003477959/",
+        "text": "beautiful game, wonderfully eerie. too short though and a sort of rude bait at the end that makes it seem like it might be worth a second run. Nothing appears to have changed though after the first run so you can save yourself the effort. for the price it's probably not the worst purchase in the world, especially with the graphical assets mode for the game. Overall a fine walking sim, just not something I'd pick up having known how shallow it is."
+      }
+    ]
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "steam_id": 4131820,
+  "title": "Perfect Cut",
+  "release_date": "Sep 19, 2026",
+  "developers": [
+    "LePlacard Studio"
+  ],
+  "publishers": [
+    "LePlacard Studio"
+  ],
+  "contact": {
+    "support_email": "contact@leplacard.studio",
+    "support_url": null,
+    "website": null
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 299,
+    "final_price_usd_cents": 299,
+    "discount_percent": 0,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "In Perfect Cut, slice food as close as possible to the target and get the best score ! Climb the leaderboards in the different game modes and complete various challenges to unlock knife skins !",
+    "about": "<p class=\"bb_paragraph\" >In Perfect Cut, your goal is to slice various foods such as bananas, carrots, toast, and apples. The challenge? To slice each food item precisely to achieve a Perfect Cut. Precision is key!</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4131820/extras/6ac8c4b5a3be094996dc1ce58e7a40ae.poster.avif?t=1789803021\" width=800 height=450 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4131820/extras/6ac8c4b5a3be094996dc1ce58e7a40ae.webm?t=1789803021\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4131820/extras/6ac8c4b5a3be094996dc1ce58e7a40ae.mp4?t=1789803021\" type=\"video/mp4\"></video></span></p><h2 class=\"bb_tag\" >Endless Mode</h2><p class=\"bb_paragraph\" >How many rounds can you maintain your accuracy? String together cuts, create perfect combos, and become the best player in this classic arcade mode.</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4131820/extras/812ec4822454e2ba90455ce7cc1de6ce.poster.avif?t=1789803021\" width=800 height=450 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4131820/extras/812ec4822454e2ba90455ce7cc1de6ce.webm?t=1789803021\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4131820/extras/812ec4822454e2ba90455ce7cc1de6ce.mp4?t=1789803021\" type=\"video/mp4\"></video></span></p><h2 class=\"bb_tag\" >Daily Challenges</h2><p class=\"bb_paragraph\" >Each day brings its own set of challenges and specific rules. You'll have to achieve only Perfect Cuts, slice the food within a time limit, or even deal with too much caffeine in your system.</p><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" >Caffeinated!</p></li><li><p class=\"bb_paragraph\" >Timed</p></li><li><p class=\"bb_paragraph\" >Rotation</p></li><li><p class=\"bb_paragraph\" >Total Precision</p></li><li><p class=\"bb_paragraph\" >Verticality!</p></li><li><p class=\"bb_paragraph\" >Only Perfect</p></li><li><p class=\"bb_paragraph\" >Automatic Movement</p></li></ul>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4131820/cf6db58ab2d7fe252a86dff6154d59d6c38819ab/header.jpg?t=1789803021",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4131820/972220af9833454fd27703bbe8233b340f523737/ss_972220af9833454fd27703bbe8233b340f523737.1920x1080.jpg?t=1789803021",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4131820/3cf4d1cf74f48adbd956e14f57c41e01b32fe24c/ss_3cf4d1cf74f48adbd956e14f57c41e01b32fe24c.1920x1080.jpg?t=1789803021",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4131820/429733913e1e754d319a12fa68ec3594aa310361/ss_429733913e1e754d319a12fa68ec3594aa310361.1920x1080.jpg?t=1789803021",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4131820/e5f8f7cbf66a549aa89422fc2c159397baf49cd6/ss_e5f8f7cbf66a549aa89422fc2c159397baf49cd6.1920x1080.jpg?t=1789803021",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4131820/7b9c666558577ff36c1076473651088130020cca/ss_7b9c666558577ff36c1076473651088130020cca.1920x1080.jpg?t=1789803021"
+    ],
+    "trailers": [
+      {
+        "name": "PerfectCutTrailer",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/4131820/928295286/73630337c5482b1f6d4b60897bc49a8660d54129/1780400028/dash_h264.mpd?t=1780400263",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257348440/05c2e11773cde32d9aa4bbf5539f373baa9e2e91/movie_600x337.jpg?t=1780400263"
+      }
+    ]
+  },
+  "genres": [
+    "Action",
+    "Casual",
+    "Indie",
+    "Simulation"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+  },
+  "controller_support": null,
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [],
+    "notes": null
+  },
+  "required_age": 0,
+  "dlc_count": 0,
+  "reviews": {
+    "total_reviews": 0,
+    "total_positive": 0,
+    "total_negative": 0,
+    "review_score_desc": "No user reviews",
+    "sample": []
+  }
+}

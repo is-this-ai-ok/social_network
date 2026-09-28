@@ -1,0 +1,82 @@
+{
+  "steam_id": 3557380,
+  "title": "Cake Up",
+  "release_date": "Sep 15, 2026",
+  "developers": [
+    "Cryolite Games"
+  ],
+  "publishers": [
+    "Cryolite Games Studio"
+  ],
+  "contact": {
+    "support_email": "cryolitegamesltd@gmail.com",
+    "support_url": null,
+    "website": null
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 275,
+    "final_price_usd_cents": 275,
+    "discount_percent": 0,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "Ready for the most chaotic cooperative adventure? In CakeUp, you need to deliver a cake through an obstacle course full of giant hammers, spinning blades, and treacherous platforms. Work as a team, laugh until you cry, and… don’t drop the cake!",
+    "about": "<p class=\"bb_paragraph\" >CakeUp is a crazy cooperative platformer about the toughest job in the world: delivering a cake from point A to point B.</p><p class=\"bb_paragraph\" >Sounds simple? Not when giant hammers, spinning blades, flying rocks, and treacherous unstable platforms stand in your way. You and your partner will have to work in perfect sync to get through the insane obstacles and not lose your precious cargo.</p><h2 class=\"bb_tag\" >GAME FEATURES:</h2><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" ><strong>Chaotic 2‑player co‑op</strong>. Work together to get the cake through the crazy levels. One runs ahead, the other falls behind — and the cake is already tumbling into the abyss! The perfect game to test how strong your friendship really is.</p></li></ul><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" ><strong>Insane obstacles</strong>. Dodge giant hammers, spinning blades, flying rocks, and other deadly traps. Sync your movements with your partner to survive!</p></li></ul><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" ><strong>Unstable platforms and mechanisms</strong>. Balance on pipes, jump across wobbly platforms, roll down huge rollers — each level throws a new challenge at your coordination and teamwork.</p></li></ul><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" ><strong>Hilarious situations guaranteed</strong>. One runs one way, the other runs the opposite way, the cake falls into the abyss, your partner accidentally pushes you into a trap… Laughter and chaos are an essential part of every level!</p></li></ul><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" ><strong>A game for the whole family</strong>. Bright visuals, simple controls, and fun gameplay make CakeUp a perfect game for both adults and kids. Gather your friends and family and get ready for the most chaotic shared adventure ever!</p></li></ul><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3557380/extras/dd619810a9ce024ee285725a740384c8.avif?t=1789475583\" width=1600 height=450 /></span></p>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3557380/455fee93cfc7644382413385621ab6d4251aca91/header.jpg?t=1789475583",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3557380/691824f6491be11fa4a86e6f96171279963bc829/ss_691824f6491be11fa4a86e6f96171279963bc829.1920x1080.jpg?t=1789475583",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3557380/67ffdde0dadad213d6969c9c5e91982dc0ac844a/ss_67ffdde0dadad213d6969c9c5e91982dc0ac844a.1920x1080.jpg?t=1789475583",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3557380/5dfe4e07f6328b6c5a24e4d165c2455e7115a7e1/ss_5dfe4e07f6328b6c5a24e4d165c2455e7115a7e1.1920x1080.jpg?t=1789475583",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3557380/ef2f0a97e5f9103f1138c5568dc906525e806171/ss_ef2f0a97e5f9103f1138c5568dc906525e806171.1920x1080.jpg?t=1789475583",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3557380/f47fa368b14f19ed43f5ca674d1dcc4795bd21b3/ss_f47fa368b14f19ed43f5ca674d1dcc4795bd21b3.1920x1080.jpg?t=1789475583",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3557380/f9411bf24e163317dd7b01b169b30c3f8d02ab7c/ss_f9411bf24e163317dd7b01b169b30c3f8d02ab7c.1920x1080.jpg?t=1789475583"
+    ],
+    "trailers": [
+      {
+        "name": "trailer #1",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/3557380/2057073574/9058dfacbe287be555dc3774a11e7d3808cc274d/1786971483/dash_h264.mpd?t=1786971925",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257401405/49b822a87ad74c7f745b36921af87d99ce1ab474/movie_600x337.jpg?t=1786971925"
+      }
+    ]
+  },
+  "genres": [
+    "Adventure",
+    "Casual",
+    "Indie",
+    "Early Access"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+  },
+  "controller_support": null,
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [],
+    "notes": null
+  },
+  "required_age": 0,
+  "dlc_count": 0,
+  "reviews": {
+    "total_reviews": 1,
+    "total_positive": 1,
+    "total_negative": 0,
+    "review_score_desc": "1 user reviews",
+    "sample": [
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 121,
+        "written_during_early_access": true,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "Tomato",
+        "reviewer_profile_url": "https://steamcommunity.com/id/gtTomato27/",
+        "text": "Promising funny game. It's only alpha now. Looks raw, no bugs found. Waiting for updates!\nCurrently 37 deaths in 30 minutes. Which is... A LOT. We almost started to fight each other. Still funny tho."
+      }
+    ]
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "steam_id": 5191900,
+  "title": "The Hobo Dev",
+  "release_date": "Sep 18, 2026",
+  "developers": [
+    "Fromont Gaming"
+  ],
+  "publishers": [
+    "Fromont Gaming"
+  ],
+  "contact": {
+    "support_email": "hatchnwall@gmail.com",
+    "support_url": null,
+    "website": null
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 99,
+    "final_price_usd_cents": 99,
+    "discount_percent": 0,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "A five-minute experience. Give a stranger a coin, write your name on a post-it, and stick it on a permanent wall shared by every player. Come back anytime to find your name and see how far the wall has grown.",
+    "about": "<h2 class=\"bb_tag\" ><strong>One coin. One name. Forever.</strong></h2><p class=\"bb_paragraph\" >It's raining. You're in a back street you probably shouldn't be in.</p><p class=\"bb_paragraph\" >There's a man standing there.</p><p class=\"bb_paragraph\" >Stay a bit... don't be afraid.</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5191900/extras/3a401391dae691ce7bb4c948096cf00d.poster.avif?t=1789715290\" width=938 height=592 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5191900/extras/3a401391dae691ce7bb4c948096cf00d.webm?t=1789715290\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5191900/extras/3a401391dae691ce7bb4c948096cf00d.mp4?t=1789715290\" type=\"video/mp4\"></video></span></p><h2 class=\"bb_tag\" ><strong>Five minutes</strong></h2><p class=\"bb_paragraph\" >That's how long this takes, and it isn't pretending otherwise.</p><p class=\"bb_paragraph\" >No combat. No puzzles. Nothing to fail.</p><p class=\"bb_paragraph\" >Just listen to this strange man.</p><p class=\"bb_paragraph\" >Relax, there's a fire to stand near. A radio you can turn on. A stool, if you'd rather sit.</p><p class=\"bb_paragraph\" >One wall is covered floor to ceiling in post-it notes — a name on every square.</p><p class=\"bb_paragraph\" >The man hands you a pen.</p><p class=\"bb_paragraph\" >Your name will go up, with a number that belongs to nobody else.</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5191900/extras/ca58d688ba3c2a7d0d1ce40dfb02a816.poster.avif?t=1789715290\" width=790 height=662 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5191900/extras/ca58d688ba3c2a7d0d1ce40dfb02a816.webm?t=1789715290\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5191900/extras/ca58d688ba3c2a7d0d1ce40dfb02a816.mp4?t=1789715290\" type=\"video/mp4\"></video></span></p><h2 class=\"bb_tag\" ><strong>Why it costs a coin</strong></h2><p class=\"bb_paragraph\" >I'm a solo developer, and I'm building a bigger game called SCRAWLERZ.</p><p class=\"bb_paragraph\" >This is a way I'm paying for it — one coin at a time, from people who stopped.</p><p class=\"bb_paragraph\" >The wall is the receipt.</p><h2 class=\"bb_tag\" ><strong>The small print</strong></h2><p class=\"bb_paragraph\" >Your name stays on the wall for as long as you own a game copy in your library.</p><p class=\"bb_paragraph\" >If enough people stop, this might end up as the longest list of names on Steam....</p><p class=\"bb_paragraph\" >But that part isn't up to me.</p>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5191900/2fabe36133770442c1295e1d4caa0a47db77343e/header.jpg?t=1789715290",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5191900/981bd435d69fbb4649f8c998e8b486b145b62179/ss_981bd435d69fbb4649f8c998e8b486b145b62179.1920x1080.jpg?t=1789715290",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5191900/0e7a3986618f48da019eebc5f0b332e2cb3c801e/ss_0e7a3986618f48da019eebc5f0b332e2cb3c801e.1920x1080.jpg?t=1789715290",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5191900/106aad32f63b54206b63daf4d0bc34f9f45c61c5/ss_106aad32f63b54206b63daf4d0bc34f9f45c61c5.1920x1080.jpg?t=1789715290",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5191900/7e0c7f749213af52ad2eb9f3db1d3b875a75bb93/ss_7e0c7f749213af52ad2eb9f3db1d3b875a75bb93.1920x1080.jpg?t=1789715290",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5191900/0b2298b70143581b166657d5f2adff5c13a5e2d9/ss_0b2298b70143581b166657d5f2adff5c13a5e2d9.1920x1080.jpg?t=1789715290",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5191900/701778518fc50d87db3f1afb0d943a70e32639d7/ss_701778518fc50d87db3f1afb0d943a70e32639d7.1920x1080.jpg?t=1789715290",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5191900/91bf770e45c3766f1110ab6435614b0e6733230b/ss_91bf770e45c3766f1110ab6435614b0e6733230b.1920x1080.jpg?t=1789715290"
+    ],
+    "trailers": [
+      {
+        "name": "The Hobo Dev trailer",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/5191900/1083035948/22ed5d956ba55da036470d463b746f428fee0d1b/1788102057/dash_h264.mpd?t=1788547903",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257412793/d854577a0fe231a1f44eeb2aab2b85f7096633c7/movie_600x337.jpg?t=1788547903"
+      }
+    ]
+  },
+  "genres": [
+    "Casual",
+    "Indie"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+  },
+  "controller_support": null,
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [],
+    "notes": null
+  },
+  "required_age": 0,
+  "dlc_count": 0,
+  "reviews": {
+    "total_reviews": 1,
+    "total_positive": 1,
+    "total_negative": 0,
+    "review_score_desc": "1 user reviews",
+    "sample": [
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 5,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "nana",
+        "reviewer_profile_url": "https://steamcommunity.com/id/bhnanaz/",
+        "text": "Throw a coin to your hobo."
+      }
+    ]
+  }
+}

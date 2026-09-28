@@ -1,0 +1,655 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Fiver</title>
+<link rel="stylesheet" href="deck.css">
+<style>
+  /* "This Fiver Just Dropped" deck, 1-bit style. Every per-game value lives in game.js (see the
+     format1 skill); {placeholders} in data-* attributes below are filled from it at load.
+
+     1-bit, classic-Mac / Playdate. The whole frame is a 135×240 pixel screen (8× at 1080p): every
+     sprite, window and letter is drawn once at load into a tiny canvas and scaled up pixelated.
+     Two colours, no anti-aliasing, grey only as Bayer dither. Motion is stepped (12fps) and moves in
+     whole screen pixels. Text is a hand-built 5×7 bitmap font. */
+  #stage { --px: calc(100cqw / 135); background: #000; }
+  .px, .fb, .zoom { position: absolute; left: calc(var(--x, 0) * var(--px)); top: calc(var(--y, 0) * var(--px)); }
+  .px { width: calc(var(--w) * var(--px)); height: calc(var(--h) * var(--px)); image-rendering: pixelated; }
+  .fb { width: calc(var(--fw) * var(--px)); height: calc(var(--fh) * var(--px)); overflow: hidden; }
+  .fb > .px { left: 0; top: 0; }
+  .scene > .step { position: absolute; inset: 0; }
+  .clip video { z-index: 1; }
+  .clip .px { z-index: 2; }
+
+  /* typing: one character per step */
+  .step.on .type, [data-at].on .type {
+    animation: type calc(var(--n) * 45ms) var(--d, 0s) steps(var(--n), end) both;
+  }
+  @keyframes type { from { clip-path: inset(0 100% 0 0); } to { clip-path: inset(0); } }
+  .step.on .pop { animation: pop 1ms var(--d, 0s) both; }
+  @keyframes pop { from { visibility: hidden; } to { visibility: visible; } }
+
+  /* ---------- INTRO ---------- */
+  /* pouch lands: 5 held frames, whole pixels */
+  @keyframes pouch-in {
+    0% { transform: translateY(calc(-40 * var(--px))); }
+    20% { transform: translateY(calc(-26 * var(--px))); }
+    40% { transform: translateY(calc(-10 * var(--px))); }
+    60% { transform: translateY(calc(-3 * var(--px))); }
+    80%, 100% { transform: none; }
+  }
+  .step.on .pouch { animation: pouch-in .42s var(--d, 0s) steps(1, end) both; }
+  /* the fiver falls (accelerating), bounces once, flashes inverted on pickup */
+  @keyframes bill-in {
+    0% { transform: translateY(calc(-100 * var(--px))); }
+    14% { transform: translateY(calc(-88 * var(--px))); }
+    28% { transform: translateY(calc(-66 * var(--px))); }
+    42% { transform: translateY(calc(-36 * var(--px))); }
+    57% { transform: translateY(0); }
+    71% { transform: translateY(calc(-4 * var(--px))); }
+    86%, 100% { transform: translateY(0); }
+  }
+  @keyframes invert2 { 0%, 100% { filter: none; } 1%, 99% { filter: invert(1); } }
+  .step.on .bill { animation: bill-in .58s steps(1, end) both, invert2 .17s .58s steps(1, end) both; }
+  /* flash: a 4-frame sprite strip, stepped through once */
+  @keyframes strip4 { from { transform: translateX(0); } to { transform: translateX(calc(-4 * var(--fw) * var(--px))); } }
+  .flash canvas { transform: translateX(calc(-4 * var(--fw) * var(--px))); }
+  .step.on .flash canvas { animation: strip4 .33s var(--d, .58s) steps(4, end) forwards; }
+  /* System-7 zoom rect: the dialog "opens" out of the bill */
+  .zoom { box-sizing: border-box; border: var(--px) solid #000; visibility: hidden; }
+  @keyframes zoom {
+    0% { visibility: visible; left: calc(70 * var(--px)); top: calc(116 * var(--px)); width: calc(44 * var(--px)); height: calc(22 * var(--px)); }
+    20% { visibility: visible; left: calc(55 * var(--px)); top: calc(124 * var(--px)); width: calc(62 * var(--px)); height: calc(26 * var(--px)); }
+    40% { visibility: visible; left: calc(40 * var(--px)); top: calc(132 * var(--px)); width: calc(80 * var(--px)); height: calc(30 * var(--px)); }
+    60% { visibility: visible; left: calc(25 * var(--px)); top: calc(140 * var(--px)); width: calc(97 * var(--px)); height: calc(34 * var(--px)); }
+    80% { visibility: visible; left: calc(10 * var(--px)); top: calc(148 * var(--px)); width: calc(115 * var(--px)); height: calc(38 * var(--px)); }
+    100% { visibility: hidden; }
+  }
+  .step.on .zoom { animation: zoom .42s .33s steps(1, end) forwards; }  /* opens as the bill lands */
+
+  /* ---------- TRAILER ---------- */
+  .scrub { --x: 31; --y: 164; height: calc(3 * var(--px)); width: 0; background: #fff; position: absolute; z-index: 3; left: calc(31 * var(--px)); top: calc(164 * var(--px)); }
+  .scene.play .scrub { animation: scrub calc(var(--clip) * 1s) steps(24, end) both; }  /* --clip = clip length, set in JS */
+  @keyframes scrub { to { width: calc(73 * var(--px)); } }
+
+  /* ---------- OUTRO ----------
+     A 1-bit pointer drives a real Steam store inside a 1-bit window. Steam's own UI (the button
+     screenshots in /assets, text, thumbnails) is drawn at Steam's 1× pixel size and shown at 4× with
+     chunky pixels, so it sits on the same zoomed-in grid as everything else. The .s1–.s5 steps are
+     empty click markers; everything reacts to the latest one via :has(), so rules must stay in order. */
+  #stage { --sp: calc(var(--px) / 2); }  /* one Steam UI pixel = half a screen pixel */
+  .steam { position: absolute; left: calc(6 * var(--px)); top: calc(28 * var(--px)); width: calc(121 * var(--px)); height: calc(200 * var(--px)); background: #1b2838; overflow: hidden; }
+  .st, .box, .btn, .crop { position: absolute; }
+  .st { left: calc(var(--sx) * var(--sp)); top: calc(var(--sy) * var(--sp)); width: calc(var(--w) * var(--sp)); height: calc(var(--h) * var(--sp)); image-rendering: pixelated; }
+  .box { left: calc(var(--sx) * var(--sp)); top: calc(var(--sy) * var(--sp)); width: calc(var(--sw) * var(--sp)); height: calc(var(--sh) * var(--sp)); }
+  .btn { left: calc(var(--cx) * var(--sp)); top: calc(var(--cy) * var(--sp)); }
+  .crop { left: 0; top: 0; width: calc(var(--bw) * var(--sp)); height: calc(var(--bh) * var(--sp)); transform: translate(-50%, -50%); overflow: hidden; }
+  .crop img { position: absolute; left: calc(var(--x0) * var(--sp) * -1); top: calc(var(--y0) * var(--sp) * -1); width: calc(var(--iw) * var(--sp)); image-rendering: pixelated; }
+  .sbar { background: #316282; border-radius: calc(3 * var(--sp)); }
+  .buybox { background: linear-gradient(-60deg, rgba(226, 244, 255, .3) 5%, rgba(84, 107, 115, .3) 95%); }
+  .q { clip-path: inset(0 100% 0 0); }
+  .ptr { position: absolute; left: 0; top: 0; z-index: 10; }
+  .ptr .hand { left: calc(-6 * var(--px)); }
+  .zoom2 { position: absolute; box-sizing: border-box; border: var(--px) solid #fff; visibility: hidden; }
+  /* pages/groups fade with opacity (hides their children too); single sprites toggle visibility */
+  .win, .suggest, .store, .cart { opacity: 0; }
+  .icon .sel, .crop.h, .wishnote, .suggest .row, .ptr .hand { visibility: hidden; }
+
+  @keyframes on { from, to { opacity: 1; } }           /* no fill: shown only while running */
+  @keyframes turn-on { from { opacity: 0; } to { opacity: 1; } }
+  @keyframes shown { from, to { visibility: visible; } }
+  @keyframes gone { from, to { visibility: hidden; } }
+  @keyframes vanish { from { visibility: visible; } to { visibility: hidden; } }
+  @keyframes press { from, to { transform: translateY(var(--sp)); filter: brightness(.8); } }
+  @keyframes dim { to { filter: brightness(.45); } }
+  @keyframes zoom2 {  /* desktop icon → window, 4 held frames */
+    0%  { visibility: visible; left: calc(51 * var(--px)); top: calc(94 * var(--px)); width: calc(32 * var(--px)); height: calc(32 * var(--px)); }
+    25% { visibility: visible; left: calc(40 * var(--px)); top: calc(75 * var(--px)); width: calc(55 * var(--px)); height: calc(77 * var(--px)); }
+    50% { visibility: visible; left: calc(28 * var(--px)); top: calc(55 * var(--px)); width: calc(78 * var(--px)); height: calc(123 * var(--px)); }
+    75% { visibility: visible; left: calc(17 * var(--px)); top: calc(36 * var(--px)); width: calc(100 * var(--px)); height: calc(168 * var(--px)); }
+    100% { visibility: hidden; }
+  }
+
+  /* 1. Go to Steam — double-click the desktop icon, window zooms open */
+  #outro:has(.s1.on) .icon .sel { animation: pop 1ms .14s both; }
+  #outro:has(.s1.on) .icon .logo { animation: dim 1ms .14s both; }
+  #outro:has(.s1.on) .zoom2 { animation: zoom2 .2s .21s steps(1, end) forwards; }
+  #outro:has(.s1.on) .win { animation: turn-on 1ms .41s both; }
+  /* 2. Search — click the bar, type (keyframes generated below), pick the suggestion. --typed (set in
+     JS) is when the last key lands, so everything after it follows the name's length. */
+  #outro:has(.s2.on) .ph { animation: vanish 1ms .125s both; }
+  #outro:has(.s2.on) .suggest { animation: on .14s calc(var(--typed) * 1s + .075s); }
+  #outro:has(.s2.on) .suggest .row { animation: shown .065s calc(var(--typed) * 1s + .15s); }
+  #outro:has(.s2.on) .store { animation: turn-on 1ms calc(var(--typed) * 1s + .215s) both; }
+  #outro:has(.s2.on) .ptr .hand { animation: shown .065s calc(var(--typed) * 1s + .15s); }
+  #outro:has(.s2.on) .ptr .arrow { animation: gone .065s calc(var(--typed) * 1s + .15s); }
+  /* 3. Add to your wishlist */
+  #outro:has(.s3.on) .wish .h { animation: pop 1ms .115s both; }
+  #outro:has(.s3.on) .wish { animation: press .05s .15s; }
+  #outro:has(.s3.on) .wishnote { animation: pop 1ms .2s both; }
+  #outro:has(.s3.on) .ptr .hand { animation: pop 1ms .115s both; }
+  #outro:has(.s3.on) .ptr .arrow { animation: vanish 1ms .115s both; }
+  /* 4. Add to Cart — then the cart page loads */
+  #outro:has(.s4.on) .wish .h { animation: none; }
+  #outro:has(.s4.on) .cartbtn .h { animation: pop 1ms .115s both; }
+  #outro:has(.s4.on) .cartbtn { animation: press .05s .15s; }
+  #outro:has(.s4.on) .store { animation: on .225s; }
+  #outro:has(.s4.on) .cart { animation: turn-on 1ms .225s both; }
+  #outro:has(.s4.on) .ptr .hand { animation: shown .11s .115s; }
+  #outro:has(.s4.on) .ptr .arrow { animation: gone .11s .115s; }
+  /* 5. Continue to payment */
+  #outro:has(.s5.on) .cont .h { animation: pop 1ms .115s both; }
+  #outro:has(.s5.on) .cont { animation: press .05s .15s; }
+  #outro:has(.s5.on) .ptr .hand { animation: pop 1ms .115s both; }
+  #outro:has(.s5.on) .ptr .arrow { animation: vanish 1ms .115s both; }
+</style>
+</head>
+<body>
+<div id="stage">
+
+  <!-- INTRO — "You've got $5 a month for games." / "And this fiver just dropped." -->
+  <section class="scene" id="intro" data-cue="0">
+    <canvas class="px" data-draw="desk" data-title="FIVER" data-dark></canvas>
+    <canvas class="px" data-draw="ground"></canvas>
+    <div class="step" data-cue="0">
+      <canvas class="px type" data-text="YOU'VE GOT" data-cx="67" data-y="36"></canvas>
+      <canvas class="px type" data-text="$5/MONTH" data-scale="2" data-cx="67" data-y="47" style="--d: .45s"></canvas>
+      <canvas class="px type" data-text="FOR GAMES." data-cx="67" data-y="66" style="--d: .9s"></canvas>
+      <canvas class="px pouch" data-draw="pouch" data-x="14" data-y="90" style="--d: .35s"></canvas>
+    </div>
+    <div class="step" data-cue="{cues.fiver}">  <!-- bill lands .33s later, on "fiver" -->
+      <canvas class="px bill" data-draw="bill" data-x="70" data-y="116"></canvas>
+      <div class="fb flash" style="--x: 68; --y: 103; --fw: 48; --fh: 48"><canvas class="px" data-draw="flash"></canvas></div>
+      <div class="zoom"></div>
+      <canvas class="px pop" data-draw="dialog" data-x="10" data-y="148" style="--d: .75s"></canvas>
+    </div>
+  </section>
+
+  <!-- TRAILER — game title in the top bar. The bottom bar (below the scrubber) is left empty for the transcript. -->
+  <section class="scene clip" id="trailer" data-cue="{cues.trailer}">
+    <video id="video" preload="auto" playsinline></video>
+    <canvas class="px" data-draw="screen"></canvas>
+    <div class="scrub"></div>
+    <div data-at="0.3">
+      <canvas class="px type" data-text="{title1}" data-bold data-color="w" data-cx="67" data-y="26"></canvas>
+      <canvas class="px type" data-text="{title2}" data-bold data-color="w" data-cx="67" data-y="37" style="--d: .7s"></canvas>
+    </div>
+  </section>
+
+  <!-- OUTRO — "Go to Steam. Search '…'. Wishlist it, cart it, and for $X buy it."
+       Steam UI coordinates (--sx/--sy/--cx/--cy) are Steam pixels inside the 242×400 window content area. -->
+  <section class="scene" id="outro" data-cue="{cues.outro}">
+    <div class="icon">
+      <canvas class="px logo" data-draw="steamlogo" data-x="51" data-y="94"></canvas>
+      <canvas class="px" data-text="STEAM" data-color="w" data-cx="67" data-y="130"></canvas>
+      <canvas class="px sel" data-text="STEAM" data-bg="w" data-cx="67" data-y="130"></canvas>
+    </div>
+    <div class="zoom2"></div>
+
+    <div class="win">
+      <canvas class="px" data-draw="desk" data-clear data-title="STEAM"></canvas>
+      <div class="steam">
+        <div class="box sbar" style="--sx: 6; --sy: 6; --sw: 230; --sh: 24"></div>
+        <canvas class="st ph" data-st="search the store" data-fs="12" data-italic data-col="#0e1c25" data-sx="13" data-sy="12"></canvas>
+        <canvas class="st q" data-st="{name}" data-fs="12" data-maxw="216" data-col="#fff" data-sx="13" data-sy="12"></canvas>
+
+        <div class="suggest">
+          <div class="box" style="--sx: 6; --sy: 30; --sw: 230; --sh: 50; background: #3d4450"></div>
+          <div class="box row" style="--sx: 6; --sy: 30; --sw: 230; --sh: 50; background: #5c6d86"></div>
+          <canvas class="st" data-img data-w="64" data-h="30" data-sx="10" data-sy="40"></canvas>
+          <canvas class="st" data-st="{storeTitle}" data-fs="11" data-fw="bold" data-lh="13" data-maxw="150" data-col="#fff" data-sx="82" data-sy="38"></canvas>
+          <canvas class="st" data-st="{price}" data-fs="11" data-col="#c7d5e0" data-sx="82" data-sy="64"></canvas>
+        </div>
+
+        <div class="store">
+          <canvas class="st" data-st="{storeTitle}" data-fs="19" data-lh="22" data-maxw="226" data-col="#fff" data-sx="8" data-sy="40"></canvas>
+          <canvas class="st" data-img data-w="242" data-h="113" data-sx="0" data-sy="94"></canvas>
+          <div class="btn wish" style="--cx: 121; --cy: 246">
+          <span class="crop n" style="--x0: 7; --y0: 7; --bw: 152; --bh: 32; --iw: 159"><img src="../../assets/Add%20to%20your%20wishlist.png" alt=""></span>
+          <span class="crop h" style="--x0: 7; --y0: 8; --bw: 161; --bh: 32; --iw: 174"><img src="../../assets/Add%20to%20your%20wishlist%20(Mouse%20Hover).png" alt=""></span>
+        </div>
+          <canvas class="st wishnote" data-st="✓ On Wishlist" data-fs="11" data-col="#66c0f4" data-scx="121" data-sy="266"></canvas>
+          <div class="box buybox" style="--sx: 6; --sy: 288; --sw: 230; --sh: 96"></div>
+          <canvas class="st" data-st="Buy {name}" data-fs="13" data-maxw="214" data-col="#fff" data-sx="14" data-sy="298"></canvas>
+          <div class="box disc" style="--sx: 14; --sy: 344; --sw: 34; --sh: 30; background: #4c6b22"></div>
+          <canvas class="st disc" data-st="-{discount}%" data-fs="15" data-fw="bold" data-col="#beee11" data-scx="31" data-sy="351"></canvas>
+          <div class="box" style="--sx: 48; --sy: 344; --sw: 50; --sh: 30; background: #344654"></div>
+          <canvas class="st disc" data-st="{fullPrice}" data-fs="9" data-strike data-col="#738895" data-rx="94" data-sy="347"></canvas>
+          <canvas class="st price" data-st="{price}" data-fs="13" data-col="#beee11" data-rx="94" data-sy="357"></canvas>
+          <div class="btn cartbtn" style="--cx: 173; --cy: 359">
+          <span class="crop n" style="--x0: 6; --y0: 9; --bw: 110; --bh: 30; --iw: 121"><img src="../../assets/Add%20to%20Cart.png" alt=""></span>
+          <span class="crop h" style="--x0: 6; --y0: 8; --bw: 110; --bh: 30; --iw: 123"><img src="../../assets/Add%20to%20Cart%20(Mouse%20Hover).png" alt=""></span>
+        </div>
+        </div>
+
+        <div class="cart">
+          <canvas class="st" data-st="YOUR SHOPPING CART" data-fs="17" data-col="#fff" data-sx="8" data-sy="56"></canvas>
+          <div class="box" style="--sx: 6; --sy: 84; --sw: 230; --sh: 64; background: rgba(0, 0, 0, .25)"></div>
+          <canvas class="st" data-img data-w="88" data-h="41" data-sx="12" data-sy="95"></canvas>
+          <canvas class="st" data-st="{storeTitle}" data-fs="11" data-fw="bold" data-lh="14" data-maxw="124" data-col="#fff" data-sx="108" data-sy="94"></canvas>
+          <canvas class="st" data-st="{price}" data-fs="12" data-col="#fff" data-rx="228" data-sy="128"></canvas>
+          <div class="box" style="--sx: 6; --sy: 160; --sw: 230; --sh: 1; background: #3a4b5c"></div>
+          <canvas class="st" data-st="Estimated total" data-fs="13" data-col="#fff" data-sx="8" data-sy="172"></canvas>
+          <canvas class="st" data-st="{price}" data-fs="15" data-fw="bold" data-col="#fff" data-rx="234" data-sy="170"></canvas>
+          <div class="btn cont" style="--cx: 121; --cy: 218">
+          <span class="crop n" style="--x0: 7; --y0: 8; --bw: 186; --bh: 32; --iw: 201"><img src="../../assets/Continue%20to%20payment.png" alt=""></span>
+          <span class="crop h" style="--x0: 7; --y0: 6; --bw: 186; --bh: 32; --iw: 199"><img src="../../assets/Continue%20to%20payment%20(Mouse%20Hover).png" alt=""></span>
+        </div>
+          <canvas class="st" data-st="Sales tax will be calculated during|checkout where applicable" data-fs="10" data-lh="13" data-align="center" data-col="#8f98a0" data-scx="121" data-sy="246"></canvas>
+        </div>
+      </div>
+    </div>
+
+    <!-- cues: double-click on "Steam", click search on "Search", then each button on "Wishlist" / "cart" / "buy" -->
+    <div class="step s1" data-cue="{cues.steam}"></div><div class="step s2" data-cue="{cues.search}"></div><div class="step s3" data-cue="{cues.wishlist}"></div><div class="step s4" data-cue="{cues.cart}"></div><div class="step s5" data-cue="{cues.buy}"></div>
+    <div class="ptr"><canvas class="px arrow" data-draw="arrow"></canvas><canvas class="px hand" data-draw="hand"></canvas></div>
+  </section>
+
+</div>
+<script src="game.js"></script>
+<script>
+  // Setup only: fill in game.js, draw every sprite/screen into its low-res canvas once, draw the
+  // outro's Steam UI text and thumbnails, and generate the outro pointer path + search typing
+  // keyframes. Nothing here animates; CSS does all the motion.
+  (() => {
+    // game.js → clip length and the {placeholders} in data-* attributes. Media sits next to this
+    // page, in the video's folder (videos/<appid>-<slug>/).
+    const game = window.GAME;
+    const P = { trailer: "trailer.mp4", header: "header.jpg", voice: "voiceover.m4a" };
+    const clip = game.cues.outro - game.cues.trailer;  // the trailer fills the whole GAME section of the voiceover
+    const V = { ...game, title1: game.titleLines[0], title2: game.titleLines[1] ?? "", storeTitle: game.storeLines.join("|") };
+    for (const el of document.querySelectorAll("#stage *")) {
+      for (const a of el.attributes) {
+        if (!a.value.includes("{")) continue;
+        a.value = a.value.replace(/\{([\w.]+)\}/g, (_, k) => {
+          const v = k.split(".").reduce((o, p) => o?.[p], V);
+          if (v === undefined) throw new Error(`game.js is missing ${k}`);
+          return v;
+        });
+      }
+    }
+    document.querySelectorAll('#stage [data-text=""]').forEach((el) => el.remove());  // one-line title
+    if (!game.discount) {  // full price: no badge or strike-through, just the price
+      document.querySelectorAll("#outro .disc").forEach((el) => el.remove());
+      Object.assign(document.querySelector("#outro .price").dataset, { sy: 351, col: "#fff" });
+    }
+    document.title = `${game.id} · ${game.name}`;
+    document.getElementById("video").src = P.trailer;
+    document.getElementById("trailer").style.setProperty("--clip", clip);
+    window.DECK = { ...window.DECK, clipStart: game.clipStart, clipEnd: game.clipStart + clip, voice: P.voice };
+    const loads = [];  // async image draws; src/render_mov.js waits on window.deckReady
+
+    const K = "#000", WH = "#fff";
+    const F = {
+      " ": "00000 00000 00000 00000 00000 00000 00000",
+      A: "01110 10001 10001 11111 10001 10001 10001", B: "11110 10001 10001 11110 10001 10001 11110",
+      C: "01110 10001 10000 10000 10000 10001 01110", D: "11100 10010 10001 10001 10001 10010 11100",
+      E: "11111 10000 10000 11110 10000 10000 11111", F: "11111 10000 10000 11110 10000 10000 10000",
+      G: "01110 10001 10000 10111 10001 10001 01111", H: "10001 10001 10001 11111 10001 10001 10001",
+      I: "01110 00100 00100 00100 00100 00100 01110", J: "00111 00010 00010 00010 00010 10010 01100",
+      K: "10001 10010 10100 11000 10100 10010 10001", L: "10000 10000 10000 10000 10000 10000 11111",
+      M: "10001 11011 10101 10101 10001 10001 10001", N: "10001 10001 11001 10101 10011 10001 10001",
+      O: "01110 10001 10001 10001 10001 10001 01110", P: "11110 10001 10001 11110 10000 10000 10000",
+      Q: "01110 10001 10001 10001 10101 10010 01101", R: "11110 10001 10001 11110 10100 10010 10001",
+      S: "01111 10000 10000 01110 00001 00001 11110", T: "11111 00100 00100 00100 00100 00100 00100",
+      U: "10001 10001 10001 10001 10001 10001 01110", V: "10001 10001 10001 10001 10001 01010 00100",
+      W: "10001 10001 10001 10101 10101 10101 01010", X: "10001 10001 01010 00100 01010 10001 10001",
+      Y: "10001 10001 01010 00100 00100 00100 00100", Z: "11111 00001 00010 00100 01000 10000 11111",
+      0: "01110 10001 10011 10101 11001 10001 01110", 1: "00100 01100 00100 00100 00100 00100 01110",
+      2: "01110 10001 00001 00010 00100 01000 11111", 3: "11111 00010 00100 00010 00001 10001 01110",
+      4: "00010 00110 01010 10010 11111 00010 00010", 5: "11111 10000 11110 00001 00001 10001 01110",
+      6: "00110 01000 10000 11110 10001 10001 01110", 7: "11111 00001 00010 00100 01000 01000 01000",
+      8: "01110 10001 10001 01110 10001 10001 01110", 9: "01110 10001 10001 01111 00001 00010 01100",
+      $: "00100 01111 10100 01110 00101 11110 00100", ".": "00000 00000 00000 00000 00000 01100 01100",
+      ",": "00000 00000 00000 00000 01100 00100 01000", "'": "01100 00100 01000 00000 00000 00000 00000",
+      '"': "01010 01010 01010 00000 00000 00000 00000", ":": "00000 01100 01100 00000 01100 01100 00000",
+      "/": "00000 00001 00010 00100 01000 10000 00000", "-": "00000 00000 00000 11111 00000 00000 00000",
+      "!": "00100 00100 00100 00100 00100 00000 00100", "?": "01110 10001 00001 00010 00100 00000 00100",
+      ">": "01000 00100 00010 00001 00010 00100 01000",
+    };
+    const G = Object.fromEntries(Object.entries(F).map(([c, s]) => [c, s.split(" ")]));
+    const tw = (s, sc = 1) => (s.length * 6 - 1) * sc;
+    const rect = (c, x, y, w, h, col = K) => { c.fillStyle = col; c.fillRect(x, y, w, h); };
+    const box = (c, x, y, w, h, col = K) => { rect(c, x, y, w, 1, col); rect(c, x, y + h - 1, w, 1, col); rect(c, x, y, 1, h, col); rect(c, x + w - 1, y, 1, h, col); };
+    const text = (c, s, x, y, col = K, sc = 1, bold = false) => {
+      c.fillStyle = col;
+      [...s].forEach((ch, i) => (G[ch] || G["?"]).forEach((row, r) => [...row].forEach((b, k) => {
+        if (b === "1") { c.fillRect(x + (i * 6 + k) * sc, y + r * sc, sc, sc); if (bold) c.fillRect(x + (i * 6 + k) * sc + 1, y + r * sc, sc, sc); }
+      })));
+    };
+    const BAYER = [[0, 8, 2, 10], [12, 4, 14, 6], [3, 11, 1, 9], [15, 7, 13, 5]];
+    const dither = (c, x, y, w, h, level, col = K) => {  // level: 0..16 pixels in 16 set
+      c.fillStyle = col;
+      for (let j = y; j < y + h; j++) for (let i = x; i < x + w; i++) if (BAYER[j & 3][i & 3] < level) c.fillRect(i, j, 1, 1);
+    };
+    const map = (c, rows, x, y) => rows.forEach((row, j) => [...row].forEach((ch, i) => {
+      if (ch === "#") rect(c, x + i, y + j, 1, 1, K); else if (ch === "o") rect(c, x + i, y + j, 1, 1, WH);
+    }));
+    // A System-7-ish window: drop shadow, striped title bar, close box, centred title.
+    const windowAt = (c, x, y, w, h, title) => {
+      rect(c, x + 1, y + 1, w, h, K); rect(c, x, y, w, h, WH); box(c, x, y, w, h);
+      rect(c, x, y + 11, w, 1);
+      for (let r = 2; r <= 9; r += 2) rect(c, x + 2, y + r, w - 4, 1);
+      rect(c, x + 6, y + 1, 11, 10, WH); box(c, x + 7, y + 2, 9, 8);
+      const t = tw(title), tx = x + Math.floor((w - t) / 2);
+      rect(c, tx - 3, y + 1, t + 6, 10, WH); text(c, title, tx, y + 3);
+    };
+
+    const D = {
+      desk: { w: 135, h: 240, draw(c, el) {
+        if (el.hasAttribute("data-dark")) {  // just the window on black, like TRAILER.MOV
+          rect(c, 0, 0, 135, 240, K);
+        } else if (!el.hasAttribute("data-clear")) {
+          rect(c, 0, 0, 135, 240, WH); dither(c, 0, 0, 135, 240, 8);
+          rect(c, 0, 0, 135, 10, WH); rect(c, 0, 10, 135, 1);
+          text(c, "FILE EDIT VIEW", 5, 2); text(c, "$5.00", 130 - tw("$5.00"), 2);
+        }
+        windowAt(c, 5, 16, 123, 213, el.dataset.title);
+      } },
+      ground: { w: 135, h: 240, draw(c) { rect(c, 6, 138, 121, 1); dither(c, 6, 139, 121, 7, 4); } },
+      pouch: { w: 44, h: 48, draw(c) {
+        const cx = 22, cy = 30, r = 17.5, inside = (x, y) => {
+          const body = (x - cx) ** 2 + (y - cy) ** 2 <= r * r;
+          const neck = y >= 10 && y <= 14 && Math.abs(x - cx + .5) <= 6;
+          const top = ((x - cx + .5) / 10) ** 2 + ((y - 5.5) / 5.5) ** 2 <= 1;
+          return body || neck || top;
+        };
+        for (let y = 0; y < 48; y++) for (let x = 0; x < 44; x++) {
+          if (!inside(x, y)) continue;
+          const edge = !inside(x - 1, y) || !inside(x + 1, y) || !inside(x, y - 1) || !inside(x, y + 1);
+          let col = WH;
+          if (edge) col = K;
+          else if (y >= 11 && y <= 13) col = (x + y) % 3 ? K : WH;                   // rope
+          else if ((x - cx) * .6 + (y - cy) * .8 > 9 && y > 14) col = BAYER[y & 3][x & 3] < 8 ? K : WH;  // shade
+          else if (y < 10 && (x - cx) > 4) col = BAYER[y & 3][x & 3] < 8 ? K : WH;
+          rect(c, x, y, 1, 1, col);
+        }
+        text(c, "$5", 11, 24, K, 2);
+      } },
+      bill: { w: 44, h: 22, draw(c) {
+        rect(c, 0, 0, 44, 22, WH); box(c, 0, 0, 44, 22);
+        dither(c, 2, 2, 40, 18, 6); rect(c, 4, 4, 36, 14, WH); box(c, 3, 3, 38, 16);
+        text(c, "5", 5, 6); text(c, "5", 34, 9);
+        for (let y = 0; y < 22; y++) for (let x = 12; x < 32; x++) {
+          const d = ((x - 21.5) / 7.5) ** 2 + ((y - 10.5) / 6.5) ** 2;
+          if (d <= 1) rect(c, x, y, 1, 1, d > .72 ? K : (BAYER[y & 3][x & 3] < 3 ? K : WH));
+        }
+        text(c, "$", 19, 7);
+      } },
+      flash: { w: 192, h: 48, draw(c) {
+        const cx = 23.5, cy = 23.5, ray = (f, r0, r1, n) => {
+          for (let k = 0; k < n; k++) {
+            const a = (k / n) * Math.PI * 2 + Math.PI / 8;
+            for (let r = r0; r <= r1; r++) rect(c, f * 48 + Math.round(cx + Math.cos(a) * r), Math.round(cy + Math.sin(a) * r), 1, 1);
+          }
+        };
+        ray(0, 13, 16, 8); ray(1, 15, 20, 8); ray(2, 20, 22, 8); ray(3, 23, 23, 8);
+      } },
+      dialog: { w: 115, h: 41, draw(c) {
+        rect(c, 0, 0, 115, 41, WH); box(c, 0, 0, 115, 41); box(c, 2, 2, 111, 37); box(c, 3, 3, 109, 35);
+        for (const [l, y] of [["THIS FIVER", 11], ["JUST DROPPED", 23]]) text(c, l, Math.floor((115 - tw(l) - 1) / 2), y, K, 1, true);
+      } },
+      screen: { w: 135, h: 240, draw(c) {
+        rect(c, 0, 0, 135, 240, K);
+        c.clearRect(0, 82, 135, 76);
+        rect(c, 0, 69, 135, 13, WH);
+        for (let r = 71; r <= 79; r += 2) rect(c, 2, r, 131, 1, K);
+        rect(c, 5, 70, 11, 11, WH); box(c, 6, 71, 9, 9, K);
+        const t = "TRAILER.MOV", x = Math.floor((135 - tw(t)) / 2);
+        rect(c, x - 3, 70, tw(t) + 6, 11, WH); text(c, t, x, 72, K);
+        rect(c, 0, 82, 1, 77, WH); rect(c, 134, 82, 1, 77, WH); rect(c, 0, 158, 135, 1, WH);
+        const mmss = (s) => `${Math.floor(s / 60)}:${String(Math.floor(s % 60)).padStart(2, "0")}`, end = mmss(game.clipStart + clip);
+        text(c, mmss(game.clipStart), 3, 162, WH); text(c, end, 132 - tw(end), 162, WH); box(c, 30, 163, 75, 5, WH);
+      } },
+      arrow: { w: 11, h: 17, draw(c) {
+        map(c, ["#..........", "##.........", "#o#........", "#oo#.......", "#ooo#......", "#oooo#.....", "#ooooo#....", "#oooooo#...",
+                "#ooooooo#..", "#oooooooo#.", "#ooooo#####", "#oo#oo#....", "#o#.#oo#...", "##..#oo#...", "#....#oo#..", ".....#oo#..", "......##..."], 0, 0);
+      } },
+      hand: { w: 16, h: 16, draw(c) {  // pointing hand; fingertip at x 6–7 (hotspot offset in CSS)
+        map(c, ["......##........", ".....#oo#.......", ".....#oo#.......", ".....#oo#.......", ".....#oo###.....", ".....#oo#oo###..",
+                ".##..#oo#oo#oo##", "#oo##oooooooooo#", "#ooo#oooooooooo#", ".#oooooooooooo#.", "..#ooooooooooo#.", "..#oooooooooo#..",
+                "...#ooooooooo#..", "...#oooooooo#...", "....#ooooooo#...", "....#########..."], 0, 0);
+      } },
+      steamlogo: { w: 32, h: 32, draw(c) {  // assets/ Steam logo, shrunk to a 32×32 desktop icon
+        const img = new Image();
+        loads.push(new Promise((done) => {
+          img.onload = () => {
+            const mid = document.createElement("canvas"); mid.width = mid.height = 256;
+            const m = mid.getContext("2d"); m.imageSmoothingQuality = "high"; m.drawImage(img, 0, 0, 256, 256);
+            c.imageSmoothingQuality = "high"; c.drawImage(mid, 0, 0, 32, 32);
+            done();
+          };
+          img.onerror = done;
+        }));
+        img.src = "../../assets/Steam_icon_logo.svg.png";
+      } },
+    };
+
+    for (const el of document.querySelectorAll("canvas.px")) {
+      const c = el.getContext("2d");
+      if (el.dataset.text) {
+        const s = el.dataset.text, sc = +(el.dataset.scale || 1);
+        const bold = el.hasAttribute("data-bold");
+        el.width = tw(s, sc) + (bold ? 1 : 0); el.height = 7 * sc;
+        if (el.dataset.bg) rect(c, 0, 0, el.width, el.height, WH);
+        text(c, s, 0, 0, el.dataset.color === "w" ? WH : K, sc, bold);
+        el.style.setProperty("--n", s.length);
+        const x = el.dataset.cx ? +el.dataset.cx - Math.floor(el.width / 2) : el.dataset.x;
+        if (x !== undefined) el.style.setProperty("--x", x);
+      } else {
+        const d = D[el.dataset.draw];
+        if (d.w) { el.width = d.w; el.height = d.h; }
+        d.draw(el.getContext("2d"), el);
+        if (el.dataset.x) el.style.setProperty("--x", el.dataset.x);
+      }
+      if (el.dataset.y) el.style.setProperty("--y", el.dataset.y);
+      el.style.setProperty("--w", el.width);
+      el.style.setProperty("--h", el.height);
+    }
+
+    // Steam UI text at Steam's 1× size (normal anti-aliasing), positioned in Steam pixels.
+    // data-st lines split on "|"; data-rx = right edge, data-scx = centre, data-maxw shrinks to fit.
+    const setPos = (el, x, y) => { el.style.setProperty("--sx", Math.round(x)); el.style.setProperty("--sy", y); };
+    const sfont = (el, size) => `${el.hasAttribute("data-italic") ? "italic " : ""}${el.dataset.fw || "normal"} ${size}px Arial, Helvetica, sans-serif`;
+    for (const el of document.querySelectorAll("canvas.st[data-st]")) {
+      const c = el.getContext("2d"), lines = el.dataset.st.split("|");
+      let size = +el.dataset.fs;
+      const widest = () => { c.font = sfont(el, size); return Math.max(...lines.map((l) => c.measureText(l).width)); };
+      while (widest() > (+el.dataset.maxw || Infinity)) size--;
+      el.dataset.fs = size;  // the search typing below measures at the shrunk size
+      const lh = +(el.dataset.lh || Math.round(size * 1.25));
+      el.width = Math.ceil(widest()) + 1;
+      el.height = lh * (lines.length - 1) + Math.ceil(size * 1.25);
+      c.font = sfont(el, size); c.textBaseline = "top"; c.fillStyle = el.dataset.col;
+      lines.forEach((l, i) => {
+        const w = c.measureText(l).width, x = el.dataset.align === "center" ? Math.round((el.width - w) / 2) : 0;
+        c.fillText(l, x, i * lh);
+        if (el.hasAttribute("data-strike")) c.fillRect(x, i * lh + Math.round(size * .55), Math.ceil(w), 1);
+      });
+      const x = el.dataset.rx ? +el.dataset.rx - el.width : el.dataset.scx ? +el.dataset.scx - el.width / 2 : +el.dataset.sx;
+      setPos(el, x, +el.dataset.sy);
+      el.style.setProperty("--w", el.width); el.style.setProperty("--h", el.height);
+    }
+
+    // Thumbnails: the Steam header image drawn small (cover-cropped), or a trailer frame at clipStart
+    // if header.jpg hasn't been downloaded.
+    const thumbs = [...document.querySelectorAll("canvas.st[data-img]")];
+    for (const el of thumbs) {
+      el.width = +el.dataset.w; el.height = +el.dataset.h;
+      setPos(el, +el.dataset.sx, +el.dataset.sy);
+      el.style.setProperty("--w", el.width); el.style.setProperty("--h", el.height);
+    }
+    const cover = (src, w, h) => {
+      for (const el of thumbs) {
+        const c = el.getContext("2d"), s = Math.min(w / el.width, h / el.height);
+        const sw = el.width * s, sh = el.height * s;
+        c.imageSmoothingQuality = "high";
+        c.drawImage(src, (w - sw) / 2, (h - sh) / 2, sw, sh, 0, 0, el.width, el.height);
+      }
+    };
+    loads.push(new Promise((done) => {
+      const img = new Image();
+      img.onload = () => { cover(img, img.naturalWidth, img.naturalHeight); done(); };
+      img.onerror = () => {
+        const v = document.createElement("video");
+        v.muted = true; v.preload = "auto"; v.src = P.trailer;
+        v.addEventListener("loadeddata", () => { v.currentTime = game.clipStart; }, { once: true });
+        v.addEventListener("seeked", () => { cover(v, v.videoWidth, v.videoHeight); done(); }, { once: true });
+        v.addEventListener("error", done, { once: true });
+      };
+      img.src = P.header;
+    }));
+    window.deckReady = Promise.all(loads);
+
+    // Search typing: reveal one character at a time at its real (proportional) width.
+    const TYPE_START = .125, TYPE_STEP = .0175;  // seconds after the Search click; per character
+    const q = document.querySelector("#outro .q"), qs = q.dataset.st, qc = q.getContext("2d");
+    const TYPED = TYPE_START + qs.length * TYPE_STEP;  // last key; the suggestion is picked .15s later
+    document.getElementById("outro").style.setProperty("--typed", TYPED);
+    qc.font = sfont(q, +q.dataset.fs);
+    let css = "@keyframes type-q {";
+    for (let i = 0; i <= qs.length; i++) {
+      const cut = (1 - Math.min(1, qc.measureText(qs.slice(0, i)).width / q.width)) * 100;
+      css += ` ${((i / qs.length) * 100).toFixed(2)}% { clip-path: inset(0 ${cut.toFixed(2)}% 0 0); }`;
+    }
+    css += ` }\n#outro:has(.s2.on) .q { animation: type-q ${(qs.length * TYPE_STEP).toFixed(3)}s ${TYPE_START}s steps(1, end) both; }\n`;
+
+    // Pointer path: waypoints [seconds, x, y] (arrow tip, screen pixels) per click; 24fps, eased out.
+    const REST = [104, 196], ICON = [70, 112], SEARCH = [36, 37], RESULT = [76, 56], WISH = [68, 152], CART = [94, 208], CONT = [68, 138];
+    const PATHS = [
+      [[0, ...REST], [.125, ...ICON]],
+      [[0, ...ICON], [.1, ...SEARCH], [TYPED + .075, ...SEARCH], [TYPED + .15, ...RESULT]],
+      [[0, ...RESULT], [.115, ...WISH]],
+      [[0, ...WISH], [.115, ...CART]],
+      [[0, ...CART], [.115, ...CONT]],
+    ];
+    const at = (x, y) => `translate(calc(${x} * var(--px)), calc(${y} * var(--px)))`;
+    css += `#outro .ptr { transform: ${at(...REST)}; }\n`;
+    PATHS.forEach((wp, k) => {
+      const T = wp.at(-1)[0], n = Math.round(T * 24);
+      css += `@keyframes ptr${k + 1} {`;
+      for (let i = 0; i <= n; i++) {
+        const t = (i / n) * T;
+        let j = 0;
+        while (j < wp.length - 2 && t > wp[j + 1][0]) j++;
+        const [t0, x0, y0] = wp[j], [t1, x1, y1] = wp[j + 1];
+        const u = 1 - (1 - Math.min(1, Math.max(0, (t - t0) / (t1 - t0)))) ** 3;
+        css += ` ${((i / n) * 100).toFixed(2)}% { transform: ${at(Math.round(x0 + (x1 - x0) * u), Math.round(y0 + (y1 - y0) * u))}; }`;
+      }
+      css += ` }\n#outro:has(.s${k + 1}.on) .ptr { animation: ptr${k + 1} ${T}s steps(1, end) both; }\n`;
+    });
+    document.head.insertAdjacentHTML("beforeend", `<style>${css}</style>`);
+
+    // SFX, synthesized with Web Audio (no sound files). Each click-step schedules its sounds at the
+    // same offsets as its CSS animation (seconds after the click) — keep them in sync. Leaving a
+    // scene cuts anything still pending. The deck click that reveals a step unlocks audio.
+    let ctx, live = [];
+    let seed = 7;
+    const rnd = () => ((seed = (seed * 16807) % 2147483647) / 2147483647);  // fixed seed: same jingle every time
+    const out = (node, t, gain, decay) => {
+      const g = ctx.createGain();
+      g.gain.setValueAtTime(gain, t); g.gain.exponentialRampToValueAtTime(.001, t + decay);
+      node.connect(g).connect(ctx.destination);
+      return g;
+    };
+    const noise = (t, dur) => {
+      const buf = ctx.createBuffer(1, Math.ceil(ctx.sampleRate * dur), ctx.sampleRate), d = buf.getChannelData(0);
+      for (let i = 0; i < d.length; i++) d[i] = Math.random() * 2 - 1;
+      const src = ctx.createBufferSource();
+      src.buffer = buf; src.start(t); live.push(src);
+      return src;
+    };
+    const filtered = (src, type, freq, q = 1) => {
+      const f = ctx.createBiquadFilter();
+      f.type = type; f.frequency.value = freq; f.Q.value = q;
+      src.connect(f);
+      return f;
+    };
+    const tone = (t, freq, dur, type = "sine") => {
+      const o = ctx.createOscillator();
+      o.type = type; o.frequency.setValueAtTime(freq, t); o.start(t); o.stop(t + dur); live.push(o);
+      return o;
+    };
+    const burst = (t, dur, freq, q, gain) => out(filtered(noise(t, dur), "bandpass", freq, q), t, gain, dur);
+
+    // mouse: switch press + softer release; keyboard: one tick per character
+    const click = (t) => { burst(t, .014, 3200, 1.2, .9); burst(t + .045, .01, 4200, 1.5, .35); };
+    const key = (t, i) => burst(t, .022, 1500 + ((i * 397) % 900), .9, .35 + ((i * 131) % 20) / 100);
+    // coin bag: a leather thud, then metal pings (inharmonic partials) that thin out as the coins settle
+    const coinBag = (t) => {
+      const body = tone(t, 120, .25);
+      body.frequency.exponentialRampToValueAtTime(42, t + .14);
+      out(body, t, .9, .22);
+      out(filtered(noise(t, .1), "lowpass", 500), t, .7, .1);
+      seed = 7;
+      for (let i = 0; i < 16; i++) {
+        const at = t + .006 + (i / 16) ** 1.7 * .45 + rnd() * .02, f = 2400 + rnd() * 2800, g = (.22 - i * .009) * (.6 + rnd() * .4);
+        [[1, 1], [2.76, .45], [5.4, .2]].forEach(([m, k]) => out(tone(at, f * m, .25), at, g * k, .07 + rnd() * .14));
+      }
+    };
+    // fiver: paper whoosh while it falls, a slap on landing, a lighter one on the little bounce
+    const fiver = (t, land, bounce) => {
+      const w = filtered(noise(t, land), "bandpass", 700, .8);
+      w.frequency.exponentialRampToValueAtTime(1900, t + land);
+      const g = ctx.createGain();
+      g.gain.setValueAtTime(.001, t); g.gain.exponentialRampToValueAtTime(.22, t + land * .9); g.gain.linearRampToValueAtTime(0, t + land);
+      w.connect(g).connect(ctx.destination);
+      out(filtered(noise(t + land, .06), "bandpass", 1100, .7), t + land, .75, .06);
+      out(filtered(noise(t + bounce, .04), "bandpass", 1400, .7), t + bounce, .3, .04);
+    };
+
+    // Per scene, one handler per click-step (in order). Intro: pouch-in (.35s delay, lands at 80% of
+    // .42s) and bill-in (lands at 57% of .58s, bounces back down at 86%). Outro: double-click the icon;
+    // search-bar click + typing + suggestion click; each button's press.
+    const SFX = {
+      intro: [
+        (t) => coinBag(t + .35 + .42 * .8),
+        (t) => fiver(t, .58 * .57, .58 * .86),
+      ],
+      outro: [
+        (t) => { click(t + .14); click(t + .19); },
+        (t) => { click(t + .11); [...qs].forEach((ch, i) => { if (ch !== " ") key(t + TYPE_START + (i + 1) * TYPE_STEP, i); }); click(t + TYPED + .175); },
+        (t) => click(t + .15),
+        (t) => click(t + .15),
+        (t) => click(t + .15),
+      ],
+    };
+    for (const [id, handlers] of Object.entries(SFX)) {
+      const scene = document.getElementById(id), steps = [...scene.querySelectorAll(".step")];
+      new MutationObserver((muts) => {
+        if (window.sfxOff) return;
+        for (const m of muts) {
+          const el = m.target;
+          if (el === scene && !scene.classList.contains("active")) {
+            live.forEach((src) => { try { src.stop(); } catch {} });
+            live = [];
+            continue;
+          }
+          if (!el.classList.contains("step") || !el.classList.contains("on") || /\bon\b/.test(m.oldValue || "")) continue;
+          ctx ??= new AudioContext();
+          ctx.resume();
+          handlers[steps.indexOf(el)]?.(ctx.currentTime + .01);
+        }
+      }).observe(scene, { subtree: true, attributes: true, attributeFilter: ["class"], attributeOldValue: true });
+    }
+
+    // For render_mov.js: bounce every step's sounds offline at its data-cue (same handlers,
+    // sample-accurate) and return 16-bit stereo PCM as base64. Switches the live sounds off for good.
+    window.renderSfx = async (seconds, rate = 48000) => {
+      window.sfxOff = true;
+      ctx = new OfflineAudioContext(2, Math.ceil(seconds * rate), rate);
+      for (const [id, handlers] of Object.entries(SFX)) {
+        document.getElementById(id).querySelectorAll(".step").forEach((el, i) => handlers[i]?.(+el.dataset.cue));
+      }
+      const buf = await ctx.startRendering(), pcm = new Int16Array(buf.length * 2);
+      [0, 1].forEach((ch) => buf.getChannelData(ch).forEach((v, i) => { pcm[i * 2 + ch] = Math.max(-1, Math.min(1, v)) * 32767; }));
+      const bytes = new Uint8Array(pcm.buffer);
+      let bin = "";
+      for (let i = 0; i < bytes.length; i += 0x8000) bin += String.fromCharCode(...bytes.subarray(i, i + 0x8000));
+      return btoa(bin);
+    };
+  })();
+</script>
+<script src="deck.js"></script>
+</body>
+</html>

@@ -1,0 +1,124 @@
+{
+  "steam_id": 4370860,
+  "title": "Black Plague",
+  "release_date": "Sep 10, 2026",
+  "developers": [
+    "Edraal Games"
+  ],
+  "publishers": [
+    "Edraal Games"
+  ],
+  "contact": {
+    "support_email": null,
+    "support_url": "https://discord.gg/wWmHsqZTJM",
+    "website": null
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 499,
+    "final_price_usd_cents": 314,
+    "discount_percent": 37,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "A fast roguelite survival chaos where you destroy endless plague hordes, stack insane upgrades, and break the rules of power.",
+    "about": "<p class=\"bb_paragraph\" >Step into a dark and unforgiving world where danger never stops moving.</p><p class=\"bb_paragraph\" >Face relentless waves of enemies in a fast-paced arena experience where every second matters. Choose your upgrades wisely, shape your build, and create powerful combinations to survive longer with each run.</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4370860/extras/dbb78ce463ed834e928b2d33504d304b.poster.avif?t=1789066993\" width=1170 height=658 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4370860/extras/dbb78ce463ed834e928b2d33504d304b.webm?t=1789066993\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4370860/extras/dbb78ce463ed834e928b2d33504d304b.mp4?t=1789066993\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" >Every attempt is different. Adapt to unpredictable threats, push your limits, and discover new ways to dominate the battlefield.</p><p class=\"bb_paragraph\" >Whether you prefer aggressive playstyles or strategic survival, the choice is yours, but one mistake can cost everything.</p><p class=\"bb_paragraph\" ><strong>Key Features:</strong></p><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" >Fast-paced arena combat</p></li><li><p class=\"bb_paragraph\" >Endless enemy waves</p></li><li><p class=\"bb_paragraph\" >Build-defining upgrades and synergies</p></li><li><p class=\"bb_paragraph\" >High replayability</p></li><li><p class=\"bb_paragraph\" >Dark and atmospheric world</p></li></ul><p class=\"bb_paragraph\" >How long can you survive?</p>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4370860/ebbd6341c8d86b4f7bc27921ce97a422569ded34/header.jpg?t=1789066993",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4370860/ac42743f40bb2556d037cdff3f2dada0f49f75ff/ss_ac42743f40bb2556d037cdff3f2dada0f49f75ff.1920x1080.jpg?t=1789066993",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4370860/13c2ca1bb4e304dacfc116072fa6c75910b5cb00/ss_13c2ca1bb4e304dacfc116072fa6c75910b5cb00.1920x1080.jpg?t=1789066993",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4370860/2ce2997865f1679583d71923427db618f9786d38/ss_2ce2997865f1679583d71923427db618f9786d38.1920x1080.jpg?t=1789066993",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4370860/0bba34189fc933746702c9825679a0544d00991f/ss_0bba34189fc933746702c9825679a0544d00991f.1920x1080.jpg?t=1789066993",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4370860/8e880065f5542c07bfd0a4b93b41be324f1791a4/ss_8e880065f5542c07bfd0a4b93b41be324f1791a4.1920x1080.jpg?t=1789066993",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4370860/b55ebfe4ff3fccfebeaedb6f7c6924d6e6f0073d/ss_b55ebfe4ff3fccfebeaedb6f7c6924d6e6f0073d.1920x1080.jpg?t=1789066993",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4370860/ab5eae91718f2c02e283b2110280267b7d6ea2d6/ss_ab5eae91718f2c02e283b2110280267b7d6ea2d6.1920x1080.jpg?t=1789066993",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4370860/b30bd3b434c9fd3ea063731e5257df89d0d063b3/ss_b30bd3b434c9fd3ea063731e5257df89d0d063b3.1920x1080.jpg?t=1789066993",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4370860/6a2035cc3d8fd43c8d884fd2d268663632410de0/ss_6a2035cc3d8fd43c8d884fd2d268663632410de0.1920x1080.jpg?t=1789066993",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4370860/c65d1bde31139229ee2c0a360f24e28f44771515/ss_c65d1bde31139229ee2c0a360f24e28f44771515.1920x1080.jpg?t=1789066993"
+    ],
+    "trailers": [
+      {
+        "name": "Black Plague Trailer",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/4370860/731642263/f7bd1613fb40d68ed7e59cf7cfcf6c1c46037578/1779745146/dash_h264.mpd?t=1779745652",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257343029/a2b52a7e1627d19ad3e0e37266fe83677694f9e9/movie_600x337.jpg?t=1779745652"
+      }
+    ]
+  },
+  "genres": [
+    "Action",
+    "Casual",
+    "Indie",
+    "Strategy"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+  },
+  "controller_support": "full",
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [
+      5
+    ],
+    "notes": "This game contains stylized fantasy and cartoon violence. Players fight against waves of enemies using weapons and abilities, with combat effects that are non-realistic and visually stylized. There is no graphic violence, gore, sexual content, drug or alcohol use, or depiction of self-harm."
+  },
+  "required_age": 0,
+  "dlc_count": 1,
+  "reviews": {
+    "total_reviews": 12,
+    "total_positive": 12,
+    "total_negative": 0,
+    "review_score_desc": "Positive",
+    "sample": [
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 82,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "DRBY",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561198637390009/",
+        "text": "Honestly, this game is pure, unadulterated brain rot in the best way possible! It’s straight-up Vampire Survivors energy, you drop into the arena, thousands of plague hordes swarm the screen, and you just melt everything in sight with insane upgrade synergies. No jump scares, no puzzle solving, no listening for footsteps in the dark just pure action and absolute carnage. That moment when your build finally clicks and you turn the whole screen into a walking particle effect is beyond satisfying. If you're looking for a top tier bullet-heaven roguelite to turn off your brain and sink hours into, don't sleep on this one. Absolute steal!"
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 117,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "Berries",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561198640142626/",
+        "text": "Really fun and relaxing to play"
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 78,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "GuesWho",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561198720563557/",
+        "text": "I absolutely loved this game. The combat feels really satisfying, and I had a lot of fun experimenting with different upgrades and builds. Things can get insanely chaotic later on, which I really enjoyed.\nThe dark medieval atmosphere and pixel art fit the game perfectly. I honestly had a great time playing it and definitely want to play more."
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 226,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "Mila Alba",
+        "reviewer_profile_url": "https://steamcommunity.com/id/tehpredatorz132/",
+        "text": "It's got some charm. Nice time waster. Can tell they put effort in. Support the dev!"
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 80,
+        "written_during_early_access": true,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "SüslüKangal",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561199547096429/",
+        "text": "It turned out to be more fun than I expected. I tried a few different weapons and builds, and I got really hooked. I especially like trying different things in every run. It's pretty fun so far, definitely worth checking out.\n"
+      }
+    ]
+  }
+}

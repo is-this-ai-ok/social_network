@@ -1,0 +1,72 @@
+{
+  "steam_id": 3105970,
+  "title": "ArmedAbyss",
+  "release_date": "Sep 11, 2026",
+  "developers": [
+    "GUO NINGNING"
+  ],
+  "publishers": [
+    "GUO NINGNING"
+  ],
+  "contact": {
+    "support_email": "gnn6688@gmail.com",
+    "support_url": null,
+    "website": null
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 399,
+    "final_price_usd_cents": 399,
+    "discount_percent": 0,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "Defeat monsters in the area and collect items and gear. Upgrade your stats and gear. Defeat the final boss.",
+    "about": "<p class=\"bb_paragraph\" >This is an action-packed shooting game with unlimited ammo and a variety of skills to enhance your firepower.</p><p class=\"bb_paragraph\" >Game Features:</p><p class=\"bb_paragraph\" >Collect valuable items, weapons, and equipment throughout the levels.</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3105970/extras/91170ad9ffd68686eef92dfa51438647.avif?t=1789171525\" data-big-src=https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3105970/extras_big/91170ad9ffd68686eef92dfa51438647.avif?t=1789171525 width=1560 height=878 /></span></p><p class=\"bb_paragraph\" >Sell items to obtain resources and upgrade your damage and skills.</p><p class=\"bb_paragraph\" >Defeat various bosses.</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3105970/extras/c39f3740f8b17c823356cedcf1ce0450.avif?t=1789171525\" data-big-src=https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3105970/extras_big/c39f3740f8b17c823356cedcf1ce0450.webp?t=1789171525 width=1560 height=876 /></span></p>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3105970/2ba05aa0dddd232c4d6bf64e08344d442254a605/header.jpg?t=1789171525",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3105970/f01f1fd3f3b3534e3aafeec484c369618105446b/ss_f01f1fd3f3b3534e3aafeec484c369618105446b.1920x1080.jpg?t=1789171525",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3105970/b54eee5e40c6d0c33ee749d6afea8bb58d3da178/ss_b54eee5e40c6d0c33ee749d6afea8bb58d3da178.1920x1080.jpg?t=1789171525",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3105970/8de4e70b6ff80abf726efef90785e1b2be04ebac/ss_8de4e70b6ff80abf726efef90785e1b2be04ebac.1920x1080.jpg?t=1789171525",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3105970/dc72849e630035a2f327b8b96d4abb4c657bdddb/ss_dc72849e630035a2f327b8b96d4abb4c657bdddb.1920x1080.jpg?t=1789171525",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3105970/30c41af8f798b039910026b338cabc8e398e89b5/ss_30c41af8f798b039910026b338cabc8e398e89b5.1920x1080.jpg?t=1789171525",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3105970/064b2a3c4379692cf6c774bba74996aeb41e2e41/ss_064b2a3c4379692cf6c774bba74996aeb41e2e41.1920x1080.jpg?t=1789171525",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3105970/f52c7ad49c9f14a819887a916780f4847228daf3/ss_f52c7ad49c9f14a819887a916780f4847228daf3.1920x1080.jpg?t=1789171525"
+    ],
+    "trailers": [
+      {
+        "name": "ArmedAbyss",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/3105970/1086296312/4135cb8264b7dbc1a7445316e5be24abb0158e14/1787062114/dash_h264.mpd?t=1787960276",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257402243/a4f3f1c6a16e8c5b5979781cba46fa6dd53d4406/movie_600x337.jpg?t=1787960276"
+      }
+    ]
+  },
+  "genres": [
+    "Action",
+    "Adventure",
+    "Indie"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+  },
+  "controller_support": null,
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [],
+    "notes": null
+  },
+  "required_age": 0,
+  "dlc_count": 0,
+  "reviews": {
+    "total_reviews": 0,
+    "total_positive": 0,
+    "total_negative": 0,
+    "review_score_desc": "No user reviews",
+    "sample": []
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "steam_id": 5147050,
+  "title": "Cognite",
+  "release_date": "Sep 15, 2026",
+  "developers": [
+    "Frosted Wings Studio"
+  ],
+  "publishers": [
+    "Frosted Wings Studio"
+  ],
+  "contact": {
+    "support_email": "FrostedWingsStudio.SUPP0RT@yandex.ru",
+    "support_url": null,
+    "website": null
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 399,
+    "final_price_usd_cents": 399,
+    "discount_percent": 0,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "You are a lab technician at the secret bunker &quot;Cognite.&quot; Your task is to conduct experiments on anomalous objects. But every day could be your last. Trust no one — not even the protocol.",
+    "about": "<p class=\"bb_paragraph\" ><strong>Welcome to Cognite.</strong></p><p class=\"bb_paragraph\" >You are an employee of a classified research facility deep underground. Your job is to observe and interact with test subjects — beings that were once human. Each day is a new experiment. Each experiment is a step closer to the truth.</p><p class=\"bb_paragraph\" >But in Cognite, nothing is that simple. Anomalies bleed into reality, monsters break out of their cells, and the days begin to repeat. The choice between life and death is not always the same as the choice between truth and lies.</p><p class=\"bb_paragraph\" >What awaits you:</p><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" >The atmosphere of a secret bunker, inspired by SCP and time loops.</p></li><li><p class=\"bb_paragraph\" >An interactive tablet — your only weapon.</p></li><li><p class=\"bb_paragraph\" >Every run is unique — anomalies are generated randomly.</p></li></ul><p class=\"bb_paragraph\" >Cognite. Welcome to the experiment.</p>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5147050/c6ec92e9ed52de0950cb28cf5780a55450025500/header.jpg?t=1789473509",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5147050/8f24676d05979c318b3084ca2f1387a98ed4dfd9/ss_8f24676d05979c318b3084ca2f1387a98ed4dfd9.1920x1080.jpg?t=1789473509",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5147050/8eccbd89a99c5fe6babe2844798de6423d8864fd/ss_8eccbd89a99c5fe6babe2844798de6423d8864fd.1920x1080.jpg?t=1789473509",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5147050/3867250a835775e381beb6ae910623a77bc359e7/ss_3867250a835775e381beb6ae910623a77bc359e7.1920x1080.jpg?t=1789473509",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5147050/0ba9259871976219e0459c2eaf7b57d7fd9f56b5/ss_0ba9259871976219e0459c2eaf7b57d7fd9f56b5.1920x1080.jpg?t=1789473509",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5147050/7e2602dcdd0e065631d652c491423360a7695c4e/ss_7e2602dcdd0e065631d652c491423360a7695c4e.1920x1080.jpg?t=1789473509"
+    ],
+    "trailers": [
+      {
+        "name": "traiilerV4",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/5147050/1443505231/a2726637154e02fd6ae68ad3b04cd5996f824517/1789379028/dash_h264.mpd?t=1789467227",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257424512/bf221e0ea56d75c00d523df09d887cebe9b58db9/movie_600x337.jpg?t=1789467227"
+      }
+    ]
+  },
+  "genres": [
+    "Action",
+    "Adventure",
+    "Indie",
+    "RPG",
+    "Simulation"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+  },
+  "controller_support": null,
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [],
+    "notes": null
+  },
+  "required_age": 0,
+  "dlc_count": 0,
+  "reviews": {
+    "total_reviews": 1,
+    "total_positive": 1,
+    "total_negative": 0,
+    "review_score_desc": "1 user reviews",
+    "sample": [
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 17,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "Mihailovich",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561198272374716/",
+        "text": "A thrilling anomaly-hunting game where you must break the loop to survive. Explore a secret mutant-infested bunker with your tablet in hand. Pacify test subjects and spot the differences. Found an anomaly? Head down the stairs. All clear? Proceed to the elevator. Survive the shift to secure your workday. Make a mistake, and the time loop starts over."
+      }
+    ]
+  }
+}

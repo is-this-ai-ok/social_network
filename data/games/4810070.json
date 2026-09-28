@@ -1,0 +1,127 @@
+{
+  "steam_id": 4810070,
+  "title": "CONCRETE BURIAL",
+  "release_date": "Sep 17, 2026",
+  "developers": [
+    "Games From The Abyss"
+  ],
+  "publishers": [
+    "DreadXP"
+  ],
+  "contact": {
+    "support_email": "support@dreadxp.com",
+    "support_url": "https://dreadxp.com/contact/",
+    "website": null
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 399,
+    "final_price_usd_cents": 319,
+    "discount_percent": 20,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "Equipped only with a weapon that consumes your own blood, explore an ancient brutalist catacomb. Beware the Eyes of The Whispering Crypt. Find the 4 artifacts of desire. Confront God.",
+    "about": "<p class=\"bb_paragraph\" >Thou art a Knight of the Crimson Clan on a perilous quest into ancient catacombs known as The Whispering Crypt.<br><br> Equipped only with a weapon that consumes your blood, thou must face what the unknown darkness holds.</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4810070/extras/7396500e3d75a40cda2c944667531ac4.poster.avif?t=1789656713\" width=716 height=180 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4810070/extras/7396500e3d75a40cda2c944667531ac4.webm?t=1789656713\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4810070/extras/7396500e3d75a40cda2c944667531ac4.mp4?t=1789656713\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" >Legend proclaims any who complete the trials and collect the four Artifacts of Desire shall be granted their irrefutable wish. <i>However</i>… none have yet returned alive.</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><strong>Will <i>you</i>?</strong></p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><strong>CONCRETE BURIAL </strong>is a short, first-person horror game designed to be completed in a single sitting of 1-2 hours.</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4810070/extras/469f2b0dad3ae23c72f29a73e1376b2e.poster.avif?t=1789656713\" width=716 height=180 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4810070/extras/469f2b0dad3ae23c72f29a73e1376b2e.webm?t=1789656713\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4810070/extras/469f2b0dad3ae23c72f29a73e1376b2e.mp4?t=1789656713\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" ><strong>FEATURES</strong></p><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" >Wield a weapon that uses your own blood as ammunition</p></li><li><p class=\"bb_paragraph\" >Explore Catacombs full of brutalist architecture</p></li><li><p class=\"bb_paragraph\" >Avoid the ancient entity that is always watching</p></li><li><p class=\"bb_paragraph\" >Survive each of the four uniquely designed trials</p></li><li><p class=\"bb_paragraph\" >Unlock Speedrun Mode after completing the game</p><p class=\"bb_paragraph\" ></p></li></ul>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4810070/31be922da1b9dd7dcc3f0a6d79109ecfbcd0e2a2/header.jpg?t=1789656713",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4810070/7bb165b2707d853c18da9ddabf9acc6dd8dd7e73/ss_7bb165b2707d853c18da9ddabf9acc6dd8dd7e73.1920x1080.jpg?t=1789656713",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4810070/553ebe39abcd46a3bfa537d1945ce9ea73c0f899/ss_553ebe39abcd46a3bfa537d1945ce9ea73c0f899.1920x1080.jpg?t=1789656713",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4810070/41afc3b61ad6a7b3d89bac26d2ff581057670ffc/ss_41afc3b61ad6a7b3d89bac26d2ff581057670ffc.1920x1080.jpg?t=1789656713",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4810070/70a2a22c1f953b8e5e7c38d1062b893d7a40bcfe/ss_70a2a22c1f953b8e5e7c38d1062b893d7a40bcfe.1920x1080.jpg?t=1789656713",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4810070/1e670c472da7d891ce7e39563455390930e80d89/ss_1e670c472da7d891ce7e39563455390930e80d89.1920x1080.jpg?t=1789656713",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4810070/225c6366a958bed8ab230480094f62081f270bf8/ss_225c6366a958bed8ab230480094f62081f270bf8.1920x1080.jpg?t=1789656713",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4810070/b6431454a7966a2cd5782fe77169e0a937d421ad/ss_b6431454a7966a2cd5782fe77169e0a937d421ad.1920x1080.jpg?t=1789656713",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4810070/48a9a9369e768e61747c2f935e144e346c40c629/ss_48a9a9369e768e61747c2f935e144e346c40c629.1920x1080.jpg?t=1789656713"
+    ],
+    "trailers": [
+      {
+        "name": "Concrete Burial | Out Now Trailer",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/4810070/1917893604/a251c100962d62a116e798e1cf16cce48915ef8a/1789571812/dash_h264.mpd?t=1789656712",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257426637/4cb87b7b0dfeb3ff29a7d622a40488de6d2dc157/movie_600x337.jpg?t=1789656712"
+      },
+      {
+        "name": "Concrete Burial | Announcement Trailer",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/4810070/647132961/9f827d4eb4a4c3a6df45354b166b13e488de806e/1787241368/dash_h264.mpd?t=1787242079",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257404188/3fff8ab8d788dd43463fe94d93de50fd48407a9c/movie_600x337.jpg?t=1787242079"
+      }
+    ]
+  },
+  "genres": [
+    "Action",
+    "Adventure",
+    "Indie"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+  },
+  "controller_support": null,
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [
+      2,
+      5
+    ],
+    "notes": "This game contains horror and violence."
+  },
+  "required_age": 0,
+  "dlc_count": 0,
+  "reviews": {
+    "total_reviews": 68,
+    "total_positive": 55,
+    "total_negative": 13,
+    "review_score_desc": "Very Positive",
+    "sample": [
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 126,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "LG",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561197982809535/",
+        "text": "Nice game, although short (2h of playtime or less), and fairly priced.\n\nPros: great atmosphere and aesthetics, with some tactical gameplay (your blood = ammo).\nCons: you have to finish the game in one go, as there are no saves or checkpoints if you quit."
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 51,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "Pride Lizard",
+        "reviewer_profile_url": "https://steamcommunity.com/id/FriendlyKomodo/",
+        "text": "I'm reaching for things to talk about here, I beat it in under an hour (the first 10 minutes I have in this game are me abandoning it because I wasn't in the mood) so there's not much I feel like I can really be critical or praise the game for?\n\nThe vibe is good, oppressive, grim, I like it. I like the premise of the game, I like the writing (how characters come across), the gimmick of health being ammo is interesting, buuuut...\nHonestly it becomes all or nothing? You either never get hit, and get a lot of blood, or you take a couple of hits and you die or set yourself up to die. It doesn't feel that impactful to me, and it doesn't generate the kind of tension I was hoping. It did create a good time pressure, at least? At least I felt it did.\n\nThe story is... fine. I don't know if I care much for the ending, I don't think it's a bad ending? I just feel it's... Like the game isn't long, it didn't set me up to feel something profound. It's a good message, but it also feels a bit... I don't know, let down by the games length. cop out? It didn't feel narratively satisfying, might be the way to put it, since the game is under an hour long I don't have time to be invested.\n\nThe thing I didn't care for was a very specific entity that shows up, spoilers ahead [spoiler] an Unkillable Guardian Entity. It's established pretty early on that looking at it is bad, if you look directly at it you are pulled into another realm where it relentlessly pursues you. You escape by finding 2 red skulls, shooting them, and finding an exit. It's a square room with a lot of pillars in lines, so it's not a *maze* nor is it hard to navigate - but ti is very red and very loud. It was a cool set piece once, but past that I did not care for it. And because I knew looking at it was bad... [/spoiler] I interacted with this thing two times? And the game is an hour long or less from my experience. So it's hard to be genuinely frustrated about it.\n\nThere's no saving, yes. I don't think it's that big a deal considering you can just... beat it that quickly. There's check points, so if you die you are returned to the main room (or at the start of a specific part of a \"Puzzle\")\nThe puzzles are light? There's not really that much puzzling. It's more... navigational challenges, I guess. Can you navigate on ledges where if you slip you die? Can you navigate in slow water where water monsters spawn and move faster than you while you're in it, and vanish if you're not in water. Can you navigate a mazy area with rotating rooms and hallways with dudes that act like sentry guns? That's the extent of it. I suppose simple and easy to understand isn't a bad thing, given there's no saving.\n\nI like the art and music? Not much to say about there. Art hits those dark-fantasy notes I like, the music feels fitting for the generally grim tone.\n\nI 'unno, it's like £2. It's a good concept, and maybe a concept that would be interesting to see expanded on."
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 93,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "woolyknight",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561197995164455/",
+        "text": "Underated story, amazing art style, love being jumped by Leopold Mozart from Amadeus, good mechanics, punishing checkpoints."
+      },
+      {
+        "voted_up": false,
+        "playtime_at_review_minutes": 29,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "nats",
+        "reviewer_profile_url": "https://steamcommunity.com/id/konatter/",
+        "text": "if only the gameplay lived up to the cool style"
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 110,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "Rommy",
+        "reviewer_profile_url": "https://steamcommunity.com/id/420Caliber/",
+        "text": "Very fun and short game (can be played in an hour). Has a good story to tell and well worth the price of 3 dollars."
+      }
+    ]
+  }
+}

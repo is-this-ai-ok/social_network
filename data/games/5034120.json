@@ -1,0 +1,72 @@
+{
+  "steam_id": 5034120,
+  "title": "6F: NIGHT SCHOOL LOOP∞",
+  "release_date": "Sep 15, 2026",
+  "developers": [
+    "お寿司"
+  ],
+  "publishers": [
+    "お寿司"
+  ],
+  "contact": {
+    "support_email": null,
+    "support_url": "https://6f.osushi-cr.dev/support/",
+    "website": "https://6f.osushi-cr.dev"
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 299,
+    "final_price_usd_cents": 200,
+    "discount_percent": 33,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "Observe a familiar Japanese elementary school corridor at night. If nothing has changed, go downstairs. If you spot an anomaly, go upstairs. A wrong choice sends you back to 6F. Escape the loop in this short first-person horror game.",
+    "about": "<p class=\"bb_paragraph\" >Nothing changed? Go down. Something is wrong? Go up.</p><p class=\"bb_paragraph\" >6F: NIGHT SCHOOL LOOP∞ is a short first-person loop horror game set in a Japanese elementary school at night.</p><p class=\"bb_paragraph\" >You begin on the sixth floor of an empty school.</p><p class=\"bb_paragraph\" >Walk the corridor under the fluorescent lights and compare each pass with what you remember.</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >HOW TO ESCAPE</p><p class=\"bb_paragraph\" >• Observe the corridor from end to end.</p><p class=\"bb_paragraph\" >• If nothing has changed, go downstairs.</p><p class=\"bb_paragraph\" >• If you find an anomaly, go upstairs.</p><p class=\"bb_paragraph\" >• Make the wrong choice, and you are sent back to 6F.</p><p class=\"bb_paragraph\" >Small, unsettling changes can look different depending on which direction you approach them from.</p><p class=\"bb_paragraph\" >Trust the corridor in front of you, not your assumptions.</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >FEATURES</p><p class=\"bb_paragraph\" >• A short, complete first-person horror experience with an ending</p><p class=\"bb_paragraph\" >• A grounded nighttime Japanese elementary school</p><p class=\"bb_paragraph\" >• Small, unsettling changes hidden in the same familiar corridor</p><p class=\"bb_paragraph\" >• Anomalies designed to be observed and judged from both directions</p><p class=\"bb_paragraph\" >• Japanese and English interface support</p><p class=\"bb_paragraph\" >• Windows and macOS support</p><p class=\"bb_paragraph\" >Keep going down from 6F and find your way out of the school.</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >[Streaming &amp; social posts]</p><p class=\"bb_paragraph\" >Streaming and social posts are welcome. Monetization is fine too. Please don't impersonate the official account or the developer.</p>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5034120/8389e6f84c334f954c2c9d3a6c15c85cedbb8b78/header.jpg?t=1789996559",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5034120/f760fa0b2d68c10abb9af683c6c484cdf1bd0356/ss_f760fa0b2d68c10abb9af683c6c484cdf1bd0356.1920x1080.jpg?t=1789996559",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5034120/ab2a5a7bbf8d3920026921618804a088be83f9c1/ss_ab2a5a7bbf8d3920026921618804a088be83f9c1.1920x1080.jpg?t=1789996559",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5034120/cc0616f4ba01e973014d535c3f5bc2d6de2f4f44/ss_cc0616f4ba01e973014d535c3f5bc2d6de2f4f44.1920x1080.jpg?t=1789996559",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5034120/0ba4bd1d0c88d83c282b0768e92d38ad3685f98f/ss_0ba4bd1d0c88d83c282b0768e92d38ad3685f98f.1920x1080.jpg?t=1789996559",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5034120/93fdd3103e523dfc7f340ce3fea129290b08350e/ss_93fdd3103e523dfc7f340ce3fea129290b08350e.1920x1080.jpg?t=1789996559",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5034120/5806ec5762817397b72bcfc9b81af88a7f4b3eeb/ss_5806ec5762817397b72bcfc9b81af88a7f4b3eeb.1920x1080.jpg?t=1789996559",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5034120/ced284d0f20d69b45be64e1dae31b9f4976aac72/ss_ced284d0f20d69b45be64e1dae31b9f4976aac72.1920x1080.jpg?t=1789996559"
+    ],
+    "trailers": [
+      {
+        "name": "Gameplay Trailer",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/5034120/285191872/7be070bd4e91d9655c38be89e171e43c8cb9fe5c/1789217355/dash_h264.mpd?t=1789218671",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257394509/192b584c312ee4838d2bfc87fbfceba80194757c/movie_600x337.jpg?t=1789218671"
+      }
+    ]
+  },
+  "genres": [
+    "Adventure",
+    "Indie",
+    "Early Access"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": true,
+    "linux": false
+  },
+  "controller_support": null,
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [],
+    "notes": null
+  },
+  "required_age": 0,
+  "dlc_count": 0,
+  "reviews": {
+    "total_reviews": 0,
+    "total_positive": 0,
+    "total_negative": 0,
+    "review_score_desc": "No user reviews",
+    "sample": []
+  }
+}

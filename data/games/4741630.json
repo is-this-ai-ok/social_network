@@ -1,0 +1,89 @@
+{
+  "steam_id": 4741630,
+  "title": "Submechanic",
+  "release_date": "Sep 19, 2026",
+  "developers": [
+    "littlezander"
+  ],
+  "publishers": [
+    "littlezander"
+  ],
+  "contact": {
+    "support_email": "littlezander.support@gmail.com",
+    "support_url": null,
+    "website": null
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 399,
+    "final_price_usd_cents": 399,
+    "discount_percent": 0,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "Submechanic is a short horror game where you take an after-hours maintenance job at Captain Frill's Bar and Grill. You're required to climb down into the tanks in order to perform various repairs.",
+    "about": "<p class=\"bb_paragraph\" >Ahoy! Welcome to Captain Frill's Bar and Grill!<br><br>Tonight is your first night working after-hours maintenance at Captain Frill's. Your job includes climbing down into the tanks to perform various repairs. Just make sure you keep your distance from the performers...</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >Explore the closed restaurant as you move from tank to tank completing maintenance tasks, from replacing filters and avoiding electrocution to working directly on Captain Frill himself.</p><h2 class=\"bb_tag\" >Features</h2><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" >A short linear horror experience, roughly 20 minutes.</p></li><li><p class=\"bb_paragraph\" >A cast of underwater animatronics</p></li><li><p class=\"bb_paragraph\" >Secrets to be found</p></li><li><p class=\"bb_paragraph\" >A nautical restaurant setting</p></li></ul><p class=\"bb_paragraph\" ></p>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4741630/fba32b39ff7a8f57a7314309f45b9aac71a21f03/header.jpg?t=1789854682",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4741630/9be1f3ab50a847da44aa245a732c3988f4a8aca9/ss_9be1f3ab50a847da44aa245a732c3988f4a8aca9.1920x1080.jpg?t=1789854682",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4741630/d69d06e4718e66f1699e78c2c6ee168927ef3407/ss_d69d06e4718e66f1699e78c2c6ee168927ef3407.1920x1080.jpg?t=1789854682",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4741630/3455d98a2f45acfbc3f7f2bcc582125ebee43bd7/ss_3455d98a2f45acfbc3f7f2bcc582125ebee43bd7.1920x1080.jpg?t=1789854682",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4741630/5943a8fdc7f207dcac1eca4070a72b828050be22/ss_5943a8fdc7f207dcac1eca4070a72b828050be22.1920x1080.jpg?t=1789854682",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4741630/c66e0398fc604c8cc83e7a97fb8d044232b81406/ss_c66e0398fc604c8cc83e7a97fb8d044232b81406.1920x1080.jpg?t=1789854682",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4741630/0b33b8b344ae2b22a850790334c7a0083e0dd569/ss_0b33b8b344ae2b22a850790334c7a0083e0dd569.1920x1080.jpg?t=1789854682",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4741630/242744c8e0d131d2b2b6de7901730a312e217e68/ss_242744c8e0d131d2b2b6de7901730a312e217e68.1920x1080.jpg?t=1789854682"
+    ],
+    "trailers": [
+      {
+        "name": "Submechanic Trailer",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/4741630/2065471060/45756a80e45b986018177a61eee5192948498efe/1789850157/dash_h264.mpd?t=1789851096",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257369814/1f86f8adb8ba0376bf3772b89800ccdc40738cb8/movie_600x337.jpg?t=1789851096"
+      }
+    ]
+  },
+  "genres": [
+    "Indie"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+  },
+  "controller_support": null,
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [],
+    "notes": null
+  },
+  "required_age": 0,
+  "dlc_count": 0,
+  "reviews": {
+    "total_reviews": 2,
+    "total_positive": 2,
+    "total_negative": 0,
+    "review_score_desc": "2 user reviews",
+    "sample": [
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 46,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "OxidizedNail",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561198974325541/",
+        "text": "For a cheap, small game, it was really sweet and charming. Authentic indie horror, reminiscent of the 2010's budget  horror content. The mechanics are kind of easy, and not very scary (turn the brightness down) but every model is hand made and it's just rather enjoyable."
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 65,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "Shennoroni",
+        "reviewer_profile_url": "https://steamcommunity.com/id/ShenLord/",
+        "text": "The concept of the game is great and I really enjoyed playing it. The gameplay is interesting and it kept me engaged while playing.\n\nOne thing I did find difficult was trying to keep with the tutorial prompts when entering each tank, they disappear too quickly so it can be easy to miss these instructions when first getting into these tanks.\n\nI suggest adding a continue button or making it a bit longer so that it's easier for players to read!\n\nOverall, I really enjoyed this little game and I think you should keep making games :)! \n\nP.S I did play the game with brightness all the way down which is my fault as I did not see the brightness bar in the settings menu :DDD"
+      }
+    ]
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "steam_id": 4291520,
+  "title": "Sea Sweeper",
+  "release_date": "Sep 22, 2026",
+  "developers": [
+    "SilverMoon Studios",
+    "Ali A."
+  ],
+  "publishers": [
+    "SilverMoon Studios"
+  ],
+  "contact": {
+    "support_email": "ali.s.gamestore@gmail.com",
+    "support_url": null,
+    "website": null
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 299,
+    "final_price_usd_cents": 254,
+    "discount_percent": 15,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "Sea Sweeper is a relaxing incremental game where you clean the ocean with your ship. Collect garbage, manage fuel, earn money, and upgrade your ship to clean faster and sweep larger sea areas each run.",
+    "about": "<p class=\"bb_paragraph\" ><strong>Sea Sweeper</strong> is a relaxing incremental cleanup game where you take control of a specialized ship on a mission to clean the sea.</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4291520/extras/689dacad017f1013e93b28e599b12183.avif?t=1790079997\" data-big-src=https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4291520/extras_big/689dacad017f1013e93b28e599b12183.webp?t=1790079997 width=1560 height=662 /></span></p><p class=\"bb_paragraph\" >Sail through a limited ocean area, collect floating garbage, and manage your fuel wisely. Each run lasts until your fuel runs out — then it’s time to cash in, upgrade your ship, and head back out stronger than before.</p><p class=\"bb_paragraph\" ><strong>Playtime is about 1 hour.</strong></p><p class=\"bb_paragraph\" >Turn trash into profit by recycling what you collect. Upgrade your ship’s capacity, fuel efficiency, collection speed, and more to clean larger areas and earn faster. With every upgrade, your cleanup runs become more efficient and more satisfying.</p><p class=\"bb_paragraph\" ><strong>Sea Sweeper</strong> is all about steady progression, simple controls, and the rewarding feeling of watching the sea become cleaner with every run.</p><h2 class=\"bb_tag\" >Features</h2><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" >Incremental, run-based gameplay</p></li><li><p class=\"bb_paragraph\" >Ship upgrades and progression</p></li><li><p class=\"bb_paragraph\" >Fuel management and efficiency upgrades</p></li><li><p class=\"bb_paragraph\" >Relaxing sea-cleaning experience</p></li><li><p class=\"bb_paragraph\" >Turn garbage into money and grow your cleanup operation</p></li></ul><p class=\"bb_paragraph\" >Clean the sea. Upgrade your ship. Sweep again.</p>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4291520/72d052030ac995e0506d5c405c60b0aa2968e93d/header.jpg?t=1790079997",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4291520/5320497932de3b3c8aece99b808c024b33f83c5f/ss_5320497932de3b3c8aece99b808c024b33f83c5f.1920x1080.jpg?t=1790079997",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4291520/69af22f7d20e7501cfe4de322b986991e120e593/ss_69af22f7d20e7501cfe4de322b986991e120e593.1920x1080.jpg?t=1790079997",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4291520/ac61fbea3a612186c35d8ba5528a012d2a5127cf/ss_ac61fbea3a612186c35d8ba5528a012d2a5127cf.1920x1080.jpg?t=1790079997",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4291520/f154e7645189b1f715ddb0269ae2ca4625701ba6/ss_f154e7645189b1f715ddb0269ae2ca4625701ba6.1920x1080.jpg?t=1790079997",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4291520/83884dde93ecda8057bb4829c6d3cd17296ffc0d/ss_83884dde93ecda8057bb4829c6d3cd17296ffc0d.1920x1080.jpg?t=1790079997"
+    ],
+    "trailers": [
+      {
+        "name": "Demo Trailer",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/4291520/195105568/b545cbbf952b86851def47b49a4a6fe0c2fd7952/1788422913/dash_h264.mpd?t=1788424237",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257286608/906d43dfb7f777e3fd966270c9aae8d3deb629d4/movie_600x337.jpg?t=1788424237"
+      }
+    ]
+  },
+  "genres": [
+    "Casual",
+    "Indie",
+    "Simulation",
+    "Strategy"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+  },
+  "controller_support": null,
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [],
+    "notes": null
+  },
+  "required_age": 0,
+  "dlc_count": 0,
+  "reviews": {
+    "total_reviews": 5,
+    "total_positive": 4,
+    "total_negative": 1,
+    "review_score_desc": "5 user reviews",
+    "sample": [
+      {
+        "voted_up": false,
+        "playtime_at_review_minutes": 74,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "ToriWayne",
+        "reviewer_profile_url": "https://steamcommunity.com/id/ToriWayneKarma/",
+        "text": "an hour and apparently I completed it? cuz Ive completed(100%) level 6 3x and that must be the last level. all upgrades, but the glass never showed up in any of the levels, even after I unlocked it and upgraded it fully. seems buggy, maybe should have just done the demo, but it wasnt very expensive so figured why not... well def a NOT for me. short, and buggy, plus the controls are a lil maddening, tried to do the controller cuz it said compatible, but it def is WAY worse with controller, it doesnt work for everything as well, so still need mouse for some stuff"
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 90,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "Rooticor",
+        "reviewer_profile_url": "https://steamcommunity.com/id/Rooticor/",
+        "text": "The Demo was different. Even the materials to collect looked better in the demo and the gameplay was different. Not sure why the gameplay got changed so much :/ \nGot stuck at Level 3 and had to restart the game to finish it. There are \"only\" 10 levels but for that price it's okay.\nIt's a small short game, good if you just want to play something for a short time without thinking much."
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 43,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "FemboiEmily",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561198446973288/",
+        "text": "Its a fun relaxing cozy game!"
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 64,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "Fuzzy Knightmare",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561197972665723/",
+        "text": "Super short. Under an hour to fully complete. Didn't even have a chance to fully max the upgrades but there's no achievement for it so I guess it wasn't too bad.\n\nFor a 3 dollar game I can't complain too much but it is on the super short end for an incremental game."
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 54,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "Sosich",
+        "reviewer_profile_url": "https://steamcommunity.com/id/sosich24/",
+        "text": "The main premise of this incremental game is simple: collect garbage from the sea with your ship. Each run is limited by the fuel in your tank, which decreases as you move forward. All the garbage you collect can be sold for profit, which you then spend on an upgrade tree that follows the familiar conventions of the genre.\n\nYou start with a single upgrade in the center of the tree. Once you purchase it, the upgrades connected to it are revealed and become available. The tree continues to expand as you buy new upgrades and uncover the nodes connected to them. Since the upgrades are hidden until revealed, there is an element of surprise, as you never quite know what kind of perk you will unlock next. That said, the same upgrades appear repeatedly throughout the tree, although for different things.\n\nSome upgrade nodes can only be purchased once, while others can be upgraded multiple times, with the price increasing each time. The maximum number of upgrades is shown when you move the cursor over a node. The game also makes the system easy to read by giving upgrades different outlines depending on whether you can afford them and whether they have already been fully upgraded.\n\nThe upgrades begin with basic improvements, such as reduced fuel consumption, a wider garbage suction hose, more profit from each piece of garbage collected, and a larger cargo hold. The most important upgrades, however, unlock new types of garbage that you can collect.\n\nProgression is divided into stages, and you advance to the next one if you manage to collect all the garbage before the timer runs out. Later stages are larger, contain more garbage, and introduce new types to collect. You begin with plastic, while metal and glass become available later. Without the necessary upgrade, you simply cannot collect these new materials. As the amount of garbage increases, you also need to invest in larger cargo capacity for each individual type.\n\nUnfortunately, the game is very limited in almost every respect. The upgrade tree contains only around 20 upgrades, there are just three types of garbage, and only ten stages to complete. You can finish everything in less than an hour, which makes it a decent little distraction if you have nothing else to play, but there is simply not enough content here to make it particularly memorable."
+      }
+    ]
+  }
+}

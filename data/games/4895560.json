@@ -1,0 +1,127 @@
+{
+  "steam_id": 4895560,
+  "title": "Journey to Echo",
+  "release_date": "Sep 11, 2026",
+  "developers": [
+    "North Ruins"
+  ],
+  "publishers": [
+    "North Ruins"
+  ],
+  "contact": {
+    "support_email": "northruinsgames@gmail.com",
+    "support_url": "https://northruins.com/",
+    "website": "https://northruins.com/"
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 499,
+    "final_price_usd_cents": 499,
+    "discount_percent": 0,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "Explore a handcrafted post-apocalyptic world, drive your vehicle across abandoned roads, scavenge for vital resources, repair communication systems, and survive against infected while searching for the last remaining outposts.",
+    "about": "<p class=\"bb_paragraph\" >Seventeen days after civilization collapsed, you awaken alone in an isolated underground bunker. Supplies are running low, your vehicle is barely operational, and the only hope of finding other survivors lies beyond the safety of your shelter.</p><p class=\"bb_paragraph\" >An experimental serum rests in your possession—one that could change everything. But first, you must survive long enough to deliver it.</p><p class=\"bb_paragraph\" >Explore abandoned towns, forgotten roads, military convoys, remote lakes, and dangerous wilderness as you search for fuel, food, medical supplies, and the equipment needed to restore long-range communications.</p><p class=\"bb_paragraph\" >Every journey comes with a risk. Every bullet matters. Every liter of fuel could mean the difference between reaching safety... or never making it back.</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4895560/extras/54f4fd5c1975e77eae4615f929091d7a.poster.avif?t=1789110089\" width=1020 height=300 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4895560/extras/54f4fd5c1975e77eae4615f929091d7a.webm?t=1789110089\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4895560/extras/54f4fd5c1975e77eae4615f929091d7a.mp4?t=1789110089\" type=\"video/mp4\"></video></span><br><strong>Explore a handcrafted open world</strong> filled with abandoned locations, hidden stories, and environmental mysteries.</p><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" ><strong>Drive and maintain your vehicle</strong>, carefully managing fuel while planning every expedition.</p></li><li><p class=\"bb_paragraph\" ><strong>Scavenge for resources</strong> including food, water, medicine, ammunition, and valuable equipment.</p></li><li><p class=\"bb_paragraph\" ><strong>Survive dangerous encounters</strong> with infected creatures and desperate survivors.</p></li><li><p class=\"bb_paragraph\" ><strong>Repair communication systems</strong> and uncover clues leading to the last remaining outposts.</p></li><li><p class=\"bb_paragraph\" ><strong>Experience a cinematic, atmospheric survival adventure</strong> driven by exploration rather than endless grinding.</p></li><li><p class=\"bb_paragraph\" ><strong>Manage your bunker</strong>, organize supplies, and prepare before venturing back into the unknown.</p></li><li><p class=\"bb_paragraph\" ><strong>Immerse yourself in dynamic weather and a day/night cycle</strong>, where every expedition feels different.<br><br><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4895560/extras/46a1bcec38aa9906015ccbf4bc8383cb.poster.avif?t=1789110089\" width=1020 height=300 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4895560/extras/46a1bcec38aa9906015ccbf4bc8383cb.webm?t=1789110089\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4895560/extras/46a1bcec38aa9906015ccbf4bc8383cb.mp4?t=1789110089\" type=\"video/mp4\"></video></span><br><strong>Can you survive long enough to find what's left of humanity?</strong></p></li></ul>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4895560/cda805a26bfdf276ae2c8b9aa4e852bd37fd1d4f/header.jpg?t=1789110089",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4895560/6549b753984ac5bdae3a5412592851bb2afaa3ef/ss_6549b753984ac5bdae3a5412592851bb2afaa3ef.1920x1080.jpg?t=1789110089",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4895560/cce1bd3baa2cea5742926a1c0ea8792846cf9cec/ss_cce1bd3baa2cea5742926a1c0ea8792846cf9cec.1920x1080.jpg?t=1789110089",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4895560/2234712bc99cee783277ae940a96585863f89f84/ss_2234712bc99cee783277ae940a96585863f89f84.1920x1080.jpg?t=1789110089",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4895560/403429f00f92422a502ba7cbb79934cea8ca406d/ss_403429f00f92422a502ba7cbb79934cea8ca406d.1920x1080.jpg?t=1789110089",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4895560/f6d6c035fb2b5e6d545888fe16460a6974f6f309/ss_f6d6c035fb2b5e6d545888fe16460a6974f6f309.1920x1080.jpg?t=1789110089",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4895560/e4c08c356a5f68ba8902a0c59d4a64c37a20b212/ss_e4c08c356a5f68ba8902a0c59d4a64c37a20b212.1920x1080.jpg?t=1789110089",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4895560/076aa1352137664fbaa4e548898791fbf1a3e10b/ss_076aa1352137664fbaa4e548898791fbf1a3e10b.1920x1080.jpg?t=1789110089",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4895560/6ba880527710bc7c546da1a8b91f12e67fe1e832/ss_6ba880527710bc7c546da1a8b91f12e67fe1e832.1920x1080.jpg?t=1789110089",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4895560/f892ed6ebcaf2c6bce8ac4646e816ed6133e1aa5/ss_f892ed6ebcaf2c6bce8ac4646e816ed6133e1aa5.1920x1080.jpg?t=1789110089"
+    ],
+    "trailers": [
+      {
+        "name": "Gameplay Trailer",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/4895560/1167048691/f1e62e1570fef15301a0d18e37cc2079a1d2675b/1785412709/dash_h264.mpd?t=1785416396",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257388361/08ebb527b92f16333852112a0789b76b134bbcc3/movie_600x337.jpg?t=1785416396"
+      },
+      {
+        "name": "Official Gameplay Trailer",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/4895560/1092270338/7874a958903c734b66b82dccfa30858f365f84f2/1784045234/dash_h264.mpd?t=1784104214",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257369657/e28e40d093d289116d21ea1423f87863523def50/movie_600x337.jpg?t=1784104214"
+      }
+    ]
+  },
+  "genres": [
+    "Adventure",
+    "Simulation"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+  },
+  "controller_support": null,
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [
+      2,
+      5
+    ],
+    "notes": "This game contains combat with firearms and melee weapons against infected enemies and wild animals. Players can hunt animals, fight hostile creatures, and eliminate infected humans. Violence is non-realistic and there is no excessive gore, dismemberment, or graphic depictions of injuries. The game does not contain sexual content, nudity, or depictions of sexual assault."
+  },
+  "required_age": 0,
+  "dlc_count": 1,
+  "reviews": {
+    "total_reviews": 20,
+    "total_positive": 11,
+    "total_negative": 9,
+    "review_score_desc": "Mixed",
+    "sample": [
+      {
+        "voted_up": false,
+        "playtime_at_review_minutes": 89,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "blackflame480",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561199643807867/",
+        "text": "the car is sucks, always get stuck and if you respawn(already put a platform in the back) it wont respawn cuz of not enough  space even though the surrounding are clear and a lot space to summon it back. also the building thing need to be redo i cant do it properly since it wont connect directly to the one platform that i already put i need to adjust my angle yet it still sucks. the game is good all you need is to make it more fun and the difficulty needs to be readjust yea dont forget the aiming its sucks too."
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 105,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "smokeythabandit",
+        "reviewer_profile_url": "https://steamcommunity.com/id/smokeythabandit420/",
+        "text": "105 minutes to get all 12 achievements, not the worst 5 bucks i ever spent, after the quests there's nothing else todo besides try to build a janky house on your truck."
+      },
+      {
+        "voted_up": false,
+        "playtime_at_review_minutes": 11,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "Northern Spartan",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561198006839616/",
+        "text": "Just not ready.  Will it ever be?  I don't know.  \n\nRight now it looks more like something my teenager did in their spare time than a serious attempt at a game."
+      },
+      {
+        "voted_up": false,
+        "playtime_at_review_minutes": 8,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "Paranoide",
+        "reviewer_profile_url": "https://steamcommunity.com/id/paranoidee/",
+        "text": "AI makes 10x better games than this with single line prompt"
+      },
+      {
+        "voted_up": false,
+        "playtime_at_review_minutes": 21,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "REDBEAMER92",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561198928404071/",
+        "text": "not wast ur time it make me cry become it not a survivel game its like gta san andress grathics n not buy it its just wast of time to get it would need update for it but i wont play it its just like poopoop"
+      }
+    ]
+  }
+}

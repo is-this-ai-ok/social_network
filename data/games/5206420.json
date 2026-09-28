@@ -1,0 +1,70 @@
+{
+  "steam_id": 5206420,
+  "title": "Big Sister",
+  "release_date": "Sep 21, 2026",
+  "developers": [
+    "HaHaHaGame"
+  ],
+  "publishers": [
+    "HaHaHaGame"
+  ],
+  "contact": {
+    "support_email": "echo_game@126.com",
+    "support_url": null,
+    "website": null
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 99,
+    "final_price_usd_cents": 79,
+    "discount_percent": 20,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "A desktop pet game with a companion who blinks, breathes, and follows your cursor. Drag, resize, pin, lock or hide her, and pair her with static, GIF or MP4 wallpapers. Discover and share characters and wallpapers through Steam Workshop for company while you work, study or relax.",
+    "about": "<h2 class=\"bb_tag\" >Keep a companion on your desktop</h2><p class=\"bb_paragraph\" >This is a desktop pet game. Place her in a corner of your desktop and see a familiar face whenever you look up from working, studying, browsing the web, or relaxing.</p><p class=\"bb_paragraph\" >There are no schedules to complete and no need for constant attention. Keep her by your side with your favorite static or animated wallpaper, or temporarily hide her and enjoy the scenery on its own.</p><h2 class=\"bb_tag\" >She blinks, breathes, and looks your way</h2><p class=\"bb_paragraph\" >The game includes one desktop pet character with natural blinking, breathing, and idle movements. Her head and eyes follow your cursor, while her hair and clothes sway gently with her movements.</p><h2 class=\"bb_tag\" >Arrange and control her your way</h2><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" >Drag the character to move her. Hover over her and scroll the mouse wheel to resize her from 55% to 450%.</p></li><li><p class=\"bb_paragraph\" >Switch always-on-top on or off to keep her in front of other windows or let her stay behind them.</p></li><li><p class=\"bb_paragraph\" >Transparent areas around and within the character let mouse clicks pass through. Enable Lock to let mouse input pass through the entire character.</p></li><li><p class=\"bb_paragraph\" >Hide the character when you need to focus, then show her again from the system tray menu. Hiding her does not stop the active animated wallpaper.</p></li><li><p class=\"bb_paragraph\" >Use the right-click and system tray menus to change settings, switch characters and wallpapers, lock, show or hide the character, or exit the game. You can also show or hide the taskbar icon.</p></li></ul><h2 class=\"bb_tag\" >Bring your desktop scenery to life</h2><p class=\"bb_paragraph\" >The game includes static and animated wallpapers. Choose a gentle, still background or switch to an animated scene with drifting motes of light to bring a little movement to your desktop.</p><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" >Set a local GIF animation or MP4 video as an animated wallpaper that plays behind your desktop icons.</p></li><li><p class=\"bb_paragraph\" >The wallpaper selection menu brings together built-in wallpapers and downloaded, compatible Workshop wallpapers for easy switching.</p></li><li><p class=\"bb_paragraph\" >Turn off the wallpaper feature to restore the desktop background recorded before you enabled it.</p></li></ul><p class=\"bb_paragraph\" >Animated wallpapers play while the game is running. MP4 playback depends on the video's encoding and your system's decoding support.</p><h2 class=\"bb_tag\" >Discover characters and wallpapers in the Workshop</h2><p class=\"bb_paragraph\" >Steam Workshop has separate Character and Wallpaper categories. Explore community creations for more desktop combinations beyond the built-in content.</p><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" >Browse, search, and subscribe to compatible community content. Once downloaded, select it from the corresponding menu.</p></li><li><p class=\"bb_paragraph\" >Share your own compatible character packages, or upload PNG/JPG static wallpapers, GIF/MP4 animated wallpapers, and preview images.</p></li><li><p class=\"bb_paragraph\" >Manage your published content by updating or deleting it.</p></li></ul><p class=\"bb_paragraph\" >Characters and wallpapers each have their own selection menu. Character animation depends on the resources used, and community content must use formats supported by the game.</p><h2 class=\"bb_tag\" >Your desktop preferences, remembered</h2><p class=\"bb_paragraph\" >Character size, position, language, and display preferences are saved automatically. The game supports restoring placement across multiple monitors and adjusts it to the available screen area.</p><p class=\"bb_paragraph\" >Steam Cloud can sync preferences such as character size, position, and language. You must be signed in to Steam with cloud sync enabled. Local wallpaper files and startup settings are not transferred through cloud saves.</p><p class=\"bb_paragraph\" >Starting with Windows is supported and enabled by default on first use. You can turn it off in settings at any time. Only one instance of the game runs at a time to prevent duplicate launches.</p><h2 class=\"bb_tag\" >Start in a familiar language</h2><p class=\"bb_paragraph\" >The interface supports 30 languages. On first launch, the game checks the Steam interface language first, then the game or system language if needed. You can change the language in settings at any time, and your choice is saved.</p><h2 class=\"bb_tag\" >Collect a few mementos with ease</h2><p class=\"bb_paragraph\" >The game includes 10 Steam achievements. Use the achievement unlock option in the menu to unlock them in sequence, with no complex challenges required.</p><p class=\"bb_paragraph\" >Pair your character with a favorite wallpaper and bring a little warmth and life to everyday computer time.</p>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5206420/cffd31d2e2de6a762a2990d152783c80e0cfb912/header.jpg?t=1790138892",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5206420/beafe8343e03d7b76639b91c8429e3f0c0aafa8e/ss_beafe8343e03d7b76639b91c8429e3f0c0aafa8e.1920x1080.jpg?t=1790138892",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5206420/4f733a6d47010ca380a8005c67b1341cd71ca1ed/ss_4f733a6d47010ca380a8005c67b1341cd71ca1ed.1920x1080.jpg?t=1790138892",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5206420/752803165cffddf53d0f97dd91032c4ad1168444/ss_752803165cffddf53d0f97dd91032c4ad1168444.1920x1080.jpg?t=1790138892",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5206420/9933b16f671573dea48214760455dbcc6c7ba49a/ss_9933b16f671573dea48214760455dbcc6c7ba49a.1920x1080.jpg?t=1790138892",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5206420/6821463e7326547af6829756e2aabb454df57d12/ss_6821463e7326547af6829756e2aabb454df57d12.1920x1080.jpg?t=1790138892",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5206420/b1c14fc3019727227888ce716397e221e80dbe23/ss_b1c14fc3019727227888ce716397e221e80dbe23.1920x1080.jpg?t=1790138892"
+    ],
+    "trailers": [
+      {
+        "name": "pv",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/5206420/1134910678/dc820dd634865518062ed6c825e3dd3148a55ce4/1790084581/dash_h264.mpd?t=1790084727",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257414353/19281801b40cd61da7c099ffc07dbdfb9883728a/movie_600x337.jpg?t=1790084727"
+      }
+    ]
+  },
+  "genres": [
+    "Casual",
+    "Indie"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+  },
+  "controller_support": null,
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [],
+    "notes": null
+  },
+  "required_age": 0,
+  "dlc_count": 0,
+  "reviews": {
+    "total_reviews": 0,
+    "total_positive": 0,
+    "total_negative": 0,
+    "review_score_desc": "No user reviews",
+    "sample": []
+  }
+}

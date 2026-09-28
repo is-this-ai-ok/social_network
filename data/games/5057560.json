@@ -1,0 +1,82 @@
+{
+  "steam_id": 5057560,
+  "title": "The Ascendant Sect",
+  "release_date": "Sep 10, 2026",
+  "developers": [
+    "FunPlaceGame"
+  ],
+  "publishers": [
+    "FunPlaceGame"
+  ],
+  "contact": {
+    "support_email": "levyli1221@outlook.com",
+    "support_url": null,
+    "website": null
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 99,
+    "final_price_usd_cents": 89,
+    "discount_percent": 10,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "Though its halls have fallen silent, the sect's legacy is yours to rebuild. Lead distinct disciples, form a party of five, and see every plan tested in automatic battles across six domains.",
+    "about": "<h2 class=\"bb_tag\" >Build a party that stays yours</h2><br>Take over a fallen sect and choose five disciples from a fixed roster of 36, each with a name, background, and strengths. Set their positions and roles, choose routes through a campaign spanning six domains, and use every reward to keep building the team you chose.<br><br><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5057560/extras/c043a8f4a63145e9701591c9a15515d0.poster.avif?t=1789091655\" width=1170 height=658 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5057560/extras/c043a8f4a63145e9701591c9a15515d0.webm?t=1789091655\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5057560/extras/c043a8f4a63145e9701591c9a15515d0.mp4?t=1789091655\" type=\"video/mp4\"></video></span><h2 class=\"bb_tag\" >Five disciples, built to work together</h2><br>Positioning and party roles decide whether shields, recovery, and damage line up. Each disciple has a personal talent tree, while sect legacies strengthen the whole roster. Progress comes from developing these characters instead of constantly replacing them.<br><br><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5057560/extras/9abf25780484dbd6d105c06d9aa16101.poster.avif?t=1789091655\" width=1170 height=658 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5057560/extras/9abf25780484dbd6d105c06d9aa16101.webm?t=1789091655\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5057560/extras/9abf25780484dbd6d105c06d9aa16101.mp4?t=1789091655\" type=\"video/mp4\"></video></span><h2 class=\"bb_tag\" >Combat is automatic. Preparation is not.</h2><br>Move gear directly between disciples and forge the stats your party is missing. Health, shields, and recovery stay visible as each fight unfolds. Finish a regional campaign to unlock its Endless Expedition, with rewards settled after every battle.<br><br><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5057560/extras/5d79125f59fba73b1b838ad6e0d3624c.poster.avif?t=1789091655\" width=1170 height=658 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5057560/extras/5d79125f59fba73b1b838ad6e0d3624c.webm?t=1789091655\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5057560/extras/5d79125f59fba73b1b838ad6e0d3624c.mp4?t=1789091655\" type=\"video/mp4\"></video></span><h2 class=\"bb_tag\" >The sect’s next chapter is yours</h2><br>From the first steps of rebuilding to the Endless Expedition, these are the disciples who stay with you. Choose the five who set out together, face the road ahead, and bring life—and a future—back to the sect."
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5057560/e5106cf6011ac53d6ae0b3883540276119f0a464/header.jpg?t=1789091655",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5057560/002764beb5bb4524e76e3352880838c40557e87c/ss_002764beb5bb4524e76e3352880838c40557e87c.1920x1080.jpg?t=1789091655",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5057560/0bceee7baf62398c5445559dd6e7de2712778382/ss_0bceee7baf62398c5445559dd6e7de2712778382.1920x1080.jpg?t=1789091655",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5057560/c320618c6ba18b010606283c76a71cae454a3650/ss_c320618c6ba18b010606283c76a71cae454a3650.1920x1080.jpg?t=1789091655",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5057560/19da527e4d37f6a5de44f335a91b7e50e84a39cf/ss_19da527e4d37f6a5de44f335a91b7e50e84a39cf.1920x1080.jpg?t=1789091655",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5057560/ecf8c77bbd3acb401dfed51c404c5bfeb33cc761/ss_ecf8c77bbd3acb401dfed51c404c5bfeb33cc761.1920x1080.jpg?t=1789091655",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5057560/d92158514709de1951cd2dd289294ec6e029d01a/ss_d92158514709de1951cd2dd289294ec6e029d01a.1920x1080.jpg?t=1789091655"
+    ],
+    "trailers": [
+      {
+        "name": "Gameplay Overview",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/5057560/1120779683/0aff6d806186ee392b817ab8f3dad5e1f0f0c36a/1787644398/dash_h264.mpd?t=1787644861",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257402947/4ce44c9f671cb4bcd82e3467a84f8a49d972fee5/movie_600x337.jpg?t=1787644861"
+      }
+    ]
+  },
+  "genres": [
+    "Indie",
+    "RPG",
+    "Simulation",
+    "Strategy"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+  },
+  "controller_support": null,
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [],
+    "notes": null
+  },
+  "required_age": 0,
+  "dlc_count": 0,
+  "reviews": {
+    "total_reviews": 1,
+    "total_positive": 0,
+    "total_negative": 1,
+    "review_score_desc": "1 user reviews",
+    "sample": [
+      {
+        "voted_up": false,
+        "playtime_at_review_minutes": 8,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "LilyanaKabal",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561198175324822/",
+        "text": "This is quite possibly the worst autobattler I have ever seen in my life. No wonder it's price tag barely exists"
+      }
+    ]
+  }
+}

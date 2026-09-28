@@ -1,0 +1,106 @@
+{
+  "steam_id": 5083150,
+  "title": "Dub Rumble",
+  "release_date": "Sep 17, 2026",
+  "developers": [
+    "Dub Rumble Games"
+  ],
+  "publishers": [
+    "Dub Rumble Games"
+  ],
+  "contact": {
+    "support_email": "dubrumble1@gmail.com",
+    "support_url": null,
+    "website": null
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 499,
+    "final_price_usd_cents": 449,
+    "discount_percent": 10,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "Grab the mic and dub over scenes with your friends! Cast your crew, improvise ridiculous voice-overs live, then watch the takes back and vote for the winner. Play solo, couch pass-the-mic party, or online with Steam friends – and share your own Dub Packs on the Workshop.",
+    "about": "<h2 class=\"bb_tag\" >Lights. Camera. YOU do the voices.</h2><p class=\"bb_paragraph\" >Dub Rumble is a party game about dubbing scenes live on the mic. Pick a scene, cast your friends into roles, and when the video rolls, you improvise the dialogue. Watch the takes back, cry laughing, and vote for the best performance.</p><p class=\"bb_paragraph\" ></p><h2 class=\"bb_tag\" >How a round works</h2><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" >Pick a Dub Pack and a scene</p></li><li><p class=\"bb_paragraph\" >Cast the roles - everyone gets a part </p></li><li><p class=\"bb_paragraph\" >The scene plays and the mic is live: improvise your dub</p></li><li><p class=\"bb_paragraph\" >Watch every take back and vote for the winner</p></li></ul><p class=\"bb_paragraph\" ></p><h2 class=\"bb_tag\" >Play your way</h2><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" ><strong>Couch party</strong> - pass the mic around one machine </p></li><li><p class=\"bb_paragraph\" ><strong>Online</strong> - host a room over Steam: invite friends, join by code, or use the room browser. Peer-to-peer, no servers needed </p></li><li><p class=\"bb_paragraph\" ><strong>Solo</strong> - practice takes and export your best performances </p></li></ul><p class=\"bb_paragraph\" ></p><h2 class=\"bb_tag\" >Make it yours</h2><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" ><strong>Steam Workshop</strong> - build your own Dub Packs from your videos and images, share them, and subscribe to packs made by others with one-tap import. Only upload content you have the rights to </p></li><li><p class=\"bb_paragraph\" ><strong>Recordings</strong> - export finished dubs straight to your PC </p></li><li><p class=\"bb_paragraph\" >Steam achievements, cloud saves, friend invites, and rich presence</p></li><li><p class=\"bb_paragraph\" >Compatible with Choicer Voicer packs</p></li></ul><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><strong>A microphone is required.</strong> An internet connection is required for online play.</p>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5083150/cab643194d66aee086657779b01e456f46a20f81/header.jpg?t=1789665019",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5083150/ec0b907a1afe655339c37ea3f6955045311d27e5/ss_ec0b907a1afe655339c37ea3f6955045311d27e5.1920x1080.jpg?t=1789665019",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5083150/1b0fcc31249680af39d627a58f62a060fe102c38/ss_1b0fcc31249680af39d627a58f62a060fe102c38.1920x1080.jpg?t=1789665019",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5083150/4c63e15554c9d66db7d2386733b6705543bb6991/ss_4c63e15554c9d66db7d2386733b6705543bb6991.1920x1080.jpg?t=1789665019",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5083150/461fdaf55630beea1761cdc7b409096495705188/ss_461fdaf55630beea1761cdc7b409096495705188.1920x1080.jpg?t=1789665019",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5083150/3cf9ad8beffd9cf458154f94ab2475ea515c2e42/ss_3cf9ad8beffd9cf458154f94ab2475ea515c2e42.1920x1080.jpg?t=1789665019"
+    ],
+    "trailers": [
+      {
+        "name": "Dub Rumble Trailer",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/5083150/1106502370/a39923d2d17f58a6a638160b28f20b0093a1a96b/1788183569/dash_h264.mpd?t=1788183982",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257413610/ee97dbe143665f6959d3ea6bf24fd42d0884df9b/movie_600x337.jpg?t=1788183982"
+      }
+    ]
+  },
+  "genres": [
+    "Casual",
+    "Indie"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+  },
+  "controller_support": null,
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [],
+    "notes": null
+  },
+  "required_age": 0,
+  "dlc_count": 1,
+  "reviews": {
+    "total_reviews": 4,
+    "total_positive": 3,
+    "total_negative": 1,
+    "review_score_desc": "4 user reviews",
+    "sample": [
+      {
+        "voted_up": false,
+        "playtime_at_review_minutes": 92,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "AnglerSoup",
+        "reviewer_profile_url": "https://steamcommunity.com/id/848258785/",
+        "text": "ai art also tabbing off has the chance to completely break your audio"
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 176,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "Cavern only",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561198122822803/",
+        "text": "love this game. been playing with my friends and i cant stop laughing"
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 39,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "anniecollectz",
+        "reviewer_profile_url": "https://steamcommunity.com/id/anniecollectz/",
+        "text": "I recommend this game to anyone who likes to laugh and lose their voice. And sweat."
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 563,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "ShadowIntruder3",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561198208892271/",
+        "text": "Been playing this since the beta. Love this game, so fun."
+      }
+    ]
+  }
+}

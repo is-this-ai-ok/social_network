@@ -1,0 +1,84 @@
+{
+  "steam_id": 4868610,
+  "title": "Tamespire",
+  "release_date": "Sep 13, 2026",
+  "developers": [
+    "Keffepi"
+  ],
+  "publishers": [
+    "Keffepi"
+  ],
+  "contact": {
+    "support_email": null,
+    "support_url": "https://www.instagram.com/icaro_ah_dev/",
+    "website": "https://www.instagram.com/icaro_ah_dev/"
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 499,
+    "final_price_usd_cents": 399,
+    "discount_percent": 20,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "A cozy-dark creature-collection roguelite deckbuilder. Tame Spirelings, fuse their moves into a living deck, and climb a Spire that rebuilds itself every run. Evolve your team, master five clashing elements, and push your luck through endless Ascensions.",
+    "about": "<h2 class=\"bb_tag\" >Climb a tower that never stays the same</h2>The Spire reshapes itself every single run : new paths, new foes, new rewards. No two climbs are alike, and every choice on the map is a gamble between essence, healing, danger and treasure. Reach the top once and the real challenge only begins.<h2 class=\"bb_tag\" >Tame the Spirelings</h2>The creatures of this world are the <strong>Spirelings</strong> , dozens to encounter, recruit, evolve and grow attached to. Build a team of three, deepen your bond, and watch them transform into their stronger forms at the perfect moment.<h2 class=\"bb_tag\" >Your deck is your team</h2>There are no generic cards here. Every move in your deck comes from the Spirelings you've tamed. Teach new moves, forget the dead weight, and sculpt a deck that flows from turn to turn. Each creature is a little engine , your job is to make them sing together.<h2 class=\"bb_tag\" >Five elements, one wheel</h2>Ember, Bloom, Tide, Volt and Umbra each beat one and fall to another. Read the matchup, exploit the advantage, and turn a losing fight around by bringing the right element to the front. Stack burns, poisons, blocks and a dozen other statuses into combos that snowball.<h2 class=\"bb_tag\" >Make it home</h2>Between runs, return to the Den: spend what you earned, unlock permanent upgrades, expand your roster, and set out a little stronger each time. Progress sticks even when a run doesn't.<h2 class=\"bb_tag\" >Push your luck with Ascension</h2>Cleared the Spire? Crank the difficulty. Each Ascension layer piles on new rules and nastier fights for players who want the climb to bite back , all the way to a final, untouchable run.<h2 class=\"bb_tag\" >Features</h2><ul class=\"bb_ul\"><li><strong>Roguelite deckbuilding</strong> where your cards ARE your creatures<br></li><li><strong>Dozens of Spirelings</strong> to encounter, recruit and evolve<br></li><li><strong>A five-element type wheel</strong> with deep status-effect combos<br></li><li><strong>A procedurally rebuilt Spire</strong>  a fresh map every run<br></li><li><strong>A persistent Den</strong> with meta-progression and upgrades<br></li><li><strong>Ascension difficulty layers</strong> for endless replayability<br></li><li><strong>Full controller support</strong> and Steam Cloud saves<br></li><li><strong>20 achievements</strong> to chase</li></ul><br>A cozy world with a dark heart. Tame it."
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4868610/2380db3733303c4950f276726ad76463f11da90c/header.jpg?t=1789329328",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4868610/ba831e33af95e0cd34039e1c2b2c5fa9644d2fcb/ss_ba831e33af95e0cd34039e1c2b2c5fa9644d2fcb.1920x1080.jpg?t=1789329328",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4868610/90cb1f66e1682771698a6399876b1bcb51a281ee/ss_90cb1f66e1682771698a6399876b1bcb51a281ee.1920x1080.jpg?t=1789329328",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4868610/324bb3dee04daf87cc82b80c088b8f7afdaee22d/ss_324bb3dee04daf87cc82b80c088b8f7afdaee22d.1920x1080.jpg?t=1789329328",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4868610/2945da1306f94dd4428990dda122fc01125072b4/ss_2945da1306f94dd4428990dda122fc01125072b4.1920x1080.jpg?t=1789329328",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4868610/a6abb27c30679e237ab12741dd6e0c4d59cd26b0/ss_a6abb27c30679e237ab12741dd6e0c4d59cd26b0.1920x1080.jpg?t=1789329328",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4868610/05d4a338de2117bd83c7ab7eb00d383b8318488c/ss_05d4a338de2117bd83c7ab7eb00d383b8318488c.1920x1080.jpg?t=1789329328",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4868610/8c33161094a7ac512e0b34bcce2831df59c4d088/ss_8c33161094a7ac512e0b34bcce2831df59c4d088.1920x1080.jpg?t=1789329328",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4868610/64e9b6538cbd51855af47944c86fcc4701a1f7dd/ss_64e9b6538cbd51855af47944c86fcc4701a1f7dd.1920x1080.jpg?t=1789329328"
+    ],
+    "trailers": [
+      {
+        "name": "Gameplay trailer",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/4868610/1971334158/56718a3c775628f21acd04504956cfd9ac0efe65/1781950157/dash_h264.mpd?t=1782238223",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257362794/5582c9a951a1ae85a61e2f7982278467e2af2b99/movie_600x337.jpg?t=1782238223"
+      }
+    ]
+  },
+  "genres": [
+    "Action",
+    "Casual",
+    "Indie",
+    "Strategy"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+  },
+  "controller_support": null,
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [],
+    "notes": null
+  },
+  "required_age": 0,
+  "dlc_count": 0,
+  "reviews": {
+    "total_reviews": 1,
+    "total_positive": 1,
+    "total_negative": 0,
+    "review_score_desc": "1 user reviews",
+    "sample": [
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 10,
+        "written_during_early_access": true,
+        "primarily_steam_deck": true,
+        "reviewer_personaname": "dan.procaccini",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561198051520720/",
+        "text": "This is kind of like Aethermancer meets Slay the Spire. It's a little barebones at the moment, no real combat animations or bells and whistles, but that's what EA is for. I didn't encounter any bugs. The combat was easy enough to figure out with room for improvement. It works well on steam deck and I was able to transfer my progress back and forth between PC without issue."
+      }
+    ]
+  }
+}

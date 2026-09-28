@@ -1,0 +1,117 @@
+{
+  "steam_id": 5169750,
+  "title": "Personal Racing",
+  "release_date": "Sep 17, 2026",
+  "developers": [
+    "Dídac"
+  ],
+  "publishers": [
+    "Dídac"
+  ],
+  "contact": {
+    "support_email": "didac.usa@icloud.com",
+    "support_url": null,
+    "website": null
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 499,
+    "final_price_usd_cents": 499,
+    "discount_percent": 0,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "Personal Racing is an arcade/simulator racing game where you design your own tracks piece by piece and compete solo or with a friend in local split-screen mode.",
+    "about": "<p class=\"bb_paragraph\" >A driving simulator without strict pretensions: physics that feel real, with the fun and accessibility of an arcade game.</p><p class=\"bb_paragraph\" >Want to race right now?<br>The game includes ready-built tracks, day and night, for impatient drivers who just want to hit the gas.</p><p class=\"bb_paragraph\" >Build your own track<br>Design unique circuits with an intuitive editor: straights, curves, ramps, bridges, and even a full vertical loop. Place pieces freely and create the track of your dreams.</p><p class=\"bb_paragraph\" >Choose your car<br>Pick from classic cars, sedans, sports cars, and F1 single-seaters, each with its own handling, speed, and grip. Customize the color and track width to your liking.</p><p class=\"bb_paragraph\" >Race alone or with company<br>Play solo against your own ghost to beat your best time, or challenge a friend in 2-player split-screen mode on the same computer.</p><p class=\"bb_paragraph\" >Details that matter<br>Day and night tracks, puddles and mud that affect your driving, realistic splashes, and carefully tuned physics so every jump and drift feels right.</p>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5169750/20438f3eb63f5368f96305f5dc1ae09f8ee57cdd/header.jpg?t=1789708824",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5169750/53edc8e9f76892dc008de211d5f649121cff0813/ss_53edc8e9f76892dc008de211d5f649121cff0813.1920x1080.jpg?t=1789708824",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5169750/626ec5a7c2cfb8d63f33b2f41aef5267066fd0d5/ss_626ec5a7c2cfb8d63f33b2f41aef5267066fd0d5.1920x1080.jpg?t=1789708824",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5169750/f421cecd78a3e6688e15c41b5f941150faebded1/ss_f421cecd78a3e6688e15c41b5f941150faebded1.1920x1080.jpg?t=1789708824",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5169750/cce731eb76ae120b610fedec68c91d09105fb488/ss_cce731eb76ae120b610fedec68c91d09105fb488.1920x1080.jpg?t=1789708824",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5169750/50c72f2dcb4b652ee0eb28a272719680122522e8/ss_50c72f2dcb4b652ee0eb28a272719680122522e8.1920x1080.jpg?t=1789708824",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5169750/41c35ad8039c25f332be121159689576d852dbff/ss_41c35ad8039c25f332be121159689576d852dbff.1920x1080.jpg?t=1789708824",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5169750/2926eb794ef591ae1f57e76673e621c21844b4b6/ss_2926eb794ef591ae1f57e76673e621c21844b4b6.1920x1080.jpg?t=1789708824",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5169750/549b0fc29abe2812181153a5b6ce389181898f3f/ss_549b0fc29abe2812181153a5b6ce389181898f3f.1920x1080.jpg?t=1789708824",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5169750/a5d92aefe3a57d7d63077397b6414aa838d10ea0/ss_a5d92aefe3a57d7d63077397b6414aa838d10ea0.1920x1080.jpg?t=1789708824",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5169750/3f711df113c1f9cfb3bc08052730e0ded2ce2644/ss_3f711df113c1f9cfb3bc08052730e0ded2ce2644.1920x1080.jpg?t=1789708824",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5169750/bd8f17a4b898304b62d48450835190d725c34cd9/ss_bd8f17a4b898304b62d48450835190d725c34cd9.1920x1080.jpg?t=1789708824",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5169750/b1430a499669b97338efcc881d30e7debd993b72/ss_b1430a499669b97338efcc881d30e7debd993b72.1920x1080.jpg?t=1789708824",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5169750/5b6049c313a0212cd9a9fa59004234d198cff466/ss_5b6049c313a0212cd9a9fa59004234d198cff466.1920x1080.jpg?t=1789708824",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5169750/ca51b560ce64ae40e7b4545a05ec1fc933d332c3/ss_ca51b560ce64ae40e7b4545a05ec1fc933d332c3.1920x1080.jpg?t=1789708824",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5169750/744faeb7010fa5b6fd0d262344cfbdd95df5f576/ss_744faeb7010fa5b6fd0d262344cfbdd95df5f576.1920x1080.jpg?t=1789708824",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5169750/2b9ae425cf83ed1fdaf16b79db6aa9d55148c4de/ss_2b9ae425cf83ed1fdaf16b79db6aa9d55148c4de.1920x1080.jpg?t=1789708824",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5169750/dbd86f312bf9e3d01ebe397db8038dfad5097a59/ss_dbd86f312bf9e3d01ebe397db8038dfad5097a59.1920x1080.jpg?t=1789708824",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5169750/9e71e7624575a2e50ce6b0140b9683b83d6b5f39/ss_9e71e7624575a2e50ce6b0140b9683b83d6b5f39.1920x1080.jpg?t=1789708824",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5169750/1f0051752e9c12072fabff794dd9be2c43dae5b4/ss_1f0051752e9c12072fabff794dd9be2c43dae5b4.1920x1080.jpg?t=1789708824",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5169750/6b2b630e1b223fc8b2703d2500a71c5fddaec41f/ss_6b2b630e1b223fc8b2703d2500a71c5fddaec41f.1920x1080.jpg?t=1789708824",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5169750/2fd2203e0dbcc1d98a283cc05842f7d5a22a42ac/ss_2fd2203e0dbcc1d98a283cc05842f7d5a22a42ac.1920x1080.jpg?t=1789708824",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5169750/154cee38574ffa7665bdccb5b7b08616ac1c8ca7/ss_154cee38574ffa7665bdccb5b7b08616ac1c8ca7.1920x1080.jpg?t=1789708824",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5169750/a71fc3803b34bdca1b1cb3d82bac047b4bbac48a/ss_a71fc3803b34bdca1b1cb3d82bac047b4bbac48a.1920x1080.jpg?t=1789708824",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5169750/1e0a214670e5648f00ed49b68940f84dacf53bdf/ss_1e0a214670e5648f00ed49b68940f84dacf53bdf.1920x1080.jpg?t=1789708824",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5169750/e6e6a8bf4d2ccd87a2391d44e901de5eb9454759/ss_e6e6a8bf4d2ccd87a2391d44e901de5eb9454759.1920x1080.jpg?t=1789708824",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5169750/cdbaf17c6a265e5893186ff249efb8a63326cbc9/ss_cdbaf17c6a265e5893186ff249efb8a63326cbc9.1920x1080.jpg?t=1789708824",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5169750/c4c595827fa61c83466d79fa7bb5670be3a4bd3d/ss_c4c595827fa61c83466d79fa7bb5670be3a4bd3d.1920x1080.jpg?t=1789708824"
+    ],
+    "trailers": [
+      {
+        "name": "Trailer",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/5169750/1587552317/6e153ab9094f2423a88aa57d7398834532c7abaa/1787636448/dash_h264.mpd?t=1789708822",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257407839/154cee38574ffa7665bdccb5b7b08616ac1c8ca7/movie_600x337.jpg?t=1789708822"
+      },
+      {
+        "name": "Creando",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/5169750/1725478885/e5c0ac21a63fcffef76657d640dd8bbbf9f5c653/1788596138/dash_h264.mpd?t=1789708823",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257417707/5b3859560f1cc74196aa11064d74cf07e4216359/movie_600x337.jpg?t=1789708823"
+      }
+    ]
+  },
+  "genres": [
+    "Casual",
+    "Indie",
+    "Racing",
+    "Simulation"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": true,
+    "linux": false
+  },
+  "controller_support": null,
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [],
+    "notes": null
+  },
+  "required_age": 0,
+  "dlc_count": 0,
+  "reviews": {
+    "total_reviews": 2,
+    "total_positive": 2,
+    "total_negative": 0,
+    "review_score_desc": "2 user reviews",
+    "sample": [
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 58,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "ChrisG",
+        "reviewer_profile_url": "https://steamcommunity.com/id/CHRISGP/",
+        "text": "STUNTS is back?\nIs this the 3D remake of the old MS-DOS classic?\n\nWell, the editor is at least quite okay and reminds me a lot of the game mentioned above.\n\nHowever, the handling of the cars is so bad that it just doesn't make you want to drive on the self-built track. An update is urgently needed here.\n\nI'll leave the review on a positive note. Because I like in-game editors and at least the approach of the game fills my nostalgia factor.\nhttps://youtu.be/ckNCiyrZIJU\nSTUNTS ist zurück?\nIst dies das 3D-Remake des alten MS-DOS Klassikers?\n\nNun ja, der Editor ist zumindest ganz in Ordnung und erinnert doch stark an oben genanntes Game.\n\nJedoch ist das Handling der Autos dermaßen schlecht das es einfach kaum Lust macht die selbstgebaute Strecke zu befahren. Hier ist dringend ein Update nötig.\n\nIch lasse das Review mal positiv stehen. Weil ich In-Game Editoren mag und zumindest der Ansatz des Games meinen Nostalgiefaktor füllt."
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 31,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "Boba Fett",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561198451112734/",
+        "text": "Thanks for sending the game to me on behalf of my curator group, Dídac; my review team and I have evaluated it. Based on our experience, here are some suggestions for the game's development: you could improve the physics engine, add the ability to import custom models, implement online multiplayer, enable map uploads and downloads via the Workshop, and offer more car customization options. However, the most crucial step for the game's growth and realizing its full potential is adding Turkish language support. If Turkish language support is implemented, the Professional Racing Company® team and my organization will provide the necessary support for the game. You can contact us if any issues arise. 🇹🇷"
+      }
+    ]
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "steam_id": 5178670,
+  "title": "Lucent",
+  "release_date": "Sep 16, 2026",
+  "developers": [
+    "kinguinpenguin"
+  ],
+  "publishers": [
+    "kinguinpenguin"
+  ],
+  "contact": {
+    "support_email": "kinguinpenguin@gmail.com",
+    "support_url": null,
+    "website": null
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 250,
+    "final_price_usd_cents": 200,
+    "discount_percent": 20,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "Lucent is a complex, logic-based puzzle game with a simple goal: Hit the target within the provided moves.",
+    "about": "<p class=\"bb_paragraph\" >Lucent is a logic-based puzzle game, where you aim to hit the target within the provided moves.</p><p class=\"bb_paragraph\" ></p><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" >80 hand-crafted levels increasing in difficulty</p></li><li><p class=\"bb_paragraph\" >Progress is saved automatically</p></li><li><p class=\"bb_paragraph\" >Inspired by and expands on the Hotland laser puzzle from Toby Fox's Undertale</p></li><li><p class=\"bb_paragraph\" >Introduces new mechanics as you progress through the levels, which interact differently with the laser</p></li><li><p class=\"bb_paragraph\" >Complete every level in as many moves as you want, or strive for perfection by matching or beating the move count</p></li><li><p class=\"bb_paragraph\" >5 achievements available, for various levels of completion</p></li></ul><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><strong>Note</strong>: There is no in-game music for Lucent.</p>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5178670/1ce31cbb49d9d9280e240dfae562d65ffd80ae75/header.jpg?t=1790005597",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5178670/83b44b471025366814d5002db925224985b7cd2c/ss_83b44b471025366814d5002db925224985b7cd2c.1920x1080.jpg?t=1790005597",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5178670/dad3859672dadfe1dddf458f913b92cb716314ec/ss_dad3859672dadfe1dddf458f913b92cb716314ec.1920x1080.jpg?t=1790005597",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5178670/4f6f0857800a20e35669a98585cef02b8545ee92/ss_4f6f0857800a20e35669a98585cef02b8545ee92.1920x1080.jpg?t=1790005597",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5178670/b4166b9a041038f928427bab2abe13db79749d5d/ss_b4166b9a041038f928427bab2abe13db79749d5d.1920x1080.jpg?t=1790005597",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5178670/e396cc0ddc92a26aeb9da769e350e33fdbb7f898/ss_e396cc0ddc92a26aeb9da769e350e33fdbb7f898.1920x1080.jpg?t=1790005597",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5178670/56d58c9445e2dae49448f836aedcad20fd169c5d/ss_56d58c9445e2dae49448f836aedcad20fd169c5d.1920x1080.jpg?t=1790005597"
+    ],
+    "trailers": [
+      {
+        "name": "Lucent",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/5178670/1889890082/9f8bdb3d05fd416f90021d15710f3e975d3ced81/1787835082/dash_h264.mpd?t=1788409986",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257410197/46fdf5f5ce3552964e54107528bd828599e55cc8/movie_600x337.jpg?t=1788409986"
+      }
+    ]
+  },
+  "genres": [
+    "Casual",
+    "Indie"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+  },
+  "controller_support": null,
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [],
+    "notes": null
+  },
+  "required_age": 0,
+  "dlc_count": 0,
+  "reviews": {
+    "total_reviews": 1,
+    "total_positive": 1,
+    "total_negative": 0,
+    "review_score_desc": "1 user reviews",
+    "sample": [
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 107,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "fatdog",
+        "reviewer_profile_url": "https://steamcommunity.com/id/influxerinocappuccino/",
+        "text": "Level 20 is where boys become men"
+      }
+    ]
+  }
+}

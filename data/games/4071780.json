@@ -1,0 +1,74 @@
+{
+  "steam_id": 4071780,
+  "title": "Retrowave Highway",
+  "release_date": "Sep 14, 2026",
+  "developers": [
+    "Hard Shark Games"
+  ],
+  "publishers": [
+    "Hard Shark Games"
+  ],
+  "contact": {
+    "support_email": "hardsharkgames.contact@gmail.com",
+    "support_url": null,
+    "website": null
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 499,
+    "final_price_usd_cents": 299,
+    "discount_percent": 40,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "Hit the road in your iconic ’80s ride, turn up the jukebox to your favorite retrowave track, and cruise through neon-lit streets under the night sky. Dodge traffic, feel the wind, and let the glowing highway carry you through pure late-night 80s nostalgia.",
+    "about": "<p class=\"bb_paragraph\" ><strong>Hit the road in your iconic ’80s ride, turn up the jukebox to your favorite retrowave track, and cruise through neon-lit streets under the night sky. Dodge traffic, feel the wind, and let the glowing highway carry you through pure late-night 80s nostalgia.</strong></p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4071780/extras/b7408d38f5cd3d7127e2ef896730259e.poster.avif?t=1789405661\" width=600 height=330 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4071780/extras/b7408d38f5cd3d7127e2ef896730259e.webm?t=1789405661\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4071780/extras/b7408d38f5cd3d7127e2ef896730259e.mp4?t=1789405661\" type=\"video/mp4\"></video></span></p><h2 class=\"bb_tag\" >About Retrowave Highway</h2><p class=\"bb_paragraph\" >Step into the driver’s seat in Retrowave Highway and take control of over 10 customizable vehicles, from sleek paint jobs to glowing neon lights and spoilers. Choose from four game modes—One Way Highway, Two Way Highway, Time Attack, and Speed Bomb—and three dynamic scenarios. Dodge traffic, push your skills, and feel the thrill of high-speed driving on an endless neon-lit highway.</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4071780/extras/03ed158126f8f41e5bb0759e3f4d98c5.poster.avif?t=1789405661\" width=600 height=330 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4071780/extras/03ed158126f8f41e5bb0759e3f4d98c5.webm?t=1789405661\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4071780/extras/03ed158126f8f41e5bb0759e3f4d98c5.mp4?t=1789405661\" type=\"video/mp4\"></video></span></p><h2 class=\"bb_tag\" >Key Features</h2><p class=\"bb_paragraph\" >Turn up your favorite retrowave track as you cruise, letting the music and glowing cityscape guide you. Each late-night drive delivers a mix of adrenaline and chill, immersing you in the iconic ’80s vibe while you chase scores, master maneuvers, and enjoy the hypnotic rhythm of the endless road.</p>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4071780/7507f307b8517e75ed8ce526b530d45e57509ff0/header.jpg?t=1789405661",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4071780/b8c4f97fe08998ee2c31a17386d104207a6e6e1e/ss_b8c4f97fe08998ee2c31a17386d104207a6e6e1e.1920x1080.jpg?t=1789405661",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4071780/3e4a8f08731ee91021f23f9af02be182a38ca35f/ss_3e4a8f08731ee91021f23f9af02be182a38ca35f.1920x1080.jpg?t=1789405661",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4071780/66a30cb7b1db9738269a1032b058e2289aaf1556/ss_66a30cb7b1db9738269a1032b058e2289aaf1556.1920x1080.jpg?t=1789405661",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4071780/1d5dcde01da1069324f92da8af439c286b1fffb0/ss_1d5dcde01da1069324f92da8af439c286b1fffb0.1920x1080.jpg?t=1789405661",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4071780/d22f3630bcaed05c4caccaa2ef7a8eb3c0955244/ss_d22f3630bcaed05c4caccaa2ef7a8eb3c0955244.1920x1080.jpg?t=1789405661",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4071780/7f8b060ae37d13b97da686880d7bc65a76b0fc99/ss_7f8b060ae37d13b97da686880d7bc65a76b0fc99.1920x1080.jpg?t=1789405661"
+    ],
+    "trailers": [
+      {
+        "name": "Official Trailer",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/4071780/2006455916/9cd160d6b70f91897c8240d8995de89cddc067c9/1765454879/dash_h264.mpd?t=1770213681",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257247435/0cbe88c53cf1fb33debd77e5f20ce4778e915d8f/movie_600x337.jpg?t=1770213681"
+      }
+    ]
+  },
+  "genres": [
+    "Action",
+    "Casual",
+    "Indie",
+    "Racing",
+    "Simulation",
+    "Early Access"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+  },
+  "controller_support": null,
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [],
+    "notes": null
+  },
+  "required_age": 0,
+  "dlc_count": 0,
+  "reviews": {
+    "total_reviews": 0,
+    "total_positive": 0,
+    "total_negative": 0,
+    "review_score_desc": "No user reviews",
+    "sample": []
+  }
+}

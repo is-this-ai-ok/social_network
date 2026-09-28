@@ -1,0 +1,70 @@
+{
+  "steam_id": 4650190,
+  "title": "Break Snowman",
+  "release_date": "Sep 9, 2026",
+  "developers": [
+    "ESE Studio"
+  ],
+  "publishers": [
+    "ESE Studio"
+  ],
+  "contact": {
+    "support_email": "leesiuuuu1@gmail.com",
+    "support_url": null,
+    "website": null
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 199,
+    "final_price_usd_cents": 199,
+    "discount_percent": 0,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "Break Snowman is a 2D arcade game where you smash the snowmen with a cigarette stuck in them to your heart's content. Just do not smash the clean ones without a cigarette!",
+    "about": "<p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4650190/extras/1a62a8fc2dac0299a4193f71f505f187.avif?t=1789190465\" width=1500 height=300 /></span></p><h2 class=\"bb_tag\" ><strong>Smash the snowmen with a cigarette stuck in them!</strong></h2><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4650190/extras/b2699b8f39750d6ed3abd3ef1006ca54.poster.avif?t=1789190465\" width=1170 height=658 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4650190/extras/b2699b8f39750d6ed3abd3ef1006ca54.webm?t=1789190465\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4650190/extras/b2699b8f39750d6ed3abd3ef1006ca54.mp4?t=1789190465\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" ><strong>Break Snowman</strong> is a high-speed arcade game where you clear a line of incoming snowmen using just three keys.</p><p class=\"bb_paragraph\" >It is not a rhythm game. There is no beat to follow, just a <strong>score attack where sharp eyes and fast reflexes are everything</strong>.</p><h2 class=\"bb_tag\" ><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4650190/extras/7cda4adae9dacede53955bec5e510002.avif?t=1789190465\" width=1500 height=300 /></span></h2><p class=\"bb_paragraph\" ><strong>Someone has been sticking cigarettes into the snowmen.</strong> </p><p class=\"bb_paragraph\" >Break them before the snowmen pick up a bad habit!</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4650190/extras/5a4e709c43c35400a67231fd44c39c85.avif?t=1789190465\" data-big-src=https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4650190/extras_big/5a4e709c43c35400a67231fd44c39c85.webp?t=1789190465 width=1560 height=878 /></span></p><p class=\"bb_paragraph\" >Most snowmen have a cigarette stuck in them. Smash those with the key that matches their position.</p><p class=\"bb_paragraph\" >But <i>cute snowmen without a cigarette</i> are mixed into the line.</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4650190/extras/f2c83712ce43d556a2781ef3929003e5.avif?t=1789190465\" data-big-src=https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4650190/extras_big/f2c83712ce43d556a2781ef3929003e5.webp?t=1789190465 width=1560 height=878 /></span></p><p class=\"bb_paragraph\" >Those must not be broken. Press the <strong>opposite key</strong> to let them pass by untouched.</p><p class=\"bb_paragraph\" >The moment your hand moves out of habit, your combo breaks and your pain meter climbs. Watch closely, then smash!</p><h2 class=\"bb_tag\" ><strong>The Clock Never Stops</strong></h2><p class=\"bb_paragraph\" >Clearing a line buys you time; every mistake costs you some. And the timer itself keeps speeding up with each wave. Ten wrong keys and your run is over.</p><p class=\"bb_paragraph\" >Wave by wave the world shifts through <strong>day, dawn and night</strong>, and a single line grows from 10 snowmen up to 80.</p><h2 class=\"bb_tag\" ><strong>Reach the Ending</strong></h2><p class=\"bb_paragraph\" >Hit the target score and the <strong>ending</strong> is waiting. On the result screen your run is graded from <strong>F to SSS</strong>. And once you have seen the ending, <strong>Endless Mode</strong> opens up, with no finish line at all.</p><p class=\"bb_paragraph\" >Rebindable keys, resolution, brightness and volume options, a tutorial on your first play, a snowman collection. All in both Korean and English.</p><p class=\"bb_paragraph\" ><strong>The rules take 30 seconds to learn. Your hands will need a little longer.</strong></p>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4650190/82add285e72f9fba6e9f5b5b6b430359b09e8960/header.jpg?t=1789190465",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4650190/66e3c31d2dbdece03c54573adf2a1a982cfabb93/ss_66e3c31d2dbdece03c54573adf2a1a982cfabb93.1920x1080.jpg?t=1789190465",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4650190/3acf6045637ecd703c00d73a921dcb3e48ed8277/ss_3acf6045637ecd703c00d73a921dcb3e48ed8277.1920x1080.jpg?t=1789190465",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4650190/e3ec815b6ffcf6e75c1b9f4aeb067e48efefbb2f/ss_e3ec815b6ffcf6e75c1b9f4aeb067e48efefbb2f.1920x1080.jpg?t=1789190465",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4650190/39a56fc4a6d2a97425c4caa0134de6ee96496dfc/ss_39a56fc4a6d2a97425c4caa0134de6ee96496dfc.1920x1080.jpg?t=1789190465",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4650190/8c0d478a9b723583e30d7bce3ba94f495abf4d6f/ss_8c0d478a9b723583e30d7bce3ba94f495abf4d6f.1920x1080.jpg?t=1789190465"
+    ],
+    "trailers": [
+      {
+        "name": "Gameplay",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/4650190/37236597/b12058edf997083a537341d1d50ae67e3db57df1/1787223518/dash_h264.mpd?t=1787275294",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257403935/d53b7e6b5fddf1f2d5d101b6fde99305c119f6ed/movie_600x337.jpg?t=1787275294"
+      }
+    ]
+  },
+  "genres": [
+    "Casual",
+    "Indie",
+    "Early Access"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": true,
+    "linux": false
+  },
+  "controller_support": null,
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [],
+    "notes": null
+  },
+  "required_age": 0,
+  "dlc_count": 0,
+  "reviews": {
+    "total_reviews": 0,
+    "total_positive": 0,
+    "total_negative": 0,
+    "review_score_desc": "No user reviews",
+    "sample": []
+  }
+}

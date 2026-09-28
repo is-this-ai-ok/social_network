@@ -1,0 +1,68 @@
+{
+  "steam_id": 4947900,
+  "title": "Augmented Yut",
+  "release_date": "Sep 18, 2026",
+  "developers": [
+    "Ausuruk Games"
+  ],
+  "publishers": [
+    "Ausuruk Games"
+  ],
+  "contact": {
+    "support_email": "ausuruk@gmail.com",
+    "support_url": null,
+    "website": null
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 199,
+    "final_price_usd_cents": 159,
+    "discount_percent": 20,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "It’s Yut Nori—but you can throw your pieces, summon a demon god, and even poop your way to victory! A 2–4 player online competitive game featuring 50 unique augments.",
+    "about": "<p class=\"bb_paragraph\" >It’s Yut Nori—but you can play Alkkagi.</p><p class=\"bb_paragraph\" >It’s Yut Nori—but you can play Gomoku.<br>It’s Yut Nori—but you can play Janggi.<br>It’s Yut Nori—but you can play chess.</p><p class=\"bb_paragraph\" >Use all kinds of bizarre rule variations and fight your way to victory!</p><h2 class=\"bb_tag\" >Key Features</h2><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" >Online multiplayer for 2–4 players</p></li><li><p class=\"bb_paragraph\" >Turn-based strategy built on the familiar rules of Yut Nori</p></li><li><p class=\"bb_paragraph\" >50 unique augments that create different combinations every match</p></li><li><p class=\"bb_paragraph\" >Quick Match, or create and join private rooms</p></li><li><p class=\"bb_paragraph\" >Special pieces, traps, board-changing effects, and a variety of victory conditions</p></li></ul><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >-Some Sound Effect Credits</p><p class=\"bb_paragraph\" >Use in this game: UI button click sound</p><p class=\"bb_paragraph\" >Edited: O<br>Creator: Nathan Gibson<br>License: Creative Commons Attribution 4.0 International (CC BY 4.0)</p><p class=\"bb_paragraph\" >(This license applies only to the sound effect in question and does not apply to the game as a whole.)</p>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4947900/2d8363900ed4272b3b754df76f953b30c3942ff8/header.jpg?t=1789799351",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4947900/574a92c532123005619fc3e790d11798c030ed8c/ss_574a92c532123005619fc3e790d11798c030ed8c.1920x1080.jpg?t=1789799351",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4947900/641786b69774c6cd7c569f4377164d94c853f6a7/ss_641786b69774c6cd7c569f4377164d94c853f6a7.1920x1080.jpg?t=1789799351",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4947900/7fd56b473609c03e69677d73e3ac54c8051d58f0/ss_7fd56b473609c03e69677d73e3ac54c8051d58f0.1920x1080.jpg?t=1789799351",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4947900/cab90f374890b81f1c633841fb6e90323d1a50f7/ss_cab90f374890b81f1c633841fb6e90323d1a50f7.1920x1080.jpg?t=1789799351",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4947900/4a7a2798c6f364c439f044d7dbf9439e2bd9d072/ss_4a7a2798c6f364c439f044d7dbf9439e2bd9d072.1920x1080.jpg?t=1789799351"
+    ],
+    "trailers": [
+      {
+        "name": "증강 윷놀이 티저",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/4947900/2102888976/16ea8609e47030bb61d051461e873befdd32788c/1788537365/dash_h264.mpd?t=1788537683",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257417378/e7032db73f62fbf77243940aaf60d4ed3d948238/movie_600x337.jpg?t=1788537683"
+      }
+    ]
+  },
+  "genres": [
+    "Casual"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+  },
+  "controller_support": null,
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [],
+    "notes": null
+  },
+  "required_age": 0,
+  "dlc_count": 0,
+  "reviews": {
+    "total_reviews": 0,
+    "total_positive": 0,
+    "total_negative": 0,
+    "review_score_desc": "No user reviews",
+    "sample": []
+  }
+}

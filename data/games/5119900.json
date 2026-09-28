@@ -1,0 +1,83 @@
+{
+  "steam_id": 5119900,
+  "title": "Endless Roadtrip",
+  "release_date": "Sep 14, 2026",
+  "developers": [
+    "Halfsnow"
+  ],
+  "publishers": [
+    "Halfsnow"
+  ],
+  "contact": {
+    "support_email": "support@beaveroid.com",
+    "support_url": null,
+    "website": null
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 499,
+    "final_price_usd_cents": 499,
+    "discount_percent": 0,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "Leave the race behind. Cruise an endless, seed-generated road through colorful low-poly coasts, forests, deserts and dreamlike landscapes, with changing weather, a continuous day-night cycle, radio stations and unlimited auto-drive.",
+    "about": "<h2 class=\"bb_tag\" >There is no finish line.</h2><p class=\"bb_paragraph\" >[b]Endless Roadtrip[/b] is a quiet driving game about the pleasure of going somewhere without needing to arrive. Choose a practical touring car, settle into the road and watch a colorful low-poly world unfold for as long as you want.</p><p class=\"bb_paragraph\" ></p><h2 class=\"bb_tag\" >Your road, your pace</h2><p class=\"bb_paragraph\" >Drive manually with forgiving controls or switch on unlimited auto-drive and simply enjoy the view. There are no races to win and no crowded objectives demanding your attention.</p><p class=\"bb_paragraph\" ></p><h2 class=\"bb_tag\" >A world that keeps unfolding </h2><p class=\"bb_paragraph\" >One continuous procedural road carries you through ten distinct regions: coral coastlines, giant mist forests, prism dunes, cloud-high plateaus, firefly wetlands, red echo canyons, obsidian rain shores, mirror-like salt lakes, aurora tundra and windbell fields. Region order, scale and scenery are determined by the world seed, keeping journeys coherent without making them identical.</p><p class=\"bb_paragraph\" ></p><h2 class=\"bb_tag\" >Watch the journey change</h2><p class=\"bb_paragraph\" >A continuous day-night cycle and seeded weather fronts reshape the same road from bright afternoons to golden evenings, rain, fog and deep blue nights. Headlights, distant facilities and roadside reflectors keep the journey readable after dark.</p><p class=\"bb_paragraph\" ></p><h2 class=\"bb_tag\" >Made for unhurried travel</h2><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" >Relaxed third-person driving with progressive steering</p></li><li><p class=\"bb_paragraph\" >Unlimited auto-drive designed to maintain a smooth sightseeing pace</p></li><li><p class=\"bb_paragraph\" >Sparse ambient traffic and wide, forgiving roadsides</p></li><li><p class=\"bb_paragraph\" >Three civilian travel vehicles: wagon, pickup and touring SUV</p></li><li><p class=\"bb_paragraph\" >Deterministic procedural generation with ten stylized natural regions</p></li><li><p class=\"bb_paragraph\" >Continuous time of day and changing weather</p></li><li><p class=\"bb_paragraph\" >Radio system with keyboard and controller support</p></li><li><p class=\"bb_paragraph\" >Turn around at any time and keep exploring in either direction</p></li></ul><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >Take the long way. The road will still be there.</p>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5119900/8190d978cb8ca2631ec837868a956520cdda10fd/header.jpg?t=1789400248",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5119900/aa9c69ed237c7a4577ee6984668edcc220a919f2/ss_aa9c69ed237c7a4577ee6984668edcc220a919f2.1920x1080.jpg?t=1789400248",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5119900/dc8fcb6adcb13f49371085b032e7de6bcbc22a05/ss_dc8fcb6adcb13f49371085b032e7de6bcbc22a05.1920x1080.jpg?t=1789400248",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5119900/dc2d4fdcc4487e3213007dd70b17dc9b3c8c0d86/ss_dc2d4fdcc4487e3213007dd70b17dc9b3c8c0d86.1920x1080.jpg?t=1789400248",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5119900/6f02cd63cdfabc0998b041ba42735eaacc6d848f/ss_6f02cd63cdfabc0998b041ba42735eaacc6d848f.1920x1080.jpg?t=1789400248",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5119900/5f76fdb890eeea425e414b746f56127375980ba9/ss_5f76fdb890eeea425e414b746f56127375980ba9.1920x1080.jpg?t=1789400248",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5119900/9ce1ec8f6feef0c0691cebc20fe4991447bbab11/ss_9ce1ec8f6feef0c0691cebc20fe4991447bbab11.1920x1080.jpg?t=1789400248",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5119900/8a4166c093bbb7de59a908ca7a0fa324878b01f9/ss_8a4166c093bbb7de59a908ca7a0fa324878b01f9.1920x1080.jpg?t=1789400248",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5119900/ab08427b43c2a7d8a5cb869f1ac7be7623bd166c/ss_ab08427b43c2a7d8a5cb869f1ac7be7623bd166c.1920x1080.jpg?t=1789400248"
+    ],
+    "trailers": [
+      {
+        "name": "SteamTrailer",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/5119900/594668713/f47e81adc9de62bc996396669d5bec272d221fd7/1787845402/dash_h264.mpd?t=1788191202",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257410353/2b4ad950f7c8a3553f93c3ee99e35b701550ea8e/movie_600x337.jpg?t=1788191202"
+      }
+    ]
+  },
+  "genres": [
+    "Casual",
+    "Indie",
+    "Simulation"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+  },
+  "controller_support": "full",
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [],
+    "notes": null
+  },
+  "required_age": 0,
+  "dlc_count": 0,
+  "reviews": {
+    "total_reviews": 1,
+    "total_positive": 1,
+    "total_negative": 0,
+    "review_score_desc": "1 user reviews",
+    "sample": [
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 8,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "CD-Call",
+        "reviewer_profile_url": "https://steamcommunity.com/id/CD-Call/",
+        "text": "Okay, so I regularly stream while playing UNDER THE SAND because the idea of a chatting and hangout stream while on a roadtrip really gels with me.\n\nThis would be the PERFECT alternative for that with the varied biomes and the radio, if ONLY the car didn't outpace traffic so much, and it had a first person view.\n\nOther than that, this was very cute. I like it very much! Roadtrip games aren't common and this one is the prettiest with the most interesting things to look at!"
+      }
+    ]
+  }
+}

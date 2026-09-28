@@ -1,0 +1,71 @@
+{
+  "steam_id": 4356680,
+  "title": "Super Moncat",
+  "release_date": "Sep 18, 2026",
+  "developers": [
+    "Urulginka Studio"
+  ],
+  "publishers": [
+    "Urulginka Studio"
+  ],
+  "contact": {
+    "support_email": "urulginkastudio@gmail.com",
+    "support_url": null,
+    "website": null
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 99,
+    "final_price_usd_cents": 79,
+    "discount_percent": 20,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "Fly, dodge, and score points — this is a real test of reaction and concentration, where every new record feels like a big victory over the ruthless cosmos.",
+    "about": "<p class=\"bb_paragraph\" >One-on-one with a crazy cosmic nightmare. As you control the rapid flight, don’t let yourself fall and collide with yet another alien obstacle that will race through space and time at breakneck speed, destroying everything in its path.</p><h2 class=\"bb_tag\" >Space horror meets casual arcade game</h2><p class=\"bb_paragraph\" ><strong>16 different types of obstacles</strong> — and each one poses a deadly danger to you, but also offers a great opportunity to become better and break your own record.</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4356680/extras/8658cebbae4df6f792fda966aa536a13.avif?t=1789750620\" width=1560 height=125 /></span></p><p class=\"bb_paragraph\" >Obstacles appear one by one, but they move at incredible speed. You have only an instant to react, choose the right trajectory, and get through.</p><h2 class=\"bb_tag\" >Maximum speed. Minimum reaction time</h2><p class=\"bb_paragraph\" >Fly, dodge, and score points — this is a <strong>real test of reaction and concentration</strong>, where every new record feels like a big victory over the ruthless cosmos.</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4356680/extras/4f44e7196d581c85f9f3413e9e56dcc6.avif?t=1789750620\" width=1560 height=124 /></span></p><p class=\"bb_paragraph\" >Only those with <strong>strong</strong> spirits will be able to overcome all obstacles and reach the final of the game! <br> <br>How long will you last?</p>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4356680/c7c32a91f84b75b99d4a7267a3f416eabc389363/header.jpg?t=1789750620",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4356680/bdfdaa97dab3ec9004876794a23d2c80db1503b0/ss_bdfdaa97dab3ec9004876794a23d2c80db1503b0.1920x1080.jpg?t=1789750620",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4356680/1dbeb4c843892a114f83a4f882410683aacbe96d/ss_1dbeb4c843892a114f83a4f882410683aacbe96d.1920x1080.jpg?t=1789750620",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4356680/bfcdcc50380842c71b2f4f0d22d18745dc047909/ss_bfcdcc50380842c71b2f4f0d22d18745dc047909.1920x1080.jpg?t=1789750620",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4356680/c2291e9b714c8e124ec9fe2e4a1db236a41dce93/ss_c2291e9b714c8e124ec9fe2e4a1db236a41dce93.1920x1080.jpg?t=1789750620",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4356680/f6b13d57de8e41dc7a5efcbe5074ef92f9d57796/ss_f6b13d57de8e41dc7a5efcbe5074ef92f9d57796.1920x1080.jpg?t=1789750620",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4356680/b829e8ce2ba8a5d52592bd916e6e42b080034926/ss_b829e8ce2ba8a5d52592bd916e6e42b080034926.1920x1080.jpg?t=1789750620",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4356680/8c6c4cc4f48b0aed8a5fcf492b62475935eed8d8/ss_8c6c4cc4f48b0aed8a5fcf492b62475935eed8d8.1920x1080.jpg?t=1789750620"
+    ],
+    "trailers": [
+      {
+        "name": "Trailer",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/4356680/490668901/011c8450395873f16d9b69a983924b46ee6e4f8e/1776888435/dash_h264.mpd?t=1787169473",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257324529/b0c34fe9986311bb391ea5ccc77d89b9721ebd76/movie_600x337.jpg?t=1787169473"
+      }
+    ]
+  },
+  "genres": [
+    "Casual",
+    "Indie"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": true
+  },
+  "controller_support": "full",
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [],
+    "notes": null
+  },
+  "required_age": 0,
+  "dlc_count": 1,
+  "reviews": {
+    "total_reviews": 0,
+    "total_positive": 0,
+    "total_negative": 0,
+    "review_score_desc": "No user reviews",
+    "sample": []
+  }
+}

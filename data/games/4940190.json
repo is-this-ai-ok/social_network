@@ -1,0 +1,84 @@
+{
+  "steam_id": 4940190,
+  "title": "Background Hero",
+  "release_date": "Sep 17, 2026",
+  "developers": [
+    "steev"
+  ],
+  "publishers": [
+    "steev"
+  ],
+  "contact": {
+    "support_email": "steev@backgroundhero.gg",
+    "support_url": "https://forum.backgroundhero.gg",
+    "website": "https://backgroundhero.gg"
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 499,
+    "final_price_usd_cents": 499,
+    "discount_percent": 0,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "Every hero starts somewhere, usually with a dull axe, an even duller pickaxe. Background Hero puts you in charge of building one from scratch, one skill at a time. Idle progression, tiered upgrades, task lists, resources, dungeon rewards -- perfect for the completionist chasing the elusive 100%",
+    "about": "<p class=\"bb_paragraph\" >Want more out of your time-wasting games than just &quot;numbers go up&quot;? Background Hero is a RuneScape inspired skill-management and idle progression based game that aims to recreate that dopamine hit of maxing out a variety of skills.</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4940190/extras/c9961e85e027ee608283e0d3f25a8abf.avif?t=1789682972\" data-big-src=https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4940190/extras_big/c9961e85e027ee608283e0d3f25a8abf.webp?t=1789682972 width=1560 height=195 /></span></p><p class=\"bb_paragraph\" >At the core is a deep roster of skills to train, from woodcutting and mining to smithing, cooking, brewing, magic, and more, each with its own resource chains, recipes, and gear to chase. Decide what to work on next, push toward the level that unlocks a better recipe or tougher node, and watch your completion ring creep closer to 100%.</p><p class=\"bb_paragraph\" >Every action you take builds Mastery, a system built around specializing. Stick with a favorite spot long enough and you'll unlock faster completion times, bonus yields, and a shot at not even burning through your materials.</p><p class=\"bb_paragraph\" >Keep your eyes open while you gather, because rare finds turn up when you least expect them. What you do with them is up to you: brew a potion, craft a piece of gear, or sell it off for gold.</p><p class=\"bb_paragraph\" >Beyond the daily grind, Achievements and Task Diaries lay out checklists that reward permanent bonuses once cleared, giving you something bigger to build toward.</p><p class=\"bb_paragraph\" >Looking for a change of pace? Send your hero off on treasure hunts for a shot at rare rewards, then haul everything back to the trade market to buy, sell, and gear up for what comes next.</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >Background Hero rewards the player who commits to the grind. The more you dig into its systems, tuning your loadout, chasing mastery, and plotting your next upgrade, the faster your hero grows.</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4940190/extras/2f554625ab9807248070d761158f4da3.avif?t=1789682972\" data-big-src=https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4940190/extras_big/2f554625ab9807248070d761158f4da3.webp?t=1789682972 width=1560 height=195 /></span></p><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" >Several skills for grinding and perfect for completionists who chase that 100% dopamine hit</p></li><li><p class=\"bb_paragraph\" >Each skill is populated with various items to actions to grind and items to earn</p></li><li><p class=\"bb_paragraph\" >Gathering turns into production with thoughtful chains of resources</p></li><li><p class=\"bb_paragraph\" >Resource management at its finest with a fully fledged trade, inventory, and equipment</p></li><li><p class=\"bb_paragraph\" >Tiered combat and gear that's rewarding to engage with, giving you a goal to work towards</p></li><li><p class=\"bb_paragraph\" >Cloud saves that function cross-platform with an in-game account</p></li><li><p class=\"bb_paragraph\" >An idling adventure at its core, the game plays when you're away and rewards you when you come back</p></li></ul><p class=\"bb_paragraph\" ></p>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4940190/48d03b79bf5e475be05b194a47783fa1ed31a87a/header.jpg?t=1789682972",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4940190/19a256274acc58fc4c89a1846686d41dfe1a19b6/ss_19a256274acc58fc4c89a1846686d41dfe1a19b6.1920x1080.jpg?t=1789682972",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4940190/b31bcf968359fee68576ed80f1daebd81db371f5/ss_b31bcf968359fee68576ed80f1daebd81db371f5.1920x1080.jpg?t=1789682972",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4940190/b9596a3c1e8e4260b2642b87e9928e0cc8e6a800/ss_b9596a3c1e8e4260b2642b87e9928e0cc8e6a800.1920x1080.jpg?t=1789682972",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4940190/345585644f7a1b5db587dc077596f89c3bdcb690/ss_345585644f7a1b5db587dc077596f89c3bdcb690.1920x1080.jpg?t=1789682972",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4940190/8d8f0600e5e180a6758185b29637fe481e8bbeff/ss_8d8f0600e5e180a6758185b29637fe481e8bbeff.1920x1080.jpg?t=1789682972",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4940190/7a7db95bc292553f17de0c9de1a4b089ed67ef4c/ss_7a7db95bc292553f17de0c9de1a4b089ed67ef4c.1920x1080.jpg?t=1789682972",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4940190/e7b4984d831de1604fc40df8bc834f1ca966b498/ss_e7b4984d831de1604fc40df8bc834f1ca966b498.1920x1080.jpg?t=1789682972"
+    ],
+    "trailers": [
+      {
+        "name": "Background Hero Trailer",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/4940190/1770915685/f63de9f961413a741d20a28ff389937fb52d43d1/1787953824/dash_h264.mpd?t=1787954117",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257390040/ff64c689b4aeea4a5759cc8d00d9ae13ec7a2094/movie_600x337.jpg?t=1787954117"
+      }
+    ]
+  },
+  "genres": [
+    "Adventure",
+    "Casual",
+    "Indie",
+    "RPG",
+    "Early Access"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": true
+  },
+  "controller_support": null,
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [],
+    "notes": null
+  },
+  "required_age": 0,
+  "dlc_count": 0,
+  "reviews": {
+    "total_reviews": 1,
+    "total_positive": 0,
+    "total_negative": 1,
+    "review_score_desc": "1 user reviews",
+    "sample": [
+      {
+        "voted_up": false,
+        "playtime_at_review_minutes": 213,
+        "written_during_early_access": true,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "Ironman_Isomer",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561198039399209/",
+        "text": "Save your money"
+      }
+    ]
+  }
+}

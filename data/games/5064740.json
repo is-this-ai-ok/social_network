@@ -1,0 +1,80 @@
+{
+  "steam_id": 5064740,
+  "title": "BULBIT",
+  "release_date": "Sep 12, 2026",
+  "developers": [
+    "Hoon Arcade"
+  ],
+  "publishers": [
+    "Hoon Arcade"
+  ],
+  "contact": {
+    "support_email": "dev.hoonarcade@gmail.com",
+    "support_url": null,
+    "website": null
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 399,
+    "final_price_usd_cents": 359,
+    "discount_percent": 10,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "Navigate the darkness with only your flashlight and your ears.",
+    "about": "<h2 class=\"bb_tag\" >About This Game</h2><p class=\"bb_paragraph\" >In a place consumed by darkness, your senses become your only guide.</p><p class=\"bb_paragraph\" ><strong>BULBIT</strong> is a minimalist psychological horror game where you must navigate the darkness using only your flashlight and your sense of hearing.</p><p class=\"bb_paragraph\" >There is no map and no cluttered UI to guide you. Shine your flashlight into the pitch-black darkness and listen carefully to the faint sounds beyond every corner. Something lurking in the dark is watching your light.</p><h2 class=\"bb_tag\" >Features</h2><p class=\"bb_paragraph\" ><strong>Minimalist Horror</strong><br>No map. No unnecessary UI. Nothing to distract you from the darkness itself.</p><p class=\"bb_paragraph\" ><strong>Sound-Driven Exploration</strong><br>Use the direction and distance of sounds to avoid danger and find your way through the darkness.</p>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5064740/42e98bbe0dde58236d7b465acf1f1a3707c2d88e/header.jpg?t=1789197355",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5064740/86c19ec5569ed3c253c247ffd2cab9eb744cd667/ss_86c19ec5569ed3c253c247ffd2cab9eb744cd667.1920x1080.jpg?t=1789197355",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5064740/2149772a9c40505c7530e254e96f89ff446b1e69/ss_2149772a9c40505c7530e254e96f89ff446b1e69.1920x1080.jpg?t=1789197355",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5064740/ca5ec3ad8e546afc5b014d09d60496df27a169a8/ss_ca5ec3ad8e546afc5b014d09d60496df27a169a8.1920x1080.jpg?t=1789197355",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5064740/b1aff4c73ecbdc2c7a8bf9cc06075f6f56e8e6bd/ss_b1aff4c73ecbdc2c7a8bf9cc06075f6f56e8e6bd.1920x1080.jpg?t=1789197355",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5064740/6574797dcb035be610ade0a3493a7fb09ba9010b/ss_6574797dcb035be610ade0a3493a7fb09ba9010b.1920x1080.jpg?t=1789197355"
+    ],
+    "trailers": [
+      {
+        "name": "BULBIT_Play",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/5064740/5862897/c870f2e7504dc92c4d4bc8693c4d881f91d1e522/1788523505/dash_h264.mpd?t=1788523934",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257417219/865c219472bc68140482a5cbcb92bd2cee6ffe5c/movie_600x337.jpg?t=1788523934"
+      }
+    ]
+  },
+  "genres": [
+    "Adventure",
+    "Casual",
+    "Indie"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+  },
+  "controller_support": null,
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [],
+    "notes": null
+  },
+  "required_age": 0,
+  "dlc_count": 0,
+  "reviews": {
+    "total_reviews": 1,
+    "total_positive": 1,
+    "total_negative": 0,
+    "review_score_desc": "1 user reviews",
+    "sample": [
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 26,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "Dandy",
+        "reviewer_profile_url": "https://steamcommunity.com/id/Dandyfeet/",
+        "text": "bulbit"
+      }
+    ]
+  }
+}

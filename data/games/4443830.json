@@ -1,0 +1,88 @@
+{
+  "steam_id": 4443830,
+  "title": "ResistanceZ",
+  "release_date": "Sep 17, 2026",
+  "developers": [
+    "PloxLab"
+  ],
+  "publishers": [
+    "PloxLab"
+  ],
+  "contact": {
+    "support_email": "ploxlab.contact@gmail.com",
+    "support_url": null,
+    "website": null
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 399,
+    "final_price_usd_cents": 319,
+    "discount_percent": 20,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "ResistanceZ is a challenging cooperative survival and action game based around enemy waves, playable with 1–4 players, that requires teamwork to fight hordes of zombies and mutants. Team up with your friends, face waves of enemies, and survive!",
+    "about": "<h2 class=\"bb_tag\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4443830/extras/c695ad0a57c691f49af00a3051bb6c3f.poster.avif?t=1789643095\" width=1170 height=658 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4443830/extras/c695ad0a57c691f49af00a3051bb6c3f.webm?t=1789643095\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4443830/extras/c695ad0a57c691f49af00a3051bb6c3f.mp4?t=1789643095\" type=\"video/mp4\"></video></span><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4443830/extras/t3?t=1789643095\" /></span>About the Game</h2><p class=\"bb_paragraph\" ><strong>ResistanceZ</strong> is a co-op survival action horror game playable with up to four players.</p><p class=\"bb_paragraph\" >Players begin their fight for survival by parachuting from a plane onto a hostile island filled with enemies. From the moment you land, you must explore your surroundings and prepare for the dangers ahead. During loot phases, coordinating with your teammates to gather weapons, ammunition, and essential equipment is crucial for survival.</p><p class=\"bb_paragraph\" >The real challenge begins when zombie waves arrive. As each wave grows increasingly difficult, you must build your defenses, manage your resources carefully, and protect one another. Without proper communication and teamwork, survival is impossible.</p><p class=\"bb_paragraph\" >Your only way off the island is a rescue helicopter. But until it arrives, you must hold your ground. Strengthen your defenses, secure your position, and survive until extraction.</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ></p>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4443830/f69100e0f9154260b5ab2086309cb50a92f6819b/header.jpg?t=1789643095",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4443830/480e43c262aebe6b39696fe31c1364ebac0d3859/ss_480e43c262aebe6b39696fe31c1364ebac0d3859.1920x1080.jpg?t=1789643095",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4443830/e6af303f12c68d024733417565ec700ea9582b60/ss_e6af303f12c68d024733417565ec700ea9582b60.1920x1080.jpg?t=1789643095",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4443830/7f2480d87d2c0baa26c30142bac731600356d9aa/ss_7f2480d87d2c0baa26c30142bac731600356d9aa.1920x1080.jpg?t=1789643095",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4443830/e367fec8a2003176c32872068f95fd323eec52b7/ss_e367fec8a2003176c32872068f95fd323eec52b7.1920x1080.jpg?t=1789643095",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4443830/6c734acaf69f5e9c946bc036a0e7b51c2895df49/ss_6c734acaf69f5e9c946bc036a0e7b51c2895df49.1920x1080.jpg?t=1789643095",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4443830/aa90d30bf6983debae305cf616cdd15f5c1d3c9d/ss_aa90d30bf6983debae305cf616cdd15f5c1d3c9d.1920x1080.jpg?t=1789643095",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4443830/818c1cfa9a52547c69737e44395daddb9499d586/ss_818c1cfa9a52547c69737e44395daddb9499d586.1920x1080.jpg?t=1789643095",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4443830/dd73cd43c0cdc89158a2c6e20fc16b96e6107c94/ss_dd73cd43c0cdc89158a2c6e20fc16b96e6107c94.1920x1080.jpg?t=1789643095"
+    ],
+    "trailers": [
+      {
+        "name": "ResistanceZ | Official Trailer",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/4443830/1034286298/af04bd260c969f67eacde712098ebabd3f57a63d/1788541295/dash_h264.mpd?t=1788541679",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257311978/1b9de50f81dbfff061943c77456bde128cdd9203/movie_600x337.jpg?t=1788541679"
+      }
+    ]
+  },
+  "genres": [
+    "Action",
+    "Casual",
+    "Indie",
+    "Strategy",
+    "Early Access"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+  },
+  "controller_support": null,
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [
+      2,
+      5
+    ],
+    "notes": "This game includes the use of weapons and depictions of killing zombies."
+  },
+  "required_age": 0,
+  "dlc_count": 0,
+  "reviews": {
+    "total_reviews": 1,
+    "total_positive": 1,
+    "total_negative": 0,
+    "review_score_desc": "1 user reviews",
+    "sample": [
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 139,
+        "written_during_early_access": true,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "Dzeer",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561198119431599/",
+        "text": "tetris ve resident evil 4 arası bir oyun olmuş"
+      }
+    ]
+  }
+}

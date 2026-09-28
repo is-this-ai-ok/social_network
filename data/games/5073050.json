@@ -1,0 +1,82 @@
+{
+  "steam_id": 5073050,
+  "title": "POWDR",
+  "release_date": "Sep 18, 2026",
+  "developers": [
+    "SUBLIMINAL SOFTWARE"
+  ],
+  "publishers": [
+    "SUBLIMINAL SOFTWARE"
+  ],
+  "contact": {
+    "support_email": "support@subliminalsoft.com",
+    "support_url": "https://subliminalsoft.com/",
+    "website": "https://subliminalsoft.com/"
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 499,
+    "final_price_usd_cents": 499,
+    "discount_percent": 0,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "POWDR is a high performance interactive particle sandbox featuring realistic fluids, sands, solids, interactions, and more! Every pixel is simulated. Every material interacts. Every experiment can become a catastrophe.",
+    "about": "<h2 class=\"bb_tag\" ><strong>A GPU-ACCELERATED PARTICLE SANDBOX</strong></h2><p class=\"bb_paragraph\" >Experiment with a deeply interactive world of powders, liquids, gases, heat, pressure, combustion, and destruction. Simulate up to <strong>1 MILLION PARTICLES</strong> <i>(performance dependent on varying computer hardware)</i></p><p class=\"bb_paragraph\" ></p><h2 class=\"bb_tag\" >SIMULATE DYNAMIC FLUIDS</h2><p class=\"bb_paragraph\" >Flood the world with water, oil, acid, nitro, molten materials, and more.</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5073050/extras/77709430deb27f9882cbde6bae61e159.poster.avif?t=1789750055\" width=960 height=540 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5073050/extras/77709430deb27f9882cbde6bae61e159.webm?t=1789750055\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5073050/extras/77709430deb27f9882cbde6bae61e159.mp4?t=1789750055\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" ></p><h2 class=\"bb_tag\" >BUILD WORLDS ONE PARTICLE AT A TIME</h2><p class=\"bb_paragraph\" >Pour shifting landscapes of sand, soil, stone, snow, and other granular materials.</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5073050/extras/1e645b59795aa79a7894e56f6639bc05.poster.avif?t=1789750055\" width=960 height=540 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5073050/extras/1e645b59795aa79a7894e56f6639bc05.webm?t=1789750055\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5073050/extras/1e645b59795aa79a7894e56f6639bc05.mp4?t=1789750055\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" ></p><h2 class=\"bb_tag\" >CREATE DYNAMIC LIFE</h2><p class=\"bb_paragraph\" >Grow forests from individual seeds and populate your world with autonomous stickmen. They explore the environment, react to danger, gather resources, and work together to construct procedural buildings and settlements.</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5073050/extras/be07b2c3a0a5c0b542b4d7b2a829b9ed.poster.avif?t=1789750055\" width=960 height=540 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5073050/extras/be07b2c3a0a5c0b542b4d7b2a829b9ed.webm?t=1789750055\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5073050/extras/be07b2c3a0a5c0b542b4d7b2a829b9ed.mp4?t=1789750055\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" ></p><h2 class=\"bb_tag\" >BUILD, BURN, AND DESTROY</h2><p class=\"bb_paragraph\" >Test the limits with fire, volatile materials, and environmental forces.</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5073050/extras/8b635588daf9d40579c80ff1af686349.poster.avif?t=1789750055\" width=960 height=540 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5073050/extras/8b635588daf9d40579c80ff1af686349.webm?t=1789750055\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5073050/extras/8b635588daf9d40579c80ff1af686349.mp4?t=1789750055\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" ></p><h2 class=\"bb_tag\" >UNLEASH TOTAL DESTRUCTION</h2><p class=\"bb_paragraph\" >Launch explosive and kinetic missiles, call down orbital beams, detonate nuclear weapons, or create a growing black hole that tears the surrounding world apart.<span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5073050/extras/93ccd7145bf04e29d341cfc1001e3f6c.poster.avif?t=1789750055\" width=960 height=540 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5073050/extras/93ccd7145bf04e29d341cfc1001e3f6c.webm?t=1789750055\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5073050/extras/93ccd7145bf04e29d341cfc1001e3f6c.mp4?t=1789750055\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" ></p><h2 class=\"bb_tag\" >FEATURES</h2><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" >GPU-accelerated simulation with a maximum of 1,000,000 active particles</p></li><li><p class=\"bb_paragraph\" >Unlocked framerate</p></li><li><p class=\"bb_paragraph\" >More than 40 powders, liquids, gases, solids, molten materials, plasma, fire, and more</p></li><li><p class=\"bb_paragraph\" >Heat, pressure, combustion, phase changes, and material reactions</p></li><li><p class=\"bb_paragraph\" >Dynamic forces, vortices, attractors, and repulsors</p></li><li><p class=\"bb_paragraph\" >Autonomous stickmen with exploration and construction behavior</p></li><li><p class=\"bb_paragraph\" >Procedurally generated houses, towers, wells, bridges, windmills, and other structures</p></li><li><p class=\"bb_paragraph\" >Destructive weapons including missiles, nuclear strikes, orbital beams, and black holes</p></li><li><p class=\"bb_paragraph\" >Growing vegetation and reactive environments</p></li><li><p class=\"bb_paragraph\" >Day-and-night cycle</p></li><li><p class=\"bb_paragraph\" >Scene saving and loading</p></li><li><p class=\"bb_paragraph\" >Multiple simulation and performance settings</p></li></ul><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ></p>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5073050/aed0176806c371bdce05660f2534f2f4800351de/header.jpg?t=1789750055",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5073050/33ccc9a07f22c8e6c17c3d4233ac32e87c21817c/ss_33ccc9a07f22c8e6c17c3d4233ac32e87c21817c.1920x1080.jpg?t=1789750055",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5073050/12cd7a73116371312f7a39bfb5d5968dfb94e7be/ss_12cd7a73116371312f7a39bfb5d5968dfb94e7be.1920x1080.jpg?t=1789750055",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5073050/c4d6185b72e4a254bdc9a6b8b2204031b50d9cb5/ss_c4d6185b72e4a254bdc9a6b8b2204031b50d9cb5.1920x1080.jpg?t=1789750055",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5073050/9e7b22d8e7d98d320b79a38168aa46df1df662f4/ss_9e7b22d8e7d98d320b79a38168aa46df1df662f4.1920x1080.jpg?t=1789750055",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5073050/aed3cd4a230ca632336f9c2369f9f586dc89f4d4/ss_aed3cd4a230ca632336f9c2369f9f586dc89f4d4.1920x1080.jpg?t=1789750055",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5073050/33c00ed54a234b9f4094e51a6a4c2d4872f88ed0/ss_33c00ed54a234b9f4094e51a6a4c2d4872f88ed0.1920x1080.jpg?t=1789750055",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5073050/cf76052b394e7874b458c3548318750265d10c20/ss_cf76052b394e7874b458c3548318750265d10c20.1920x1080.jpg?t=1789750055",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5073050/352d36a9e7674919ebf5be3f1763447c9f2245b1/ss_352d36a9e7674919ebf5be3f1763447c9f2245b1.1920x1080.jpg?t=1789750055"
+    ],
+    "trailers": [
+      {
+        "name": "POWDR Gameplay",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/5073050/1897290634/de6ff8066654b205e4953894c6d03e061d203a8c/1786516704/dash_h264.mpd?t=1787101117",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257397057/71dadb72f278be5b81da256c979d983e456aef2b/movie_600x337.jpg?t=1787101117"
+      }
+    ]
+  },
+  "genres": [
+    "Casual",
+    "Simulation"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+  },
+  "controller_support": null,
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [],
+    "notes": null
+  },
+  "required_age": 0,
+  "dlc_count": 0,
+  "reviews": {
+    "total_reviews": 1,
+    "total_positive": 1,
+    "total_negative": 0,
+    "review_score_desc": "1 user reviews",
+    "sample": [
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 259,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "WalterBlack01",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561199422597607/",
+        "text": "After playing for 4 hours and getting to know some settings it is really good with fluids and solids but i think sands, powder need to improve, overall pretty fun to play but it would be more intresting if more element get added but it still good for first version. On the optimization side, i can't say much as it run good in my pc on balanced setting if you like playing on ultra then it can be a bit trade off as it need optimization on fire and powders elements more than fluids and solids as from my expreience."
+      }
+    ]
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "steam_id": 5040690,
+  "title": "GridEnergy",
+  "release_date": "Sep 21, 2026",
+  "developers": [
+    "General Studios"
+  ],
+  "publishers": [
+    "General Studios"
+  ],
+  "contact": {
+    "support_email": "support.gridenergy@gmail.com",
+    "support_url": null,
+    "website": null
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 299,
+    "final_price_usd_cents": 209,
+    "discount_percent": 30,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "Become the ultimate energy tycoon in this strategic incremental game. Start with humble coal mines, build complex supply chains, manipulate the stock market, and fund cutting-edge research to build the ultimate power source: a Dyson Sphere.",
+    "about": "<p class=\"bb_paragraph\" >Welcome to <strong>Grid Energy</strong>, the incremental game where every watt counts. Your goal? Build the most powerful energy empire in the galaxy.</p><p class=\"bb_paragraph\" ><strong>Manage your power grid</strong> Start small by mining coal and powering your first city. Quickly balance your production and consumption by deploying wind turbines, solar panels, and high-capacity batteries.</p><p class=\"bb_paragraph\" ><strong>Develop complex production chains</strong> Coal won't be enough. Drill for oil and refine it. Split the atom with nuclear power and manage your radioactive waste. Push the boundaries of physics with nuclear fusion, and launch solar sails into orbit to construct the ambitious Dyson Sphere.</p><p class=\"bb_paragraph\" ><strong>Research and Stock Market</strong> Money alone isn't enough. Build laboratories to generate Research Points (RP). Optimize your scientific chains by creating flasks, conducting experiments, and making fundamental discoveries. Use your financial surplus to speculate on the game's dynamic stock market and multiply your profits.</p><p class=\"bb_paragraph\" ><strong>Key Features:</strong></p><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" >A deep and satisfying idle/incremental gameplay loop.</p></li><li><p class=\"bb_paragraph\" >Over 20 technologies to unlock across 6 energy tiers.</p></li><li><p class=\"bb_paragraph\" >A dynamic stock market system (Buy low, sell high!).</p></li><li><p class=\"bb_paragraph\" >40 achievements to complete to prove your mastery.</p></li><li><p class=\"bb_paragraph\" >An analytics and bonus system to optimize your production infinitely.</p></li></ul>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5040690/ea36ab27f05d7dede6fc12d39f8c9ede326042dc/header.jpg?t=1789990398",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5040690/d9eb823a7818074c0df8a31682d57c21f95d44f9/ss_d9eb823a7818074c0df8a31682d57c21f95d44f9.1920x1080.jpg?t=1789990398",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5040690/4a9a3fe27f937774c21600f777eee9cf3162a34f/ss_4a9a3fe27f937774c21600f777eee9cf3162a34f.1920x1080.jpg?t=1789990398",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5040690/2f0c135541861beec9782fd42e131a78a1a622ba/ss_2f0c135541861beec9782fd42e131a78a1a622ba.1920x1080.jpg?t=1789990398",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5040690/6e572ca01cf37b739b0e874e9caee44b7d941f7d/ss_6e572ca01cf37b739b0e874e9caee44b7d941f7d.1920x1080.jpg?t=1789990398",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5040690/f1b224d03c98833d5f1f65a45c69899252e3acad/ss_f1b224d03c98833d5f1f65a45c69899252e3acad.1920x1080.jpg?t=1789990398",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5040690/a708fbd816332d8d72188c0bed3979dcd8465a46/ss_a708fbd816332d8d72188c0bed3979dcd8465a46.1920x1080.jpg?t=1789990398",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5040690/42efd32da8d8e354a14b260d1ff1e13203ee9d43/ss_42efd32da8d8e354a14b260d1ff1e13203ee9d43.1920x1080.jpg?t=1789990398"
+    ],
+    "trailers": [
+      {
+        "name": "Official Trailer",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/5040690/844744163/b0fad0189b03d8eedfc73d9e6fba19cc04821067/1787649498/dash_h264.mpd?t=1788423051",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257407958/42efd32da8d8e354a14b260d1ff1e13203ee9d43/movie_600x337.jpg?t=1788423051"
+      }
+    ]
+  },
+  "genres": [
+    "Indie",
+    "Simulation",
+    "Strategy"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+  },
+  "controller_support": null,
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [],
+    "notes": null
+  },
+  "required_age": 0,
+  "dlc_count": 0,
+  "reviews": {
+    "total_reviews": 2,
+    "total_positive": 1,
+    "total_negative": 1,
+    "review_score_desc": "2 user reviews",
+    "sample": [
+      {
+        "voted_up": false,
+        "playtime_at_review_minutes": 22,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "Aaron",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561197994727605/",
+        "text": "Very rough, UI is an exercise in frustration, so much polish is missing. \n\nCurrently research says electricity generates research, ironically, electricity is the only resource that DOESN'T generate research, coal, oil, etc does however generate research. \n\nWant to rewire your electricity to your city? You'll have to remove EVERY connection to it because you can't remove connections from anywhere but the end connection point. \n\nMoving a panel is like finding the tiny zone that allows you, but without the cursor indicating it. Why give a grab cursor if I can't grab it there?\n\nSometimes clicking upgrade doesn't actually upgrade. I've needed 3 clicks of the button to get 1 upgrade.\n\nHalf of the English translation is missing, it's not game breaking as I can guess what it says, but it's less friendly.\n\nI'd really rather not speculate, but this feels like exactly what you'd get if you gave your idea to agentic AI to code it. It \"works\", but it's missing the human element.\n\nI can't reccommend the game in this state."
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 8,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "[RC] DragoNick18",
+        "reviewer_profile_url": "https://steamcommunity.com/id/dragonick18/",
+        "text": "PROS\n\n- Interesting concept - will look cool in later stages with all those cables\n- Simple to pick up - barely needs a tutorial \n- Cheap \n\nCONS\n\n- Localisation to English not all there - still some words in French even after switching.\n- When unlocking new tech and can build more coal, counters showing 0/2 then 2/2 etc\n- Research says needs Electricity but didn't work, only worked with Coal\n- No Quit button (not that I can find any)\n\nMight need a few patches, but solid start."
+      }
+    ]
+  }
+}

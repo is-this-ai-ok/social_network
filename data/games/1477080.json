@@ -1,0 +1,120 @@
+{
+  "steam_id": 1477080,
+  "title": "AutoParts Simulator",
+  "release_date": "Sep 11, 2026",
+  "developers": [
+    "AvilaGames"
+  ],
+  "publishers": [
+    "AvilaGames"
+  ],
+  "contact": {
+    "support_email": "avilagamesofc@gmail.com",
+    "support_url": null,
+    "website": null
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 99,
+    "final_price_usd_cents": 99,
+    "discount_percent": 0,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "Run your own auto parts store in a competitive market. Negotiate with customers, manage inventory, control prices and earn your reputation as the best automotive dealer in town.",
+    "about": "<h2 class=\"bb_tag\" ><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1477080/extras/e0a46fe701236440b3b34346ab343e29.avif?t=1789134811\" width=462 height=174 /></span></h2><h2 class=\"bb_tag\" ><i>Own it. Command it. Make a profit.</i></h2><p class=\"bb_paragraph\" ><i>In AutoParts Simulator, you are the owner of an auto parts store and you need to turn it into a successful business. Negotiate with demanding customers, manage an ever-changing inventory, adjust your prices and expand your store intelligently.</i></p><p class=\"bb_paragraph\" ><i>Every decision directly influences your profits, reputation and customer loyalty. Will you choose an honest and efficient path? Or maximize profits at any cost?</i></p><h2 class=\"bb_tag\" ><i>Key Features:</i></h2><p class=\"bb_paragraph\" ><i>🧾 Complete store simulation: control inventory, prices, taxes, service and profits.</i></p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><i>🛒 Customers with unique personalities: each with their own expectations, budget and negotiation style.</i></p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><i>🏬 Store expansion: buy new shelves, increase space and add new departments.</i></p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><i>📈 Dynamic economy: prices go up and down according to the market and your decisions.</i></p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><i>🔧 Realistic parts: Hundreds of automotive parts categorized with different qualities, brands and uses.</i></p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><i>🎯 Career mode: Face challenges such as economic crises, aggressive competition and difficult customers.</i></p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><i>Get ready for a challenging and engaging business management experience. Your success depends on strategy, persuasion and a keen eye for opportunities!</i></p><p class=\"bb_paragraph\" ><i> </i></p>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1477080/80bef65df3f52ef8c72e8d8a3393d85747c911b5/header.jpg?t=1789134811",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1477080/a1b2808e12b967b168c5f02401b9a70f100d2785/ss_a1b2808e12b967b168c5f02401b9a70f100d2785.1920x1080.jpg?t=1789134811",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1477080/2cf057c89d8b2811ef5f2ce70d6095e551c4fb44/ss_2cf057c89d8b2811ef5f2ce70d6095e551c4fb44.1920x1080.jpg?t=1789134811",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1477080/09cea7e7c0a2a62813cf34a1016a1a6bb2372963/ss_09cea7e7c0a2a62813cf34a1016a1a6bb2372963.1920x1080.jpg?t=1789134811",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1477080/3cbdcbee7e8a6afc261fb88a399c2704d97580c9/ss_3cbdcbee7e8a6afc261fb88a399c2704d97580c9.1920x1080.jpg?t=1789134811",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1477080/69ee6f50a9d42eb38350b40c56d736978b4bb52f/ss_69ee6f50a9d42eb38350b40c56d736978b4bb52f.1920x1080.jpg?t=1789134811",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1477080/b32b4022decbb618f9a6ec3b4cdbb70ce3f2347b/ss_b32b4022decbb618f9a6ec3b4cdbb70ce3f2347b.1920x1080.jpg?t=1789134811",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1477080/e01c832af2506e22ad29eb2839b59e05cc23add5/ss_e01c832af2506e22ad29eb2839b59e05cc23add5.1920x1080.jpg?t=1789134811",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1477080/0f4639a1b1f1d1124b3fab641d3c92c480178f5c/ss_0f4639a1b1f1d1124b3fab641d3c92c480178f5c.1920x1080.jpg?t=1789134811",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1477080/97b15073011c802febe3a47b9d03a4ba0ac7c4d7/ss_97b15073011c802febe3a47b9d03a4ba0ac7c4d7.1920x1080.jpg?t=1789134811"
+    ],
+    "trailers": [
+      {
+        "name": "Trailer 1",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/1477080/866708/2b8f4a1d5317356871079a18c24338d27a6fbc26/1750992693/dash_h264.mpd?t=1744204688",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257124028/a69151ee0e461e46bf8fa0dad07c17b2845a8bdd/movie_600x337.jpg?t=1744204688"
+      }
+    ]
+  },
+  "genres": [
+    "Casual",
+    "Indie",
+    "Simulation"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+  },
+  "controller_support": null,
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [],
+    "notes": null
+  },
+  "required_age": 0,
+  "dlc_count": 0,
+  "reviews": {
+    "total_reviews": 8,
+    "total_positive": 6,
+    "total_negative": 2,
+    "review_score_desc": "8 user reviews",
+    "sample": [
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 14,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "MiChAeL",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561198453789952/",
+        "text": "its a ok game 10/10\r\n"
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 190,
+        "written_during_early_access": true,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "flanaganerin44",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561199861745691/",
+        "text": "Very good games"
+      },
+      {
+        "voted_up": false,
+        "playtime_at_review_minutes": 28,
+        "written_during_early_access": true,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "Typhon",
+        "reviewer_profile_url": "https://steamcommunity.com/id/typhon2176/",
+        "text": "Personally, the game right now isn't worth it. Its not as smooth as other market/store simulator games are. Even though its only $2.99, I would say wait it out. Honestly, I didn't go past Level 1 before I quit playing it. Plus the customer AI is insane. One of my first customers comes in wanting 2 boxes of brake pads, a battery, and 5 hydraulic jacks. Who the **** is buying 5 jacks?!?!?!?!?"
+      },
+      {
+        "voted_up": false,
+        "playtime_at_review_minutes": 10,
+        "written_during_early_access": true,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "DarthGotenks45",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561199806498671/",
+        "text": "This was definitely a thing. Not a good one. But it was a thing."
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 750,
+        "written_during_early_access": true,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "Diablo Vulpe",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561198077158589/",
+        "text": "This game is surprisingly fun and a great way to relax and unwind. shelves snapping to walls for placement would be nice, as would the addition of things like turbos and nitrous bottles to the license list past level 15, but those are personal ideas, i really have no complaints, this game is a lot of fun"
+      }
+    ]
+  }
+}

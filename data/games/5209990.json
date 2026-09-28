@@ -1,0 +1,93 @@
+{
+  "steam_id": 5209990,
+  "title": "Hover Idle: Grid Master",
+  "release_date": "Sep 22, 2026",
+  "developers": [
+    "Tiny Forge"
+  ],
+  "publishers": [
+    "Tiny Forge"
+  ],
+  "contact": {
+    "support_email": "paulartcc@gmail.com",
+    "support_url": null,
+    "website": null
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 499,
+    "final_price_usd_cents": 449,
+    "discount_percent": 10,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "Destroy a grid of blocks just by hovering! Earn Gold, XP, and unlock 5 deep upgrade categories. Deploy idle helpers for passive gains, use unique block perks, reset via Prestige, and conquer challenging Tiers. Customize your background and unlock Steam achievements!",
+    "about": "<p class=\"bb_paragraph\" >The grid of blocks is your battlefield, and your cursor is your only weapon. Forget clicking—simply hover to destroy.</p><p class=\"bb_paragraph\" >Master a 10x10 grid of 100 blocks that unlock gradually. Hover over them to deal damage, shatter them, and collect Gold and XP. As you level up, blocks get tougher, and you earn Prestige Points to fuel your next leap.</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><strong>Key Features:</strong></p><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" ><strong>Idle Helper Blocks:</strong> Deploy specialized blocks that passively deal damage, generate money, or produce experience for you.</p></li><li><p class=\"bb_paragraph\" ><strong>5 Upgrade Categories:</strong> Strategically boost your Main Blocks, three independent Idle types, and Mouse Mastery.</p></li><li><p class=\"bb_paragraph\" ><strong>Prestige:</strong> Reset all progress to unlock powerful, permanent upgrades tailored to each category.</p></li><li><p class=\"bb_paragraph\" ><strong>Block Perks:</strong> Every single block has its own unique perk, offering specific boosts to its rewards or damage.</p></li><li><p class=\"bb_paragraph\" ><strong>Tier System:</strong> Face a massive global difficulty spike and full reset. Conquering these tiers drives you toward a true endgame and final completion.</p></li><li><p class=\"bb_paragraph\" ><strong>Polish &amp; Customization:</strong> Track detailed statistics, unlock Steam achievements, and personalize your experience by customizing the background to any color you desire—whether it's a dark mode theme or something completely unique.</p></li></ul><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >The grid awaits. How fast can you master it?</p>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5209990/b026a8baef7336a110dfef3cd812538d0fb3899b/header.jpg?t=1790099823",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5209990/8f748323ae279f7f960d014c03f1615165908835/ss_8f748323ae279f7f960d014c03f1615165908835.1920x1080.jpg?t=1790099823",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5209990/aebbf50cbeb09e6a2e82e9ff8300d6f9e6060ed8/ss_aebbf50cbeb09e6a2e82e9ff8300d6f9e6060ed8.1920x1080.jpg?t=1790099823",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5209990/5dc2edd64dc37695586f61f92605a7ac34d81e29/ss_5dc2edd64dc37695586f61f92605a7ac34d81e29.1920x1080.jpg?t=1790099823",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5209990/03ee64cebf9d47dcd4c2420533d70a4714a7f928/ss_03ee64cebf9d47dcd4c2420533d70a4714a7f928.1920x1080.jpg?t=1790099823",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5209990/ec960077c592c55b9e91705c14343dd88b8d2e04/ss_ec960077c592c55b9e91705c14343dd88b8d2e04.1920x1080.jpg?t=1790099823",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5209990/7714fe5647138810b52d1f291b595e0cea06b43e/ss_7714fe5647138810b52d1f291b595e0cea06b43e.1920x1080.jpg?t=1790099823",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5209990/00c2848153325a5b67d93184e3fb7abc8cc65edb/ss_00c2848153325a5b67d93184e3fb7abc8cc65edb.1920x1080.jpg?t=1790099823",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5209990/fcadc1e0d35f7da051fa51962b1a7af1b8014ab3/ss_fcadc1e0d35f7da051fa51962b1a7af1b8014ab3.1920x1080.jpg?t=1790099823",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5209990/ce7e940c64ebaad2fb5c5d45987c5cc5e01ce58f/ss_ce7e940c64ebaad2fb5c5d45987c5cc5e01ce58f.1920x1080.jpg?t=1790099823"
+    ],
+    "trailers": [
+      {
+        "name": "Hover Idle: Grid Master - Gameplay Trailer",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/5209990/1800582556/cb0b7a198b12efb16db789e763b1bfaec6ebab5a/1789400449/dash_h264.mpd?t=1789400928",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257420998/03e0be67051dfc7f9d48110eb5a9906c79e90747/movie_600x337.jpg?t=1789400928"
+      }
+    ]
+  },
+  "genres": [
+    "Indie",
+    "Simulation",
+    "Strategy"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+  },
+  "controller_support": null,
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [],
+    "notes": null
+  },
+  "required_age": 0,
+  "dlc_count": 0,
+  "reviews": {
+    "total_reviews": 2,
+    "total_positive": 2,
+    "total_negative": 0,
+    "review_score_desc": "2 user reviews",
+    "sample": [
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 19,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "Pythius",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561198863958409/",
+        "text": "This is a poorly put together game. even when wearing glasses i had to squint just to read some of the smaller text"
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 90,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "PaulThePirate",
+        "reviewer_profile_url": "https://steamcommunity.com/id/pavlikpirat/",
+        "text": "Didn't expect much but it's surprisingly addictive. A strange mix of idle and clicker but it works"
+      }
+    ]
+  }
+}

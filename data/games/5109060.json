@@ -1,0 +1,75 @@
+{
+  "steam_id": 5109060,
+  "title": "Hardware Store: Tidy Up",
+  "release_date": "Sep 21, 2026",
+  "developers": [
+    "Lucuxis"
+  ],
+  "publishers": [
+    "Lucuxis"
+  ],
+  "contact": {
+    "support_email": "saffet57siraz@gmail.com",
+    "support_url": null,
+    "website": null
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 499,
+    "final_price_usd_cents": 449,
+    "discount_percent": 10,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "A cozy sorting simulator about calmly putting a chaotic hardware store back in order. Pick up tools, find their shelves, and enjoy the relaxing rhythm of organizing.",
+    "about": "<p class=\"bb_paragraph\" ><strong>Transform Chaos into Order</strong> <br>Step into the calm and satisfying world of <strong>Hardware Store: Tidy Up</strong>! Take a break from the daily rush and dive into a cozy sorting experience where your only objective is to clean, arrange, and perfectly align a chaotic hardware store.</p><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" ><strong>Satisfying Sorting Mechanics:</strong> Group screws, align paint cans by shade, and organize power tools into their rightful places.</p></li></ul><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5109060/extras/8e02bc80d2b3d779615761a39177cd0f.avif?t=1790010968\" data-big-src=https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5109060/extras_big/8e02bc80d2b3d779615761a39177cd0f.webp?t=1790010968 width=1560 height=325 /></span></p><p class=\"bb_paragraph\" ></p><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" ><strong>Cozy &amp; Stress-Free Gameplay:</strong> No timer pressure, no high scores—just pure, relaxing organization accompanied by soothing audio.</p></li><li><p class=\"bb_paragraph\" ><strong>From Corner Shop to Mega Store:</strong> Work your way through various map sizes, each offering unique layout challenges and fresh items to tackle.</p></li></ul><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5109060/extras/1d2582a64e239e9d9bf5c6b9c01d5665.avif?t=1790010968\" data-big-src=https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5109060/extras_big/1d2582a64e239e9d9bf5c6b9c01d5665.webp?t=1790010968 width=1560 height=325 /></span></p><p class=\"bb_paragraph\" ></p><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" ><strong>Tactile Experience:</strong> Feel the satisfaction of every box snapping into place and every shelf looking flawless.</p></li></ul><p class=\"bb_paragraph\" >Can you restore order to the ultimate hardware store? Grab your clipboards and start tidying up!</p>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5109060/d748de1486d12e8466bad1520640cf7fa83384a4/header.jpg?t=1790010968",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5109060/e4041240b5d01a8a28d0a2427ea1d9a6527cb4c2/ss_e4041240b5d01a8a28d0a2427ea1d9a6527cb4c2.1920x1080.jpg?t=1790010968",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5109060/ea57ca2dd35638098e645a5c5414791efe7faed2/ss_ea57ca2dd35638098e645a5c5414791efe7faed2.1920x1080.jpg?t=1790010968",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5109060/ebb37449fb80fc3d4d505332dfc5777c6ec540ea/ss_ebb37449fb80fc3d4d505332dfc5777c6ec540ea.1920x1080.jpg?t=1790010968",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5109060/aac8a6d7acdc543fbdf6bac5a63bd27d57181a39/ss_aac8a6d7acdc543fbdf6bac5a63bd27d57181a39.1920x1080.jpg?t=1790010968",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5109060/1b975e5fe9142f430f1ba132c20da43b12c14de5/ss_1b975e5fe9142f430f1ba132c20da43b12c14de5.1920x1080.jpg?t=1790010968",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5109060/0bb259c67f138478e0a1cc8cc9c754b6fbf3dded/ss_0bb259c67f138478e0a1cc8cc9c754b6fbf3dded.1920x1080.jpg?t=1790010968",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5109060/35d4baf343843650d7e79968a9ba3dc884bd5175/ss_35d4baf343843650d7e79968a9ba3dc884bd5175.1920x1080.jpg?t=1790010968",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5109060/eabdf076e8ef01b1a2226abfb62e6b72bdd5d28e/ss_eabdf076e8ef01b1a2226abfb62e6b72bdd5d28e.1920x1080.jpg?t=1790010968",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5109060/fdc5ec67449411ddae687ca5ac180ec7d4690cf4/ss_fdc5ec67449411ddae687ca5ac180ec7d4690cf4.1920x1080.jpg?t=1790010968",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5109060/7812859a9547c70dfd6d035dc0eb499f71b50808/ss_7812859a9547c70dfd6d035dc0eb499f71b50808.1920x1080.jpg?t=1790010968"
+    ],
+    "trailers": [
+      {
+        "name": "Hardware Store: Tidy Up | Gameplay",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/5109060/1146210671/817a1dbd6f6b58b4c3cb39afdc2e20f0ad44f8d0/1788285840/dash_h264.mpd?t=1788720793",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257415033/208533c8f41d812a2dc001fd35c6feeb7615af18/movie_600x337.jpg?t=1788720793"
+      }
+    ]
+  },
+  "genres": [
+    "Casual",
+    "Indie",
+    "Simulation"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+  },
+  "controller_support": null,
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [],
+    "notes": null
+  },
+  "required_age": 0,
+  "dlc_count": 0,
+  "reviews": {
+    "total_reviews": 0,
+    "total_positive": 0,
+    "total_negative": 0,
+    "review_score_desc": "No user reviews",
+    "sample": []
+  }
+}

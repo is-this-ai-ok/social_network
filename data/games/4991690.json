@@ -1,0 +1,78 @@
+{
+  "steam_id": 4991690,
+  "title": "Kihaven",
+  "release_date": "Sep 22, 2026",
+  "developers": [
+    "Kiradise"
+  ],
+  "publishers": [
+    "Kiradise"
+  ],
+  "contact": {
+    "support_email": "Kihaven002@gmail.com",
+    "support_url": null,
+    "website": null
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 199,
+    "final_price_usd_cents": 159,
+    "discount_percent": 20,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "&quot;How easily can a life fall apart? Kihaven invites you to a dark confrontation behind the monotony. In this traumatic, psychological, and drama-filled visual novel, uncover the truth hidden on the dusty shelves of the past. Every day is a new piece of a shattered life.&quot;",
+    "about": "<p class=\"bb_paragraph\" >Kihaven is an emotional experience featuring drama and visual novel elements, dealing with severe psychological traumas, guilt, and irreversible losses hidden behind an ordinary high school life. Players witness the dark journey into the inner world of a character shaken by the pressures of life and a tragic event.</p><h2 class=\"bb_tag\" >Story</h2><p class=\"bb_paragraph\" >For Kirito, life consists of struggling with his family's expectations and his own inner loneliness. In the days when he dreams of flying to the sky, crossing paths with Aoi, the school's popular and mysterious girl, becomes the only ray of hope in his life. The two heal each other's wounds and dream of a shared future. However, a tragic event occurring on an unfortunate evening turns everything upside down. Following these events, Kirito is dragged into a 5-year dark struggle oscillating between guilt, remorse, and mental health.</p><h2 class=\"bb_tag\" >Key Features</h2><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" ><strong>Deep and Dramatic Story:</strong> A shocking scenario addressing themes of family pressure, depression, trauma, and loss that will make you question things from start to finish.</p></li><li><p class=\"bb_paragraph\" ><strong>Interactive Experience and Mini-Games:</strong> Alongside the classic visual novel structure, mini-games and item collection mechanics integrated into the story.</p></li><li><p class=\"bb_paragraph\" ><strong>Emotional Atmosphere:</strong> Original music and visuals reflecting the characters' inner conflicts and psychological collapse.</p></li><li><p class=\"bb_paragraph\" ><strong>Choice-Driven Moments:</strong> Critical moments affecting the character's mental state and the flow of the story.</p></li></ul><p class=\"bb_paragraph\" ><i>Warning: This game contains themes of severe depression, violence, and suicide. It includes scenes with sensitive content. </i><br>Note: The game's native language is Turkish. To ensure the story is accessible to players worldwide, we have provided translations for other languages using automated tools. Please note that these translations may contain minor inaccuracies. We are continuously working to refine and improve these translations based on your valuable feedback.</p>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4991690/40b84ab4d6851ac5839d35b56f253721742b42bc/header.jpg?t=1790112210",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4991690/b98eb216a8451806d0549ce546b89664dbaf50c5/ss_b98eb216a8451806d0549ce546b89664dbaf50c5.1920x1080.jpg?t=1790112210",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4991690/c4514e874626128f6de7cb77686e6d3a4786be30/ss_c4514e874626128f6de7cb77686e6d3a4786be30.1920x1080.jpg?t=1790112210",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4991690/4be725b71f17936950e15caf48d6c1b08d831e48/ss_4be725b71f17936950e15caf48d6c1b08d831e48.1920x1080.jpg?t=1790112210",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4991690/496ab4559a9bf9b810c13284a37b3183cc9740aa/ss_496ab4559a9bf9b810c13284a37b3183cc9740aa.1920x1080.jpg?t=1790112210",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4991690/8930700b3d3ac73740b214ad4402c8d4ce1b8eab/ss_8930700b3d3ac73740b214ad4402c8d4ce1b8eab.1920x1080.jpg?t=1790112210",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4991690/409fbce76e8c6263ade9d1fe0a710f1442c7e34f/ss_409fbce76e8c6263ade9d1fe0a710f1442c7e34f.1920x1080.jpg?t=1790112210"
+    ],
+    "trailers": [
+      {
+        "name": "Kihaven",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/4991690/735992152/7c45c42ef7fa8a2fa213ede13c218fba78d99b6b/1789162424/dash_h264.mpd?t=1789162552",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257423020/b173b597eb39db7ac11ba85a515e83e91bc52118/movie_600x337.jpg?t=1789162552"
+      },
+      {
+        "name": "kihaven",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/4991690/535003286/1f0ea16651093960d753552fda8bb8715dd3fd62/1784937170/dash_h264.mpd?t=1786131206",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257384442/f025cd55cda3d68ccdd24c8ed7949d3c689ff742/movie_600x337.jpg?t=1786131206"
+      }
+    ]
+  },
+  "genres": [
+    "Adventure",
+    "Casual",
+    "Indie"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+  },
+  "controller_support": null,
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [
+      5
+    ],
+    "notes": "\"Kihaven is a psychological narrative game that explores themes of severe depression, trauma, guilt, and suicide. The game explores the reflections in the character’s mind of the tragic events they have experienced. It contains elements of violence, such as a stabbing scene, and intense psychological depictions related to self-harm. These themes may be triggering for some players; please prioritize your mental health when playing.\""
+  },
+  "required_age": 0,
+  "dlc_count": 0,
+  "reviews": {
+    "total_reviews": 0,
+    "total_positive": 0,
+    "total_negative": 0,
+    "review_score_desc": "No user reviews",
+    "sample": []
+  }
+}

@@ -1,0 +1,113 @@
+{
+  "steam_id": 4513380,
+  "title": "Node Factory",
+  "release_date": "Sep 21, 2026",
+  "developers": [
+    "Kabreet Games"
+  ],
+  "publishers": [
+    "Kabreet Games"
+  ],
+  "contact": {
+    "support_email": "contact@kabreetgames.com",
+    "support_url": "kabreetgames.com",
+    "website": null
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 499,
+    "final_price_usd_cents": 449,
+    "discount_percent": 10,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "Dive into the world of machine learning! Node Factory is a node-based automation incremental game where you harvest resources and train neural networks. Manage your economy, optimize your grid, and automate your way to a multi-Centillion dollar tech empire.",
+    "about": "<p class=\"bb_paragraph\" ><strong>Node Factory</strong><br><i>Build. Automate. Scale.</i></p><p class=\"bb_paragraph\" >You are a Digital Architect. Start with a single internet connection and a power supply then build the most advanced AI processing grid the world has ever seen.</p><h2 class=\"bb_tag\" style=\"text-align: center\"><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4513380/extras/d718ef989ea38e0e09ad9cc3164d9142.avif?t=1790002877\" data-big-src=https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4513380/extras_big/d718ef989ea38e0e09ad9cc3164d9142.webp?t=1790002877 width=1560 height=185 /></span></h2><p class=\"bb_paragraph\" >Design node networks that harvest raw data, refine it through layers of processing, and sell the output for profit. Every wire you draw, every node you place, every upgrade you buy moves you one step closer to the ultimate goal: deploying a true Artificial General Intelligence.</p><p class=\"bb_paragraph\" >But raw power isn't enough. Push your nodes too hard and heat builds up — slowing production across your entire grid. Managing your thermal output is just as critical as managing your data flow.</p><p class=\"bb_paragraph\" style=\"text-align: center\"></p><p class=\"bb_paragraph\" style=\"text-align: center\"><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4513380/extras/30555487d9e4d5fbf9bd54d45a823c97.poster.avif?t=1790002877\" width=1090 height=350 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4513380/extras/30555487d9e4d5fbf9bd54d45a823c97.webm?t=1790002877\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4513380/extras/30555487d9e4d5fbf9bd54d45a823c97.mp4?t=1790002877\" type=\"video/mp4\"></video></span><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4513380/extras/885b523505f38d8a44136c5fa9a911c9.avif?t=1790002877\" data-big-src=https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4513380/extras_big/885b523505f38d8a44136c5fa9a911c9.webp?t=1790002877 width=1560 height=185 /></span></p><p class=\"bb_paragraph\" >Node Factory runs as a transparent overlay, sitting quietly on top of your screen while you work, code, or watch videos. No alt-tab. No interruptions. Your pipeline runs whether you're watching it or not.</p><p class=\"bb_paragraph\" style=\"text-align: center\"><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4513380/extras/8bb8dff70a7c23ac5fc1c4be884ebcea.poster.avif?t=1790002877\" width=1090 height=350 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4513380/extras/8bb8dff70a7c23ac5fc1c4be884ebcea.webm?t=1790002877\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4513380/extras/8bb8dff70a7c23ac5fc1c4be884ebcea.mp4?t=1790002877\" type=\"video/mp4\"></video></span></p><h2 class=\"bb_tag\" style=\"text-align: center\"><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4513380/extras/1a583aa9b99da386364b676e1893d1b0.avif?t=1790002877\" data-big-src=https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4513380/extras_big/1a583aa9b99da386364b676e1893d1b0.webp?t=1790002877 width=1560 height=185 /></span></h2><p class=\"bb_paragraph\" >Drag connections between nodes to build real data pipelines. Route raw internet traffic into harvesters, harvesters into filters, filters into tokenizers, tokenizers into AI models and watch the money flow in real time. Every node in the chain matters. A bottleneck anywhere breaks everything.</p><p class=\"bb_paragraph\" style=\"text-align: center\"><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4513380/extras/e00ad4bd95ddb162ea60c9b3d1146147.poster.avif?t=1790002877\" width=1090 height=350 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4513380/extras/e00ad4bd95ddb162ea60c9b3d1146147.webm?t=1790002877\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4513380/extras/e00ad4bd95ddb162ea60c9b3d1146147.mp4?t=1790002877\" type=\"video/mp4\"></video></span></p><h2 class=\"bb_tag\" style=\"text-align: center\"><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4513380/extras/a721d681ce077b10e89a3c0fa86414fc.avif?t=1790002877\" data-big-src=https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4513380/extras_big/a721d681ce077b10e89a3c0fa86414fc.webp?t=1790002877 width=1560 height=185 /></span></h2><p class=\"bb_paragraph\" >True efficiency requires strategy. High-tier AI nodes consume massive amounts of power and generate dangerous levels of heat. Build cooling systems, upgrade your power grid, and carefully balance your inputs and outputs to keep your factory running at maximum capacity without bottlenecking.</p><p class=\"bb_paragraph\" style=\"text-align: center\"><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4513380/extras/350454b64a53187c98f293bc9f6e3563.poster.avif?t=1790002877\" width=1090 height=350 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4513380/extras/350454b64a53187c98f293bc9f6e3563.webm?t=1790002877\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4513380/extras/350454b64a53187c98f293bc9f6e3563.mp4?t=1790002877\" type=\"video/mp4\"></video></span></p><h2 class=\"bb_tag\" style=\"text-align: center\"><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4513380/extras/cca602fcfbaf6411cfbb7ed91e7453d2.avif?t=1790002877\" data-big-src=https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4513380/extras_big/cca602fcfbaf6411cfbb7ed91e7453d2.webp?t=1790002877 width=1560 height=185 /></span></h2><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" ><strong>Free-form node canvas</strong> — Place and wire nodes however you want. No grids. No fixed layouts.</p></li><li><p class=\"bb_paragraph\" ><strong>Desktop overlay mode</strong> — Your factory lives on your screen. Optimize while you do anything else.</p></li><li><p class=\"bb_paragraph\" ><strong>Deep progression chain</strong> — From raw data to text, images, audio, video — then tokens, logic, alignment, and finally AGI.</p></li><li><p class=\"bb_paragraph\" ><strong>Model Lab</strong> — Develop and deploy AI models that generate passive Research, which unlocks entire new tiers of technology.</p></li><li><p class=\"bb_paragraph\" ><strong>Thermal Management</strong> — Every node generates heat. Let it build up and your production slows to a crawl. Place fans, upgrade your cooling systems, and design your grid layout with heat flow in mind or watch your empire throttle itself.</p></li><li><p class=\"bb_paragraph\" ><strong>Skill Tree</strong> — Dozens of upgrades that compound. Speed, efficiency, market value, automation.</p></li><li><p class=\"bb_paragraph\" ><strong>True idle</strong> — Build the right pipeline once. Let it run forever.</p></li><li><p class=\"bb_paragraph\" ><strong>Prestige system</strong> — Reset for a permanent multiplier and rebuild faster every time.</p></li></ul><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4513380/extras/215dad16ea79200f0463f3f2f3129555.poster.avif?t=1790002877\" width=1090 height=350 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4513380/extras/215dad16ea79200f0463f3f2f3129555.webm?t=1790002877\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4513380/extras/215dad16ea79200f0463f3f2f3129555.mp4?t=1790002877\" type=\"video/mp4\"></video></span></p>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4513380/d10f7666675eb50120b21829f8dcbe1e30cd535c/header.jpg?t=1790002877",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4513380/a9f50a1624f11f4efe968a44fb6bebcb62018ccc/ss_a9f50a1624f11f4efe968a44fb6bebcb62018ccc.1920x1080.jpg?t=1790002877",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4513380/9bc4c07aad8962770d0d9e48ef2d4329796b53e1/ss_9bc4c07aad8962770d0d9e48ef2d4329796b53e1.1920x1080.jpg?t=1790002877",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4513380/47c76eea03dc956ef23c70101af35b48a1346d5f/ss_47c76eea03dc956ef23c70101af35b48a1346d5f.1920x1080.jpg?t=1790002877",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4513380/0f164c3eebc65b1b50c45d31761c5e660abeaa86/ss_0f164c3eebc65b1b50c45d31761c5e660abeaa86.1920x1080.jpg?t=1790002877",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4513380/f5377ae40c86b279edba9ca4bb1b5c313300bc08/ss_f5377ae40c86b279edba9ca4bb1b5c313300bc08.1920x1080.jpg?t=1790002877",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4513380/34e0754bf1bdb884d7b7a58f05f1cdfb75d6f816/ss_34e0754bf1bdb884d7b7a58f05f1cdfb75d6f816.1920x1080.jpg?t=1790002877",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4513380/2f1d437449be3a273494cb06d5b5e5d5cb1e6d77/ss_2f1d437449be3a273494cb06d5b5e5d5cb1e6d77.1920x1080.jpg?t=1790002877",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4513380/89e664299e43687265ec33108ebc283bb8816256/ss_89e664299e43687265ec33108ebc283bb8816256.1920x1080.jpg?t=1790002877",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4513380/07640712de9e80806c102f5cfa5b4a122af90c07/ss_07640712de9e80806c102f5cfa5b4a122af90c07.1920x1080.jpg?t=1790002877"
+    ],
+    "trailers": [
+      {
+        "name": "Node Factory",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/4513380/1871001691/ad72b2304e819b68db4e8a162e6b1281c68a0ea8/1788648250/dash_h264.mpd?t=1788648807",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257418072/73bae39b70d961966ee7f50d226a54b11f83a756/movie_600x337.jpg?t=1788648807"
+      }
+    ]
+  },
+  "genres": [
+    "Action",
+    "Casual",
+    "Indie",
+    "Simulation",
+    "Strategy"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": true
+  },
+  "controller_support": null,
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [],
+    "notes": null
+  },
+  "required_age": 0,
+  "dlc_count": 0,
+  "reviews": {
+    "total_reviews": 4,
+    "total_positive": 2,
+    "total_negative": 2,
+    "review_score_desc": "4 user reviews",
+    "sample": [
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 452,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "nick95937",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561198194805151/",
+        "text": "I've been playing about a day and having fun. It's an easy game to pickup and play. I did experience a bug, but reported it. The Dev was great and had a fix for it that evening. The only thing it is lacking in is documentation, so some of the nodes you have to just figure out. But I bet that will improve over time. I would recommend checking it out."
+      },
+      {
+        "voted_up": false,
+        "playtime_at_review_minutes": 821,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "I'm worse at what I do best",
+        "reviewer_profile_url": "https://steamcommunity.com/id/justjokeed/",
+        "text": "very buggy game, sometimes the node wount connect unless u delete and place them again (the exact same setup sometimes connects/sometimes doesnt). defence tower does not get range upgrade when placed unless you levelup range upgrade once more (after placing). after quiting the game and launching it back all my connections disappeared, as well as all split rations went back to 50/50, so basicly had to rebalance all my factory and reconnect it again from scratch. would not reccommend at current state, way too annoying"
+      },
+      {
+        "voted_up": false,
+        "playtime_at_review_minutes": 232,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "danielOut",
+        "reviewer_profile_url": "https://steamcommunity.com/id/danielOut/",
+        "text": "Node Factory could be a cool title with some more time in the oven, but right now it feels a bit too rough around the edges for me to recommend.\n\nGames like this really want a good UI, and this one has a few struggles. Resizing the game window can leave elements stuck partially off-screen, the frontmost UI element doesn't always capture focus (resulting in inadvertent clicks on hidden elements), and the gameplay area itself needs a few more creature comforts like alignment helpers, etc\n\nPerhaps most unfortunate appears to be a buggy save system, though. Finding all your wiring missing when loading a save is pretty disheartening, and ultimately why I won't come back to this one. One can only redo their work so many times.\n\nThe bugs mechanic is cute, but also becomes just an annoyance more than an interesting gameplay element. Having a \"solve\" that the player unlocks seems okay, except when you first unlock it the limited range means you're still manually dealing with some of them. The difference between before and after that unlock for me was minimal - i still found myself annoyed at the system rather than it adding a fun element to work around.\n\nThe tetris-grid upgrade system is good. That's a fun thing to think about and tweak over time. But ultimately that's  not quite enough to redeem this one in my book. Perhaps with some future updates it'll get the polish I think it needs."
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 750,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "DCI Benway",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561197970655201/",
+        "text": "Fun little game that's well laid out and quite unique.  Great price too.\n\nThe big negative, and I assume this will improve with updates, is the lack of documentation for what anything in the Tech Tree does.  You have no idea what a building does or how to use it. \"Unlock Vision Encoder\" for example.  No idea what it is or what it does.  I'm hesitant to spend money on something I can't figure out.\n\nThe Matrix panel is another area with no documentation.  I had no idea you use it like a game of Tetris on the right - rotating and positioning pieces for what I don't know.\n\nIf I were the Devs I'd get some volunteers to put together some documentation for the game before it takes a big negative hit in the reviews."
+      }
+    ]
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "steam_id": 5168910,
+  "title": "Sad Virus Ruined Land",
+  "release_date": "Sep 11, 2026",
+  "developers": [
+    "Valkeala Software",
+    "Kendall Studios"
+  ],
+  "publishers": [
+    "Valkeala Software"
+  ],
+  "contact": {
+    "support_email": "tero.lunkka@gmail.com",
+    "support_url": null,
+    "website": null
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 199,
+    "final_price_usd_cents": 119,
+    "discount_percent": 40,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "Sad Virus need find beer bottles now at dystopian style ruined land in this third person adventure game",
+    "about": "<h2 class=\"bb_tag\" >STORY:</h2><p class=\"bb_paragraph\" >Sad virus is again back in this new part of third person walking simulation game. Mission is to find 9 beer bottles in dystopian style ruined land which is full of traps like spikes, moving balls, moving spike platforms. Now Sad Virus need also beware lava which will kill virus immediately. Use checkpoints and launchpads to find all 9 hidden beer bottles and make Sad Virus again happy</p><p class=\"bb_paragraph\" ></p><h2 class=\"bb_tag\" >FEATURES:</h2><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" >9 different beer bottles collect to get steam achievements</p></li></ul><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" >Dystopian styled ruined world</p></li></ul>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5168910/2e287a79b9e0e18af0b2935c802815e23fea67a4/header.jpg?t=1789110220",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5168910/bdca8df4f58815472c87dfeebbff08c556b08c33/ss_bdca8df4f58815472c87dfeebbff08c556b08c33.1920x1080.jpg?t=1789110220",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5168910/84d62d2d5ca36fcb2be48ef927212bef6a6bb0a0/ss_84d62d2d5ca36fcb2be48ef927212bef6a6bb0a0.1920x1080.jpg?t=1789110220",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5168910/68c2b8cda72a3e4583b0f314ff326262c6ac1f2a/ss_68c2b8cda72a3e4583b0f314ff326262c6ac1f2a.1920x1080.jpg?t=1789110220",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5168910/92b7d2312b3a5456c82969a603a92827a61f779b/ss_92b7d2312b3a5456c82969a603a92827a61f779b.1920x1080.jpg?t=1789110220",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5168910/577a3cf49890c8e68f7f225f297ba39d70dc2e3b/ss_577a3cf49890c8e68f7f225f297ba39d70dc2e3b.1920x1080.jpg?t=1789110220"
+    ],
+    "trailers": [
+      {
+        "name": "gameplay",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/5168910/222332583/109d6fd51a4786b600e07680dedafae8ad8f922d/1787581398/dash_h264.mpd?t=1787927200",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257407265/182c3601b8788116b7a537d2fae729c63154461d/movie_600x337.jpg?t=1787927200"
+      }
+    ]
+  },
+  "genres": [
+    "Adventure",
+    "Indie",
+    "Simulation"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+  },
+  "controller_support": null,
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [],
+    "notes": null
+  },
+  "required_age": 0,
+  "dlc_count": 0,
+  "reviews": {
+    "total_reviews": 2,
+    "total_positive": 2,
+    "total_negative": 0,
+    "review_score_desc": "2 user reviews",
+    "sample": [
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 30,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "Peiper",
+        "reviewer_profile_url": "https://steamcommunity.com/id/Peiperissimus/",
+        "text": "Nice, short Adventure/3D-Platformer.\nMost targets are easy to get, couple trickier.\n\nAchievements 100% / ~30min."
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 790,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "xxadonisxx",
+        "reviewer_profile_url": "https://steamcommunity.com/id/xxadonisxx/",
+        "text": "Sad Virus Ruined Land is a compact third-person adventure that embraces a strange sense of humor and a deliberately modest design. The premise places Sad Virus in a devastated dystopian landscape where the primary goal is not saving civilization, defeating a great enemy, or solving a complicated mystery. Instead, happiness apparently depends on finding nine beer bottles scattered throughout the environment. It is an intentionally ridiculous setup, but that simplicity gives the game a recognizable personality and makes its objective immediately clear. The game was developed by Valkeala Software and Kendall Studios, with Valkeala Software handling publishing duties.\n\nExploration forms the backbone of the experience. Players move through a ruined environment while searching carefully for the nine bottles needed to complete the main objective. Although it has characteristics of a walking simulator, it adds enough hazards and traversal challenges to require more attention than simply wandering around. Spikes, moving balls, shifting spike platforms, and other obstacles turn parts of the environment into small obstacle courses. Lava is particularly dangerous because touching it can result in immediate death, making positioning and movement important when crossing hazardous areas.\n\nThe platforming is intentionally accessible rather than mechanically elaborate. Launchpads provide opportunities to reach elevated or otherwise inaccessible locations, while environmental obstacles require players to watch their timing and choose safer routes. Checkpoints help reduce frustration after mistakes, especially when navigating areas where a missed jump or poorly timed movement can quickly end an attempt. These mechanics are relatively straightforward, but they give the collectible hunt some structure and prevent the entire experience from becoming a passive search through an empty map.\n\nCollecting the beer bottles is closely connected to the game's achievement-focused nature. There are nine Steam achievements associated with the experience, giving completion-oriented players an additional incentive to thoroughly investigate the environment. This makes the game particularly suited to players who enjoy shorter titles with clearly defined goals. There is little confusion about what needs to be accomplished: explore the landscape, survive the traps, find the required collectibles, and work toward full completion.\n\nThe ruined setting provides an amusing contrast to the absurd motivation driving the protagonist. The world suggests destruction and danger, yet the objective remains intentionally mundane and comedic. That contrast gives the game much of its identity. Instead of relying on a complicated narrative, extensive dialogue, or cinematic storytelling, it uses environmental exploration and its unusual premise to establish its tone. The result has the feel of an experimental micro-budget indie title that is more interested in delivering a peculiar concept than competing with larger adventure games.\n\nPlayers should keep expectations realistic when it comes to depth and longevity. There are no elaborate combat systems, massive progression trees, extensive multiplayer features, or sprawling quest chains. The limited number of collectibles means that the central gameplay concept can eventually become repetitive, particularly for anyone who expects a substantial adventure. The simplicity works better for short sessions and achievement hunting than for players seeking dozens of hours of evolving mechanics. Its appeal therefore depends greatly on whether the player enjoys small experimental games and uncomplicated collectathons.\n\nPresentation follows the same modest philosophy. The ruined terrain, lava, traps, moving obstacles, and traversal devices exist primarily to support navigation and establish the hostile atmosphere. The developers also disclose the use of AI tools for the game's Steam logo and cover artwork. This is worth knowing for players who pay attention to how promotional assets are produced, though it does not fundamentally change the straightforward gameplay structure.\n\nSteam Deck compatibility is currently best considered Unverified rather than officially confirmed as Steam Deck Verified or Playable. The game's relatively simple technical scope may make experimentation through Proton possible, but the absence of an official compatibility rating means handheld users should not assume flawless controller support, interface behavior, performance, or overall functionality. Players specifically purchasing it for Steam Deck should therefore treat compatibility as uncertain unless its official status changes.\n\nSad Virus Ruined Land succeeds most clearly as a quirky, intentionally small adventure with an easily understood objective. Its combination of collectible hunting, environmental traps, checkpoints, launchpads, platforming, and dystopian scenery gives a little variety to what is fundamentally a simple concept. It will not satisfy players looking for sophisticated storytelling or deep gameplay systems, but achievement hunters and fans of unusual low-budget indie projects may appreciate its direct approach and eccentric humor. The experience knows what it wants to be and avoids unnecessarily complicating its central idea.\n\nRating: 6/10"
+      }
+    ]
+  }
+}

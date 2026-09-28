@@ -1,0 +1,119 @@
+{
+  "steam_id": 4995250,
+  "title": "Horizon Ring",
+  "release_date": "Sep 11, 2026",
+  "developers": [
+    "Mahhouse Games"
+  ],
+  "publishers": [
+    "Mahhouse Games"
+  ],
+  "contact": {
+    "support_email": "contact@mahhousegames.com",
+    "support_url": null,
+    "website": null
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 499,
+    "final_price_usd_cents": 499,
+    "discount_percent": 0,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "Horizon Ring is an incremental tower-defense game built around flexible loadouts and distinct playstyles. Balance immediate defense against long-term growth, specialize in active clicking, passive income, towers, or fortifications, and unlock new maps and challenges in endless waves.",
+    "about": "<p class=\"bb_paragraph\" ><strong>How will you survive?</strong></p><p class=\"bb_paragraph\" >Horizon Ring is an incremental tower-defense game where your limited-capacity loadout determines how each run plays. Build around active clicking, passive income, specialized towers, layered fortifications, risky expansion, or a hybrid defense. Then test your strategy against airborne, explosive, swarming, and heavily armored threats on maps that reshape routes and opportunities to expand.</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4995250/extras/95fb9418bca94c9bb7db75e31701f896.poster.avif?t=1789428252\" width=1170 height=658 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4995250/extras/95fb9418bca94c9bb7db75e31701f896.webm?t=1789428252\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4995250/extras/95fb9418bca94c9bb7db75e31701f896.mp4?t=1789428252\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" ><strong>Build around your playstyle.</strong></p><p class=\"bb_paragraph\" >Every run begins with a limited-capacity loadout of Protocols: permanent upgrades you unlock, improve, and equip before deployment. Build around active clicking, passive generator income, a favorite tower type, layered fortifications, risky expansion, or a hybrid strategy. You cannot equip everything, so changing your loadout changes which decisions, synergies, and tradeoffs define the run.</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4995250/extras/c6c4bd2f941507d917b96cf3cc550df8.poster.avif?t=1789428252\" width=1170 height=658 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4995250/extras/c6c4bd2f941507d917b96cf3cc550df8.webm?t=1789428252\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4995250/extras/c6c4bd2f941507d917b96cf3cc550df8.mp4?t=1789428252\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" ><strong>Choose how your economy grows.</strong></p><p class=\"bb_paragraph\" >Click the HQ for immediate income, invest in generators for passive growth, or combine both. Some loadouts reward staying active throughout the run, while others grow into increasingly self-sufficient economies, letting you choose how involved you want to be as the defense expands.</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4995250/extras/51c1a5290e11550323636c5d391ce9f8.poster.avif?t=1789428252\" width=1170 height=658 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4995250/extras/51c1a5290e11550323636c5d391ce9f8.webm?t=1789428252\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4995250/extras/51c1a5290e11550323636c5d391ce9f8.mp4?t=1789428252\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" ><strong>Engineer the battlefield.</strong></p><p class=\"bb_paragraph\" >Machine guns and cannons form the first line. Unlock lasers, tesla coils, missiles, gunships, specialized modifications, and several kinds of fortifications. Use terrain, tower coverage, target priorities, mobile support, and several kinds of fortification to create kill zones without leaving the dome exposed. Build durable walls to hold a route, mount Cannons on Bastions, or place Blast Walls that detonate when enemies destroy them.</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4995250/extras/fd1f5fff29790678e7d17b5e6ac8e840.poster.avif?t=1789428252\" width=1170 height=658 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4995250/extras/fd1f5fff29790678e7d17b5e6ac8e840.webm?t=1789428252\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4995250/extras/fd1f5fff29790678e7d17b5e6ac8e840.mp4?t=1789428252\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" ><strong>Turn progression into new possibilities.</strong></p><p class=\"bb_paragraph\" >Earn permanent unlocks through wave milestones, achievements, and Challenges. New structures and loadout options expand the strategies available for future runs, while run upgrades and mid-run choice popups continue shaping each defense after deployment.</p><p class=\"bb_paragraph\" >Capacity limits prevent one solved loadout from dominating every run. Different maps, difficulties, and challenge rules reward different combinations, encouraging you to experiment, pursue specialized goals, and refine the strategies that carry you farther into endless waves.</p><h2 class=\"bb_tag\" ><strong>Features</strong></h2><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" >Countless loadout combinations</p></li><li><p class=\"bb_paragraph\" >Active, passive, or hybrid economies</p></li><li><p class=\"bb_paragraph\" >Distinct maps, terrain constraints, and special waves</p></li><li><p class=\"bb_paragraph\" >Specialized towers and fortifications</p></li><li><p class=\"bb_paragraph\" >Permanent unlocks and run progression</p></li><li><p class=\"bb_paragraph\" >Endless waves, challenges, achievements</p></li><li><p class=\"bb_paragraph\" >Four difficulties, including Hardcore</p></li></ul>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4995250/ad06887e3dc3e1bbfddc1d37f5e895c54997faca/header.jpg?t=1789428252",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4995250/380b181f10b57f6e64f86f2da3b825645fb1b9e9/ss_380b181f10b57f6e64f86f2da3b825645fb1b9e9.1920x1080.jpg?t=1789428252",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4995250/c53b059fa1116b9c8583e6d7c28414a65314a624/ss_c53b059fa1116b9c8583e6d7c28414a65314a624.1920x1080.jpg?t=1789428252",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4995250/59529c977b9ee474262af6b0cbe53c9cfd047f9c/ss_59529c977b9ee474262af6b0cbe53c9cfd047f9c.1920x1080.jpg?t=1789428252",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4995250/959baf58d732927f0bf8e7a4d44633ec114aded0/ss_959baf58d732927f0bf8e7a4d44633ec114aded0.1920x1080.jpg?t=1789428252",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4995250/2ca7ce90071a918558b6e675086a98c51bb14659/ss_2ca7ce90071a918558b6e675086a98c51bb14659.1920x1080.jpg?t=1789428252",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4995250/84dae9ffc3dad12a6f180dbf4c41decf4c85cc73/ss_84dae9ffc3dad12a6f180dbf4c41decf4c85cc73.1920x1080.jpg?t=1789428252",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4995250/c42f69947d819ffe19bde7498da0fd6ea7573867/ss_c42f69947d819ffe19bde7498da0fd6ea7573867.1920x1080.jpg?t=1789428252",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4995250/b923aee6e5df151072423e1956371c8ba2d968f3/ss_b923aee6e5df151072423e1956371c8ba2d968f3.1920x1080.jpg?t=1789428252",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4995250/9f0ca21ce8275d2e037cd0a4fb78e604c8b12a8f/ss_9f0ca21ce8275d2e037cd0a4fb78e604c8b12a8f.1920x1080.jpg?t=1789428252",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4995250/67d166c147e184211cf0fc4b607fbc5e63176cec/ss_67d166c147e184211cf0fc4b607fbc5e63176cec.1920x1080.jpg?t=1789428252"
+    ],
+    "trailers": [
+      {
+        "name": "Horizon Ring - Gameplay Trailer",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/4995250/2034562320/81be30cc2b6d3f06250c8b44340d56ac5b9d0d53/1788234929/dash_h264.mpd?t=1788236473",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257386539/b7577868bf17f6f2adf69cafebf30dd705d4fea0/movie_600x337.jpg?t=1788236473"
+      }
+    ]
+  },
+  "genres": [
+    "Strategy"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+  },
+  "controller_support": null,
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [],
+    "notes": null
+  },
+  "required_age": 0,
+  "dlc_count": 0,
+  "reviews": {
+    "total_reviews": 5,
+    "total_positive": 5,
+    "total_negative": 0,
+    "review_score_desc": "5 user reviews",
+    "sample": [
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 98,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "Little Bear",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561197970667542/",
+        "text": "Good game, worth the ~$10"
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 196,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "CSH Picone",
+        "reviewer_profile_url": "https://steamcommunity.com/id/cshpicone/",
+        "text": "Pretty cool new tower defence game with a very reasonable tech tree that forces you to constantly juggle upgrading economy vs upgrading weaponry - and you always need both. Also has lock-out branches, encouraging different playstyles. Main game's solid but I love the challenges.\n\nFor more niche curation, follow me at: https://store.steampowered.com/curator/27440015-CSH-Picone/\n\nWant more honest niche & indie reviews? Check out: https://www.cshpicone.com/gaming\n"
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 161,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "Cuddles Arcade",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561198012144104/",
+        "text": "This is a very good HECTIC tower defense that you must give a little time. Every thing seems so far away to earn tokens. Essentially, you click on the HQ in the middle as fast as you can, go to the research tab and have your clicks worth double. JUST DO IT!\n This game is fast paced! The wall is essential. I just thought I could build turrets and be okay. Build a wall, and with your 2 golds a click you can place turrets on the other side of the wall. \nThe dev then surprised me with 47,000 gold close to Level 30. In my opinion, a couple more cash gold surprises would be welcome so players can adjust to the game. Overall, an excellent TD, that honestly looked cheap to me, but definitely surprised me in the end. \nhttps://steamcommunity.com/groups/towerdefensegamesrated\n\nNote: Dev also immediately responded to a question I had about gameplay, which is a plus."
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 55,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "weirdough",
+        "reviewer_profile_url": "https://steamcommunity.com/id/weir_dough/",
+        "text": "Genuinely a very fun game. I haven't dug too deep on it yet, but I completed my first run and can see it scratches a very specific itch that I want in a game"
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 93,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "PonderWander",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561199754763648/",
+        "text": "Fun TD. I like the loadouts a lot and you unlock things quickly enough to keep trying different builds. Still working on hard difficulty and there's loads left I want to do, especially the challenges. Definitely getting more time out of this."
+      }
+    ]
+  }
+}

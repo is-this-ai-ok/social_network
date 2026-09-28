@@ -1,0 +1,117 @@
+{
+  "steam_id": 4628250,
+  "title": "How to Grow Your Sausage",
+  "release_date": "Sep 14, 2026",
+  "developers": [
+    "Little Horror Studios"
+  ],
+  "publishers": [
+    "Little Horror Studios"
+  ],
+  "contact": {
+    "support_email": "angelo@littlehorrorstudios.com",
+    "support_url": null,
+    "website": "https://bit.ly/GrowSausagePressKit"
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 399,
+    "final_price_usd_cents": 359,
+    "discount_percent": 10,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "Every [key]stroke makes your sausage bigger. Let it sit in the corner of your screen and watch it grow while you use your PC. Feed it different meats, upgrade your butcher, and see the magic happen. Have you ever dreamed of growing your sausage? Now it’s finally possible!",
+    "about": "<p class=\"bb_paragraph\" ><strong>How to Grow Your Sausage</strong> is a desktop game where a sentient sausage takes control of a butcher’s mind to feed itself. With every key stroke, clicks and buttons pressed, your sausage is fed and grows, unlocking permanent upgrades, items and outfits!</p><p class=\"bb_paragraph\" ></p><h2 class=\"bb_tag\" >Upgrades</h2><p class=\"bb_paragraph\" >Use your money to buy upgrades and improve your meat grinding process! Every upgrade will make your sausage growing activity more efficient.</p><p class=\"bb_paragraph\" > </p><p class=\"bb_paragraph\" ></p><h2 class=\"bb_tag\" >Items</h2><p class=\"bb_paragraph\" >Purchase and equip different types of meats, grinders and cleavers to make your sausage grow even faster!</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4628250/extras/4b020208952703d7445444ad7be190bd.poster.avif?t=1789503754\" width=600 height=360 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4628250/extras/4b020208952703d7445444ad7be190bd.webm?t=1789503754\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4628250/extras/4b020208952703d7445444ad7be190bd.mp4?t=1789503754\" type=\"video/mp4\"></video></span></p><h2 class=\"bb_tag\" >Unlockables</h2><p class=\"bb_paragraph\" >Every time your sausage grows, it will unlock bonuses, items or even new features.</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4628250/extras/cf24ac105123683b4c11ae8b6edddd34.poster.avif?t=1789503754\" width=350 height=540 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4628250/extras/cf24ac105123683b4c11ae8b6edddd34.webm?t=1789503754\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4628250/extras/cf24ac105123683b4c11ae8b6edddd34.mp4?t=1789503754\" type=\"video/mp4\"></video></span></p><h2 class=\"bb_tag\" >Prestige</h2><p class=\"bb_paragraph\" >Reset part of your progress to obtain permanent multipliers and gain points to purchase exclusive items and upgrades.</p><p class=\"bb_paragraph\" ></p><h2 class=\"bb_tag\" >Time Travel</h2><p class=\"bb_paragraph\" >A second layer of prestige that will insanely boost your sausage gains and help it reach its ultimate goal.</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4628250/extras/90b4bfb8252c85ce3f9a87e7132ee32c.poster.avif?t=1789503754\" width=244 height=458 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4628250/extras/90b4bfb8252c85ce3f9a87e7132ee32c.webm?t=1789503754\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4628250/extras/90b4bfb8252c85ce3f9a87e7132ee32c.mp4?t=1789503754\" type=\"video/mp4\"></video></span></p><h2 class=\"bb_tag\" >Costumes</h2><p class=\"bb_paragraph\" >Equip different types of hats, counters and skins.</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4628250/extras/1e2b9e060d2b121c26d4c41ec83c9f03.poster.avif?t=1789503754\" width=600 height=360 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4628250/extras/1e2b9e060d2b121c26d4c41ec83c9f03.webm?t=1789503754\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4628250/extras/1e2b9e060d2b121c26d4c41ec83c9f03.mp4?t=1789503754\" type=\"video/mp4\"></video></span></p>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4628250/830926acb1648f7101609002242318cbaf7249b5/header.jpg?t=1789503754",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4628250/96085ab4bf2ae1968a73039ba93ddf04370ed1ea/ss_96085ab4bf2ae1968a73039ba93ddf04370ed1ea.1920x1080.jpg?t=1789503754",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4628250/ace28fce237b6ec9482f13306bf9c44233f968c3/ss_ace28fce237b6ec9482f13306bf9c44233f968c3.1920x1080.jpg?t=1789503754",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4628250/6976a2dde1cba58253d02a39e316912a3818ae85/ss_6976a2dde1cba58253d02a39e316912a3818ae85.1920x1080.jpg?t=1789503754",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4628250/6bf20640721fcf9db0e9acfa412884cf3b171dee/ss_6bf20640721fcf9db0e9acfa412884cf3b171dee.1920x1080.jpg?t=1789503754",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4628250/0f1dc163dbf6f991f41020eee32d63dc01ad4473/ss_0f1dc163dbf6f991f41020eee32d63dc01ad4473.1920x1080.jpg?t=1789503754",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4628250/603ff2b03a3e48d56d8290e44c765f0f4e6a265b/ss_603ff2b03a3e48d56d8290e44c765f0f4e6a265b.1920x1080.jpg?t=1789503754"
+    ],
+    "trailers": [
+      {
+        "name": "Gameplay Trailer",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/4628250/1762115289/2802a18a430631457cf718c00c03ad7ad1d1b020/1781304905/dash_h264.mpd?t=1781305116",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257357571/287fb1a7f8d65debef5a687f3424da045cec384e/movie_600x337.jpg?t=1781305116"
+      }
+    ]
+  },
+  "genres": [
+    "Casual",
+    "Indie",
+    "Simulation"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+  },
+  "controller_support": null,
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [],
+    "notes": null
+  },
+  "required_age": 0,
+  "dlc_count": 0,
+  "reviews": {
+    "total_reviews": 32,
+    "total_positive": 30,
+    "total_negative": 2,
+    "review_score_desc": "Positive",
+    "sample": [
+      {
+        "voted_up": false,
+        "playtime_at_review_minutes": 80,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "Cavemanner",
+        "reviewer_profile_url": "https://steamcommunity.com/id/atcaver/",
+        "text": "Expected this to be an idler similar to the dev's previous outing \"How To Train Your C*ck\". Instead, it is apparently a weird thing that tracks all of your keystrokes (but is not in any way logging what you're actually doing, confirmed) to progress. So essentially a roundabout clicker rather than an idler. Definitely dissappointed."
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 393,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "Corn",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561198363156924/",
+        "text": "my sausage....... it's growing....."
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 652,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "NightHeister",
+        "reviewer_profile_url": "https://steamcommunity.com/id/BasedHeister/",
+        "text": "How to Grow Your Sausage is a lifechanging experience that improved my outlook on the world."
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 4471,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "RabidDuckie",
+        "reviewer_profile_url": "https://steamcommunity.com/id/rabidduckie/",
+        "text": "My sosig has become too big to handle. It has taken over the world. I do not know what to do with it any longer. The developer was kind and gave us more options, more to spend money on, and just more in general to work with than the previous game, so improvements all around.\r\n\r\nBut really, come get this guy. I don't like the way it's staring at me."
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 2411,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "Hakutokun (AMOS)",
+        "reviewer_profile_url": "https://steamcommunity.com/id/amosroy/",
+        "text": "fun game"
+      }
+    ]
+  }
+}

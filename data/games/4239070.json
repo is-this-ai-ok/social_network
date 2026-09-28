@@ -1,0 +1,99 @@
+{
+  "steam_id": 4239070,
+  "title": "BULLET CHAIN - Vessels",
+  "release_date": "Sep 23, 2026",
+  "developers": [
+    "Spoony"
+  ],
+  "publishers": [
+    "Spoony"
+  ],
+  "contact": {
+    "support_email": null,
+    "support_url": "spoonygamesfeedback@gmail.com",
+    "website": null
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 499,
+    "final_price_usd_cents": 499,
+    "discount_percent": 0,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "Fast-paced, brutal and chaotic. A &quot;Use Your Enemies&quot;, Roguelite, Deckbuilding, FPS. Fight through hordes of enemies, and travel through time, on your quest to kill the last Archangel.",
+    "about": "<p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4239070/extras/fe8a648e8fc17d374685d51c38033ada.avif?t=1790189943\" alt=\"Bullet Chain - Vessels\" width=1412 height=214 /></span></p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4239070/extras/079836bad4326277feb2adb046692662.poster.avif?t=1790189943\" aria-hidden=\"true\"width=1170 height=658 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4239070/extras/079836bad4326277feb2adb046692662.webm?t=1790189943\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4239070/extras/079836bad4326277feb2adb046692662.mp4?t=1790189943\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4239070/extras/fdfcd4dc33d962c0fb6d21d77e22d181.avif?t=1790189943\" alt=\"Features\" width=1412 height=214 /></span></p><p class=\"bb_paragraph\" style=\"text-align: center\">---</p><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" >Fight in three, uniquely procedurally generated, arenas. Utilizing an expressive movement system to dodge a constant barrage of attacks.</p></li><li><p class=\"bb_paragraph\" >Utilize your enemies! Convert them into weapons, use them as part of your movement and steal their own power for yourself. </p></li><li><p class=\"bb_paragraph\" >Create unique builds, earning currency to unlock 100+ cards.</p></li><li><p class=\"bb_paragraph\" >Struggle against several powerful bosses, putting your mastery over both buildcraft and mechanics to the test.</p></li><li><p class=\"bb_paragraph\" >Challenge a range of difficulty options, from the accessible <i>Quiet</i> to the unfair <i>Monarch</i>.</p><p class=\"bb_paragraph\" style=\"text-align: center\">---</p></li></ul><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" style=\"text-align: center\"><i>Epilepsy Warning: The game features several effects that effectively flash the whole screen, this can be reasonably intense so practice caution.</i></p><p class=\"bb_paragraph\" style=\"text-align: center\"></p><p class=\"bb_paragraph\" style=\"text-align: center\"><i>Contains music ©2025 Retro Indie Josh  Licensed under Creative Commons Attribution-ShareAlike 4.0 International</i></p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ></p>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4239070/e6f56acbeca951b399bf995d7db2211dde514755/header.jpg?t=1790189943",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4239070/da26a37d8ba232954cb542ccde7600a8b11336dd/ss_da26a37d8ba232954cb542ccde7600a8b11336dd.1920x1080.jpg?t=1790189943",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4239070/7fbffd0c20697063ca0cd6ad05571c88219d3ae0/ss_7fbffd0c20697063ca0cd6ad05571c88219d3ae0.1920x1080.jpg?t=1790189943",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4239070/ebeb3be2046190d1fdbe9bc676281fb256797592/ss_ebeb3be2046190d1fdbe9bc676281fb256797592.1920x1080.jpg?t=1790189943",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4239070/4ad6bb0779c6f8e8ffc765866f613ea033931059/ss_4ad6bb0779c6f8e8ffc765866f613ea033931059.1920x1080.jpg?t=1790189943",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4239070/521a7893e11ce460acdac080a8ba1f895bffc4fe/ss_521a7893e11ce460acdac080a8ba1f895bffc4fe.1920x1080.jpg?t=1790189943",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4239070/b3a541663bf65afdbc10e287bd4d9116673e710f/ss_b3a541663bf65afdbc10e287bd4d9116673e710f.1920x1080.jpg?t=1790189943",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4239070/afe6122a2f951932bd3a5201c4a67e4cafd83899/ss_afe6122a2f951932bd3a5201c4a67e4cafd83899.1920x1080.jpg?t=1790189943",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4239070/a9d10dab28d74571d256816bfcd4dce3c43cb5f7/ss_a9d10dab28d74571d256816bfcd4dce3c43cb5f7.1920x1080.jpg?t=1790189943",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4239070/5a27b6c1a602f80ba7926ef677d2a6dc354f17d2/ss_5a27b6c1a602f80ba7926ef677d2a6dc354f17d2.1920x1080.jpg?t=1790189943",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4239070/a3d1875b2498ba0056f3f261cf5319822800df76/ss_a3d1875b2498ba0056f3f261cf5319822800df76.1920x1080.jpg?t=1790189943",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4239070/8b662a50eb52036848e528cfb8d427535a969cd6/ss_8b662a50eb52036848e528cfb8d427535a969cd6.1920x1080.jpg?t=1790189943",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4239070/5ba9672a2c3ca414270a1b78d3f9f55b1acb716f/ss_5ba9672a2c3ca414270a1b78d3f9f55b1acb716f.1920x1080.jpg?t=1790189943",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4239070/1a1235b4ab2dd5169139276b49a69397f63b5e18/ss_1a1235b4ab2dd5169139276b49a69397f63b5e18.1920x1080.jpg?t=1790189943",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4239070/5dc909be63edc6284a03d0356e33566c8c1eb452/ss_5dc909be63edc6284a03d0356e33566c8c1eb452.1920x1080.jpg?t=1790189943",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4239070/9ac6f92cafae3b363961279811dfe1588e688f4d/ss_9ac6f92cafae3b363961279811dfe1588e688f4d.1920x1080.jpg?t=1790189943",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4239070/2e2519d3d385992b4760881b52555450603951ee/ss_2e2519d3d385992b4760881b52555450603951ee.1920x1080.jpg?t=1790189943"
+    ],
+    "trailers": [
+      {
+        "name": "BULLET CHAIN - Vessels (Early Access)",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/4239070/521712528/b796d9253c16aea1a5ebdf753a33b3aff1bd3a56/1790019000/dash_h264.mpd?t=1790019535",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257244904/e3d4898a1a7a40407716cc7c2cf64bae2aca0db6/movie_600x337.jpg?t=1790019535"
+      },
+      {
+        "name": "BULLET CHAIN - Vessels (Demo V2)",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/4239070/1669884879/48506cdc7de77f2d589a71600842044506970f5c/1769723008/dash_h264.mpd?t=1790019535",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257275582/32917511c8adc886e2c18b9ec42c2777a2990e7e/movie_600x337.jpg?t=1790019535"
+      }
+    ]
+  },
+  "genres": [
+    "Action",
+    "Indie",
+    "Early Access"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+  },
+  "controller_support": null,
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [
+      2,
+      5
+    ],
+    "notes": "The game features combat and the gameplay involves killing enemies. \r\n\r\nThere is a level of spectacle to the blood shown, however, it is unrealistic/stylized."
+  },
+  "required_age": 0,
+  "dlc_count": 0,
+  "reviews": {
+    "total_reviews": 1,
+    "total_positive": 1,
+    "total_negative": 0,
+    "review_score_desc": "1 user reviews",
+    "sample": [
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 30,
+        "written_during_early_access": true,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "eightthirtythree",
+        "reviewer_profile_url": "https://steamcommunity.com/id/eightthirtythree/",
+        "text": "been playing since the first release and following the development, and the game is SO much fun! there's a lot to master, and the different playstyles possible with decks and such make it so that when it gets high-octane in later rounds it's a whoooole lot of fun to try and keep pace with! I'm a total sucker for the aesthetic too, every bit of the visual creates this super interesting vibe!! game good!!!!!"
+      }
+    ]
+  }
+}

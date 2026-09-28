@@ -1,0 +1,109 @@
+{
+  "steam_id": 5157080,
+  "title": "FARMY",
+  "release_date": "Sep 16, 2026",
+  "developers": [
+    "Firedanger"
+  ],
+  "publishers": [
+    "Firedanger"
+  ],
+  "contact": {
+    "support_email": "info@coffeein2code.com",
+    "support_url": "www.coffeein2code.com",
+    "website": "https://www.coffeein2code.com"
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 299,
+    "final_price_usd_cents": 299,
+    "discount_percent": 0,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "Early Access September 16 · $2.99 - FARMY is a cartoon style farm tower-defense game where you plant crops, buy troops, and command your army to defend against invading enemies. Expand your plots, unlock stronger units, and push back wave after wave in this charming and chaotic strategy experience.",
+    "about": "<p class=\"bb_paragraph\" ><strong>Take command of your farm ARMY! In FARMY!</strong></p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5157080/extras/382aada11f9271c12ab8949415ffcc88.avif?t=1789572947\" width=1400 height=483 /></span></p><p class=\"bb_paragraph\" >Defend your farm with an army of chickens in <strong>FARMY</strong>, a charming and chaotic tower-defense game where you grow crops, expand your abilities, and raise feathered and furry fighters to push back the enemy flocking toward your farm.</p><p class=\"bb_paragraph\" >Plant and harvest to earn coins, then spend them on more chickens and better plots. Watch your flock grow from a handful of cluckers into a determined fighting force. Different animals bring different strengths — some hit harder, some throw explosive eggs, and all of them refuse to back down.</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5157080/extras/8fd73596b1d53da8de895c6a6acde826.avif?t=1789572947\" width=1400 height=482 /></span></p><p class=\"bb_paragraph\" >Each level brings new challenges and new ways to strengthen your farm. Expand carefully, manage your resources, and lead your chickens to victory before the opposing side overruns your barn.</p><p class=\"bb_paragraph\" >Simple to learn, satisfying to master, and full of barnyard mayhem. Point and click with your mouse to send you troops into battle and harvest the bounty of victory.</p>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5157080/f0af0564494bda931f8f9216490a9141b151d1dc/header.jpg?t=1789572947",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5157080/ea41eea8ec52fa097ca199fd9b21c033cfa06bd8/ss_ea41eea8ec52fa097ca199fd9b21c033cfa06bd8.1920x1080.jpg?t=1789572947",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5157080/a62eeb7281e8878acf3bb67b149d24ae8a8a353b/ss_a62eeb7281e8878acf3bb67b149d24ae8a8a353b.1920x1080.jpg?t=1789572947",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5157080/f32f315a7a6ac165014e47078d198850546ee6d7/ss_f32f315a7a6ac165014e47078d198850546ee6d7.1920x1080.jpg?t=1789572947",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5157080/1f18a09e3c29268c4306f82286a798fd58fbf944/ss_1f18a09e3c29268c4306f82286a798fd58fbf944.1920x1080.jpg?t=1789572947",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5157080/2c7eb497c624c6d60eb1ca271757729c65247f77/ss_2c7eb497c624c6d60eb1ca271757729c65247f77.1920x1080.jpg?t=1789572947",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5157080/87516eefaeb63857f6bdf0640325041ae7eac4b9/ss_87516eefaeb63857f6bdf0640325041ae7eac4b9.1920x1080.jpg?t=1789572947",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5157080/524cd35970d6ee0722b9b94932a027048cc951fc/ss_524cd35970d6ee0722b9b94932a027048cc951fc.1920x1080.jpg?t=1789572947",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5157080/d5ee76a61326b6395f3edf1fc3adecf1a75f53e9/ss_d5ee76a61326b6395f3edf1fc3adecf1a75f53e9.1920x1080.jpg?t=1789572947"
+    ],
+    "trailers": [
+      {
+        "name": "FARMY Official Trailer V0.3",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/5157080/637239989/132a1d18ef0f68490d4c6f2d13c5627595142e9a/1787875432/dash_h264.mpd?t=1788394302",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257410686/4a7220dd8eafc9836f389c22149d9f2ad77a0a39/movie_600x337.jpg?t=1788394302"
+      }
+    ]
+  },
+  "genres": [
+    "Strategy",
+    "Early Access"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": true,
+    "linux": false
+  },
+  "controller_support": null,
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [],
+    "notes": null
+  },
+  "required_age": 0,
+  "dlc_count": 0,
+  "reviews": {
+    "total_reviews": 4,
+    "total_positive": 4,
+    "total_negative": 0,
+    "review_score_desc": "4 user reviews",
+    "sample": [
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 11,
+        "written_during_early_access": true,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "Kurochi",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561199135254530/",
+        "text": "A fun and promising start! 🐔\r\nI’m enjoying this wave-based strategy game so far. The idea of having chickens as the towers fighting off enemy chickens is simple but really fun, and it gives the game its own personality.\r\nThe game has just launched and is still in its early stages, so there’s definitely room for more content, balancing, and improvements as development continues. But the foundation is already there.\r\nLooking forward to seeing how the game develops with future updates. Definitely worth checking out if you enjoy tower defense games"
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 26,
+        "written_during_early_access": true,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "BabyBunny",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561199469442557/",
+        "text": "Honestly a wee bit too addicting, i think im gonna lose my job if i stay home playing any longer lol"
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 290,
+        "written_during_early_access": true,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "BabyBear",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561199353637414/",
+        "text": "Super cute, lots of potential and pretty funny sometimes. looking forward to seeing more get added! and goodness do you have to juggle tasks which makes it pretty hard but fun too, I usually dont gravitate to tower defense games but this one is pretty silly and I enjoy the strategy."
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 162,
+        "written_during_early_access": true,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "Starfire",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561199219657343/",
+        "text": "Great casual clicker. Slow at times and crazy at other times. I like the progression and how you hid some things right in front of me. But I think the map could use more stuff, it looks empty in places. Solid 8/10."
+      }
+    ]
+  }
+}

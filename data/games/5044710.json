@@ -1,0 +1,88 @@
+{
+  "steam_id": 5044710,
+  "title": "Childhood Slots",
+  "release_date": "Sep 18, 2026",
+  "developers": [
+    "Kaite Li"
+  ],
+  "publishers": [
+    "Kaite Li"
+  ],
+  "contact": {
+    "support_email": "376081510@qq.com",
+    "support_url": null,
+    "website": null
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 299,
+    "final_price_usd_cents": 299,
+    "discount_percent": 0,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "Buy once, play forever. 4 cozy slot machines. No ads, no in-app purchases, fully offline.",
+    "about": "<h2 class=\"bb_tag\" >A cozy little game parlour from your childhood</h2>Step into a warm corner arcade with four hand-crafted slot machines. One price, everything included - no ads, no in-app purchases, no subscriptions, fully offline.<h2 class=\"bb_tag\" >Buy once. That's it.</h2>Pay once and the whole parlour is yours, forever. Every machine unlocked from the very first second, and all future machines arrive as free updates.<h2 class=\"bb_tag\" >Four machines, four moods</h2>Spin the reels, hear the coins, chase the jackpot lights - simple, satisfying, and just as good for five minutes as for fifty.<h2 class=\"bb_tag\" >Made for relaxing</h2>No timers, no energy bars, no daily check-ins, no pressure. Just you and the machines, anytime, anywhere.<br><br><i>All coins and winnings in this game are virtual. Childhood Slots is a casual simulation - no real-money gambling, no prizes, no withdrawals.</i>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5044710/cb70794cba708fc3f38e9628c77dafc3d4d6e1c5/header.jpg?t=1789794255",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5044710/48dd4f448b7d75bd590d1d1c1259af927c5c0f16/ss_48dd4f448b7d75bd590d1d1c1259af927c5c0f16.1920x1080.jpg?t=1789794255",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5044710/ee68067e89260b1c19dd057cdaa790b530b963d5/ss_ee68067e89260b1c19dd057cdaa790b530b963d5.1920x1080.jpg?t=1789794255",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5044710/b54cd74504a4d2bed8774b56175de594a6c92b8b/ss_b54cd74504a4d2bed8774b56175de594a6c92b8b.1920x1080.jpg?t=1789794255",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5044710/ba89b8b9989429e2f4c69f37bf61320bb4eb462c/ss_ba89b8b9989429e2f4c69f37bf61320bb4eb462c.1920x1080.jpg?t=1789794255",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5044710/c9c88377cc250ea295f6b665e4385996d76d52c6/ss_c9c88377cc250ea295f6b665e4385996d76d52c6.1920x1080.jpg?t=1789794255"
+    ],
+    "trailers": [
+      {
+        "name": "Launch Trailer",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/5044710/1104865937/524e22021350cbc24fc6f6f6ad654220fdad9ece/1785588276/dash_h264.mpd?t=1786797151",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257389898/c9371d3b7e1e8e27151db3b8844c791261ddd8b9/movie_600x337.jpg?t=1786797151"
+      }
+    ]
+  },
+  "genres": [
+    "Casual",
+    "Simulation"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+  },
+  "controller_support": null,
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [],
+    "notes": null
+  },
+  "required_age": 0,
+  "dlc_count": 0,
+  "reviews": {
+    "total_reviews": 2,
+    "total_positive": 0,
+    "total_negative": 2,
+    "review_score_desc": "2 user reviews",
+    "sample": [
+      {
+        "voted_up": false,
+        "playtime_at_review_minutes": 40,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "Janneep92",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561198827700366/",
+        "text": "This game is bad! Don't buy this!"
+      },
+      {
+        "voted_up": false,
+        "playtime_at_review_minutes": 89,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "Kar4ever",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561198023874217/",
+        "text": "Until there is a way to save your game, I can't recommend this game. As there are things you need a massive amount of coins for. There are a few lines where it's still Chinese on the English translation, and the menu have a very sharp \"ping\" on start up. Other than that, a very basic but decent slot machince, that doesn't drain you instant, and there is a way to get a startup cash even if you do go broke."
+      }
+    ]
+  }
+}

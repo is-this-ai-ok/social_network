@@ -1,0 +1,102 @@
+{
+  "steam_id": 5143480,
+  "title": "I Wish You Weren't Here",
+  "release_date": "Sep 18, 2026",
+  "developers": [
+    "Covenant"
+  ],
+  "publishers": [
+    "Covenant"
+  ],
+  "contact": {
+    "support_email": "prodbycovenant@gmail.com",
+    "support_url": "https://www.instagram.com/prod.covenant/",
+    "website": null
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 299,
+    "final_price_usd_cents": 179,
+    "discount_percent": 40,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "After waking up alone in an unfamiliar building, you have 2 questions: Why are you here, and where is everyone? As you explore, things start to make sense - but not everything is as it seems",
+    "about": "<p class=\"bb_paragraph\" ><strong>I Wish You Weren't Here</strong> is a short psychological exploration game featuring simple puzzles, atmospheric horror, and a strong focus on story and emotional meaning rather than constant jump scares.</p><p class=\"bb_paragraph\" >Explore a large, abandoned city filled with outdoor streets and a variety of buildings, including a hospital, factory, warehouse, mineshaft, and more.</p><p class=\"bb_paragraph\" >As you progress through each new area, your internal monologue reveals more about your journey through the city while reflecting your character's deteriorating mental state. Alone and unsure of what is happening, you watch yourself spiral into hopelessness.</p><p class=\"bb_paragraph\" ><strong>The game is designed to be a short, focused experience.</strong> Rather than relying on massive maps or unnecessarily difficult puzzles, <i>I Wish You Weren't Here</i> focuses on keeping you engaged through intuitive but interesting environments, simple puzzles, and details waiting to be discovered by those willing to explore. Explore carefully to discover additional environmental details, lore, and story pieces scattered throughout the world.</p><p class=\"bb_paragraph\" >Created by music producer <strong>Covenant</strong>, the game's soundtrack features 25 original tracks created specifically for the experience. Some of the game's sound effects and ambience were also created specifically for the game.</p>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5143480/e9c145505c1ad9df1f3fe4d1578f81dba7e24d8f/header.jpg?t=1789758030",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5143480/a2644b3556defbda18aeb8bae967b10014cb8a86/ss_a2644b3556defbda18aeb8bae967b10014cb8a86.1920x1080.jpg?t=1789758030",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5143480/3020a6550a6c215c2afc713d477ad4b9f87e3f4e/ss_3020a6550a6c215c2afc713d477ad4b9f87e3f4e.1920x1080.jpg?t=1789758030",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5143480/91280ac9c33596e31ccf8a70dc7455f2e7ae886f/ss_91280ac9c33596e31ccf8a70dc7455f2e7ae886f.1920x1080.jpg?t=1789758030",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5143480/d618fcb69c6d3d00ebe995e4d5748f7944f0e5e3/ss_d618fcb69c6d3d00ebe995e4d5748f7944f0e5e3.1920x1080.jpg?t=1789758030",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5143480/47fd569af31324e738878deea8b27ec8eb149f1a/ss_47fd569af31324e738878deea8b27ec8eb149f1a.1920x1080.jpg?t=1789758030",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5143480/5314013193c087ab54e06e92f97115ffcb4d0edb/ss_5314013193c087ab54e06e92f97115ffcb4d0edb.1920x1080.jpg?t=1789758030",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5143480/72883fc1b08ce4201662950897b7c97bf03b5bdb/ss_72883fc1b08ce4201662950897b7c97bf03b5bdb.1920x1080.jpg?t=1789758030",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5143480/5b8924bb7a0034e1ad3ed87b093d4a98d4d63048/ss_5b8924bb7a0034e1ad3ed87b093d4a98d4d63048.1920x1080.jpg?t=1789758030",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5143480/8532c30290edfbc518025c57ed532b675cc4c7a3/ss_8532c30290edfbc518025c57ed532b675cc4c7a3.1920x1080.jpg?t=1789758030"
+    ],
+    "trailers": [
+      {
+        "name": "Cinematic / Gameplay Trailer",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/5143480/196699533/da86e8a5df39490628590c52f1d925d842368f8b/1787607348/dash_h264.mpd?t=1787973060",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257407616/1440a8b18b3b9480390621e1d54f26993bfda7a1/movie_600x337.jpg?t=1787973060"
+      }
+    ]
+  },
+  "genres": [
+    "Adventure"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+  },
+  "controller_support": null,
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [
+      5
+    ],
+    "notes": "There are drug paraphernalia and alcohol around some of the maps. Depending on interpretation, there are depictions of suicide, self harm, drug abuse, and depression.  "
+  },
+  "required_age": 0,
+  "dlc_count": 0,
+  "reviews": {
+    "total_reviews": 3,
+    "total_positive": 3,
+    "total_negative": 0,
+    "review_score_desc": "3 user reviews",
+    "sample": [
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 129,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "Pino",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561198103501252/",
+        "text": "The soundtrack is amazing. Very eerie no jumpscares. I did jump on a chair and get stuck, flashlight is a bit dim. I did notice some of the textures not loading or showing up in some places. I enjoyed it"
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 42,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "็",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561199703875727/",
+        "text": "I enjoyed this game! As I was navigating through each level I was expecting a jumpscare or some sort of entity to come chasing after me, but thankfully that didn't happen - the game is eerie without needing any sort of cheap tricks to make you feel unsettled\n\nMy only critiques are that the settings available are limited, the mineshaft maze is a bit too complex (it took me about 15+ minutes and multiple \"deaths\" to find the route out of it) and that the flashlight range is a little too weak\n\nOverall, I enjoyed the playthrough and will revisit the game in an attempt to 100% the achievements (and try to get into the bank/red door in the mineshaft maze if possible?)\n\nI highly recommend it!"
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 51,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "Zombie",
+        "reviewer_profile_url": "https://steamcommunity.com/id/eschulze/",
+        "text": "Great game for a first time for the developer.  check it out so we can see more great works from this person!"
+      }
+    ]
+  }
+}

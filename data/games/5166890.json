@@ -1,0 +1,117 @@
+{
+  "steam_id": 5166890,
+  "title": "Post Office: Tidy Up!",
+  "release_date": "Sep 13, 2026",
+  "developers": [
+    "Mao Den Games"
+  ],
+  "publishers": [
+    "Mao Den Games"
+  ],
+  "contact": {
+    "support_email": "maodengames@gmail.com",
+    "support_url": null,
+    "website": null
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 499,
+    "final_price_usd_cents": 499,
+    "discount_percent": 0,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "Post Office: Tidy Up! is a cozy sorting simulator where you shelve 3,360 parcels scattered across a postal depot by an earthquake. Read every label, find its courier, country and numbered slot, and restore order at your own pace.",
+    "about": "Post Office: Tidy Up! is a single-player sorting simulator. An earthquake has emptied every rack in the depot, and 3,360 parcels are lying on the floor. Each one of them belongs somewhere. Your shift ends when they are all back.<br><br><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5166890/extras/508e50f62196c9ccebaa21a7b18b8c31.poster.avif?t=1789311609\" width=692 height=388 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5166890/extras/508e50f62196c9ccebaa21a7b18b8c31.webm?t=1789311609\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5166890/extras/508e50f62196c9ccebaa21a7b18b8c31.mp4?t=1789311609\" type=\"video/mp4\"></video></span><h2 class=\"bb_tag\" >Every parcel carries its own address</h2>The label tells you everything you need: which courier, which country, which numbered slot. Read it, cross the hall, and put the parcel exactly where it belongs. Size decides first - ordinary parcels go to the tall racks along the walls, oversized ones to the low islands in the middle.<br><br><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5166890/extras/d745098569cec606702bc254a719d2d3.poster.avif?t=1789311609\" width=692 height=388 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5166890/extras/d745098569cec606702bc254a719d2d3.webm?t=1789311609\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5166890/extras/d745098569cec606702bc254a719d2d3.mp4?t=1789311609\" type=\"video/mp4\"></video></span><h2 class=\"bb_tag\" >Eight couriers, three countries, twenty-four posts</h2>Every courier has its own livery colour and mark. Every country has its own code. Every post holds 140 numbered slots. The whole 20 by 20 metre depot is open from the first minute - nothing is locked and nothing is gated. What changes over a shift is how well you know the floor.<h2 class=\"bb_tag\" >The right slot answers back</h2>There is no punishment for a wrong guess and no fail state. A parcel that settles into its slot answers with a short golden flash, and a finished compartment with a wave of light down the whole rack.<h2 class=\"bb_tag\" >No magic</h2>Parcels do not fly into your hands, shelves do not fill themselves, and nothing highlights the rack you need. Everything that ends up on the shelves, you carried there yourself.<br><br><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5166890/extras/05af75c5bd5a3395ce53db01282ebfa0.poster.avif?t=1789311609\" width=692 height=388 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5166890/extras/05af75c5bd5a3395ce53db01282ebfa0.webm?t=1789311609\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5166890/extras/05af75c5bd5a3395ce53db01282ebfa0.mp4?t=1789311609\" type=\"video/mp4\"></video></span><h2 class=\"bb_tag\" >Permits and standards</h2>Shelved parcels earn points, and points are spent on the clipboard: running, trolley, stack, pace, payload and arm span. It is not the depot that improves - it is you, your load and your step.<br><br><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5166890/extras/688c1ee66409eeb32f17eda2842ab9ce.poster.avif?t=1789311609\" width=692 height=388 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5166890/extras/688c1ee66409eeb32f17eda2842ab9ce.webm?t=1789311609\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5166890/extras/688c1ee66409eeb32f17eda2842ab9ce.mp4?t=1789311609\" type=\"video/mp4\"></video></span><h2 class=\"bb_tag\" >Shift report</h2>At the end the depot adds it up: clean time, parcels shelved, compartments and racks finished, the share done on the first try, metres walked. Take hours over the floor or plan a route and cut the walking - the report counts the time honestly.<h2 class=\"bb_tag\" >Key features</h2><ul class=\"bb_ul\"><li>3,360 parcels, every one with a printed address<br></li><li>8 couriers, 3 countries, 24 posts, 140 numbered slots each<br></li><li>Read the label: courier, country, compartment and slot<br></li><li>A hand truck that moves a whole stack in one trip<br></li><li>Six upgrades: running, trolley, stack, pace, payload, arm span<br></li><li>A shift report and Steam achievements<br></li><li>No timers, no fail state, no in-game purchases<br></li><li>Autosave - leave a shift and come back to it<br></li><li>Single-player, fully offline, 14 languages</li></ul>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5166890/81594a838ddc70bb81f9f9b3a777e1f1edbbc110/header.jpg?t=1789311609",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5166890/0137c0dacaf534db89db69838436f3bb1a239d9d/ss_0137c0dacaf534db89db69838436f3bb1a239d9d.1920x1080.jpg?t=1789311609",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5166890/d24e8a34c959d40d2bd4b8acc8cad66565fefd30/ss_d24e8a34c959d40d2bd4b8acc8cad66565fefd30.1920x1080.jpg?t=1789311609",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5166890/d7ec1d52f3b181bbc89b35968897cf8bc0e25444/ss_d7ec1d52f3b181bbc89b35968897cf8bc0e25444.1920x1080.jpg?t=1789311609",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5166890/769558044cd9d081aea9bb3cd8c8b691369291b0/ss_769558044cd9d081aea9bb3cd8c8b691369291b0.1920x1080.jpg?t=1789311609",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5166890/2ea29bddc2daa436de1ddbdd45e063158e8e593d/ss_2ea29bddc2daa436de1ddbdd45e063158e8e593d.1920x1080.jpg?t=1789311609",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5166890/8ae9ed423f786972153d1cf10f906cb2355120e4/ss_8ae9ed423f786972153d1cf10f906cb2355120e4.1920x1080.jpg?t=1789311609"
+    ],
+    "trailers": [
+      {
+        "name": "Gameplay Teaser",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/5166890/1228461711/fd875bed9b53ec7dbdfb4c3afeced3f165e1da78/1788366992/dash_h264.mpd?t=1788367909",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257415126/545de80636c318315b40b42c6c150c48768a7e39/movie_600x337.jpg?t=1788367909"
+      }
+    ]
+  },
+  "genres": [
+    "Casual",
+    "Indie",
+    "Simulation"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+  },
+  "controller_support": "full",
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [],
+    "notes": null
+  },
+  "required_age": 0,
+  "dlc_count": 0,
+  "reviews": {
+    "total_reviews": 28,
+    "total_positive": 25,
+    "total_negative": 3,
+    "review_score_desc": "Positive",
+    "sample": [
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 623,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "caveman gronk",
+        "reviewer_profile_url": "https://steamcommunity.com/id/-_-thatme/",
+        "text": "Really satisfying game. Once you get a feel for the shelf map and get into the groove it's almost hypnotic. I like how there's only a handful of \"brands\" to sort between, but lots of placements within that, so it does become very relaxing to work though."
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 953,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "Massive Dynamic",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561198744976863/",
+        "text": "I nearly refunded this game after 30 minutes because I thought I was too stupid to play it. After shelving my first parcel (more by luck than judgement) I thought I had it figured out but then realised I didn't have a clue what was happening. After watching a gameplay video on youtube, I managed to suss out the system and then there was no looking back.\n\nEverything works on a numbering system. The first number denotes the size of the parcel - smaller numbers go on the wall shelves for each carrier, while larger numbers go on the racks in the centre. The second number corresponds to the shelf the parcel needs to go on and the third number denotes the parcel's position on that shelf. You must also ensure that the parcel goes on to the right country's shelf. \n\nIt's not the most exciting game visually because it's all cardboard boxes but the gameplay loop is just as satisfying as the games with cute plushies or groceries. \n\nI finished the game in just under 16 hours but 2 hours of that was probably spent wandering around clueless and also not realising that you could place parcels in a floating position and didn't need to stack the bottom ones first (in my defence I'd just finished playing a game where items couldn't float like that) and that I could upgrade things like my walking speed and the amount of parcels I could carry (duh). I also didn't use the trolley as I like to play these games in as grindy a fashion as possible. \n\nReplay value will depend on how much you like cardboard boxes. I may play this again at some point, after I've exhausted all my other tidy-up games."
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 805,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "Mandar",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561198094296294/",
+        "text": "This is a super cute sorting game and I appreciated that it was unique in its setting. The game is put together well, runs smooth, and is well thought out in its cataloging system. The graphics are super cute and everything is readable. The zoom in feature could be better for actually viewing the boxes in hand, but maybe that wasn't intended. Definitely recommend this cute game :)"
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 520,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "Tizril",
+        "reviewer_profile_url": "https://steamcommunity.com/id/tizril/",
+        "text": "Every items has a specific space to go, labeled with a numeric code telling you where that space is.  it took a bit to get used to, but was very fun.  All upgrades are more realistic (carry more, walk faster), without the magic sight and summoning of other games.  If you like summoning items to you and throwing them at shelves fast, it may not be your favourite, but if you ever worked in a warehouse and enjoyed the shelf labelling systems, this is for you."
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 912,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "t1l10N",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561198038766481/",
+        "text": "Cozy little sorting game. Lots of fun and runs stable."
+      }
+    ]
+  }
+}

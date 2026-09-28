@@ -1,0 +1,80 @@
+{
+  "steam_id": 5107720,
+  "title": "G.O.T.",
+  "release_date": "Sep 15, 2026",
+  "developers": [
+    "Nexforge"
+  ],
+  "publishers": [
+    "Nexforge"
+  ],
+  "contact": {
+    "support_email": "astarusblack@gmail.com",
+    "support_url": null,
+    "website": null
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 400,
+    "final_price_usd_cents": 400,
+    "discount_percent": 0,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "A reimagining of a 1990s classic. Battle enemy tanks, destroy bases, and earn points to spend on upgrades, bonuses, and new vehicles. You can also train your tank crew using earned experience points",
+    "about": "<p class=\"bb_paragraph\" >A reimagining of a 1990s classic. Top-down shooter on random generated levels. Your goal is to destroy opponent's base. You will loose if your base is destroyed</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><strong>Features</strong></p><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" >you can upgrade and buy new tank parts lile cannon, chassis and turret</p></li><li><p class=\"bb_paragraph\" >buy, sell or collect various bonuses, which you can use on level</p></li><li><p class=\"bb_paragraph\" >train your crew using experience points erned on level</p></li></ul><p class=\"bb_paragraph\" ></p>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5107720/5db2d570bb901843835cd856954be5f512e9fd12/header.jpg?t=1789486475",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5107720/8db142187ba3426d061f754a56dd5fce941ddf25/ss_8db142187ba3426d061f754a56dd5fce941ddf25.1920x1080.jpg?t=1789486475",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5107720/2d6152e7da27228551d0fdb0b847a2e569e2a373/ss_2d6152e7da27228551d0fdb0b847a2e569e2a373.1920x1080.jpg?t=1789486475",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5107720/24dd72fb339538127400376c09aad77864c0ced8/ss_24dd72fb339538127400376c09aad77864c0ced8.1920x1080.jpg?t=1789486475",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5107720/bb093bdfd85e3ed05f1337f9052f63ecb80ed7c8/ss_bb093bdfd85e3ed05f1337f9052f63ecb80ed7c8.1920x1080.jpg?t=1789486475",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5107720/8c2cbfa244be1b78e576d168e11febac34f4207f/ss_8c2cbfa244be1b78e576d168e11febac34f4207f.1920x1080.jpg?t=1789486475",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5107720/8dbc91db5da5469b5e155f6d6a998639356c56e6/ss_8dbc91db5da5469b5e155f6d6a998639356c56e6.1920x1080.jpg?t=1789486475"
+    ],
+    "trailers": [
+      {
+        "name": "gameplay",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/5107720/847584869/16022f8a11f7b171efd5e4d50d601376b6a1fe76/1786971423/dash_h264.mpd?t=1788182955",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257400016/9d26dd0a6fc591eb56b79e2e3bd5ee69373e878f/movie_600x337.jpg?t=1788182955"
+      }
+    ]
+  },
+  "genres": [
+    "Action",
+    "Indie"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+  },
+  "controller_support": null,
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [],
+    "notes": null
+  },
+  "required_age": 0,
+  "dlc_count": 0,
+  "reviews": {
+    "total_reviews": 1,
+    "total_positive": 1,
+    "total_negative": 0,
+    "review_score_desc": "1 user reviews",
+    "sample": [
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 62,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "Death 'N' Roll",
+        "reviewer_profile_url": "https://steamcommunity.com/id/A7ttim/",
+        "text": "Controlling the tank offers a deeply immersive experience. Tank progression is paced so that the game doesn't become boring too quickly. The developer marked the game as \"AI-generated,\" but the only instance of this I noticed was on the loading screen or the cover art"
+      }
+    ]
+  }
+}

@@ -1,0 +1,130 @@
+{
+  "steam_id": 5001630,
+  "title": "Jiahao",
+  "release_date": "Sep 9, 2026",
+  "developers": [
+    "豪意有限公司",
+    "OddLemon"
+  ],
+  "publishers": [
+    "豪格集团",
+    "MiniSurge"
+  ],
+  "contact": {
+    "support_email": null,
+    "support_url": "https://www.jiahao.games",
+    "website": null
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 299,
+    "final_price_usd_cents": 299,
+    "discount_percent": 0,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "Sit tight: a coronation for the annals of the Hao realm. I’m Jiahao, your desktop pet—its absolute strongest, stock investing’s uncrowned king and fashion’s highest peak. What has this loneliness taught you to love? “You misunderstand. Let me enlighten you.” “You are the challenger.”",
+    "about": "<h2 class=\"bb_tag\" >The supreme powerhouse of the Hao realm.</h2><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5001630/extras/2de386c38d8700d3764aa38312e24719.avif?t=1789536094\" width=1280 height=180 /></span><h2 class=\"bb_tag\" >Still young. Still a demon king in his prime.</h2><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5001630/extras/8ab8fe42f624bb38a11a8ab1c0c06370.avif?t=1789536094\" width=1280 height=180 /></span><h2 class=\"bb_tag\" >Still the man who never feels pressure</h2><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5001630/extras/e1f15b56794a584804cdde8c3e2f9f3b.avif?t=1789536094\" width=1280 height=180 /></span><h2 class=\"bb_tag\" >Still wild enough to shake Asia</h2><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5001630/extras/af5051206365df351068c26acf4762af.avif?t=1789536094\" width=1280 height=180 /></span><h2 class=\"bb_tag\" >Still a pain the world cannot endure</h2><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5001630/extras/b663244b899eb7a5548d70f0504dcfed.avif?t=1789536094\" width=1280 height=180 /></span><h2 class=\"bb_tag\" >Still here to knock you back to reality</h2><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5001630/extras/1ab6fe961aea3c6f246b251bee7ad38c.avif?t=1789536094\" width=1280 height=180 /></span><h2 class=\"bb_tag\" >A brief explanation: what Jiahao actually does</h2><ul class=\"bb_ul\"><li>Jiahao moves into your desktop uninvited—and with no intention of toning himself down.</li><li>Click, rapid-click, hold, drag, or right-click Jiahao directly on your desktop.</li><li>Pressure has never belonged to Jiahao. A problem may defeat him, but it can never diminish his swagger.</li><li>Use 15 desktop tools, including to-do lists, sticky notes, focus timers, schedules, stock tools, and ambient sounds.</li><li>Earn HaoYi, climb eight HaoGe ranks, top the HaoYi leaderboard, and become Ultra Instinct Hao.</li></ul><h2 class=\"bb_tag\" >One last thing:</h2><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5001630/extras/3378c3030e041c33505b24030d3d4f8f.avif?t=1789536094\" width=1280 height=180 /></span><h2 class=\"bb_tag\" >I am the most Hao of them all.</h2>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5001630/65eb2c000979c01229bd73139b06a0921a5c3d31/header.jpg?t=1789536094",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5001630/a28c78ec41bbe902178520d277a6a4ff3c53aa73/ss_a28c78ec41bbe902178520d277a6a4ff3c53aa73.1920x1080.jpg?t=1789536094",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5001630/b7958f6683f1d8c97bd88b26fb8ee5f5f4f74d09/ss_b7958f6683f1d8c97bd88b26fb8ee5f5f4f74d09.1920x1080.jpg?t=1789536094",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5001630/f62ec05b5181b674b2b17dc04245d60a496cabdf/ss_f62ec05b5181b674b2b17dc04245d60a496cabdf.1920x1080.jpg?t=1789536094",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5001630/521a6ce950f0836d427c3471a823904b3d1740a0/ss_521a6ce950f0836d427c3471a823904b3d1740a0.1920x1080.jpg?t=1789536094",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5001630/65a35355f2f0fbc42af74d0c9c9a723935997323/ss_65a35355f2f0fbc42af74d0c9c9a723935997323.1920x1080.jpg?t=1789536094",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5001630/589ab432ffaa8721d7436c547e6061c6c3935b83/ss_589ab432ffaa8721d7436c547e6061c6c3935b83.1920x1080.jpg?t=1789536094",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5001630/d28ded293a018b4cb21dea90b63c0959d333e9b6/ss_d28ded293a018b4cb21dea90b63c0959d333e9b6.1920x1080.jpg?t=1789536094",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5001630/57af0372b29d023365c8e22fd6a0ab8c74c19efa/ss_57af0372b29d023365c8e22fd6a0ab8c74c19efa.1920x1080.jpg?t=1789536094",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5001630/d2c2040d366b0271430ba1f959ccc1ca1975beb7/ss_d2c2040d366b0271430ba1f959ccc1ca1975beb7.1920x1080.jpg?t=1789536094",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5001630/3f362f2fbea8805141e0b6aaf2346ecea1e2da15/ss_3f362f2fbea8805141e0b6aaf2346ecea1e2da15.1920x1080.jpg?t=1789536094",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5001630/8c54d621b78f83689e0ace74469d95b91c5e4dd1/ss_8c54d621b78f83689e0ace74469d95b91c5e4dd1.1920x1080.jpg?t=1789536094",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5001630/8f7224e73b167ffdd4aa44d993bdc299a732f325/ss_8f7224e73b167ffdd4aa44d993bdc299a732f325.1920x1080.jpg?t=1789536094",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5001630/7cd7277c05d7b933f2523d2fac24fc32de36c65a/ss_7cd7277c05d7b933f2523d2fac24fc32de36c65a.1920x1080.jpg?t=1789536094",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5001630/224acb01e00337467d2077e0a0ef08af57cb24ed/ss_224acb01e00337467d2077e0a0ef08af57cb24ed.1920x1080.jpg?t=1789536094",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5001630/2b0cf98127dee847b1ec98141c9055fd8c81b6f5/ss_2b0cf98127dee847b1ec98141c9055fd8c81b6f5.1920x1080.jpg?t=1789536094",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5001630/80dcd3ff9c33574327ed0aed2c364202d53d333c/ss_80dcd3ff9c33574327ed0aed2c364202d53d333c.1920x1080.jpg?t=1789536094",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5001630/e5efc29280abef74e5c7ca10b00e8ea0c417a890/ss_e5efc29280abef74e5c7ca10b00e8ea0c417a890.1920x1080.jpg?t=1789536094"
+    ],
+    "trailers": [
+      {
+        "name": "jiahao trailer 1",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/5001630/843238001/323f66a138966f507175027d867353d79c38f1fb/1789535721/dash_h264.mpd?t=1789536093",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257406254/3cda5db69f0ed6cfce109da4135611ea996827f0/movie_600x337.jpg?t=1789536093"
+      }
+    ]
+  },
+  "genres": [
+    "Casual",
+    "Indie",
+    "Simulation"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": true,
+    "linux": false
+  },
+  "controller_support": null,
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [],
+    "notes": null
+  },
+  "required_age": 0,
+  "dlc_count": 4,
+  "reviews": {
+    "total_reviews": 6,
+    "total_positive": 6,
+    "total_negative": 0,
+    "review_score_desc": "6 user reviews",
+    "sample": [
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 293,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "kana.ooghe",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561199834584408/",
+        "text": "7/10\r\nLmao its a funny small game\r\nThe amount of ai on the store page is bothering, but the game itself isn't bad\r\nIt has the function of notes, tasks, and white noise to study/work.\r\nYou can adjust the size of 嘉豪 in settings, so it won't be too disturbing.\r\n这嘉豪还会说英语，笑哭了，语录也雷霆的\r\n炒股输了来一句“不是我亏了，是市场没跟上”笑死我了\r\n通过炒股可以把商场清空，解锁更多内容，等级升级有点像修仙（）\r\n满级的时候可以选择入魔还是成仙，也是很经典，满级后有开大招的特效还是太魔幻了"
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 100,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "we love casting spells",
+        "reviewer_profile_url": "https://steamcommunity.com/id/ira_shark/",
+        "text": "虽然名字只差一个字但由于染色体差异（不是嘉欣btw）终于可以代入篮球boy龙傲天视角意淫了。希望可以release一个girl版edgelord多谢嗮。"
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 790,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "xxadonisxx",
+        "reviewer_profile_url": "https://steamcommunity.com/id/xxadonisxx/",
+        "text": "Jiahao approaches the idea of a desktop companion from a deliberately strange and comedic direction, mixing virtual-pet interaction, productivity utilities, and incremental progression into one unconventional package. Developed by 豪意有限公司 and OddLemon and published by 豪格集团 and MiniSurge, it is less concerned with delivering a traditional campaign than with becoming something players can leave running alongside their normal computer activities. The central character's outrageous confidence and exaggerated personality provide the humor, while a surprisingly broad collection of desktop tools gives the experience a practical purpose.\n\nMost interactions revolve around having Jiahao present directly on the desktop. Players can click, repeatedly tap, hold, drag, or right-click him to trigger different reactions. Instead of exploring maps or completing conventional missions, the entertainment comes from seeing how the character responds and gradually becoming familiar with his personality. His behavior is intentionally excessive, presenting him as someone who considers himself extraordinarily successful, stylish, powerful, and talented. This exaggerated attitude gives the software its identity, although enjoyment will depend heavily on whether this particular style of humor remains entertaining over longer sessions.\n\nThe desktop utility features add considerably more substance to the concept. There are 15 tools designed around everyday computer use, including sticky notes, to-do lists, scheduling functions, focus timers, ambient sounds, and other productivity-oriented options. These features make it possible to use Jiahao while studying, working, browsing, or handling ordinary desktop tasks. The focus timer is especially appropriate because the program can remain nearby as a companion while the player completes actual work. Rather than requiring constant attention, much of the experience is designed to coexist with whatever else is happening on the computer.\n\nThere is also a progression layer that gives players a reason to keep the program active. HaoYi serves as an important progression resource, with players working through eight HaoGe ranks and eventually pursuing the deliberately ridiculous Ultra Instinct Hao status. Leaderboards add a competitive component for players interested in comparing progress, while Steam achievements provide additional milestones. These systems are relatively simple compared with a dedicated RPG or management game, but they fit the passive nature of a desktop companion well. Progress can accumulate alongside regular use rather than demanding lengthy dedicated play sessions.\n\nVisually, the game relies on stylized 2D artwork, character animations, icons, interface elements, and expressive reactions. The presentation prioritizes personality rather than graphical complexity, which makes sense for software intended to operate alongside other desktop applications. One noteworthy aspect is the disclosed use of generative AI during development. AI-assisted tools were used in areas including character imagery, animation frames, interface and item artwork, voice material, and promotional assets, with the resulting content subsequently reviewed and edited by the development team. No generative AI is intended to generate content dynamically during normal gameplay. This disclosure may influence purchasing decisions for players who have particular preferences concerning AI-assisted assets.\n\nThe overall package also includes Steam achievements, leaderboards, Steam Cloud functionality, Family Sharing, and extensive language support. Full audio is available for several major languages, while interface and subtitle support extends considerably further. Hardware requirements are modest, reflecting the lightweight desktop-oriented presentation, and both Windows and macOS versions are available. Internet access becomes relevant for online functionality such as leaderboards rather than defining the basic character interaction itself.\n\nSteam Deck compatibility is a different matter. Jiahao does not have an official Steam Deck compatibility rating and should therefore be considered Unverified for Valve's handheld. More importantly, its design is fundamentally centered around desktop interaction and productivity utilities. Even if users manage to launch it through SteamOS or compatibility tools, the experience is unlikely to translate naturally to the Deck because many of its defining features assume a conventional computer desktop, pointer interaction, and simultaneous use with other applications. A Windows desktop or supported Mac is consequently the more appropriate environment.\n\nThe biggest strength of Jiahao is that it commits completely to its unusual concept. It could easily have been nothing more than a novelty animated character, but the productivity tools, progression ranks, achievements, and leaderboard systems provide additional reasons to keep it installed. At the same time, its biggest weakness is that the experience depends heavily on one character and one particular style of comedy. Players looking for deep gameplay, storytelling, exploration, or strategic mechanics will find little of that here. Those who enjoy desktop pets, incremental progression, humorous software, and productivity companions are much closer to the intended audience.\n\nAs an experimental desktop companion, Jiahao manages to combine entertainment and functionality in a way that feels genuinely distinctive. Its usefulness ultimately depends on whether players incorporate its tools into their daily routine, while its longevity depends on how much they enjoy interacting with its deliberately overconfident star. It is unconventional, intentionally silly, and mechanically lightweight, but the combination of desktop utilities and persistent progression makes it more substantial than the premise initially suggests.\n\nRating: 8/10"
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 260,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "s1mple",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561199019523892/",
+        "text": "比我差点"
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 39,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "yuk",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561199029709242/",
+        "text": "chief kiss"
+      }
+    ]
+  }
+}

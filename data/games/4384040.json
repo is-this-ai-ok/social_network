@@ -1,0 +1,71 @@
+{
+  "steam_id": 4384040,
+  "title": "Age Of GoldFarmers",
+  "release_date": "Sep 22, 2026",
+  "developers": [
+    "PIXUS"
+  ],
+  "publishers": [
+    "PIXUS"
+  ],
+  "contact": {
+    "support_email": "2025pixus@gmail.com",
+    "support_url": null,
+    "website": null
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 399,
+    "final_price_usd_cents": 319,
+    "discount_percent": 20,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "Age of Gold Farmers is a black comedy sim about a NEET youth surviving on in-game currency. After failing at life, he discovers &quot;gold farming.&quot; Grind for items, track market prices, and grow your channel—all while dodging your parents' glares and managing your health.",
+    "about": "<p class=\"bb_paragraph\" ><strong>&quot;Failed the job search. Only 100 rice left in my bank account... But at least I have 'Rice of Kingdoms'!&quot;</strong></p><p class=\"bb_paragraph\" ><strong>Age of Gold Farmers </strong>is a dark comedy simulation game about a NEET (unemployed youth) who turns to gold farming(Real Money Trading) to survive in the real world from the comfort of his bedroom.</p><p class=\"bb_paragraph\" >Grind items daily, keep an eye on volatile market prices, and even produce gaming videos to rack up views and subscribers! It's a busy life—all while managing your deteriorating health and dodging your parents' fury seeping through the bedroom door.</p><h2 class=\"bb_tag\" >⚔️ A Typical RPG? No, Desperate Survival!</h2><p class=\"bb_paragraph\" >At first glance, <i>Age of Gold Farmers </i>looks like a standard RPG. But beneath the surface lies a brutal survival game. Grind dungeons, hoard loot, and upgrade your avatar. A stronger avatar means access to higher-level dungeons and better gear. But wait—you don't equip these items to get stronger; <strong>you sell them on the market to survive in real life!</strong> Every piece of loot is your real-world livelihood.</p><h2 class=\"bb_tag\" >📈 Constantly Fluctuating Market Prices</h2><p class=\"bb_paragraph\" >There’s no time to waste! The prices of the items you farm change every minute. That rare loot you spent hours grinding for might crash in seconds, while trash items could suddenly skyrocket in value. Keep your eyes glued to the market ticker at all times!</p><h2 class=\"bb_tag\" >🍔 Gold Farming is Still a Life!</h2><p class=\"bb_paragraph\" >Our protagonist is human, after all. He needs to eat and sleep. If you’re starving and exhausted, you can't farm. Don't neglect your physical health—spend your hard-earned cash on self-care! If you ignore real life just to chase pennies, your farming efficiency will plummet.</p><h2 class=\"bb_tag\" >🎁 &quot;I'm Making Money Too, Mom!&quot;</h2><p class=\"bb_paragraph\" >You are trying your absolute best to survive after failing your job search, but to your parents, you’re just a kid playing games all day. Their patience is running thin. Buy them gifts to prove you have an actual &quot;<strong>job</strong>&quot;!<i> <strong>Warning: You can't keep them calm forever.</strong></i><strong> Ultimately, you must save up enough money to move out and escape this life of walking on eggshells!</strong></p>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4384040/2689a9e71d46c7b4fbe31aa9ce688729a7659929/header.jpg?t=1790078441",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4384040/3b2b3d81db41a33868fc6ce47e709bd3748b29c2/ss_3b2b3d81db41a33868fc6ce47e709bd3748b29c2.1920x1080.jpg?t=1790078441",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4384040/acc8c42f6c402ebcce579470d2e29633d937bc3c/ss_acc8c42f6c402ebcce579470d2e29633d937bc3c.1920x1080.jpg?t=1790078441",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4384040/91c30fa42ed1ceefca91471b656007436c89c9be/ss_91c30fa42ed1ceefca91471b656007436c89c9be.1920x1080.jpg?t=1790078441",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4384040/4d8ad2badc29b62e468f3b2ddfe891b5dd47fb34/ss_4d8ad2badc29b62e468f3b2ddfe891b5dd47fb34.1920x1080.jpg?t=1790078441",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4384040/43087349373b2538cfbd83b4d811e2f3f77d5e31/ss_43087349373b2538cfbd83b4d811e2f3f77d5e31.1920x1080.jpg?t=1790078441"
+    ],
+    "trailers": [
+      {
+        "name": "Age Of Gold Farmers trailer",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/4384040/1950127397/63963d747337a65d6efb63c4fc4326ace40af359/1776730002/dash_h264.mpd?t=1776731637",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257323134/0ce08c45697d5047b57427992cd817574575e464/movie_600x337.jpg?t=1776731637"
+      }
+    ]
+  },
+  "genres": [
+    "Casual",
+    "Indie",
+    "RPG",
+    "Simulation"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+  },
+  "controller_support": null,
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [],
+    "notes": null
+  },
+  "required_age": 0,
+  "dlc_count": 1,
+  "reviews": {
+    "total_reviews": 0,
+    "total_positive": 0,
+    "total_negative": 0,
+    "review_score_desc": "No user reviews",
+    "sample": []
+  }
+}

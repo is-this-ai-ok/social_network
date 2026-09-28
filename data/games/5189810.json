@@ -1,0 +1,88 @@
+{
+  "steam_id": 5189810,
+  "title": "Gangsta Forest Shooter",
+  "release_date": "Sep 16, 2026",
+  "developers": [
+    "Adcom Studios"
+  ],
+  "publishers": [
+    "Valkeala Software"
+  ],
+  "contact": {
+    "support_email": "tero.lunkka@gmail.com",
+    "support_url": null,
+    "website": null
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 99,
+    "final_price_usd_cents": 59,
+    "discount_percent": 40,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "Third person endless runner shooter game where mission to shoot enemies, make jumps and slides and survive enough long",
+    "about": "<h2 class=\"bb_tag\" >Story:</h2><p class=\"bb_paragraph\" >Third person shooter endless runner game. Player control gangsta guy with weapons. Map is forest themed and player need shoot enemies which is hidden behind the rocks. Enemies shoot and if they hit player, player dies and level start again. There is also section where player need make jumps over gorges and rocks and also to slide under a tree branch. Last section is walling from waterfall and avoid there also tree branches. If player survives all those game continue from start with higher speed. Player get steam achievements by surviving enough long. Hitting to rocks, tree branch or walling will kill player and level starts again. So can you survive enough long in this third person endless runner shooter</p><h2 class=\"bb_tag\" >Features:</h2><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" >Shooting enemies</p></li><li><p class=\"bb_paragraph\" >Rocks and trees hitting those kill player</p></li><li><p class=\"bb_paragraph\" >Steam achievements</p></li></ul><p class=\"bb_paragraph\" ></p><h2 class=\"bb_tag\" >Controls:</h2><p class=\"bb_paragraph\" >A/D = Move left and right</p><p class=\"bb_paragraph\" >Left mouse button = shoot enemies</p><p class=\"bb_paragraph\" >Space Bar = Jump</p><p class=\"bb_paragraph\" >S = Slide</p>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5189810/bf544abcb13fa409446fa5e517f5cb80f0b2d92b/header.jpg?t=1789543252",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5189810/48e064778ba637dd6a626cfa6c20d3a6c5636e10/ss_48e064778ba637dd6a626cfa6c20d3a6c5636e10.1920x1080.jpg?t=1789543252",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5189810/058fd31efec668c98aa14c56a78eb4decaf624df/ss_058fd31efec668c98aa14c56a78eb4decaf624df.1920x1080.jpg?t=1789543252",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5189810/d4b14f9a737260581ccc12c6c191bd52268aff45/ss_d4b14f9a737260581ccc12c6c191bd52268aff45.1920x1080.jpg?t=1789543252",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5189810/3870e784194d43f2ca2e020fe684beaac132dae1/ss_3870e784194d43f2ca2e020fe684beaac132dae1.1920x1080.jpg?t=1789543252",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5189810/537ae3da3814bb7c14d6e25d18000577d407304b/ss_537ae3da3814bb7c14d6e25d18000577d407304b.1920x1080.jpg?t=1789543252"
+    ],
+    "trailers": [
+      {
+        "name": "gameplay",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/5189810/2115461393/ae066503c993876496cb37be65e599f79a7a3534/1787905193/dash_h264.mpd?t=1788375875",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257410960/47a566a476799e68e40d9f07346b8d57e03870ab/movie_600x337.jpg?t=1788375875"
+      }
+    ]
+  },
+  "genres": [
+    "Adventure",
+    "Casual"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+  },
+  "controller_support": null,
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [],
+    "notes": null
+  },
+  "required_age": 0,
+  "dlc_count": 0,
+  "reviews": {
+    "total_reviews": 2,
+    "total_positive": 2,
+    "total_negative": 0,
+    "review_score_desc": "2 user reviews",
+    "sample": [
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 822,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "xxadonisxx",
+        "reviewer_profile_url": "https://steamcommunity.com/id/xxadonisxx/",
+        "text": "Gangsta Forest Shooter is a compact arcade-style action game that combines the constant forward momentum of an endless runner with basic third-person shooting. Developed by Adcom Studios and published by Valkeala Software, it sends an armed gangster through a hazardous forest where surviving for as long as possible is the central objective. Instead of offering a lengthy campaign or complicated progression system, the game concentrates on quick reactions, obstacle recognition, accurate shooting, and repeated attempts to improve your performance.\n\nThe controls are deliberately uncomplicated. Players move from side to side, jump, slide, and fire at enemies while progressing through the course. Hostile characters appear throughout the environment and may use rocks and other objects as cover before attacking. Because being shot results in death, dealing with enemies quickly becomes important. Combat is consequently less about tactical firefights or advanced weapon mechanics and more about recognizing threats and eliminating them while simultaneously navigating the terrain.\n\nThe forest itself provides much of the challenge. Trees, rocks, walls, gaps, branches, and other obstacles constantly threaten to bring a run to an abrupt end. Some hazards must be jumped over, while low branches require the player to slide underneath them. The course also features a waterfall section that continues the emphasis on fast movement and obstacle avoidance. These environmental dangers prevent shooting from becoming the player's only concern, since attention has to be divided between enemies and whatever is approaching along the route.\n\nFailure is intentionally unforgiving. A single serious mistake can force a restart, turning each attempt into a test of concentration and increasingly familiar pattern recognition. Early runs can therefore involve a considerable amount of trial and error. With repetition, however, previously troublesome sections become easier to anticipate. This creates a simple sense of improvement based primarily on player skill rather than character upgrades or powerful equipment. Anyone who enjoys learning a course and gradually improving at it will probably appreciate this structure more than someone expecting constant new content.\n\nSurviving the full course does not necessarily mean the challenge is finished. Once the sequence has been completed, it starts again at a faster pace. This escalating speed is one of the more important elements of the game's replay value. Obstacles that were manageable during the first cycle become considerably harder when there is less time to react, and familiar enemy encounters can suddenly become dangerous. The system allows a relatively straightforward environment to function as an endurance challenge in which the player's ultimate opponent is increasingly demanding timing.\n\nSteam achievements complement this design by rewarding survival milestones. The achievements are connected to staying alive for progressively longer periods, providing straightforward targets for players interested in testing their consistency. There are no elaborate objectives required to understand what the game expects from you. Survive longer, learn the hazards, react faster, and attempt to improve upon the previous run. This simplicity makes the game easy to approach in short sessions.\n\nPresentation is functional rather than ambitious. The forest setting supplies enough environmental variety to support the running mechanics, while the unusual gangster-versus-forest premise gives the game a somewhat eccentric identity. Narrative development is minimal, so anyone expecting memorable characters, extensive dialogue, cinematic sequences, or a developed criminal storyline will not find those elements here. The gangster theme mainly establishes the character and shooting component rather than supporting a substantial story.\n\nThe largest weakness is the limited scope of the overall package. Its fundamental mechanics are easy to understand, but they also leave little room for the kind of strategic depth associated with larger third-person shooters. Repetition is deliberately built into the experience, and the increasing speed does not completely compensate for the relatively narrow selection of activities. Players who dislike restarting after mistakes may also find the instant-failure structure frustrating. On the other hand, these characteristics make more sense when the game is viewed as a small arcade survival challenge rather than a conventional action adventure.\n\nSteam Deck compatibility is currently best regarded as Unverified rather than officially confirmed as Verified or Playable. The simple movement and action requirements may appear suitable for handheld controls, but the absence of an official Steam Deck compatibility rating means players should not assume completely seamless operation. Controller behavior, interface interaction, performance, and other handheld-specific considerations may require individual testing.\n\nGangsta Forest Shooter ultimately succeeds or fails according to how much enjoyment the player gets from a very direct gameplay loop. Running, dodging, jumping, sliding, shooting enemies, dying, and trying again constitute most of the experience. Increasing speed gives skilled players a reason to continue after learning the basic course, while achievements provide additional survival goals. It lacks the variety and depth needed to compete with more substantial action games, but its uncomplicated design can still work as a brief reflex-based diversion for players who enjoy chasing better runs.\n\nRating: 6/10"
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 26,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "Peiper",
+        "reviewer_profile_url": "https://steamcommunity.com/id/Peiperissimus/",
+        "text": "Auto Shooter ON!!\nNice Graphic.\nOk Sounds.\nVery NICE and HARD Game of auto runner shooter."
+      }
+    ]
+  }
+}

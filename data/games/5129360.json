@@ -1,0 +1,116 @@
+{
+  "steam_id": 5129360,
+  "title": "Sweepers Luck",
+  "release_date": "Sep 10, 2026",
+  "developers": [
+    "Default Studios"
+  ],
+  "publishers": [
+    "Default Studios"
+  ],
+  "contact": {
+    "support_email": "defaultstudiossupport@gmail.com",
+    "support_url": "https://defaultdenault.github.io/DefaultStudiosWebsite/index.html",
+    "website": null
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 499,
+    "final_price_usd_cents": 499,
+    "discount_percent": 0,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "A Minesweeper roguelike about greed. Deduce which tiles are safe, then bet on the ones worth taking — scoring them as poker hands, stacking sticker combos, and pushing your luck one tile too far. The board always plays fair. You won't.",
+    "about": "<p class=\"bb_paragraph\" >It is Minesweeper, but you are not trying to clear the board. You are trying to hit</p><p class=\"bb_paragraph\" >a score before you run out of Sweeps.</p><p class=\"bb_paragraph\" >The unit of play is not the click. It is the Slip.</p><p class=\"bb_paragraph\" ></p><h2 class=\"bb_tag\" >Bet on the tiles you can prove</h2><p class=\"bb_paragraph\" >Deduction tells you which tiles are safe. That is the easy part. Load up to five of</p><p class=\"bb_paragraph\" >them onto a Slip, commit with SWEEP, and the numbers you uncover score together as a</p><p class=\"bb_paragraph\" >poker hand — multiplied by the shape they made on the grid, and by how many you dared</p><p class=\"bb_paragraph\" >to load.</p><p class=\"bb_paragraph\" >One Bust anywhere in the Slip and the hand pays no multiplier. So the real question is</p><p class=\"bb_paragraph\" >never &quot;which tile is safe.&quot; It is &quot;which safe tile is worth taking.&quot;</p><p class=\"bb_paragraph\" ></p><h2 class=\"bb_tag\" >Or push it one tile further</h2><p class=\"bb_paragraph\" >Clear a Slip and you are offered a choice: bank the payout, or PUSH — turn one more</p><p class=\"bb_paragraph\" >tile blind and rescore everything. The multipliers climb past anything a normal Slip</p><p class=\"bb_paragraph\" >can reach. Bust on a push and the entire payout is gone.</p><p class=\"bb_paragraph\" ></p><h2 class=\"bb_tag\" >Build something broken</h2><p class=\"bb_paragraph\" >100 Lucky Stickers. 35 single-use Tokens. 25 permanent board upgrades.</p><p class=\"bb_paragraph\" >Stickers fire strictly left to right, so a x3 in the last slot is worth far more than</p><p class=\"bb_paragraph\" >the same sticker in the first. Rearranging your build IS the build. Watch the chain</p><p class=\"bb_paragraph\" >resolve one sticker at a time and learn exactly what you have made.</p><p class=\"bb_paragraph\" ></p><h2 class=\"bb_tag\" >The board always plays fair</h2><p class=\"bb_paragraph\" >Every board is generated so it can be solved by reasoning alone. You should never have</p><p class=\"bb_paragraph\" >to guess, and a Bust only ever reveals itself — one mistake never turns a solvable</p><p class=\"bb_paragraph\" >board into a coin flip. If a board looks impossible, there is a deduction you have not</p><p class=\"bb_paragraph\" >spotted yet.</p><p class=\"bb_paragraph\" ></p><h2 class=\"bb_tag\" >Runs that do not stop</h2><p class=\"bb_paragraph\" >There is no win screen. Tickets keep coming and the target keeps multiplying, so a</p><p class=\"bb_paragraph\" >build that stops growing gets left behind. Bosses arrive to change the rules for a</p><p class=\"bb_paragraph\" >Ticket. Routes fork the run. Every run — win or lose — pays out Credits toward</p><p class=\"bb_paragraph\" >permanent hand upgrades, Charms that change how the next run starts, and Stakes that</p><p class=\"bb_paragraph\" >make it harder.</p><p class=\"bb_paragraph\" ></p><h2 class=\"bb_tag\" >Features</h2><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" >100 Lucky Stickers, 35 Tokens and 25 board upgrades to build with</p></li><li><p class=\"bb_paragraph\" >Enhanced tiles — Foil, Holo, Glass, Gold, Locked, Twin and Rotten</p></li><li><p class=\"bb_paragraph\" >Endless runs with Bosses, branching Routes and difficulty Stakes</p></li><li><p class=\"bb_paragraph\" >Run seeds, and an autosave that picks up at the Ticket you left on</p></li><li><p class=\"bb_paragraph\" >Full controller support, built with handhelds in mind</p></li><li><p class=\"bb_paragraph\" > Original soundtrack</p></li><li><p class=\"bb_paragraph\" > Reduce motion, high contrast, and a frame cap for battery life</p></li></ul><p class=\"bb_paragraph\" ></p>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5129360/bd88297aa819638965a7a3c06c29eb90652d9f59/header.jpg?t=1789360609",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5129360/8ac034c3b62252a0061509899efa699858555041/ss_8ac034c3b62252a0061509899efa699858555041.1920x1080.jpg?t=1789360609",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5129360/5075036379c266cb1e94a79501b57f6dbeac894f/ss_5075036379c266cb1e94a79501b57f6dbeac894f.1920x1080.jpg?t=1789360609",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5129360/0dbcd7fdd95334bf42066dac60225553225622e8/ss_0dbcd7fdd95334bf42066dac60225553225622e8.1920x1080.jpg?t=1789360609",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5129360/998740b0635ced6e3d6466a07fcf3f2b5235713f/ss_998740b0635ced6e3d6466a07fcf3f2b5235713f.1920x1080.jpg?t=1789360609",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5129360/636e93de699f3c51906fcf0d6f84f2b3b560a127/ss_636e93de699f3c51906fcf0d6f84f2b3b560a127.1920x1080.jpg?t=1789360609"
+    ],
+    "trailers": [
+      {
+        "name": "Sweepers Luck Trailer 1",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/5129360/1116208581/1980a688f73e48d414613ab3381b79b4801de724/1789360458/dash_h264.mpd?t=1789360608",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257402052/a266737cd8fd3de0fbf92fb166927769e97f22fb/movie_600x337.jpg?t=1789360608"
+      }
+    ]
+  },
+  "genres": [
+    "Casual",
+    "Indie",
+    "Strategy"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+  },
+  "controller_support": "full",
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [],
+    "notes": null
+  },
+  "required_age": 0,
+  "dlc_count": 0,
+  "reviews": {
+    "total_reviews": 6,
+    "total_positive": 6,
+    "total_negative": 0,
+    "review_score_desc": "6 user reviews",
+    "sample": [
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 127,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "Loboranto",
+        "reviewer_profile_url": "https://steamcommunity.com/id/fanta13981/",
+        "text": "It's... Strange. Gameplay wise this is a mix of Balatro and Minesweeper. The issue is... it's not very clear how you get the score. Rules are written in the text file on in-game computer but when you play there aren't clear indicators what make your score. It can go up and down as well with push mechanic and im still rather confused. It's cheep and it's something new. It's worth a try."
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 191,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "Fragrantoutlaw",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561199587637768/",
+        "text": "an interesting take on the classic game of mine sweeper. a potato could play the game and the content is basiczlly endless being a rogue-like"
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 121,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "megaudders",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561199050653396/",
+        "text": "MINE MINE MINE MINE MINE MINE MINE MINE MINE MINE MINE MINE MINE MINE MINE MINE MINE MINE MINE MINE MINE MINE MINE MINE MINE MINE MINE MINE MINE MINE MINE MINE MINE MINE MINE MINE MINE MINE MINE MINE MINE MINE MINE MINE MINE MINE MINE MINE MINE MINE MINE MINE MINE MINE MINE MINE MINE MINE MINE MINE MINE MINE MINE MINE MINE MINE MINE MINE MINE MINE MINE MINE MINE MINE MINE MINE MINE MINE MINE MINE MINE MINE MINE MINE MINE MINE MINE MINE MINE MINE MINE MINE MINE MINE MINE MINE MINE MINE MINE MINE MINE MINE MINE MINE MINE MINE MINE MINE MINE MINE MINE MINE MINE MINE"
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 306,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "qwerty_Mike",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561199140707089/",
+        "text": "SWEEP SWEEP SWEEP SWEEP SWEEP SWEEP SWEEP SWEEP SWEEP SWEEP SWEEP SWEEP SWEEP SWEEP SWEEP SWEEP SWEEP SWEEP SWEEP SWEEP SWEEP SWEEP SWEEP SWEEP SWEEP SWEEP SWEEP SWEEP SWEEP SWEEP SWEEP SWEEP SWEEP SWEEP SWEEP SWEEP SWEEP SWEEP SWEEP SWEEP SWEEP SWEEP SWEEP SWEEP SWEEP SWEEP SWEEP SWEEP SWEEP SWEEP SWEEP SWEEP SWEEP SWEEP SWEEP SWEEP SWEEP SWEEP SWEEP SWEEP SWEEP SWEEP SWEEP SWEEP SWEEP SWEEP SWEEP SWEEP SWEEP SWEEP SWEEP SWEEP SWEEP SWEEP SWEEP SWEEP SWEEP SWEEP SWEEP SWEEP SWEEP SWEEP SWEEP SWEEP SWEEP SWEEP SWEEP SWEEP SWEEP SWEEP SWEEP SWEEP SWEEP SWEEP SWEEP SWEEP SWEEP SWEEP SWEEP SWEEP SWEEP SWEEP SWEEP SWEEP SWEEP"
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 49,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "UnusualBeast718",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561198772418403/",
+        "text": "is good"
+      }
+    ]
+  }
+}

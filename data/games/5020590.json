@@ -1,0 +1,77 @@
+{
+  "steam_id": 5020590,
+  "title": "Blackout Murder",
+  "release_date": "Sep 14, 2026",
+  "developers": [
+    "Party2Games"
+  ],
+  "publishers": [
+    "Party2Games"
+  ],
+  "contact": {
+    "support_email": "party2rgames@gmail.com",
+    "support_url": null,
+    "website": null
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 399,
+    "final_price_usd_cents": 399,
+    "discount_percent": 0,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "Blackout Murder is a physical-comedy murder mystery and social deduction game where the Killer strikes during random blackouts and every glowing eye, suspicious movement, and ridiculous freeze-frame is a clue for the Sheriff. Murder in the dark. Freeze in the light.",
+    "about": "<p class=\"bb_paragraph\" >When the lights go out, everyone can move and the Killer can strike. When they come back on, every player freezes in place, turning the whole room into a ridiculous crime scene.</p><h2 class=\"bb_tag\" ><strong>A Murder Mystery in Motion</strong></h2><p class=\"bb_paragraph\" >Unpredictable timing, risky deductions, glowing googly eyes, and absurd frozen poses turn every round into a tense and very silly murder mystery.</p><h2 class=\"bb_tag\" ><strong>Lights Out!</strong></h2><p class=\"bb_paragraph\" >Blackouts arrive at unpredictable intervals. In the darkness, you can see glowing eyes across the room, but you must get close to discover who they belong to and what they are doing. </p><h2 class=\"bb_tag\" ><strong>Freeze!</strong></h2><p class=\"bb_paragraph\" >When the lights return, everyone is caught in a sudden freeze-frame. A suspicious position, an escape route, or someone standing a little too close to a body could expose the Killer. Pay attention: every pose can become evidence. </p><h2 class=\"bb_tag\" ><strong>Find the Killer!</strong></h2><p class=\"bb_paragraph\" >The Killer has no special glow, color, or visual marker. Watch how players move, remember where their eyes were in the darkness, compare stories, and decide who can really be trusted. </p><h2 class=\"bb_tag\" ><strong>Take the Shot!</strong></h2><p class=\"bb_paragraph\" >The Sheriff has one chance to stop the Killer, but can only shoot in the dark and at close range. Choose carefully: shoot an Innocent, and both of you are eliminated. If the Sheriff falls, the gun will eventually pass to another Innocent. </p><p class=\"bb_paragraph\" > </p>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5020590/c5fd5750d8efd6e303b99108904aa67ad9825758/header.jpg?t=1789375191",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5020590/278d117ad61ebf47ca0db47a756a2d25c5fe74ad/ss_278d117ad61ebf47ca0db47a756a2d25c5fe74ad.1920x1080.jpg?t=1789375191",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5020590/73395f7b9bc9208798bb85f84bc31b8e2cfd6b5b/ss_73395f7b9bc9208798bb85f84bc31b8e2cfd6b5b.1920x1080.jpg?t=1789375191",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5020590/fc8bda5072b06d35ee5361dc0ba9884b120105b7/ss_fc8bda5072b06d35ee5361dc0ba9884b120105b7.1920x1080.jpg?t=1789375191",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5020590/db54b20358f03bb64483a994ef5269fda66d936a/ss_db54b20358f03bb64483a994ef5269fda66d936a.1920x1080.jpg?t=1789375191",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5020590/d76c3ddf7d58e444a3fccce159a2037e8d8ffaa6/ss_d76c3ddf7d58e444a3fccce159a2037e8d8ffaa6.1920x1080.jpg?t=1789375191",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5020590/b1639ee3ec4d5ae0e2c9199ec5eb3063848565e9/ss_b1639ee3ec4d5ae0e2c9199ec5eb3063848565e9.1920x1080.jpg?t=1789375191",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5020590/2a55bd8c39d8455dc3e348edf874bdbd5ba905c2/ss_2a55bd8c39d8455dc3e348edf874bdbd5ba905c2.1920x1080.jpg?t=1789375191",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5020590/d5622fb6a8dc1400495f9de3628949b264645de3/ss_d5622fb6a8dc1400495f9de3628949b264645de3.1920x1080.jpg?t=1789375191",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5020590/364559ec095806d25c18b517194af1f67a164b64/ss_364559ec095806d25c18b517194af1f67a164b64.1920x1080.jpg?t=1789375191",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5020590/b899112045b4f36a3ba63dbe114f164cb5684235/ss_b899112045b4f36a3ba63dbe114f164cb5684235.1920x1080.jpg?t=1789375191",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5020590/c4eb66bea1d0a17e6bda0c272f68d8c080778ea2/ss_c4eb66bea1d0a17e6bda0c272f68d8c080778ea2.1920x1080.jpg?t=1789375191",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5020590/baef35a8f8979c3f38b08ece695e73724d50fb8e/ss_baef35a8f8979c3f38b08ece695e73724d50fb8e.1920x1080.jpg?t=1789375191",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5020590/cacc7477513eaef7db769f4cef1a982dda744110/ss_cacc7477513eaef7db769f4cef1a982dda744110.1920x1080.jpg?t=1789375191"
+    ],
+    "trailers": [
+      {
+        "name": "Trailer_1",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/5020590/60632688/9c43b98d5abfe0f4921de89cba1f2bc953ffb0d6/1785240866/dash_h264.mpd?t=1785524305",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257386739/fd493e2dddd2a6884af87a971916fb3759e524f5/movie_600x337.jpg?t=1785524305"
+      }
+    ]
+  },
+  "genres": [
+    "Casual",
+    "Indie"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+  },
+  "controller_support": null,
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [],
+    "notes": null
+  },
+  "required_age": 0,
+  "dlc_count": 0,
+  "reviews": {
+    "total_reviews": 0,
+    "total_positive": 0,
+    "total_negative": 0,
+    "review_score_desc": "No user reviews",
+    "sample": []
+  }
+}

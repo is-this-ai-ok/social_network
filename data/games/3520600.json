@@ -1,0 +1,104 @@
+{
+  "steam_id": 3520600,
+  "title": "ORBA",
+  "release_date": "Sep 13, 2026",
+  "developers": [
+    "Robro Games"
+  ],
+  "publishers": [
+    "Robro Games"
+  ],
+  "contact": {
+    "support_email": "robro.contact@gmail.com",
+    "support_url": null,
+    "website": "https://sites.google.com/view/impressum-legal-notice/startseite"
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 299,
+    "final_price_usd_cents": 209,
+    "discount_percent": 30,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "ORBA is a unique vertical time-attack platformer. Strike a mysterious Orb to the top of an ever-changing tower and master random abilities to maintain momentum before time runs out.",
+    "about": "<p class=\"bb_paragraph\" style=\"text-align: center\"><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3520600/extras/763fd02ab1732f4c78f570ad53f593fa.webp?t=1789285931\" width=421 height=29 /></span></p><p class=\"bb_paragraph\" >Are you fast enough to reach the top? Strike the Orb upward through five unique floors before it shatters, navigating tight corridors and hazardous heights. Unlock new abilities, discover faster routes, and refine your runs as you push for an ever-faster ascent.</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" style=\"text-align: center\"><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline crossorigin=\"anonymous\" poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3520600/extras/11cad23720d020d1f43ccf89702e1541.poster.avif?t=1789285931\" width=780 height=438 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3520600/extras/11cad23720d020d1f43ccf89702e1541.webm?t=1789285931\" type=\"video/webm; codecs=vp9\"></video></span></p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" style=\"text-align: center\"><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3520600/extras/26542ee2c3011b56dbc5c48d72c49f66.webp?t=1789285931\" width=421 height=29 /></span></p><p class=\"bb_paragraph\" >No two journeys to the top are ever the same. Lucky Charms are scattered throughout the tower and grant you random abilities to optimize your path. As you progress, you will unlock increasingly powerful abilities for the Lucky Charm pool, helping you to speed up the climb.</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" style=\"text-align: center\"><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline crossorigin=\"anonymous\" poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3520600/extras/de316a1120646589b295ae43efc7bc60.poster.avif?t=1789285931\" width=780 height=438 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3520600/extras/de316a1120646589b295ae43efc7bc60.webm?t=1789285931\" type=\"video/webm; codecs=vp9\"></video></span></p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" style=\"text-align: center\"><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3520600/extras/dfd26e4b433758ab77cbea0fd0d8ae80.webp?t=1789285931\" width=421 height=29 /></span></p><p class=\"bb_paragraph\" >Race against recorded Ghosts of other players to compete for the fastest climb. Study their routes, challenge their best times, and push your limits frame by frame as you fight for a top position on the global leaderboard.</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" style=\"text-align: center\"><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline crossorigin=\"anonymous\" poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3520600/extras/d0e086ee0eb76b257c4c371e7f784b7f.poster.avif?t=1789285931\" width=780 height=438 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3520600/extras/d0e086ee0eb76b257c4c371e7f784b7f.webm?t=1789285931\" type=\"video/webm; codecs=vp9\"></video></span></p><p class=\"bb_paragraph\" ></p><h2 class=\"bb_tag\" ><strong>Key Features</strong></h2><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" ><strong>Unique Gameplay Loop</strong> – Strike the Orb upward before it shatters. No two runs are the same. Can you reach the top?</p></li><li><p class=\"bb_paragraph\" ><strong>5 Unique Floors </strong>– Every floor of the tower brings its own look, feel and challenge.</p></li><li><p class=\"bb_paragraph\" ><strong>15+  Unlockable Lucky Charms </strong>– Collect charms mid-run to boost your speed and open new tactical options.</p></li><li><p class=\"bb_paragraph\" ><strong>10+ Unlockable Player Skins</strong> – Personalize your Player as you progress.</p></li><li><p class=\"bb_paragraph\" ><strong>Global Leaderboards</strong> – Compete for the fastest times worldwide.</p></li><li><p class=\"bb_paragraph\" ><strong>Ghost Challenges</strong> – Race against the recorded runs of other players.</p></li><li><p class=\"bb_paragraph\" ><strong>Charming Pixel Art</strong> – A characterful aesthetic full of personality.</p></li><li><p class=\"bb_paragraph\" ><strong>Fast-Paced Original Soundtrack</strong> – Energetic music that drives the ascent.</p></li></ul>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3520600/1f40121081780a0844803f9277ee708f107d3994/header.jpg?t=1789285931",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3520600/4184ac6272f37a4523018aef6eed8e9d4f8d2ee1/ss_4184ac6272f37a4523018aef6eed8e9d4f8d2ee1.1920x1080.jpg?t=1789285931",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3520600/fb77259e84913adf3c88707152b9c0f6d3e9e5aa/ss_fb77259e84913adf3c88707152b9c0f6d3e9e5aa.1920x1080.jpg?t=1789285931",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3520600/f644e426c3f8f1382bb5188f7ef934b7397b5b1e/ss_f644e426c3f8f1382bb5188f7ef934b7397b5b1e.1920x1080.jpg?t=1789285931",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3520600/3ec3edc7c005d07b45da6fa842bcacd3f8ffce6e/ss_3ec3edc7c005d07b45da6fa842bcacd3f8ffce6e.1920x1080.jpg?t=1789285931",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3520600/9347c8c20600c1aac0b59553864586b176b8a41f/ss_9347c8c20600c1aac0b59553864586b176b8a41f.1920x1080.jpg?t=1789285931",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3520600/6dc49424e57f8adb88f5b9f0c5bfa70572f51c00/ss_6dc49424e57f8adb88f5b9f0c5bfa70572f51c00.1920x1080.jpg?t=1789285931",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3520600/004a5f6615f8b356d09741d3c9418ea4290ca8af/ss_004a5f6615f8b356d09741d3c9418ea4290ca8af.1920x1080.jpg?t=1789285931",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3520600/828e28de53f8b6c78091568fd9deed4c260aefe1/ss_828e28de53f8b6c78091568fd9deed4c260aefe1.1920x1080.jpg?t=1789285931",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3520600/7dd5de9c60eb47ca319bd018ff62b0dd1a786d68/ss_7dd5de9c60eb47ca319bd018ff62b0dd1a786d68.1920x1080.jpg?t=1789285931",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3520600/69f4a2cbeb23ddc84951069b5978efd139187dc9/ss_69f4a2cbeb23ddc84951069b5978efd139187dc9.1920x1080.jpg?t=1789285931",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3520600/a757b323cedcef9f800607b74624c7e1c54b9132/ss_a757b323cedcef9f800607b74624c7e1c54b9132.1920x1080.jpg?t=1789285931",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3520600/70ee2eeddbaaf64911dffb29f291bc14218d097d/ss_70ee2eeddbaaf64911dffb29f291bc14218d097d.1920x1080.jpg?t=1789285931"
+    ],
+    "trailers": [
+      {
+        "name": "ORBA Gameplay Trailer",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/3520600/1477068088/b98b092736dad024426ed1a169405a281f786b5d/1781104591/dash_h264.mpd?t=1781156471",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257244488/84f1b647633ca53fd758430399e8d5895495467f/movie_600x337.jpg?t=1781156471"
+      }
+    ]
+  },
+  "genres": [
+    "Action",
+    "Indie"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": true
+  },
+  "controller_support": "full",
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [],
+    "notes": null
+  },
+  "required_age": 0,
+  "dlc_count": 0,
+  "reviews": {
+    "total_reviews": 3,
+    "total_positive": 3,
+    "total_negative": 0,
+    "review_score_desc": "3 user reviews",
+    "sample": [
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 539,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "Magis",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561198952148397/",
+        "text": "ORBA is easy to learn and hard to master. Just with the basic movement, it's hard (but fair) to hit the orb optimally. When you include abilities, you can choose different ones for each level, letting you create builds that take advantege of each level's mechanics and generation. The ghost challenges system lets you see how other players got their best times, which increases competition and lets you better compare your skill level.\n\nThe basic movement is unique, and worth checking out if you like platformers, especially if you like speedrunning.\n\nIn case you're wondering, I got ORBA for free because the devs made a leaderboard contest, and the winner got a copy. I am not affiliated with the devs."
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 10,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "alottanadda",
+        "reviewer_profile_url": "https://steamcommunity.com/id/alottanadda/",
+        "text": "*played via Crossover on Mac without issue*\nReally enjoying this game so far, very satisfying feel to hitting the Orb. Not sure what more you can ask for!"
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 240,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "dankingdoge",
+        "reviewer_profile_url": "https://steamcommunity.com/id/alphataz/",
+        "text": "I suck at this game, but still love it. It's clear that the devs poured a lot of love and thought into this game. It makes great use of verticality and has a bunch of nice twists on platformer genre. The unlockable content and skills also give it nice replayability. If you like challenging platformers, this game is definitely for you."
+      }
+    ]
+  }
+}

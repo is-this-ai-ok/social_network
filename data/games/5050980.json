@@ -1,0 +1,80 @@
+{
+  "steam_id": 5050980,
+  "title": "Hitherto: School of Swordcery and Shieldjuration",
+  "release_date": "Sep 10, 2026",
+  "developers": [
+    "Goodberry Games"
+  ],
+  "publishers": [
+    "Goodberry Games"
+  ],
+  "contact": {
+    "support_email": "support@goodberry.games",
+    "support_url": null,
+    "website": "https://goodberry.games"
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 499,
+    "final_price_usd_cents": 449,
+    "discount_percent": 10,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "Welcome to Hitherto High, his Majesty's Magic School of Swordcery and Shieldjuration! Train your students in the ways of magic to prepare them for their final exams!!",
+    "about": "<p class=\"bb_paragraph\" >Welcome to Hitherto High, his Majesty's Magic School of Swordcery and Shieldjuration! You play as the teacher at this illustrious school, training your students in the ways of magic to prepare them for their final exams!!</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5050980/extras/750b1e0c070448df67dc057224cbffaa.avif?t=1789059043\" data-big-src=https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5050980/extras_big/750b1e0c070448df67dc057224cbffaa.webp?t=1789059043 width=1560 height=878 /></span></p><p class=\"bb_paragraph\" >This is a turn-based tile-based tactics game. But the goal of each encounter isn’t winning, it’s learning. And each of your students learn in their own unique way. The nerd earns experience from dealing damage, the punk earns experience by tanking damage, and the goth earns experience by healing damage!! Take careful note of each of your students and how they learn best!</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5050980/extras/bcc2f2706b3e4adff20225ef6857bb29.avif?t=1789059043\" data-big-src=https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5050980/extras_big/bcc2f2706b3e4adff20225ef6857bb29.webp?t=1789059043 width=1560 height=878 /></span></p><p class=\"bb_paragraph\" >With each level-up, unlock new perks to powerup your magic, and your learning methods. If the nerd earn xp for dealing damage, then you can triple your xp if you can manage to splash three enemies at once!! But maybe that takes too much planning, and you should instead settle for only doubling your xp with transmutation.</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5050980/extras/38e616a5a977a79c923688ff4e20c763.avif?t=1789059043\" data-big-src=https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5050980/extras_big/38e616a5a977a79c923688ff4e20c763.webp?t=1789059043 width=1560 height=878 /></span></p><p class=\"bb_paragraph\" >You play through a series of 9 stages. The ninth stage is your final exam. You must grind enough experience and levels before that ninth level, or you'll flunk out. You can play all 9 stages in less than 2 hours.</p>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5050980/18b42611692d883c6e903e6c682a6c54ad4baecb/header.jpg?t=1789059043",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5050980/4df59e074f4fe4e0f3baeeef6621a3567df038c2/ss_4df59e074f4fe4e0f3baeeef6621a3567df038c2.1920x1080.jpg?t=1789059043",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5050980/7bafcd9c112276571948254babd5fb81a8806e5c/ss_7bafcd9c112276571948254babd5fb81a8806e5c.1920x1080.jpg?t=1789059043",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5050980/5c20e798c1dacc2ddaae698a639e8c96c238ff9e/ss_5c20e798c1dacc2ddaae698a639e8c96c238ff9e.1920x1080.jpg?t=1789059043",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5050980/297812a734d2b91bd17f73c7a0ac116bc806f662/ss_297812a734d2b91bd17f73c7a0ac116bc806f662.1920x1080.jpg?t=1789059043",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5050980/29fc88adbbb0294e28e01738983484d971d4555c/ss_29fc88adbbb0294e28e01738983484d971d4555c.1920x1080.jpg?t=1789059043",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5050980/6e8bbd6e733115c162395844ac4e5765a63c7b56/ss_6e8bbd6e733115c162395844ac4e5765a63c7b56.1920x1080.jpg?t=1789059043"
+    ],
+    "trailers": [
+      {
+        "name": "Announce Trailer",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/5050980/1733668721/6d6d8eeff1e05320c413dfa600b1c4927a2d2dfb/1787781531/dash_h264.mpd?t=1788988447",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257409501/d98edaac4663925c3ce772bf9e2a88427f604913/movie_600x337.jpg?t=1788988447"
+      }
+    ]
+  },
+  "genres": [
+    "RPG",
+    "Strategy"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": true,
+    "linux": false
+  },
+  "controller_support": null,
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [],
+    "notes": null
+  },
+  "required_age": 0,
+  "dlc_count": 0,
+  "reviews": {
+    "total_reviews": 1,
+    "total_positive": 1,
+    "total_negative": 0,
+    "review_score_desc": "1 user reviews",
+    "sample": [
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 30,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "Nelsoa Chang",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561199442637928/",
+        "text": "Really fun game mechanics-wise. The only problem is that it is too short, and I want it to be longer with a storyline. Like, so much potential is wasted here by making the game a quicky 30-min mini game"
+      }
+    ]
+  }
+}

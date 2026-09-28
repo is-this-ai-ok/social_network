@@ -1,0 +1,122 @@
+{
+  "steam_id": 3666410,
+  "title": "Neon Dodge",
+  "release_date": "Sep 15, 2026",
+  "developers": [
+    "Mavixen"
+  ],
+  "publishers": [
+    "Mavixen"
+  ],
+  "contact": {
+    "support_email": "mavixengames@gmail.com",
+    "support_url": null,
+    "website": null
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 499,
+    "final_price_usd_cents": 499,
+    "discount_percent": 0,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "Neon Dodge is a frantic, vaporwave-themed bullet hell where you cannot shoot. Master the dodge to survive the impossible challenges that a mysterious Voice throws at you... Or watch your death counter ascend to infinity.",
+    "about": "<p class=\"bb_paragraph\" ><strong>Neon Dodge</strong> is a frantic, vaporwave-themed bullet hell where you cannot shoot. Master the dodge to survive the impossible challenges that a mysterious Voice throws at you... Or watch your death counter ascend to infinity.</p><h2 class=\"bb_tag\" ><strong>THE CORES</strong> </h2><p class=\"bb_paragraph\" >To progress through levels in <strong>Neon Dodge</strong>, you must collect the required yellow cores. But beware, some have unexpected effects.</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3666410/extras/a07c8e4822eefbc94d9a2975d5561b83.poster.avif?t=1789487777\" width=800 height=450 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3666410/extras/a07c8e4822eefbc94d9a2975d5561b83.webm?t=1789487777\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3666410/extras/a07c8e4822eefbc94d9a2975d5561b83.mp4?t=1789487777\" type=\"video/mp4\"></video></span></p><h2 class=\"bb_tag\" ><strong>DODGE</strong> </h2><p class=\"bb_paragraph\" >In <strong>Neon Dodge</strong>, almost everything can kill you, and almost everything can be dodged. Move and pass through enemies with the dodge button to avoid them; colliding with any red-colored shape will kill you.</p><h2 class=\"bb_tag\" ><strong>CHANGE COLOR</strong> </h2><p class=\"bb_paragraph\" >In the levels, you will see green and blue zones. You can change your own color between blue and green to enter these zones. If you enter a zone of the opposite color, you will die!</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3666410/extras/3e2818b74456c65939b9ed7512cf8e2c.poster.avif?t=1789487777\" width=800 height=450 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3666410/extras/3e2818b74456c65939b9ed7512cf8e2c.webm?t=1789487777\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3666410/extras/3e2818b74456c65939b9ed7512cf8e2c.mp4?t=1789487777\" type=\"video/mp4\"></video></span></p><h2 class=\"bb_tag\" ><strong>CHANGE SIZE</strong> </h2><p class=\"bb_paragraph\" >One pill makes you bigger, and another makes you smaller... In <strong>Neon Dodge</strong>, you can also change your size at will to squeeze through narrow gaps; at times, it will be the only way to survive.</p><h2 class=\"bb_tag\" ><strong>USE YOUR SHIELD</strong></h2><p class=\"bb_paragraph\" > As you progress through the levels, you will unlock the rotating shield, which you can use to protect yourself from projectiles if you orient it towards them.</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3666410/extras/071550215184c59a9777027b8ac57a8e.poster.avif?t=1789487777\" width=800 height=450 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3666410/extras/071550215184c59a9777027b8ac57a8e.webm?t=1789487777\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3666410/extras/071550215184c59a9777027b8ac57a8e.mp4?t=1789487777\" type=\"video/mp4\"></video></span></p><h2 class=\"bb_tag\" ><strong>DIFFICULTY</strong></h2><p class=\"bb_paragraph\" > <strong>Neon Dodge</strong> is a challenge, which is why we've decided to kindly remind you how many times you've died already. (Yes, there's an achievement for a no dying run)</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><picture><source srcset=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3666410/extras/496801a065c07d0de1eff86a0e7ce8fa.webp?t=1789487777\"><img src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3666410/extras/496801a065c07d0de1eff86a0e7ce8fa.poster.avif?t=1789487777\" class=\"bb_img\" width=1170 height=658 /></picture></span></p><p class=\"bb_paragraph\" ></p>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3666410/129cd38b950db98f228a2232b4a9b3466fca78be/header.jpg?t=1789487777",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3666410/b6bd092ba47c8977a42de126ae854152f26d4968/ss_b6bd092ba47c8977a42de126ae854152f26d4968.1920x1080.jpg?t=1789487777",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3666410/365347aa3ba856ac054624e6d4e5e77a420d705c/ss_365347aa3ba856ac054624e6d4e5e77a420d705c.1920x1080.jpg?t=1789487777",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3666410/98bfb48d8577fda14b6f0cbc65e3175b6e280583/ss_98bfb48d8577fda14b6f0cbc65e3175b6e280583.1920x1080.jpg?t=1789487777",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3666410/06dd5f72c84cb516a597f33dd28de3dbc1ad899b/ss_06dd5f72c84cb516a597f33dd28de3dbc1ad899b.1920x1080.jpg?t=1789487777",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3666410/bc38f548e0318283153d09ea1ffd6b821eab52d1/ss_bc38f548e0318283153d09ea1ffd6b821eab52d1.1920x1080.jpg?t=1789487777",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3666410/c21a83ad4922717e1bd78db2020f075156daaa57/ss_c21a83ad4922717e1bd78db2020f075156daaa57.1920x1080.jpg?t=1789487777",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3666410/80eeb69699dc29beea15361436fd341230a93505/ss_80eeb69699dc29beea15361436fd341230a93505.1920x1080.jpg?t=1789487777"
+    ],
+    "trailers": [
+      {
+        "name": "Release Trailer",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/3666410/190688531/f703cc83705c2eca1b521d99ae33f96e2baada0d/1789472090/dash_h264.mpd?t=1789472472",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257425652/c7f1b0e3fe26f13f80dfb2af9c701ce1dafc3f90/movie_600x337.jpg?t=1789472472"
+      },
+      {
+        "name": "Long Trailer",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/3666410/1110901267/4670fe997f58e016dfdd0ea964f088f722a8599e/1765223358/dash_h264.mpd?t=1765223992",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257219856/c7f1b0e3fe26f13f80dfb2af9c701ce1dafc3f90/movie_600x337.jpg?t=1765223992"
+      }
+    ]
+  },
+  "genres": [
+    "Action",
+    "Indie"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+  },
+  "controller_support": "full",
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [],
+    "notes": null
+  },
+  "required_age": 0,
+  "dlc_count": 0,
+  "reviews": {
+    "total_reviews": 13,
+    "total_positive": 13,
+    "total_negative": 0,
+    "review_score_desc": "Positive",
+    "sample": [
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 12,
+        "written_during_early_access": false,
+        "primarily_steam_deck": true,
+        "reviewer_personaname": "johnsey",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561198046388872/",
+        "text": "Really polished game feel. Once you get going it puts you in a great flow state. Simple idea, super satisfying to play. Recommended."
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 13,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "Yipikayei",
+        "reviewer_profile_url": "https://steamcommunity.com/id/yipikayei/",
+        "text": "Great, I’ve already found a new addiction… I want MOOOOOOORE!!!!!!"
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 127,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "Belwyn",
+        "reviewer_profile_url": "https://steamcommunity.com/id/Belwyn/",
+        "text": "This game is rad!! Mechanincs that seem simple at first, begin to accumulate and overlap in a fantastic way, and it gets really hard and enjoyable because you learn and understand everything.It feels like a real challenge with thought in its design\n\nAnd for its price, it's a must!"
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 95,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "Neo Santi",
+        "reviewer_profile_url": "https://steamcommunity.com/id/neosanti/",
+        "text": "Simple mechanics and deep gameplay. ♥♥♥♥♥♥♥ love it.\n\nThe game oozes creativity, and also has some little homages to other classic games as well. Took me a while to fully understand that the pacing, especially at the early stages, is determined by you rather than by the game, as the visuals communicate a senses of urgency.\n\nAs for the rest, I believe is impeccable: objectives are clearly communicated, the control is tight and the experience keeps you on your toes at all times.\n\nGreat price/duration too!"
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 58,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "Montyrell",
+        "reviewer_profile_url": "https://steamcommunity.com/id/digimonty/",
+        "text": "Fun, addictive and challenging! Im playing it on Steam Deck and having the time of my life!"
+      }
+    ]
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "steam_id": 4733000,
+  "title": "NEONFALL",
+  "release_date": "Sep 12, 2026",
+  "developers": [
+    "VOIDBLOOM"
+  ],
+  "publishers": [
+    "VOIDBLOOM"
+  ],
+  "contact": {
+    "support_email": "stasikgnidan@gmail.com",
+    "support_url": null,
+    "website": null
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 311,
+    "final_price_usd_cents": 311,
+    "discount_percent": 0,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "A neon twin-stick roguelite about descending a flooding tower. Grapple, dash and bullet-time through 30 procedural floors, spend enemy-dropped chips on weapons and upgrades, and fight a multi-phase boss every fifth floor. Seven run types, four difficulties, two-player online co-op.",
+    "about": "<h2 class=\"bb_tag\" >DESCEND. RECLAIM. REPEAT.</h2><p class=\"bb_paragraph\" >The tower is flooding from the bottom up, and everything inside it wants you gone. NEONFALL is a top-down twin-stick roguelite: you fight your way down floor by floor, and every floor you clear is one the water takes behind you. Die and you start over at the top — but the weapons you learn and the routes you remember are yours to keep.</p><p class=\"bb_paragraph\" ><strong>MOVE LIKE YOU MEAN IT</strong></p><p class=\"bb_paragraph\" >Movement is the weapon. Every run gives you the full kit from the first floor:</p><p class=\"bb_paragraph\" ><strong>Grapple</strong> — fire a hook at any wall and rip yourself across the room.<br><strong>Dash</strong> — a short burst of invulnerability straight through a bullet.<br><strong>Focus</strong> — build a meter by killing, spend it to slow the world to a crawl while you keep aiming at full speed.<br><strong>Combo scoring</strong> — chain kills inside the window to raise your multiplier. Stop shooting and it decays.</p><h2 class=\"bb_tag\" >SEVEN WEAPONS, EIGHT UPGRADES, THREE POWERS</h2><p class=\"bb_paragraph\" >Chips drop from everything you kill. Between floors you spend them:</p><p class=\"bb_paragraph\" ><strong>Weapons</strong> — Pistol, SMG, Saw-off, Plasma, Railgun, Vector and Howitzer. Each has its own magazine, fire rate, spread and pierce; the Railgun punches through six targets, the Saw-off throws eight pellets at once.</p><p class=\"bb_paragraph\" ><strong>Run upgrades</strong> — pick from STEEL LUNGS (+30 max HP, full heal), LONGREACH (grapple 50% longer), OVERCHARGE (+30% damage), TIME SINK (bullet-time lasts 50% longer), WET REPAIR (regen 1 HP/sec), QUICKSILVER (+20% move speed), LEECH PROTOCOL (+1 HP per kill) and TRACTOR FIELD (+75% chip pickup radius).</p><p class=\"bb_paragraph\" ><strong>Consumable powers</strong> — OVERLOAD BURST detonates a shockwave around you, TEMPORAL DILATION drops the world to 25% speed for three seconds, and EMERGENCY PATCH restores 50 HP instantly. Three slots, used when you need them most.</p><h2 class=\"bb_tag\" >A BOSS EVERY FIFTH FLOOR</h2><p class=\"bb_paragraph\" >Five hand-built multi-phase bosses guard the descent, each with its own arena and attack script — a rotating laser fan, a cryo bloom that freezes the floor, a meteor barrage, a void collapse. They change behaviour as their health drops. You do not out-DPS them; you learn them.</p><h2 class=\"bb_tag\" >SEVEN WAYS TO RUN IT</h2><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" ><strong>TOWER</strong> — the main campaign, 30 floors.</p></li><li><p class=\"bb_paragraph\" ><strong>LAVA</strong> — 18 floors, standing still burns you.</p></li><li><p class=\"bb_paragraph\" ><strong>MALL</strong> — 15 floors of open retail sightlines.</p></li><li><p class=\"bb_paragraph\" ><strong>NIGHT</strong> — 13 floors with visibility against you.</p></li><li><p class=\"bb_paragraph\" ><strong>CRYO</strong> — 12 floors of ice and drones.</p></li><li><p class=\"bb_paragraph\" ><strong>HELL</strong> — 10 floors, no mercy.</p></li><li><p class=\"bb_paragraph\" ><strong>CO-OP</strong> — 10 floors built for two.</p></li></ul><p class=\"bb_paragraph\" >Four difficulties — EASY, NORMAL, HARD and NIGHTMARE — scale enemy health, damage, spawn counts and chip drops independently, so NIGHTMARE is genuinely a different fight rather than a bigger health bar.</p><h2 class=\"bb_tag\" >TWO-PLAYER ONLINE CO-OP</h2><p class=\"bb_paragraph\" >Invite a friend straight through Steam and descend together. You share the same procedurally generated floor, revive each other when one of you goes down, and split the chips. Built on Steam's peer-to-peer networking — no server browser, no port forwarding, just an invite.</p><h2 class=\"bb_tag\" >ORIGINAL SYNTHWAVE SOUNDTRACK</h2><p class=\"bb_paragraph\" >Seven original tracks, one per biome, that shift with what is happening on screen — the mix rises when a room turns hostile and drops away when you clear it. The full soundtrack is included with the game.</p><h2 class=\"bb_tag\" >WHAT'S IN THE BOX</h2><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" >7 run types across 7 biomes</p></li><li><p class=\"bb_paragraph\" >5 multi-phase bosses</p></li><li><p class=\"bb_paragraph\" >7 weapons, 8 run upgrades, 3 consumable powers</p></li><li><p class=\"bb_paragraph\" >4 enemy archetypes plus biome-specific variants</p></li><li><p class=\"bb_paragraph\" >4 difficulty levels</p></li><li><p class=\"bb_paragraph\" >Two-player online co-op over Steam</p></li><li><p class=\"bb_paragraph\" >Steam Cloud saves and 10 Steam achievements</p></li><li><p class=\"bb_paragraph\" >Full controller support and remappable keys</p></li><li><p class=\"bb_paragraph\" >Guided tutorial</p></li><li><p class=\"bb_paragraph\" >Original 7-track synthwave soundtrack, one per biome</p></li></ul><h2 class=\"bb_tag\" >EARLY ACCESS</h2><p class=\"bb_paragraph\" >NEONFALL is playable end to end today — every mode, boss, weapon and upgrade listed above is in the build you are buying. Early Access is about tuning: balance passes, more biome variants, and quality-of-life driven by what players actually report.</p>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4733000/6548e35e76b01819b535115d520fe02980cfba9f/header.jpg?t=1789493289",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4733000/f4c48b857d35353c4081d64d78147c228ec6e584/ss_f4c48b857d35353c4081d64d78147c228ec6e584.1920x1080.jpg?t=1789493289",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4733000/1821bbf15603f1e680fdc04420754196ecc3e31c/ss_1821bbf15603f1e680fdc04420754196ecc3e31c.1920x1080.jpg?t=1789493289",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4733000/92b05b37b51168b2380339abedebb10ba28f048d/ss_92b05b37b51168b2380339abedebb10ba28f048d.1920x1080.jpg?t=1789493289",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4733000/6b1750bd1432ede026e6fe8e0c1fdb6fbe68fd09/ss_6b1750bd1432ede026e6fe8e0c1fdb6fbe68fd09.1920x1080.jpg?t=1789493289",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4733000/77303f520cd65f3a750066952827f2846027b05a/ss_77303f520cd65f3a750066952827f2846027b05a.1920x1080.jpg?t=1789493289",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4733000/e557ad1d02ae71e92621e087fd634e03fd025e5a/ss_e557ad1d02ae71e92621e087fd634e03fd025e5a.1920x1080.jpg?t=1789493289",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4733000/a0b74f75b2b9467c05888e07b457bf14c84c728c/ss_a0b74f75b2b9467c05888e07b457bf14c84c728c.1920x1080.jpg?t=1789493289",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4733000/851d64e66329c64be8f1d46618cd40b2fdbd6292/ss_851d64e66329c64be8f1d46618cd40b2fdbd6292.1920x1080.jpg?t=1789493289"
+    ],
+    "trailers": [
+      {
+        "name": "main trailer",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/4733000/1980057808/7fc05a15a5782c1a334dfc9db99e79b637f7547c/1778582173/dash_h264.mpd?t=1779349728",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257335197/6f39acf19744a52ae22c5e5519d2dabd7631e677/movie_600x337.jpg?t=1779349728"
+      }
+    ]
+  },
+  "genres": [
+    "Action",
+    "Casual",
+    "Indie",
+    "Early Access"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+  },
+  "controller_support": null,
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [],
+    "notes": null
+  },
+  "required_age": 0,
+  "dlc_count": 0,
+  "reviews": {
+    "total_reviews": 0,
+    "total_positive": 0,
+    "total_negative": 0,
+    "review_score_desc": "No user reviews",
+    "sample": []
+  }
+}

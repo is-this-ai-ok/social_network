@@ -1,0 +1,71 @@
+{
+  "steam_id": 4241920,
+  "title": "BRAZILIAN DRUG DEALER BEFORE 4: DEMONS FROM THE PORTAL TO HELL I OPENED ARE STILL IN THE FAVELA AND NOW I HAVE TO SAVE MAMADAS FROM RONALDO",
+  "release_date": "Sep 16, 2026",
+  "developers": [
+    "Joeveno"
+  ],
+  "publishers": [
+    "Joeveno",
+    "NoQuarter"
+  ],
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 499,
+    "final_price_usd_cents": 449,
+    "discount_percent": 10,
+    "is_full_price_under_5": true
+  },
+  "genres": [
+    "Action",
+    "Adventure",
+    "Simulation"
+  ],
+  "runtime": {
+    "steamspy": null,
+    "reviewer_playtime_proxy": {
+      "source": "data/reviews/4241920.json",
+      "sample_size": 506,
+      "average_hours": 4.0,
+      "median_hours": 2.6,
+      "min_hours": 0.1,
+      "max_hours": 146.8,
+      "caveat": "total playtime logged at time of review, not a confirmed completion time"
+    }
+  },
+  "contact": {
+    "support_email": "joevenocontato@bol.com.br",
+    "support_url": "https://x.com/NoQuarterSoft",
+    "website": null
+  },
+  "description": {
+    "short": "THE STANDALONE SEQUEL OF THE BRAZILIAN BOOMER SHOOTER GAME MADE USING THE ID TECH 2 ENGINE! SHOOT, JUMP, DOUBLE JUMP AND DASH! EMBARK ON A JOURNEY THROUGHOUT THE STATE OF RIO DE JANEIRO, SÃO PAULO, SALVADOR, HELL AND EVEN HEAVEN! SAVE BRAZIL!",
+    "about": "<p class=\"bb_paragraph\" ><strong><i>&quot;BRAZILIAN DRUG DEALER BEFORE 4: DEMONS FROM THE PORTAL TO HELL I OPENED ARE STILL IN THE FAVELA AND NOW I HAVE TO SAVE MAMADAS FROM RONALDO IS THE BEST BOOMER SHOOTER OF 2026&quot;</i></strong></p><p class=\"bb_paragraph\" ><i>-Civvie11</i></p><p class=\"bb_paragraph\" ><strong><i>&quot;A weird stress ball that your hand feels slimy after touching&quot;</i></strong></p><p class=\"bb_paragraph\" ><i>-Civvie11</i></p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >BRAZILIAN DRUG DEALER BEFORE 4 is a fast-paced BRAZILIAN old school FPS heavily inspired by the first Quake, and using the same engine as the game (ID TECH2). It is a standalone expansion of the hit boomer shooter BRAZILIAN DRUG DEALER 3: I OPENED A PORTAL TO HELL IN THE FAVELA TRYING TO REVIVE MIT AIA I NEED TO CLOSE IT ! And It is A TRIBUTE TO THE BRAZILIAN MODS OF THE 2000S, THE BRAZILIAN BOOTLEG GAMES OF THE 2000S, BRAZILIAN MUSIC AND THE BEST BAND IN THE HISTORY OF BRAZIL, MAMADAS!</p><p class=\"bb_paragraph\" > </p><p class=\"bb_paragraph\" >AFTER YOU SAVE MIT AIA, MACKIE JACKIE AND THE MAMADAS, YOU DO A PARTY IN HEAVEN! BUT THINGS TOOK A BAD TURN WHEN THE MAMADAS WERE KIDNAPPNED BY RONALDO MCDALEST! SAVE THEM FROM RONALDO, AND SAVE THEIR GLOBECETA PORTAL OPENER CAR TOO! RONALDO STILL HAS SOME DEMONS FROM THE INVASION AROUND! END THE REMAINING DEMONS AND SAVE RIO DE JANEIRO, SÃO PAULO AND SALVADOR! </p><p class=\"bb_paragraph\" > </p><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" >Use your quake-ish movement abilities to stay mobile and avoid the relentless attacks of the dead, demons and other BRAZILIAN POSSESSED.</p></li><li><p class=\"bb_paragraph\" >DO A DASH AND A DOUBLE JUMP NOW CUZ YOU INSERTED FIREWORKS UP YOUR HOLE!!</p></li></ul><p class=\"bb_paragraph\" > </p><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" >CRAZY WEAPONS LIKE BERIMBAU, PAYPHONE THAT SHOOTS COCONUTS AND MONEY PAPER AIRPLANE GUN RETURN!! ALSO NEW ONES COME TO THE ROSTER, LIKE THE FEIJOADA (BEAN) BOWL WITH A SLINGSHOT, AND THE CHIMARRÃO DRINK FLAMETHROWER!!</p></li></ul><p class=\"bb_paragraph\" > </p><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" >A BUNCH OF ENEMIES GOING FROM ARMED DEMONS TO ZOMBIES, BRAZILIAN TRUCK CLOWNS AND EVEN POSSESSED BRAZILIAN SINGERS! ALSO NEW ENEMIES LIKE TWO DUDES IN A MOTORCYCLE, ANGRY TV MOUSES, AND POSSESSED SOCCER TEAM MASCOTS!</p></li></ul><p class=\"bb_paragraph\" > </p><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" >18 CAMPAIGN STAGES GOING THROUGH THE ENTIRE STATE OF RIO DE JANEIRO, PARTS OF SÃO PAULO, SALVADOR, HELL AND EVEN HEAVEN! SAVE RIO, SÃO PAULO, SALVADOR AND SAVE THE MAMADAS!</p></li><li><p class=\"bb_paragraph\" >7 HORDE MAPS IN THE  HORDE MODE CALLED MORE COMING! (THE MORE COMING MODE IS BACK! BE CAREFUL WITH THE ZOMBIE HORDE AS THERE'S MORE COMING UP TO YA!!)</p><p class=\"bb_paragraph\" > </p></li></ul><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" >LOTS OF SECRET AREAS ON EACH LEVEL!</p></li></ul><p class=\"bb_paragraph\" >  </p><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" >EAT PASTEL AND DRINK CANE BROTH TO GAIN HEALTH! IT'S SCATTERED ON THE MAPS!</p></li><li><p class=\"bb_paragraph\" >COOPERATIVE ON ALL CAMPAIGN MAPS!</p></li><li><p class=\"bb_paragraph\" >6 DEATHMATCH FOCUSED MAPS!</p></li><li><p class=\"bb_paragraph\" >EASY MULTIPLAYER THROUGH STEAMWORKS! JOIN FRIENDS BY INVITING THEM! NO PORT FORWARD NEEDED! (Its a beta test tho, its super duper unstable right now.)</p></li></ul><p class=\"bb_paragraph\" > </p><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" >REPLAY THE GAME WITH ROCKET JUMPING OR DOUBLE JUMP IN MIND TO FIND EXCLUSIVE ROCKET JUMP AND DOUBLE JUMP SECRET AREAS! OLD SCHOOL 90S STYLE!</p></li></ul><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" ><strong>ATTENTION : THE GAME WILL STILL RECEIVE CONTENT MONTHLY JUST LIKE BDD3!</strong></p></li></ul>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4241920/8a231e6f320ff2903d37a2e02e68fde16743781f/header.jpg?t=1790004337",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4241920/e1f5c17ac15062a4cb5f18dcd87f2111efbc4337/ss_e1f5c17ac15062a4cb5f18dcd87f2111efbc4337.1920x1080.jpg?t=1790004337",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4241920/aee06221e6983dfab15e9c755f0bc421b7672701/ss_aee06221e6983dfab15e9c755f0bc421b7672701.1920x1080.jpg?t=1790004337",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4241920/b4801dc23e891fb2c6e06c0637e30640ae6f7eb1/ss_b4801dc23e891fb2c6e06c0637e30640ae6f7eb1.1920x1080.jpg?t=1790004337",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4241920/f69c5cd96e8389f861718602a46507b63dfb0a7b/ss_f69c5cd96e8389f861718602a46507b63dfb0a7b.1920x1080.jpg?t=1790004337",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4241920/e7b8df69cefb5b86e14bece90841391c20521647/ss_e7b8df69cefb5b86e14bece90841391c20521647.1920x1080.jpg?t=1790004337",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4241920/2efb1e19070d96799b5913fbfc7945aa9031a0a2/ss_2efb1e19070d96799b5913fbfc7945aa9031a0a2.1920x1080.jpg?t=1790004337",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4241920/17da055bb7ff9799ced9d8d3f63f94bda4fe1ae1/ss_17da055bb7ff9799ced9d8d3f63f94bda4fe1ae1.1920x1080.jpg?t=1790004337",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4241920/97839cfb140c175b70e90886e72a113738f9f270/ss_97839cfb140c175b70e90886e72a113738f9f270.1920x1080.jpg?t=1790004337"
+    ],
+    "trailers": [
+      {
+        "name": "US TRAILER",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/4241920/643353649/7c8dbf66faaf50894e52aa721805695675e29cd0/1788917380/dash_h264.mpd?t=1788917886",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257420298/22a9ad4e8179ed8b339476de4e00552e52aee3e5/movie_600x337.jpg?t=1788917886"
+      },
+      {
+        "name": "BR TRAILER",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/4241920/592687401/4c2e2fb831c46f2563c4858c55ee74b2c469e506/1788916240/dash_h264.mpd?t=1788918213",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257420276/f4a4bb8b0c486a2a07be2702c5afb6098f376b12/movie_600x337.jpg?t=1788918213"
+      }
+    ]
+  },
+  "tags": {}
+}

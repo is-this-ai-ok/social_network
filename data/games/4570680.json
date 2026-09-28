@@ -1,0 +1,82 @@
+{
+  "steam_id": 4570680,
+  "title": "Tiny Farmie",
+  "release_date": "Sep 16, 2026",
+  "developers": [
+    "Tudou Tree"
+  ],
+  "publishers": [
+    "Tudou Tree"
+  ],
+  "contact": {
+    "support_email": "2099793419@qq.com",
+    "support_url": null,
+    "website": null
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 399,
+    "final_price_usd_cents": 319,
+    "discount_percent": 20,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "An ultra-tiny idle farming simulation you can place anywhere on your desktop. Start your cozy farming life anytime.",
+    "about": "<p class=\"bb_paragraph\" >The casual farming game <i>Tiny Farmie</i> is extremely small and can be placed anywhere on your screen, letting you manage your farm while handling other tasks.</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4570680/extras/5155b988d9b8ef5e4567b84605b35883.webp?t=1789639854\" width=657 height=40 /></span></p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><strong>Grow Crops:</strong><br>Watch cute little workers water and harvest step by step, keeping your farm running smoothly.</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4570680/extras/011a3828fbe592a677d3d69e8caa7a3d.poster.avif?t=1789639854\" width=1170 height=142 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4570680/extras/011a3828fbe592a677d3d69e8caa7a3d.webm?t=1789639854\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4570680/extras/011a3828fbe592a677d3d69e8caa7a3d.mp4?t=1789639854\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><strong>Cook Food:</strong><br>Your helpers will turn harvested ingredients into a variety of delicious dishes.</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><strong>Smart Layout:</strong><br>Design your farm however you like—optimize for efficiency or create a beautiful, storybook-style village. The choice is yours.</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4570680/extras/aac9e67cd115d84a79c1de29b7adc24e.poster.avif?t=1789639854\" width=1170 height=142 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4570680/extras/aac9e67cd115d84a79c1de29b7adc24e.webm?t=1789639854\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4570680/extras/aac9e67cd115d84a79c1de29b7adc24e.mp4?t=1789639854\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><strong>Flexible Placement Modes:</strong></p><p class=\"bb_paragraph\" >If you don’t want your farm at the bottom of the screen, try <strong>Postcard Mode</strong> and place your tiny farm anywhere you like to decorate your desktop.</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4570680/extras/526f933fc5b07ea741098ccf869cb2cd.poster.avif?t=1789639854\" width=350 height=154 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4570680/extras/526f933fc5b07ea741098ccf869cb2cd.webm?t=1789639854\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4570680/extras/526f933fc5b07ea741098ccf869cb2cd.mp4?t=1789639854\" type=\"video/mp4\"></video></span></p>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4570680/3ef7b5bde89628e01158025aaebe5a16583ef544/header.jpg?t=1789639854",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4570680/09a4c8b59a88ae6620b4bbfaec4f9edb004e157e/ss_09a4c8b59a88ae6620b4bbfaec4f9edb004e157e.1920x1080.jpg?t=1789639854",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4570680/4292e2a8017997dbced10ccfdb736c7a31ae7550/ss_4292e2a8017997dbced10ccfdb736c7a31ae7550.1920x1080.jpg?t=1789639854",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4570680/927024eebaedf93f565e559d04786e842977e979/ss_927024eebaedf93f565e559d04786e842977e979.1920x1080.jpg?t=1789639854",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4570680/763104b8d0d82d04486c535a3290ea9c36b1e9f8/ss_763104b8d0d82d04486c535a3290ea9c36b1e9f8.1920x1080.jpg?t=1789639854",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4570680/514ee210d5d5fa3d8fe98cc8db6c0dae5ec148d2/ss_514ee210d5d5fa3d8fe98cc8db6c0dae5ec148d2.1920x1080.jpg?t=1789639854",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4570680/ac9213a2246a3b37de2a38ccd75b610e1b2ed566/ss_ac9213a2246a3b37de2a38ccd75b610e1b2ed566.1920x1080.jpg?t=1789639854",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4570680/8b0ef893a451d94a803a4a60f46968c8b33e4961/ss_8b0ef893a451d94a803a4a60f46968c8b33e4961.1920x1080.jpg?t=1789639854"
+    ],
+    "trailers": [
+      {
+        "name": "Release PV",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/4570680/1335219594/2688c547758d0b752ff58533112c3d36d325eb75/1789639403/dash_h264.mpd?t=1789639853",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257427280/dac5532042e9ffe467b3d7818aef493b1dcf7803/movie_600x337.jpg?t=1789639853"
+      },
+      {
+        "name": "Gameplay PV",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/4570680/590799910/5e76201e64fc9f703aed62b2a10f4be2ee59da53/1779895029/dash_h264.mpd?t=1779895716",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257344210/9ef7982a3ee4f38328fe97cfe38a87dcc37e2cb2/movie_600x337.jpg?t=1779895716"
+      },
+      {
+        "name": "Playtest PV",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/4570680/266768414/59b8521346f33d23dc61f687eff2418fc73cdae2/1778220786/dash_h264.mpd?t=1779895749",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257319867/97553b2b4934c6e304e43141ae0ea784e350555e/movie_600x337.jpg?t=1779895749"
+      }
+    ]
+  },
+  "genres": [
+    "Casual",
+    "Indie",
+    "Simulation"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+  },
+  "controller_support": null,
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [],
+    "notes": null
+  },
+  "required_age": 0,
+  "dlc_count": 0,
+  "reviews": {
+    "total_reviews": 0,
+    "total_positive": 0,
+    "total_negative": 0,
+    "review_score_desc": "No user reviews",
+    "sample": []
+  }
+}

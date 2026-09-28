@@ -1,0 +1,73 @@
+{
+  "steam_id": 5121040,
+  "title": "Beetle Forest",
+  "release_date": "Sep 19, 2026",
+  "developers": [
+    "Neruneko"
+  ],
+  "publishers": [
+    "Neruneko"
+  ],
+  "contact": {
+    "support_email": null,
+    "support_url": "https://docs.google.com/forms/d/e/1FAIpQLSf02VuZ_oY8z2MBmCMCspwtm8zOs9DkpZDXBKk68bJKqNASdg/viewform?pli=1",
+    "website": null
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 199,
+    "final_price_usd_cents": 199,
+    "discount_percent": 0,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "A young boy visits a forest with his father to catch rhinoceros beetles. As he wanders through the night forest, an eerie presence gradually begins to reveal itself in this short horror game.",
+    "about": "<p class=\"bb_paragraph\" >A young boy visits a forest with his father to catch rhinoceros beetles.</p><p class=\"bb_paragraph\" >It was supposed to be a fun summer memory.</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >The forest, so calm during the day, completely transforms once night falls.</p><p class=\"bb_paragraph\" >The flashlight illuminates only a small area ahead.</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >Recalling the scenery seen during the day, the boy explores the dark forest in search of beetles.</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >However, as the beetle hunt continues and the night deepens, the forest gradually takes on an eerie presence.</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >&quot;Beetle Forest&quot; is a short horror game that begins with a fun beetle hunt.</p><p class=\"bb_paragraph\" >Overcome the terror brought by the night forest and see the ending that lies beyond.</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >Features</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >Darkness All Around</p><p class=\"bb_paragraph\" >Venture through the night forest relying on limited light and memories from the day.</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >19 Types of Rhinoceros Beetles  A diverse variety of uniquely shaped beetles appear in the forest.</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >Short Horror</p><p class=\"bb_paragraph\" >Enjoy a story that grows increasingly unsettling within a compact playtime.</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >3 Different Endings</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >Reach every ending and uncover what becomes of the young boy.</p>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5121040/9bb22ce7a8514c3b8dcc17439f488e3383f65a51/header.jpg?t=1789924112",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5121040/495a0fab22b166bf7dc9239b030d0df3c4888eec/ss_495a0fab22b166bf7dc9239b030d0df3c4888eec.1920x1080.jpg?t=1789924112",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5121040/b156510216f5b0962e3127e15f91df3c27ef3428/ss_b156510216f5b0962e3127e15f91df3c27ef3428.1920x1080.jpg?t=1789924112",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5121040/30946398e92093c67045c164a7275d9c420f1b67/ss_30946398e92093c67045c164a7275d9c420f1b67.1920x1080.jpg?t=1789924112",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5121040/0ef672c4bb0defdcd92d844fafddf154f964cecc/ss_0ef672c4bb0defdcd92d844fafddf154f964cecc.1920x1080.jpg?t=1789924112",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5121040/8d61f059a99ac3a98147909dd1c0a0a1628ed6f9/ss_8d61f059a99ac3a98147909dd1c0a0a1628ed6f9.1920x1080.jpg?t=1789924112",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5121040/495b327b7c4ecf2aed04ee8ff378877a7415f6a3/ss_495b327b7c4ecf2aed04ee8ff378877a7415f6a3.1920x1080.jpg?t=1789924112",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5121040/124ebfe2514f57a30ddc6ae4735e3f1881037766/ss_124ebfe2514f57a30ddc6ae4735e3f1881037766.1920x1080.jpg?t=1789924112",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5121040/10da663d9ec91aca6c0e25999420631a41716db9/ss_10da663d9ec91aca6c0e25999420631a41716db9.1920x1080.jpg?t=1789924112",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5121040/c24c71f3e16109c65acabf1eb4ba223dac30ca3d/ss_c24c71f3e16109c65acabf1eb4ba223dac30ca3d.1920x1080.jpg?t=1789924112",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5121040/b84df6151a4f05b90c8c71345119f3b6f2eeacbc/ss_b84df6151a4f05b90c8c71345119f3b6f2eeacbc.1920x1080.jpg?t=1789924112"
+    ],
+    "trailers": [
+      {
+        "name": "PV2",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/5121040/1421698136/b873646db9031c760bf9cb038f8d5ad521b48160/1789825257/dash_h264.mpd?t=1789832113",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257409176/6f300864c40fd8578614cfbe94e752044a89b225/movie_600x337.jpg?t=1789832113"
+      }
+    ]
+  },
+  "genres": [
+    "Adventure"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+  },
+  "controller_support": null,
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [],
+    "notes": null
+  },
+  "required_age": 0,
+  "dlc_count": 0,
+  "reviews": {
+    "total_reviews": 0,
+    "total_positive": 0,
+    "total_negative": 0,
+    "review_score_desc": "No user reviews",
+    "sample": []
+  }
+}

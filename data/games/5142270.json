@@ -1,0 +1,90 @@
+{
+  "steam_id": 5142270,
+  "title": "Car Parkour 3 Together",
+  "release_date": "Sep 10, 2026",
+  "developers": [
+    "cnsgames"
+  ],
+  "publishers": [
+    "cnsgames"
+  ],
+  "contact": {
+    "support_email": "cihansteamgames@gmail.com",
+    "support_url": null,
+    "website": null
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 99,
+    "final_price_usd_cents": 49,
+    "discount_percent": 51,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "Take on crazy parkour courses with your friends in a snowy mountain village! Overcome challenging obstacles, navigate icy roads, and make your way to the finish line. Car Parkour 3 Together brings more chaos, more challenges, and more fun to the series.",
+    "about": "<h2 class=\"bb_tag\" >A Brand-New Snowy Adventure Awaits!</h2><p class=\"bb_paragraph\" >Get ready for a brand-new <strong>Car Parkour Together</strong> adventure in a snowy mountain village!</p><p class=\"bb_paragraph\" >Jump into your cars with your friends, take on challenging parkour courses, and overcome all kinds of obstacles to reach the finish line. But be careful—snow-covered roads, dangerous obstacles, and unexpected traps will make your journey far from easy!</p><h2 class=\"bb_tag\" >Play With Your Friends</h2><p class=\"bb_paragraph\" ><strong>Car Parkour 3 Together </strong> is made for having fun and creating chaos with your friends. </p><p class=\"bb_paragraph\" >Help each other, get in each other's way, or race through the same course in complete chaos!</p><h2 class=\"bb_tag\" >A Snowy Mountain Village</h2><p class=\"bb_paragraph\" >This time, your adventure takes you to a small mountain village surrounded by snowy peaks.</p><p class=\"bb_paragraph\" >Narrow roads, icy surfaces, steep slopes, and challenging courses make controlling your car more important than ever.</p><h2 class=\"bb_tag\" >Challenging Parkour Courses</h2><p class=\"bb_paragraph\" >Every course offers a new challenge. From moving obstacles and dangerous ramps to narrow passages and unexpected traps, you'll have to overcome everything in your way to reach your goal.</p><p class=\"bb_paragraph\" >Sometimes, even the smallest mistake can send your car completely out of control!</p><h2 class=\"bb_tag\" >Chaos &amp; Fun</h2><p class=\"bb_paragraph\" >Things don't always go according to plan.</p><p class=\"bb_paragraph\" >Cars can flip, crash into obstacles, collide with your friends, and go completely out of control in a matter of seconds.</p><p class=\"bb_paragraph\" >But maybe that's exactly where the fun begins.</p><p class=\"bb_paragraph\" ><strong>Gather your friends, jump into your cars, and begin your parkour adventure in the snowy mountain village of Car Parkour 3 Together !</strong> </p>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5142270/fcea422da5749556634f96fc1cb47030c8d1a43f/header.jpg?t=1789930426",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5142270/49931149d92afd7e230ad81e5743e9152a064d64/ss_49931149d92afd7e230ad81e5743e9152a064d64.1920x1080.jpg?t=1789930426",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5142270/44c9685e8f30841d32961d8c12f31e455c48d8bb/ss_44c9685e8f30841d32961d8c12f31e455c48d8bb.1920x1080.jpg?t=1789930426",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5142270/a46c4f3c67e5bbbea8e05dae8a89e106145003b6/ss_a46c4f3c67e5bbbea8e05dae8a89e106145003b6.1920x1080.jpg?t=1789930426",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5142270/81eaffee07d2e082ff1ae099a783e5a58f66b37c/ss_81eaffee07d2e082ff1ae099a783e5a58f66b37c.1920x1080.jpg?t=1789930426",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5142270/f8ebb9066ec84ec32d64eaafb9673309e494d6da/ss_f8ebb9066ec84ec32d64eaafb9673309e494d6da.1920x1080.jpg?t=1789930426"
+    ],
+    "trailers": [
+      {
+        "name": "Trailer",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/5142270/1688694973/afc09dac1a69a1d1af287bd728ca1865c1f23bc8/1788109168/dash_h264.mpd?t=1788110071",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257412875/f219b77efb91c38cd3e76337a4100e3fe078b775/movie_600x337.jpg?t=1788110071"
+      }
+    ]
+  },
+  "genres": [
+    "Adventure",
+    "Indie",
+    "Racing",
+    "Simulation"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+  },
+  "controller_support": null,
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [],
+    "notes": null
+  },
+  "required_age": 0,
+  "dlc_count": 0,
+  "reviews": {
+    "total_reviews": 2,
+    "total_positive": 2,
+    "total_negative": 0,
+    "review_score_desc": "2 user reviews",
+    "sample": [
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 145,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "󠁳⁧⁧ caspiansantara",
+        "reviewer_profile_url": "https://steamcommunity.com/id/caspiansantara/",
+        "text": "Icy roads, crazy obstacles, and a friend who's probably going to make things worse. The snowy mountain setting gives car parkour a fresh twist, while the challenging courses put your driving precision to the test. Reaching the finish line together might be harder than surviving the friendship!"
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 9,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "Kairosthegeek",
+        "reviewer_profile_url": "https://steamcommunity.com/id/kairosthegeek/",
+        "text": "i liked it"
+      }
+    ]
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "steam_id": 3753550,
+  "title": "THE IMPOSTOR",
+  "release_date": "Sep 10, 2026",
+  "developers": [
+    "Black Flag Studios"
+  ],
+  "publishers": [
+    "Black Flag Studios"
+  ],
+  "contact": {
+    "support_email": "blackflagstudios.co@gmail.com",
+    "support_url": null,
+    "website": null
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 499,
+    "final_price_usd_cents": 299,
+    "discount_percent": 40,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "The Impostor doesn't just steal your appearance... it steals your voice. Complete objectives, craft Anti-Virus bullets, and uncover the Impostor in a facility with millions of possible map layouts. Kill the virus before it kills you. Single-player and multiplayer psychological horror.",
+    "about": "<h2 class=\"bb_tag\" >TRUST NO ONE</h2><h2 class=\"bb_tag\" ><strong>The Impostor doesn't just steal your appearance... it can steal your voice.</strong></h2><p class=\"bb_paragraph\" ><strong>The Impostor</strong> is a single-player and multiplayer psychological horror experience built around deception, paranoia, and survival.</p><p class=\"bb_paragraph\" >You are trapped inside a mysterious facility.</p><p class=\"bb_paragraph\" >To survive, you must complete objectives, craft Anti-Virus bullets, and uncover the Impostor hiding among you.</p><p class=\"bb_paragraph\" >But be careful...</p><p class=\"bb_paragraph\" >It's watching you.</p><p class=\"bb_paragraph\" >It's listening to you.</p><p class=\"bb_paragraph\" >And when the time is right...</p><p class=\"bb_paragraph\" >It becomes one of you.</p><h2 class=\"bb_tag\" >It Becomes You</h2><p class=\"bb_paragraph\" >The Impostor is no ordinary monster.</p><p class=\"bb_paragraph\" >At any moment, it can use its <strong>Shape Shift</strong> ability to transform into a random player.</p><p class=\"bb_paragraph\" >And it doesn't just copy your appearance...</p><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" >It steals your voice.</p></li><li><p class=\"bb_paragraph\" >It steals your name.</p></li><li><p class=\"bb_paragraph\" >It steals your outfit.</p></li><li><p class=\"bb_paragraph\" >It perfectly mimics your appearance.</p></li></ul><p class=\"bb_paragraph\" >Even worse...</p><p class=\"bb_paragraph\" >Throughout the match, it can replay real voice recordings captured from the in-game voice chat.</p><p class=\"bb_paragraph\" >It can call for help using your friend's voice.</p><p class=\"bb_paragraph\" >Lure you into a trap.</p><p class=\"bb_paragraph\" >Turn your team against each other.</p><p class=\"bb_paragraph\" >You can no longer trust only what you see...</p><p class=\"bb_paragraph\" ><strong>You can't even trust what you hear.</strong></p><h2 class=\"bb_tag\" >Complete Objectives</h2><p class=\"bb_paragraph\" >Restore critical systems, perform experiments, and complete objectives throughout the facility.</p><p class=\"bb_paragraph\" >Every completed objective brings your team one step closer to survival.</p><p class=\"bb_paragraph\" >More importantly...</p><p class=\"bb_paragraph\" >Each objective rewards you with your most powerful weapon:</p><p class=\"bb_paragraph\" ><strong>Anti-Virus Bullets.</strong></p><p class=\"bb_paragraph\" >Every bullet matters.</p><p class=\"bb_paragraph\" >Because they are the only way to permanently stop the Impostor.</p><h2 class=\"bb_tag\" >Killing It Isn't Enough</h2><p class=\"bb_paragraph\" >The Impostor has two separate health pools.</p><h2 class=\"bb_tag\" >Physical Health</h2><p class=\"bb_paragraph\" >When its Physical Health reaches zero, it is only temporarily defeated.</p><p class=\"bb_paragraph\" >It will return shortly after.</p><h2 class=\"bb_tag\" >Virus Health</h2><p class=\"bb_paragraph\" >Virus Health is permanent.</p><p class=\"bb_paragraph\" >Only Anti-Virus Bullets can reduce it.</p><p class=\"bb_paragraph\" >If you truly want to defeat the Impostor...</p><p class=\"bb_paragraph\" >You must eradicate the virus completely.</p><p class=\"bb_paragraph\" >Otherwise...</p><p class=\"bb_paragraph\" >It will always come back.</p><h2 class=\"bb_tag\" >Millions of Possible Map Layouts</h2><p class=\"bb_paragraph\" >No two matches play the same.</p><p class=\"bb_paragraph\" >The facility is designed with millions of possible room layouts and route combinations.</p><p class=\"bb_paragraph\" >Objective locations, pathways, and exploration routes create a fresh experience every match.</p><p class=\"bb_paragraph\" >Forget memorizing the map.</p><p class=\"bb_paragraph\" >Adapt to your surroundings.</p><p class=\"bb_paragraph\" >Because the Impostor may learn the new layout before you do.</p><h2 class=\"bb_tag\" >Trust No One</h2><p class=\"bb_paragraph\" >Who is real?</p><p class=\"bb_paragraph\" >Who is the Impostor?</p><p class=\"bb_paragraph\" >There is no reliable way to know.</p><p class=\"bb_paragraph\" >The player standing beside you could really be your teammate...</p><p class=\"bb_paragraph\" >Or it could be the Impostor wearing their face, voice, and identity.</p><p class=\"bb_paragraph\" >Trusting the wrong person may be your last mistake.</p><h2 class=\"bb_tag\" >Features</h2><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" >Real-time Shape Shift system</p></li><li><p class=\"bb_paragraph\" >An Impostor that steals players' voices, names, appearances, and outfits</p></li><li><p class=\"bb_paragraph\" >A unique voice mimic system using real voice recordings captured during the match</p></li><li><p class=\"bb_paragraph\" >Millions of possible map layouts and route combinations</p></li><li><p class=\"bb_paragraph\" >Objective-based survival gameplay</p></li><li><p class=\"bb_paragraph\" >Anti-Virus ammunition system</p></li><li><p class=\"bb_paragraph\" >Physical Health &amp; permanent Virus Health mechanics</p></li><li><p class=\"bb_paragraph\" >Psychological horror atmosphere</p></li><li><p class=\"bb_paragraph\" >Single-player and Multiplayer modes</p></li><li><p class=\"bb_paragraph\" >High replayability</p></li></ul><h2 class=\"bb_tag\" ><strong>Complete the objectives.</strong></h2><h2 class=\"bb_tag\" ><strong>Craft Anti-Virus bullets.</strong></h2><h2 class=\"bb_tag\" ><strong>Trust no one.</strong></h2><h2 class=\"bb_tag\" ><strong>Because the Impostor... may already be among you.</strong></h2>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3753550/1b292654757075db3029f76fa5ce2003bd957f4b/header.jpg?t=1789060044",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3753550/7dda9acf21cb3137269c9f9c173f786dd33de803/ss_7dda9acf21cb3137269c9f9c173f786dd33de803.1920x1080.jpg?t=1789060044",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3753550/021cabe5b52c1970bf621040d4ac855b0cc9fab6/ss_021cabe5b52c1970bf621040d4ac855b0cc9fab6.1920x1080.jpg?t=1789060044",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3753550/dd6d103f6eaf144bfcb60cf8ac6c203311c83f7e/ss_dd6d103f6eaf144bfcb60cf8ac6c203311c83f7e.1920x1080.jpg?t=1789060044",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3753550/55f19075e5015a95ce7a061442c8e6e3e303b299/ss_55f19075e5015a95ce7a061442c8e6e3e303b299.1920x1080.jpg?t=1789060044",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3753550/17e2d2ae36112d46be8cc8ec2655da71cbed7ab3/ss_17e2d2ae36112d46be8cc8ec2655da71cbed7ab3.1920x1080.jpg?t=1789060044",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3753550/3fa476cd74093d5d049c31d214d618defc514aac/ss_3fa476cd74093d5d049c31d214d618defc514aac.1920x1080.jpg?t=1789060044",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3753550/5b6bfa05cdc76446da98fd9afedf735e399b9678/ss_5b6bfa05cdc76446da98fd9afedf735e399b9678.1920x1080.jpg?t=1789060044",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3753550/0c926d294e897fa3b3a88ca572d95bac44c9acc7/ss_0c926d294e897fa3b3a88ca572d95bac44c9acc7.1920x1080.jpg?t=1789060044"
+    ],
+    "trailers": [
+      {
+        "name": "THE IMPOSTOR GAMEPLAY",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/3753550/579996825/cd7567b69f68271c6f29603e4d4c0a1bf1d09fbe/1786467743/dash_h264.mpd?t=1786468505",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257396679/a24c5769d0f22bebe9b3a3e275d14a83ddc9324b/movie_600x337.jpg?t=1786468505"
+      }
+    ]
+  },
+  "genres": [
+    "Action",
+    "Indie"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+  },
+  "controller_support": null,
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [],
+    "notes": null
+  },
+  "required_age": 0,
+  "dlc_count": 1,
+  "reviews": {
+    "total_reviews": 0,
+    "total_positive": 0,
+    "total_negative": 0,
+    "review_score_desc": "No user reviews",
+    "sample": []
+  }
+}

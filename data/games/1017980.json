@@ -1,0 +1,70 @@
+{
+  "steam_id": 1017980,
+  "title": "SERPULA",
+  "release_date": "Sep 21, 2026",
+  "developers": [
+    "Shown"
+  ],
+  "publishers": [
+    "Shown"
+  ],
+  "contact": {
+    "support_email": "shownstudio2u@gmail.com",
+    "support_url": null,
+    "website": null
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 299,
+    "final_price_usd_cents": 254,
+    "discount_percent": 15,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "SERPULA: classic Snake reborn as tactical action. Eat fruit to grow, load five elements, and chain vaporize, freeze, superconduct and more to wipe out multiplying slimes. Equip permanent relics, master 30 levels of wild world rules, and chase the highest score.",
+    "about": "<p class=\"bb_paragraph\" >Classic Snake × Elemental Chain Reactions</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >SERPULA turns classic Snake into a tight, tactical action game: steer your growing serpent, gobble fruit to load five elemental ammo types, and pour firepower into a slime horde that just won't stop multiplying.</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >Five Elements, One Growing Ammo Stack</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >Eat glowing fruit to store it as ammo: Cherry = Fire · Watermelon = Water · Pineapple = Thunder · Kiwi = Ice · Orange = Wind</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >Your ammo stack grows with your snake — the longer you are, the more you can carry. Stock up and open fire, or play it safe and grow first: the call is yours.</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >SPACE fires your ammo, L rotates the projectile's flight pattern, so you can land tricky shots from any angle.</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >Ignite Chain Reactions</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >An elemental hit leaves residue on a slime. Strike that residue with a different element and you trigger a chain reaction with area damage:</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >FIRE + WATER = VAPORIZE</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >FIRE + THUNDER = OVERLOAD</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >WATER + ICE = FREEZE</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >THUNDER + ICE = SUPERCONDUCT</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >THUNDER + WATER = ELECTRIFY</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >ICE + FIRE = MELT</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >WIND + ANY = DIFFUSE (SPREAD)</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >The Slime Horde Won't Wait</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >Slimes reproduce on their own, and later levels bring more of them with more HP. The arena wraps around at the edges, so there's always an escape route — but crash into yourself or a slime and it's game over on the spot.</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >Relics Stack Forever, Your Progress Never Resets</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >Clearing a level drops relics, and they can also drop mid-battle. Touch them to equip permanent buffs whose effects stack across every run — the power you build today still pays off next game. With shields and revives among the effects, you can forge a build that's truly your own.</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >World Rules Rewrite Every Fight</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >Each level may roll 1-2 world rules that turn the battlefield upside down — some rules even change the &quot;instrument&quot; your shots play. Hover over the rule badges to study the details, adapt on the fly, and survive to the end.</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >Easy to Learn, Hard to Put Down</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >A built-in tutorial teaches every mechanic in minutes, H pops up the shortcut list any time, and 30 escalating levels push you to chase ever-higher scores.</p>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1017980/be9f24add20a47d9a90f441f19304bc0b9911a0f/header.jpg?t=1789979190",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1017980/67af542c1554ef955e2759dab31b9fec98742d53/ss_67af542c1554ef955e2759dab31b9fec98742d53.1920x1080.jpg?t=1789979190",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1017980/7a7f68209376e441af62d293b6fbdeefa86d0410/ss_7a7f68209376e441af62d293b6fbdeefa86d0410.1920x1080.jpg?t=1789979190",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1017980/d7f0cfb66a665d8d1c8b8795997305342cb0ac4e/ss_d7f0cfb66a665d8d1c8b8795997305342cb0ac4e.1920x1080.jpg?t=1789979190",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1017980/5695393df2a5457306520b6ead1f6de87cf39cd3/ss_5695393df2a5457306520b6ead1f6de87cf39cd3.1920x1080.jpg?t=1789979190",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1017980/f6c46fca4f73c842952a543c6e1d498b5e2b2598/ss_f6c46fca4f73c842952a543c6e1d498b5e2b2598.1920x1080.jpg?t=1789979190"
+    ],
+    "trailers": [
+      {
+        "name": "SERPULA - Official Gameplay Trailer",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/1017980/2059644345/bd52554b08271c253795600b01350aa9f16d94ca/1787548546/dash_h264.mpd?t=1787896931",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257406928/09a4bd178419228de731ffc818a9b0255343e31e/movie_600x337.jpg?t=1787896931"
+      }
+    ]
+  },
+  "genres": [
+    "Casual",
+    "Indie",
+    "Strategy"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+  },
+  "controller_support": null,
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [],
+    "notes": null
+  },
+  "required_age": 0,
+  "dlc_count": 0,
+  "reviews": {
+    "total_reviews": 0,
+    "total_positive": 0,
+    "total_negative": 0,
+    "review_score_desc": "No user reviews",
+    "sample": []
+  }
+}

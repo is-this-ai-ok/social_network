@@ -1,0 +1,72 @@
+{
+  "steam_id": 776250,
+  "title": "Somebody's Tale",
+  "release_date": "Sep 19, 2026",
+  "developers": [
+    "Mattia Fontana"
+  ],
+  "publishers": [
+    "Mattia Fontana"
+  ],
+  "contact": {
+    "support_email": "dev93@outlook.it",
+    "support_url": null,
+    "website": null
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 399,
+    "final_price_usd_cents": 351,
+    "discount_percent": 12,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "A 2D pixel art platformer developed in Switzerland. Playable in any language! Only 2 short scenes are in English. Shoot enemies, trigger switches, and journey through a melancholic world in search of your lost love.",
+    "about": "<p class=\"bb_paragraph\" ><strong>🌍 Playable in any language!</strong> The game is in English, but you only need basic understanding for 2 short narrative scenes (intro and ending) and for some interface commands.</p><p class=\"bb_paragraph\" >Somebody's Tale is a 2D pixel art platformer that puts a bow in your hands and sends you on a journey. Run, jump, aim, and shoot your way through over 30 handcrafted levels—all in search of your beloved, who has been taken from you.</p><p class=\"bb_paragraph\" ><strong>Bow &amp; Arrow Combat</strong></p><p class=\"bb_paragraph\" >Your bow is more than just a weapon—it's your key to progression. Shoot enemies from a distance, use your arrows strategically to overcome obstacles. Every shot matters, and every enemy defeated brings you one step closer to finding her.</p><p class=\"bb_paragraph\" ><strong>Platforming with Purpose</strong></p><p class=\"bb_paragraph\" >Tight controls and responsive movement let you navigate carefully designed levels. Whether you're leaping across gaps, dodging traps, or lining up the perfect shot, the action flows seamlessly from platforming to combat and back again.</p><p class=\"bb_paragraph\" ><strong>Key Features:</strong></p><p class=\"bb_paragraph\" >🏹 <strong>Bow Combat:</strong> Shoot enemies and activate switches with precision aiming.</p><p class=\"bb_paragraph\" >🎮 <strong>Tight Platforming:</strong> Responsive controls designed for smooth, satisfying movement.</p><p class=\"bb_paragraph\" >🎨 <strong>Handcrafted Pixel Art:</strong> Detailed 2D environments with a unique, melancholic atmosphere.</p><p class=\"bb_paragraph\" >📍 <strong>30+ Levels:</strong> A substantial journey with diverse environments and challenges.</p><p class=\"bb_paragraph\" >💀 <strong>Occasional Traps:</strong> A few traps to keep you on your toes—but never the main focus.</p><p class=\"bb_paragraph\" >🕹️ <strong>Balanced Challenge:</strong> Accessible enough to enjoy, challenging enough to satisfy.</p><p class=\"bb_paragraph\" >🎵 <strong>Atmospheric Soundtrack:</strong> Music that complements the mood and the action.</p><p class=\"bb_paragraph\" ><strong>Your Beloved Awaits</strong></p><p class=\"bb_paragraph\" >The world is vast. The path is dangerous. But you have a bow, a purpose, and nothing to lose. Somebody's Tale is a game about precision, timing, and the lengths we go to for the ones we love.</p><p class=\"bb_paragraph\" ><strong>🛒 Add to your Wishlist now and don't miss the launch!</strong></p>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/776250/b336b7ef87500321974f227defa2ecf40aeb450c/header.jpg?t=1789824034",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/776250/52c98042558e9adac98787e050515f3bd705405e/ss_52c98042558e9adac98787e050515f3bd705405e.1920x1080.jpg?t=1789824034",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/776250/71d7aad92167277992d4cf3f28571fcccdc27d45/ss_71d7aad92167277992d4cf3f28571fcccdc27d45.1920x1080.jpg?t=1789824034",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/776250/951c95d3cb48877ccc3a4bb48b5c695ac7092ab1/ss_951c95d3cb48877ccc3a4bb48b5c695ac7092ab1.1920x1080.jpg?t=1789824034",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/776250/c8caf1f976ea7ba3c3429c1c47352cfd1c54b0e0/ss_c8caf1f976ea7ba3c3429c1c47352cfd1c54b0e0.1920x1080.jpg?t=1789824034",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/776250/84b88d97ffc9577b7fba79d1c5746ad906dac60a/ss_84b88d97ffc9577b7fba79d1c5746ad906dac60a.1920x1080.jpg?t=1789824034",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/776250/e9224901b8cedfda154a974dedd011968b29d3bc/ss_e9224901b8cedfda154a974dedd011968b29d3bc.1920x1080.jpg?t=1789824034",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/776250/3e01ca5b728845b19e9c2c32d1c81385946b0dd7/ss_3e01ca5b728845b19e9c2c32d1c81385946b0dd7.1920x1080.jpg?t=1789824034"
+    ],
+    "trailers": [
+      {
+        "name": "Somebody's Tale Launch Trailer",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/776250/528345106/4e25a3e002bb2bdf19148a16713e20611268d3b7/1787172427/dash_h264.mpd?t=1788606139",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257403502/360bb1fff85772efe4f28cad48fa3e09470e25b3/movie_600x337.jpg?t=1788606139"
+      }
+    ]
+  },
+  "genres": [
+    "Action",
+    "Adventure",
+    "Indie"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+  },
+  "controller_support": null,
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [],
+    "notes": null
+  },
+  "required_age": 0,
+  "dlc_count": 0,
+  "reviews": {
+    "total_reviews": 0,
+    "total_positive": 0,
+    "total_negative": 0,
+    "review_score_desc": "No user reviews",
+    "sample": []
+  }
+}

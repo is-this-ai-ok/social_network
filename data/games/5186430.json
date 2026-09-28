@@ -1,0 +1,79 @@
+{
+  "steam_id": 5186430,
+  "title": "Basement10",
+  "release_date": "Sep 16, 2026",
+  "developers": [
+    "Solo Developing"
+  ],
+  "publishers": [
+    "Solo Developing"
+  ],
+  "contact": {
+    "support_email": "jpg09096@gmail.com",
+    "support_url": null,
+    "website": null
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 100,
+    "final_price_usd_cents": 100,
+    "discount_percent": 0,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "Descend into a basement that repeats itself, and find your way back up. Watch each floor for anomalies — something moved, something vanished, something sounds wrong. Spot one and take the elevator back. See nothing and move forward. Guess wrong, and you start over from the bottom.",
+    "about": "<p class=\"bb_paragraph\" ><strong>You must climb from the basement to the surface.</strong></p><p class=\"bb_paragraph\" >If you spot an anomaly, take the elevator going back.<br>If you saw nothing, take the elevator straight ahead.<br>One wrong call sends you back to the start.</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><strong>Observation is your only weapon</strong></p><p class=\"bb_paragraph\" >All you can do is walk, look, and decide.</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><strong>Language Support</strong></p><p class=\"bb_paragraph\" >English, Korean, Japanese, and Simplified Chinese.</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><strong>Game Info</strong></p><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" >First-person single-player</p></li><li><p class=\"bb_paragraph\" >Estimated playtime: about 60 minutes</p></li></ul>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5186430/d135d7008cd04f336f46e168bc1d06daa8f71a74/header.jpg?t=1789544035",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5186430/1b3030493c6cf1de07404842b5c526f65409e1ae/ss_1b3030493c6cf1de07404842b5c526f65409e1ae.1920x1080.jpg?t=1789544035",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5186430/c90d3d48797b9f15493d02148c3300159ac2a1e6/ss_c90d3d48797b9f15493d02148c3300159ac2a1e6.1920x1080.jpg?t=1789544035",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5186430/8c8e10604b1a4f22c579d72b55e3f585a96a6937/ss_8c8e10604b1a4f22c579d72b55e3f585a96a6937.1920x1080.jpg?t=1789544035",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5186430/2f120dcc86674c46bce57e295440bf024c3a2b2e/ss_2f120dcc86674c46bce57e295440bf024c3a2b2e.1920x1080.jpg?t=1789544035",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5186430/92b579f765761fa37d1757c94da0beb1786893dd/ss_92b579f765761fa37d1757c94da0beb1786893dd.1920x1080.jpg?t=1789544035"
+    ],
+    "trailers": [
+      {
+        "name": "Basement10",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/5186430/1427355120/f89818532e923d7e938b7b73b271f3671e56c867/1787886473/dash_h264.mpd?t=1788413814",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257410753/9b34befae8c5d12da1ffd5a13e77fe9689198b04/movie_600x337.jpg?t=1788413814"
+      }
+    ]
+  },
+  "genres": [
+    "Indie",
+    "Simulation"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+  },
+  "controller_support": null,
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [],
+    "notes": null
+  },
+  "required_age": 0,
+  "dlc_count": 0,
+  "reviews": {
+    "total_reviews": 1,
+    "total_positive": 1,
+    "total_negative": 0,
+    "review_score_desc": "1 user reviews",
+    "sample": [
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 84,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "Ditto",
+        "reviewer_profile_url": "https://steamcommunity.com/id/dosi292/",
+        "text": "The more mistakes you make, the more you start to question even the direction you chose. It looks simple and easy at first, but it’s definitely not as easy as it seems. Until the very end, I found myself constantly second-guessing my choices.\n\nThe variety of objects and the detailed environment work really well together, making the place actually feel like a real basement. It’s also more than just a game about spotting what’s wrong. There’s a story woven into the experience, which made it much more interesting and kept me immersed all the way to the end.\n\nI really enjoyed my time with it.\nThink you can beat it faster than I did?"
+      }
+    ]
+  }
+}

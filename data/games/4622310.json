@@ -1,0 +1,117 @@
+{
+  "steam_id": 4622310,
+  "title": "Chicken Miner",
+  "release_date": "Sep 9, 2026",
+  "developers": [
+    "Team Cloud"
+  ],
+  "publishers": [
+    "Team Cloud"
+  ],
+  "contact": {
+    "support_email": "krteamcloud@gmail.com",
+    "support_url": null,
+    "website": null
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 399,
+    "final_price_usd_cents": 399,
+    "discount_percent": 0,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "Chicken Miner is an incremental game where you can gather massive amounts of resources with the help of chickens. Capture chickens in the hunting grounds, bring them back to your mine, and put them to work mining! The chickens do the work for you!",
+    "about": "<h2 class=\"bb_tag\" ><span class=\"bb_img_ctn\"><picture><source srcset=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4622310/extras/ee8bb48dc1224e5d9371092ecb965b95.apng?t=1788999336\"><img src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4622310/extras/ee8bb48dc1224e5d9371092ecb965b95.poster.avif?t=1788999336\" class=\"bb_img\" width=320 height=128 /></picture></span></h2><p class=\"bb_paragraph\" ><strong>■ Catch chickens at the hunting grounds and bring them to your mine!</strong></p><p class=\"bb_paragraph\" >The hunting grounds are home to all sorts of chickens.</p><p class=\"bb_paragraph\" >Catch as many as you can with your toy hammer!</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4622310/extras/96d911f4a6fabee6491a3225f7934916.poster.avif?t=1788999336\" width=600 height=338 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4622310/extras/96d911f4a6fabee6491a3225f7934916.webm?t=1788999336\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4622310/extras/96d911f4a6fabee6491a3225f7934916.mp4?t=1788999336\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" ></p><h2 class=\"bb_tag\" ></h2><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><picture><source srcset=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4622310/extras/34343687251cbf42fa79b9c5457b52d4.apng?t=1788999336\"><img src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4622310/extras/34343687251cbf42fa79b9c5457b52d4.poster.avif?t=1788999336\" class=\"bb_img\" width=320 height=128 /></picture></span></p><p class=\"bb_paragraph\" ><strong>■ Your chickens are valuable workers!</strong></p><p class=\"bb_paragraph\" >The chickens you catch at the hunting grounds will head to your mine.</p><p class=\"bb_paragraph\" >They’ll work hard to mine minerals for you!</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4622310/extras/b697765c6d2ddb20c67ad764e3935793.poster.avif?t=1788999336\" width=600 height=338 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4622310/extras/b697765c6d2ddb20c67ad764e3935793.webm?t=1788999336\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4622310/extras/b697765c6d2ddb20c67ad764e3935793.mp4?t=1788999336\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><picture><source srcset=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4622310/extras/80b18e19fb0f3cb16607cf2b3ab677ac.apng?t=1788999336\"><img src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4622310/extras/80b18e19fb0f3cb16607cf2b3ab677ac.poster.avif?t=1788999336\" class=\"bb_img\" width=320 height=128 /></picture></span></p><p class=\"bb_paragraph\" ><strong>■ Put your luck to the test!</strong></p><p class=\"bb_paragraph\" >Draw capsules containing all sorts of prizes from the capsule machine.</p><p class=\"bb_paragraph\" >If you’re lucky, you might even get a special chicken!<br><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4622310/extras/b04b59ff6893ac453e8228ea112be478.poster.avif?t=1788999336\" width=600 height=338 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4622310/extras/b04b59ff6893ac453e8228ea112be478.webm?t=1788999336\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4622310/extras/b04b59ff6893ac453e8228ea112be478.mp4?t=1788999336\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><picture><source srcset=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4622310/extras/cbe15cf2198ec6801d66b5056cdf675e.apng?t=1788999336\"><img src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4622310/extras/cbe15cf2198ec6801d66b5056cdf675e.poster.avif?t=1788999336\" class=\"bb_img\" width=320 height=128 /></picture></span></p><p class=\"bb_paragraph\" ><strong>■ Meet feathered friends full of personality!</strong></p><p class=\"bb_paragraph\" >Chicken Miner features a total of 56 distinct chicken types, each with its own unique charm.</p><p class=\"bb_paragraph\" >On very rare occasions, mutant chickens with different colors will also appear at the hunting grounds!<span class=\"bb_img_ctn\"><picture><source srcset=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4622310/extras/263c510123d22d4fd221a66cb3da855d.apng?t=1788999336\"><img src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4622310/extras/263c510123d22d4fd221a66cb3da855d.poster.avif?t=1788999336\" class=\"bb_img\" width=480 height=480 /></picture></span></p><p class=\"bb_paragraph\" ></p>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4622310/50d72a13bfde02f51e3e7225af765d7a4e6192aa/header.jpg?t=1788999336",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4622310/e3aa2b28b0530271f5c11f66d7a526f1c6b9e635/ss_e3aa2b28b0530271f5c11f66d7a526f1c6b9e635.1920x1080.jpg?t=1788999336",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4622310/33f21b06184b076e101009069b9ac7ded5c9e479/ss_33f21b06184b076e101009069b9ac7ded5c9e479.1920x1080.jpg?t=1788999336",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4622310/b21c5dea2879be8ce64e2884603ba4bae149fb9f/ss_b21c5dea2879be8ce64e2884603ba4bae149fb9f.1920x1080.jpg?t=1788999336",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4622310/f6b0744c5c43b0829f4d515f935175cb01e3fb62/ss_f6b0744c5c43b0829f4d515f935175cb01e3fb62.1920x1080.jpg?t=1788999336",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4622310/1fdb993040d2bf394b2d6fe3e9918f887a33ddf1/ss_1fdb993040d2bf394b2d6fe3e9918f887a33ddf1.1920x1080.jpg?t=1788999336",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4622310/e4339ea03e87bf740db5294adcd1109f73eb7b89/ss_e4339ea03e87bf740db5294adcd1109f73eb7b89.1920x1080.jpg?t=1788999336",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4622310/c4d4f87be8621f5f62c7168a46b80b131ab82ca2/ss_c4d4f87be8621f5f62c7168a46b80b131ab82ca2.1920x1080.jpg?t=1788999336"
+    ],
+    "trailers": [
+      {
+        "name": "Chicken Miner Full Version ",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/4622310/808570459/e2b0c6b905e8735e9d35b465f10853df64ecf510/1788965921/dash_h264.mpd?t=1788969265",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257420932/d81cf5bac1e52059201b75801f076a1a370611fc/movie_600x337.jpg?t=1788969265"
+      }
+    ]
+  },
+  "genres": [
+    "Casual",
+    "Indie"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+  },
+  "controller_support": null,
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [],
+    "notes": null
+  },
+  "required_age": 0,
+  "dlc_count": 0,
+  "reviews": {
+    "total_reviews": 11,
+    "total_positive": 9,
+    "total_negative": 2,
+    "review_score_desc": "Positive",
+    "sample": [
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 208,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "Moonsyne",
+        "reviewer_profile_url": "https://steamcommunity.com/id/Moonsyne/",
+        "text": "This scratched up all the happy brain chemicals. Short little game that left me wanting more."
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 1970,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "sjgreys",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561198090666561/",
+        "text": "So good."
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 157,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "Fortune",
+        "reviewer_profile_url": "https://steamcommunity.com/id/FortuneCracker/",
+        "text": "chicken bawwk bawk bawk baaawk :>)"
+      },
+      {
+        "voted_up": false,
+        "playtime_at_review_minutes": 146,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "Naucien",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561198090490754/",
+        "text": "i mean if you got 2hours and 4 € to waste go ahead , but dont expect anything new here . \n\nIts barely entertaining ."
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 198,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "Harpy",
+        "reviewer_profile_url": "https://steamcommunity.com/id/harpy311/",
+        "text": "cute! lots to do. a good 3 hr play"
+      }
+    ]
+  }
+}

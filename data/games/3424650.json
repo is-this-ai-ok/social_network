@@ -1,0 +1,72 @@
+{
+  "steam_id": 3424650,
+  "title": "Stack Together: To the Moon – Stack, Build & Escape",
+  "release_date": "Sep 14, 2026",
+  "developers": [
+    "Simnetic Game"
+  ],
+  "publishers": [
+    "Simnetic Game"
+  ],
+  "contact": {
+    "support_email": "simneticgame@gmail.com",
+    "support_url": null,
+    "website": null
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 499,
+    "final_price_usd_cents": 424,
+    "discount_percent": 15,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "Work together to build towering structures and reach the Moon! Build massive towers, launch rockets, slow down the incoming meteor, and discover anomaly boxes to keep your structure balanced. A chaotic physics-based co-op adventure for up to 4 players!",
+    "about": "<p class=\"bb_paragraph\" ><strong>Work together, stack the boxes, and reach the Moon!</strong></p><p class=\"bb_paragraph\" >Use boxes coming through portals to build structures as high and stable as possible. But be careful; some boxes contain <strong>anomalies</strong> that can destabilize your structure. Test the boxes and follow the clues to discover which ones are anomalous.</p><p class=\"bb_paragraph\" >As the meteor approaches, use rockets to slow it down and complete your structure to reach the portal leading to the Moon!</p><p class=\"bb_paragraph\" ><strong>Play with your friends, with up to 4 players:</strong></p><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" >🧱 <strong>Build physics-based structures</strong> and keep them balanced.</p></li><li><p class=\"bb_paragraph\" >📦 <strong>Discover anomaly boxes</strong> and don't let them sabotage your structure.</p></li><li><p class=\"bb_paragraph\" >🚀 <strong>Use rockets to slow down the meteor.</strong></p></li><li><p class=\"bb_paragraph\" >🌙 <strong>Work together to reach the portal.</strong></p></li><li><p class=\"bb_paragraph\" >🤝 <strong>Use communication and teamwork.</strong></p></li><li><p class=\"bb_paragraph\" >😂 <strong>Enjoy unexpected physics moments and chaotic situations.</strong></p></li></ul><p class=\"bb_paragraph\" ><strong>Stack Together: To the Moon</strong> is a chaotic, physics-based co-op adventure that requires planning, coordination, and a little bit of luck as you work together with your friends.</p>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3424650/13fb3712b10462391defc9499495da356404d121/header.jpg?t=1789400472",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3424650/785813e5441e83333322705f0203bd587f12d605/ss_785813e5441e83333322705f0203bd587f12d605.1920x1080.jpg?t=1789400472",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3424650/23eee7f19600446b5da82078e80108a4a2409476/ss_23eee7f19600446b5da82078e80108a4a2409476.1920x1080.jpg?t=1789400472",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3424650/b3fb38430ba1c40d2de9515bd7cbd9454271969d/ss_b3fb38430ba1c40d2de9515bd7cbd9454271969d.1920x1080.jpg?t=1789400472",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3424650/498f413df55f9d8b2774ec6232ce0ad0cc703ce1/ss_498f413df55f9d8b2774ec6232ce0ad0cc703ce1.1920x1080.jpg?t=1789400472",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3424650/bbb5594f7c4600dfd99bb9f2f9d649720a3b44be/ss_bbb5594f7c4600dfd99bb9f2f9d649720a3b44be.1920x1080.jpg?t=1789400472",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3424650/ba880d7ae564f3e893984debcdf22113c86732d6/ss_ba880d7ae564f3e893984debcdf22113c86732d6.1920x1080.jpg?t=1789400472",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3424650/4f9bdc57ba040909ff001fd422e18885c4d0efb1/ss_4f9bdc57ba040909ff001fd422e18885c4d0efb1.1920x1080.jpg?t=1789400472"
+    ],
+    "trailers": [
+      {
+        "name": "Stack Together : To the Moon Trailer",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/3424650/781987648/505b9717c6ce7ddd44c1ec7e75c5a307f6d7d67a/1787164537/dash_h264.mpd?t=1787684811",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257403420/51307463731cba53b9a85103f446cb2be697adae/movie_600x337.jpg?t=1787684811"
+      }
+    ]
+  },
+  "genres": [
+    "Action",
+    "Casual",
+    "Indie"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+  },
+  "controller_support": null,
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [],
+    "notes": null
+  },
+  "required_age": 0,
+  "dlc_count": 0,
+  "reviews": {
+    "total_reviews": 0,
+    "total_positive": 0,
+    "total_negative": 0,
+    "review_score_desc": "No user reviews",
+    "sample": []
+  }
+}

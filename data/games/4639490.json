@@ -1,0 +1,99 @@
+{
+  "steam_id": 4639490,
+  "title": "Custom Corner",
+  "release_date": "Sep 21, 2026",
+  "developers": [
+    "Crowd of Two"
+  ],
+  "publishers": [
+    "Crowd of Two"
+  ],
+  "contact": {
+    "support_email": "contact@crowdoftwo.com",
+    "support_url": null,
+    "website": null
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 499,
+    "final_price_usd_cents": 449,
+    "discount_percent": 10,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "Custom Corner is a cozy simulation and focus tool that runs quietly in a corner of your screen. Create your own isometric room with over 325 items and enjoy lo-fi music. Boost your productivity while working or relaxing with devices like a to-do list and focus timer.",
+    "about": "<p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4639490/extras/4e8ae6050d55ff82cc556bc73f9d2ba3.avif?t=1790006960\" width=650 height=100 /></span></p><p class=\"bb_paragraph\" >Hello! <strong>Custom Corner</strong> is developed by an indie couple dev team. Our goal is to help you create that peaceful, personal space to accompany you in the background while you work, study, or just unwind. Sit back and enjoy this cozy corner!</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4639490/extras/5a03b9cc5d92f21068c82744208963eb.avif?t=1790006960\" width=650 height=100 /></span><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4639490/extras/2dbaea75f50440e74e15b32245944075.poster.avif?t=1790006960\" width=650 height=450 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4639490/extras/2dbaea75f50440e74e15b32245944075.webm?t=1790006960\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4639490/extras/2dbaea75f50440e74e15b32245944075.mp4?t=1790006960\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" >Recreate your own isometric room from scratch with over <strong>325 </strong>unique pixel items. From wallpapers and floorings to plants and PC cases, arrange every detail to your liking. Also, thanks to our in-game clock system, the lighting adapts to the time of day; watch your room settle into a soft, cozy glow while you work in the evenings. Design freely and build the corner of your dreams.</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4639490/extras/eba5dcdd0563b4cb70d2f09de2c12910.avif?t=1790006960\" width=650 height=100 /></span></p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><picture><source srcset=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4639490/extras/fb6bc75fbdefeda625f5fbbd6e513643.webp?t=1790006960\"><img src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4639490/extras/fb6bc75fbdefeda625f5fbbd6e513643.poster.avif?t=1790006960\" class=\"bb_img\" width=650 height=300 /></picture></span></p><p class=\"bb_paragraph\" >Not just a game, but your personal assistant on your desk. Manage your time with the Focus Timer, organize your To-Do list, and take important notes. Keep your desk colorful and organized at all times by customizing your widgets with different color themes.</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4639490/extras/cff4e821ae491a966f0db3d659c97d79.avif?t=1790006960\" width=650 height=100 /></span></p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><picture><source srcset=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4639490/extras/2982f159931b9d292f9e2200516b27a2.webp?t=1790006960\"><img src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4639490/extras/2982f159931b9d292f9e2200516b27a2.poster.avif?t=1790006960\" class=\"bb_img\" width=650 height=600 /></picture></span></p><p class=\"bb_paragraph\" >Sit back and dive into the atmosphere. Maximize your focus with carefully selected Lo-Fi music and background sounds. Express your own style by decorating your music player with adorable stickers and charms.</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4639490/extras/69bfbf57533b799d20ec3be5cae66fbb.avif?t=1790006960\" width=650 height=100 /></span></p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4639490/extras/4e17838b6ce632a06cc7c1dd4a61a109.avif?t=1790006960\" width=650 height=500 /></span></p><p class=\"bb_paragraph\" >We will continue to grow our game together with you! We invite you to join our Discord community to directly contribute to the game's development and share your ideas with us.</p>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4639490/c8d1488aa67d5cdc3d4155ca4693bd5cff5b2a20/header.jpg?t=1790006960",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4639490/f73d8825f233938a76179db66d7e9376a3ce75ac/ss_f73d8825f233938a76179db66d7e9376a3ce75ac.1920x1080.jpg?t=1790006960",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4639490/ca6e5ad40932718bb70b7c39e599155e14c7ba36/ss_ca6e5ad40932718bb70b7c39e599155e14c7ba36.1920x1080.jpg?t=1790006960",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4639490/85dd323223f563be3bf83cbef8a2886c5e755996/ss_85dd323223f563be3bf83cbef8a2886c5e755996.1920x1080.jpg?t=1790006960",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4639490/53428534c0dde09cc3a6233e810403d6a3d309ee/ss_53428534c0dde09cc3a6233e810403d6a3d309ee.1920x1080.jpg?t=1790006960",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4639490/af28290d9d902e57df4680da87ec9f798d16aeb4/ss_af28290d9d902e57df4680da87ec9f798d16aeb4.1920x1080.jpg?t=1790006960",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4639490/6014a8c815742207112f806c468993f19b791ebe/ss_6014a8c815742207112f806c468993f19b791ebe.1920x1080.jpg?t=1790006960",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4639490/fd06311a0208b608f1cd9e99f22a651918996ab4/ss_fd06311a0208b608f1cd9e99f22a651918996ab4.1920x1080.jpg?t=1790006960",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4639490/efeb761fca9edec977d910c7169bdd788e3888c4/ss_efeb761fca9edec977d910c7169bdd788e3888c4.1920x1080.jpg?t=1790006960",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4639490/a0ca1537e45884840d89c0f00925409f1627876a/ss_a0ca1537e45884840d89c0f00925409f1627876a.1920x1080.jpg?t=1790006960",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4639490/0f0e6e8ec0bf15a6915b19f42c87d1c76e29dae2/ss_0f0e6e8ec0bf15a6915b19f42c87d1c76e29dae2.1920x1080.jpg?t=1790006960"
+    ],
+    "trailers": [
+      {
+        "name": "Custom Corner Trailer",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/4639490/951499485/d611bf2b8b068643584fbce53da169063ded0962/1790004150/dash_h264.mpd?t=1790004700",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257324286/83d4da0a4247a71ac2266d9b243ce74b5eeaa7df/movie_600x337.jpg?t=1790004700"
+      },
+      {
+        "name": "Custom Corner Gameplay",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/4639490/783972494/21286dcc3975424a231fd8da6c75eba2f1cd0a38/1780923748/dash_h264.mpd?t=1780924199",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257353435/1301f9309982ea4cc84824dfd0f26099b5d01823/movie_600x337.jpg?t=1780924199"
+      }
+    ]
+  },
+  "genres": [
+    "Casual",
+    "Indie",
+    "Simulation"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+  },
+  "controller_support": null,
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [],
+    "notes": null
+  },
+  "required_age": 0,
+  "dlc_count": 0,
+  "reviews": {
+    "total_reviews": 2,
+    "total_positive": 2,
+    "total_negative": 0,
+    "review_score_desc": "2 user reviews",
+    "sample": [
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 17,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "mikanyanvt",
+        "reviewer_profile_url": "https://steamcommunity.com/id/mikanyanvt/",
+        "text": "I saw this game promoted on Reddit and was super curious. It looked really cute and it turned out to be way better than I expected! You can have multiple rooms and decorate them to your liking, but not only that, the features for productivity are extremely helpful! I have ADHD and need to have music in the background to keep me focused, I also need my to-do lists to be accessible and simple, a place for notes in general, and timers... and I have been using all these in different websites which obviously results in derailing because the websites have other stuff to do too! This game has them all in the same space and if you're getting distracted by yearning for your cute room where you DO have Pringles instead of the IRL where you don't, you can just minimize it and you get a little widget you can place anywhere on your screen, with the focus music and all the apps readily available! I genuinely love it and this is the first time I review anything so hopefully I did it right! :) thank you for making this game! gonna recommend it to all my adhd friends who are also suffering"
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 5,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "Gnome",
+        "reviewer_profile_url": "https://steamcommunity.com/id/wizardmouse/",
+        "text": "Super cute cozy game thats handy for setting a vibe and relaxing"
+      }
+    ]
+  }
+}

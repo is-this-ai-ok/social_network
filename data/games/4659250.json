@@ -1,0 +1,119 @@
+{
+  "steam_id": 4659250,
+  "title": "A Game About Flipping Cards",
+  "release_date": "Sep 15, 2026",
+  "developers": [
+    "Zandbox Games"
+  ],
+  "publishers": [
+    "Zandbox Games"
+  ],
+  "contact": {
+    "support_email": null,
+    "support_url": "zandboxstudio@gmail.com",
+    "website": null
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 499,
+    "final_price_usd_cents": 499,
+    "discount_percent": 0,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "Did you read the title? That's the game, I promise. Flip cards to make money to buy upgrades to make more money to buy more upgrades to make more money. There is no other goal than that.",
+    "about": "<h2 class=\"bb_tag\" style=\"text-align: center\"><strong>Flip Cards to score Poker Hands</strong></h2><p class=\"bb_paragraph\" style=\"text-align: center\"><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4659250/extras/268fdebfaf131282c1035eb5fe72600b.poster.avif?t=1789894134\" width=800 height=450 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4659250/extras/268fdebfaf131282c1035eb5fe72600b.webm?t=1789894134\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4659250/extras/268fdebfaf131282c1035eb5fe72600b.mp4?t=1789894134\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" >Starting with just 1 card, keep on manually flipping cards as you unlock more card slots, increasing your probability to score higher <strong>Poker Hands:</strong></p><p class=\"bb_paragraph\" ><strong> </strong></p><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" ><strong>Increase</strong> each Card's Mult &amp; Upgrade how much each <strong>Poker Hands </strong>scores.</p></li><li><p class=\"bb_paragraph\" ><strong>Unlock</strong> up to 7 card slots, and invest your earnings to increase the flipping speed of your cards.</p></li><li><p class=\"bb_paragraph\" ><strong>Progress</strong> through the <strong>Upgrade Tree</strong> to unlock quicker and automated ways to flip cards.</p></li></ul><h2 class=\"bb_tag\" style=\"text-align: center\"><strong>Update your cards</strong></h2><p class=\"bb_paragraph\" style=\"text-align: center\"><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4659250/extras/ad5e7d12a055d498c8aac0772672fd37.poster.avif?t=1789894134\" width=800 height=450 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4659250/extras/ad5e7d12a055d498c8aac0772672fd37.webm?t=1789894134\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4659250/extras/ad5e7d12a055d498c8aac0772672fd37.mp4?t=1789894134\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" >Unlock the <strong>Shop Terminal</strong> to customize your deck:</p><p class=\"bb_paragraph\" > </p><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" >Apply <strong>Card Updates</strong> onto each card add modifiers to it.</p></li><li><p class=\"bb_paragraph\" >Purchase <strong>Jokers</strong>, and modify the outcome of each Poker Hand.</p></li><li><p class=\"bb_paragraph\" >Fully <strong>Customize your Decks</strong> and alter the odds.</p></li></ul><h2 class=\"bb_tag\" style=\"text-align: center\"><strong>Unlock more Terminals</strong></h2><p class=\"bb_paragraph\" style=\"text-align: center\"><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4659250/extras/5bdb1e3148f76b6782a411ba905faae6.poster.avif?t=1789894134\" width=800 height=450 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4659250/extras/5bdb1e3148f76b6782a411ba905faae6.webm?t=1789894134\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4659250/extras/5bdb1e3148f76b6782a411ba905faae6.mp4?t=1789894134\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" >Progress to unlock more Terminals, with multiple versions of the game all running at once:</p><p class=\"bb_paragraph\" > </p><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" >Each Poker Terminal uses its own deck, allowing you to have a different strategy for each one.</p></li><li><p class=\"bb_paragraph\" >Switch between each hand by opening the <strong>Terminal Overview</strong>, and watch your automation print cash </p></li><li><p class=\"bb_paragraph\" >Unlock the Blackjack Terminal and scale your earnings. Play at your own risk!</p></li></ul>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4659250/e4bd055c27cc450fa4f43037b5fbc7ce31fcdda5/header.jpg?t=1789894134",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4659250/91d560db75af7bc30bdbfb0147197bd44fe51881/ss_91d560db75af7bc30bdbfb0147197bd44fe51881.1920x1080.jpg?t=1789894134",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4659250/5c814e8ecf788dfa9254c2721f575f8c0de85e51/ss_5c814e8ecf788dfa9254c2721f575f8c0de85e51.1920x1080.jpg?t=1789894134",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4659250/3b44c3388d7a91e327c93b91ec67d581c824b93e/ss_3b44c3388d7a91e327c93b91ec67d581c824b93e.1920x1080.jpg?t=1789894134",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4659250/16e0ae1722a9a725caecd269a71e7a3488f36175/ss_16e0ae1722a9a725caecd269a71e7a3488f36175.1920x1080.jpg?t=1789894134",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4659250/c4fd4cfaa63d76b9d9b7654eb7020ec423544436/ss_c4fd4cfaa63d76b9d9b7654eb7020ec423544436.1920x1080.jpg?t=1789894134",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4659250/3a47d49fbc8a8e9d666c9a15a1fc34a135794fcc/ss_3a47d49fbc8a8e9d666c9a15a1fc34a135794fcc.1920x1080.jpg?t=1789894134",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4659250/16b622e261f78e207b0847d57db7f998fbd93de7/ss_16b622e261f78e207b0847d57db7f998fbd93de7.1920x1080.jpg?t=1789894134",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4659250/c1067a7e19e4bb8b7a41c6cd6f483b438d89cdab/ss_c1067a7e19e4bb8b7a41c6cd6f483b438d89cdab.1920x1080.jpg?t=1789894134"
+    ],
+    "trailers": [
+      {
+        "name": "Demo Launch Trailer",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/4659250/1768204268/e07251fbb8ef0291e2b5919c32972e0915d9aea3/1779870368/dash_h264.mpd?t=1779870519",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257343891/7ff6ae6463ba4d917a3452419fc0bc9d609a145c/movie_600x337.jpg?t=1779870519"
+      }
+    ]
+  },
+  "genres": [
+    "Casual",
+    "Indie",
+    "Strategy"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": true,
+    "linux": false
+  },
+  "controller_support": null,
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [],
+    "notes": null
+  },
+  "required_age": 0,
+  "dlc_count": 0,
+  "reviews": {
+    "total_reviews": 11,
+    "total_positive": 3,
+    "total_negative": 8,
+    "review_score_desc": "Mostly Negative",
+    "sample": [
+      {
+        "voted_up": false,
+        "playtime_at_review_minutes": 63,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "TemariWaifu",
+        "reviewer_profile_url": "https://steamcommunity.com/id/TemariWaifu/",
+        "text": "unfortunately i cannot recommend this game. It has potential to become a good one but not in a near future. It lacks upgrades in the shop and you are getting them too fast, to the point where after playing for an hour you have everything there is to get. Ascending cards is a good thing, but its pointless due to lack of its inpact on the game. Overall if it's for something like 1$ i would buy it"
+      },
+      {
+        "voted_up": false,
+        "playtime_at_review_minutes": 58,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "Qtn_chs",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561199001573089/",
+        "text": "I actually managed to finish the game and 100% of the trophies in less than an hour, which shows how lacking the gameplay is and how easy the game is. Even though I loved the demo, but paying almost $5 for one hour of gameplay seems a bit much to me."
+      },
+      {
+        "voted_up": false,
+        "playtime_at_review_minutes": 59,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "Capn Curry",
+        "reviewer_profile_url": "https://steamcommunity.com/id/capncurry/",
+        "text": "This game is not worth your time.\nThe skill tree is wholly out of whack: it's presented as a cross where you can progress however you'd like, but the cost of each branch is so dissimilar it's hard not to think about it as first, second, third, fourth. \nThe skill tree is kind of dull; it unlocks game features but most of the value comes from upgrading card slots and hand values. There's nothing wrong with the multiplier mechanic, but it falls very short of being able to carry the game on its own, and that's what's being asked of it.\nI'm not the point of blackjack at all, the values are not consistent with what the poker tables are pulling down.\nThe shop is bizarre: you don't add standard cards to your deck, you paint over the existing ones with the effects you buy, but jokers *are* added to the deck, but jokers are not wild, so they can screw up your hands. Also, \"transform\" sounds awfully permanent but it's not, \"transform\" effects are transient.\nI had over a hundred thousand shop tokens in my pocket. Buying a joker costs 90. It feels like somebody forgot to balance the intake speed of shop tokens. And someone forgot to QA blackjack tokens at all - either I'm fundamentally misunderstanding something, or blackjack tokens are simply not paying out when they should.\nOnce you've sped up the card animation past a certain point, you don't really. get to enjoy watching your cards pop off. You kind of get a flash of the cards and the announcement of what your hand was, and that's kind of it. \nAnd somehow, despite being a card flipping game with retro-style graphics, it manages to stutter every so often."
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 168,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "edwardivandev",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561199067024420/",
+        "text": "This game is exactly what you're expecting - a game about flipping cards. You flip a card, get paid based on the amount you flipped and collect those credits to buy upgrades to increase your multiplier. Super engaging, simple, and has a bunch of crazy effects that stacks like crazy. Really great incremental game where you can massively collect tons of money."
+      },
+      {
+        "voted_up": false,
+        "playtime_at_review_minutes": 71,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "Pookie Bear",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561199142359107/",
+        "text": "shell of what could be a very good game, but there is quite a few issues.\n\n1. i finished the upgrade tree in 30 minutes.\n2. honestly i dont really know what im doing, lots of mechanics go unexplained unless i missed something\n3. achievements screen is really annoying.\n4. what is the point of blackjack, seems useless.\n \n Just missing alot, easily 100% under 2 hours."
+      }
+    ]
+  }
+}

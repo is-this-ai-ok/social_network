@@ -1,0 +1,71 @@
+{
+  "steam_id": 5145710,
+  "title": "Voyage Trader",
+  "release_date": "Sep 16, 2026",
+  "developers": [
+    "Voyager"
+  ],
+  "publishers": [
+    "Voyager"
+  ],
+  "contact": {
+    "support_email": "voyage_202@163.com",
+    "support_url": null,
+    "website": null
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 399,
+    "final_price_usd_cents": 399,
+    "discount_percent": 0,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "Voyage Trader is a 2D nautical trade simulation game. You buy low and sell high across ports in the world of Sceia, trading goods and commanding fleets. Plan your routes, evade pirates, and ride constantly shifting market prices to build your fortune.",
+    "about": "<p class=\"bb_paragraph\" >This is a 2D nautical trade simulation game. Set in a fictional world, rise from a humble merchant to a maritime magnate of immense wealth.</p><h2 class=\"bb_tag\" >Game Features</h2><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" ><strong>Trading</strong>: The game features many ports and types of goods (spices, silk, porcelain, tea, ivory, rum...). Each port has its own local specialties, population, and productivity. Buy low and sell high between ports, building your fortune on regional price differences.</p></li><li><p class=\"bb_paragraph\" ><strong>Dynamic Pricing</strong>: Prices are never fixed — every trade you make moves the market, while productivity, whether a good is a domestic, all shape prices. Each month, ports recover toward their baseline supply and demand.</p></li><li><p class=\"bb_paragraph\" ><strong>Ships</strong>: Many types of sailing ships (cog, caravel, carrack, galleon, clipper...), each with its own speed, HP, attack, crew capacity, and cargo weight/volume limits. You can set sail with a single ship, or combine multiple ships.</p></li><li><p class=\"bb_paragraph\" ><strong>Pirates</strong>: Pirates will raid your fleets, causing losses. Starting in the second month, ports may come under attack. After a port is attacked, local production efficiency changes, creating additional business opportunities.</p></li></ul>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5145710/0a90153214cb5275ec0bf23db9cd1eaa80cd542c/header.jpg?t=1789552650",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5145710/0ddc264cdd26116094ead6a81f603542bf78a4d2/ss_0ddc264cdd26116094ead6a81f603542bf78a4d2.1920x1080.jpg?t=1789552650",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5145710/fdaf642123680f22ee971b3c80a75758e8df4027/ss_fdaf642123680f22ee971b3c80a75758e8df4027.1920x1080.jpg?t=1789552650",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5145710/428250b4c646680f94bdf2551fc7687cab1b4b29/ss_428250b4c646680f94bdf2551fc7687cab1b4b29.1920x1080.jpg?t=1789552650",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5145710/2c8e9bb7727b35d7cf658f11481404637ff6ea01/ss_2c8e9bb7727b35d7cf658f11481404637ff6ea01.1920x1080.jpg?t=1789552650",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5145710/4c5aea103cfaa2f3ef5246ed9e90e30c7a886386/ss_4c5aea103cfaa2f3ef5246ed9e90e30c7a886386.1920x1080.jpg?t=1789552650"
+    ],
+    "trailers": [
+      {
+        "name": "gameplay",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/5145710/1339726655/c70931f1ef0252d76a9729241908ead06b8aa6d9/1789551831/dash_h264.mpd?t=1789552357",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257406931/775137f53526370da98dab7f7e9b8fdd3ac074a4/movie_600x337.jpg?t=1789552357"
+      }
+    ]
+  },
+  "genres": [
+    "Indie",
+    "Simulation",
+    "Strategy",
+    "Early Access"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+  },
+  "controller_support": null,
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [],
+    "notes": null
+  },
+  "required_age": 0,
+  "dlc_count": 0,
+  "reviews": {
+    "total_reviews": 0,
+    "total_positive": 0,
+    "total_negative": 0,
+    "review_score_desc": "No user reviews",
+    "sample": []
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "steam_id": 4962550,
+  "title": "Life's Too Short: On Reflection",
+  "release_date": "Sep 10, 2026",
+  "developers": [
+    "Pixel Ghost"
+  ],
+  "publishers": [
+    "Pixel Ghost"
+  ],
+  "contact": {
+    "support_email": "ollie@pixelghost.uk",
+    "support_url": null,
+    "website": null
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 300,
+    "final_price_usd_cents": 300,
+    "discount_percent": 0,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "A little medieval horror adventure sequel starring a helpful ghost. In Life's Too Short: On Reflection, you have been called in once again, this time to help a medieval tower's residents with problems they're having with a very negative mirror mirror on the wall...",
+    "about": "<h2 class=\"bb_tag\" >A little ghost answers a mysterious call...</h2><p class=\"bb_paragraph\" >In Life's Too Short: On Reflection, you've been called in to help again in a medieval tower. A mirror mirror on the wall has been talking the residents into negative self-reflection.</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4962550/extras/7eb4bce87cbf21f607beca73a9b0dedc.avif?t=1789057542\" width=1184 height=660 /></span></p><h2 class=\"bb_tag\" >Meet a series of new characters</h2><p class=\"bb_paragraph\" >Dwarfs, dragons, werewolves and more are all needing your help. Talk to everyone around the tower, solving simple puzzles to help fulfil their needs and fill their hearts.</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4962550/extras/be85cbe07efab9e10a25df817836c6b8.avif?t=1789057542\" width=1189 height=665 /></span></p><h2 class=\"bb_tag\" >Positive or negative reflection?</h2><p class=\"bb_paragraph\" >Reflection can come in many forms and the voice on the other side of the mirror is not always a friend. Help put things back together and leave everything better than you found it.</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4962550/extras/29bcc914319446b033ca5e5525d100f2.avif?t=1789057542\" width=1187 height=665 /></span></p><h2 class=\"bb_tag\" >The little ghost is back</h2><p class=\"bb_paragraph\" >Continuing the series of little, simple and charming puzzle adventures, Life's Too Short: On Reflection is a sequel with heart as you explore a new place with folks who need your kindness.</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4962550/extras/25883a4a5165ca19d369736cfccacfc8.avif?t=1789057542\" width=1191 height=664 /></span></p>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4962550/2de192827fb932b4d4a13fabd2eea686dc25a034/header.jpg?t=1789057542",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4962550/d2efb14cec4e5f1708075ba35122421b1978f393/ss_d2efb14cec4e5f1708075ba35122421b1978f393.1920x1080.jpg?t=1789057542",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4962550/cee20561c78c43e43a337fea821d825bb351101f/ss_cee20561c78c43e43a337fea821d825bb351101f.1920x1080.jpg?t=1789057542",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4962550/09860d6ebbe65b51c2c4205054b8483716919bb3/ss_09860d6ebbe65b51c2c4205054b8483716919bb3.1920x1080.jpg?t=1789057542",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4962550/91983278b7e9a7ba1f668307c04218f8438d4dc9/ss_91983278b7e9a7ba1f668307c04218f8438d4dc9.1920x1080.jpg?t=1789057542",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4962550/d4bb169c0e393874239d023ee79c923fceab21b4/ss_d4bb169c0e393874239d023ee79c923fceab21b4.1920x1080.jpg?t=1789057542"
+    ],
+    "trailers": [
+      {
+        "name": "Life's Too Short: On Reflection intro",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/4962550/2144095609/82473f744f7f0d3dfd8c404031ad10adc1b56c7a/1788405362/dash_h264.mpd?t=1788405719",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257416151/a753b0518150dc76de64e08812bb0a4ef0747ea0/movie_600x337.jpg?t=1788405719"
+      }
+    ]
+  },
+  "genres": [
+    "Adventure",
+    "Indie"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": true,
+    "linux": true
+  },
+  "controller_support": "full",
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [],
+    "notes": null
+  },
+  "required_age": 0,
+  "dlc_count": 0,
+  "reviews": {
+    "total_reviews": 3,
+    "total_positive": 3,
+    "total_negative": 0,
+    "review_score_desc": "3 user reviews",
+    "sample": [
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 40,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "Kyo",
+        "reviewer_profile_url": "https://steamcommunity.com/id/whiteflamekyo/",
+        "text": "A very short (20-30 minutes) story focused adventure game. The gameplay consists of talking to characters, picking up items and using them. There's nothing I'd call a \"puzzle\" though, everything is super simple, including the story.\nThat said, the art is nice and it has charm of its own, so for this price, why not?\n\n[spoiler]Objectively:[/spoiler] 6.5/10"
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 40,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "JasonK",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561198778630932/",
+        "text": "The second Life's Too Short game on Steam. \nYou play as the small ghost again. This time, you need to deal with a negative mirror that is upsetting the people inside the medieval tower. It's much shorter than the first game, but it still pretty enjoyable, with some funny characters like the dragon. I do wish the game had different music from the first one, but other than that, I have no complaints. If you're looking for a quick little puzzle game to play through, I recommend picking up both Life's Too Short games"
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 29,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "Sosich",
+        "reviewer_profile_url": "https://steamcommunity.com/id/sosich24/",
+        "text": "A short adventure about a helpful ghost who’s summoned to help someone. In this case, the location is a tower that has some sort of problem with a cracked mirror. Since I’ve already reviewed the first game, and since the mechanics are the same, everything fits here as well.\n\nYou move the ghost around and look for hotspots. These are not marked, so you need to get close to something and press the interaction button to see if it does anything. If you think it’s easier, you can also use the mouse cursor to point at something and click the left mouse button to interact, but you’re still required to be close to a hotspot before you can do that.\n\nOn the other hand, the mouse is easier during conversations because you can quickly select the topic you want. The tower has several floors, and each has a character who needs help with something. When you talk to someone, you open a topic about this character with other characters across the tower.\n\nHowever, the game is very short and simple, and takes around 20 minutes to complete. Each tower floor is big enough to hold a character and very little else. This also means you won’t get stuck when trying to use items. You open the inventory with the right mouse button, select an item to make it active, and then interact with the appropriate hotspot. You also need to do this with characters because although you can discuss items by clicking on topics, this isn’t the same as “using” the item."
+      }
+    ]
+  }
+}

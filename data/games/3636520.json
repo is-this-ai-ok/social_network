@@ -1,0 +1,125 @@
+{
+  "steam_id": 3636520,
+  "title": "Harvest Scream",
+  "release_date": "Sep 16, 2026",
+  "developers": [
+    "Green Vector Games"
+  ],
+  "publishers": [
+    "Green Vector Games"
+  ],
+  "contact": {
+    "support_email": "contact.greenvectorgames@gmail.com",
+    "support_url": null,
+    "website": "https://greenvectorgames.github.io/harvestscream"
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 499,
+    "final_price_usd_cents": 499,
+    "discount_percent": 0,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "A co-op farming horror game about raiding unstable dimensions for seeds to grow and harvest for a hungry monster's daily quota.",
+    "about": "<p class=\"bb_paragraph\" ><strong>Harvest Scream</strong> is a high-tension, <strong>1 to 5 player co-op farming horror game</strong> where your job is simple: <strong>feed the monster, or get fired.</strong></p><p class=\"bb_paragraph\" >You and your crew have been hired by an evil scientist to look after a hungry monster brought from another dimension that only eats crops. Travel into dangerous parallel universes, vacuum seeds directly into your sacks, and return to the farm in your home dimension before time runs out. Plant your seeds, harvest the crops quickly, and meet the monster's daily calorie quota before your shift ends.</p><p class=\"bb_paragraph\" style=\"text-align: center\"><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3636520/extras/159285a47effbd6cc68eb10e85279540.poster.avif?t=1789591385\" width=600 height=338 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3636520/extras/159285a47effbd6cc68eb10e85279540.webm?t=1789591385\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3636520/extras/159285a47effbd6cc68eb10e85279540.mp4?t=1789591385\" type=\"video/mp4\"></video></span></p><h2 class=\"bb_tag\" ><strong>FARMING &amp; HORROR ARE BETTER WITH FRIENDS</strong> </h2><p class=\"bb_paragraph\" >Gather your crew and work as a team to manage the farm and survive the unknown. Whether you are coordinating calorie counts, dividing daily chores, or running for your life when things go wrong, teamwork is the only way to keep your job.</p><p class=\"bb_paragraph\" style=\"text-align: center\"><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3636520/extras/3d4376ef1b276ef5aa3bc93f72c52c5f.poster.avif?t=1789591385\" width=600 height=338 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3636520/extras/3d4376ef1b276ef5aa3bc93f72c52c5f.webm?t=1789591385\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3636520/extras/3d4376ef1b276ef5aa3bc93f72c52c5f.mp4?t=1789591385\" type=\"video/mp4\"></video></span></p><h2 class=\"bb_tag\" ><strong>THE DAILY GAME LOOP</strong></h2><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" ><strong>Dimension Raiding:</strong> Travel to strange dimensions each day to locate alien seeds. Vacuum seeds into your sacks and monitor your timer, you must make it back to your farm before time runs out.</p></li><li><p class=\"bb_paragraph\" ><strong>Farm &amp; Feed:</strong> Plant your gathered seeds back on the farm, grow crops quickly, and calculate calorie totals to satisfy the monster's massive appetite.</p></li><li><p class=\"bb_paragraph\" ><strong>Survive Unique Entities:</strong> Every dimension holds a different threat. Face terrifying creatures, stay alert, and adapt to their behaviors while trying to finish your work.</p></li><li><p class=\"bb_paragraph\" ><strong>The Shift Deadline:</strong> Reach the required calorie quota before your shift ends to clear your work day. Fail to feed the monster enough, and you will be fired immediately.</p></li></ul><p class=\"bb_paragraph\" style=\"text-align: center\"><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3636520/extras/5ba0a8a280e2017d0ea4ddcbac19d082.poster.avif?t=1789591385\" width=600 height=338 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3636520/extras/5ba0a8a280e2017d0ea4ddcbac19d082.webm?t=1789591385\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3636520/extras/5ba0a8a280e2017d0ea4ddcbac19d082.mp4?t=1789591385\" type=\"video/mp4\"></video></span></p><h2 class=\"bb_tag\" ><strong>CUSTOMIZE YOUR FARM</strong> </h2><p class=\"bb_paragraph\" >Don't spend all your hard-earned cash on the quota. Earn extra money to unlock funny hats, character cosmetics, and decorations for your farm.</p><p class=\"bb_paragraph\" style=\"text-align: center\"><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3636520/extras/3aed29212bff7b50f498d09e93fe9ef1.poster.avif?t=1789591385\" width=600 height=338 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3636520/extras/3aed29212bff7b50f498d09e93fe9ef1.webm?t=1789591385\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3636520/extras/3aed29212bff7b50f498d09e93fe9ef1.mp4?t=1789591385\" type=\"video/mp4\"></video></span></p>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3636520/0be2220f79017c8d58622b760e07ad1b4e325b57/header.jpg?t=1789591385",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3636520/210661350c8b581d38fe33a360bd231eb41005cc/ss_210661350c8b581d38fe33a360bd231eb41005cc.1920x1080.jpg?t=1789591385",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3636520/d88b005c554a9989b30cf0b9ffb9d98cfe1747fd/ss_d88b005c554a9989b30cf0b9ffb9d98cfe1747fd.1920x1080.jpg?t=1789591385",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3636520/11a110d1b52f3f3e82db934708ae4593f0992d7f/ss_11a110d1b52f3f3e82db934708ae4593f0992d7f.1920x1080.jpg?t=1789591385",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3636520/9a66057c717db945c0894bcd7791a479ebbfb82d/ss_9a66057c717db945c0894bcd7791a479ebbfb82d.1920x1080.jpg?t=1789591385",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3636520/2c46ba2c4c59c2b9b73b2851f369f29cf9d0266d/ss_2c46ba2c4c59c2b9b73b2851f369f29cf9d0266d.1920x1080.jpg?t=1789591385",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3636520/ea984283424c419d72b59fb9488c4994179805fa/ss_ea984283424c419d72b59fb9488c4994179805fa.1920x1080.jpg?t=1789591385",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3636520/3db590b735511e2e62119160469b72a9b44022b7/ss_3db590b735511e2e62119160469b72a9b44022b7.1920x1080.jpg?t=1789591385",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3636520/6c3556f8ab50f1deafead232d49a5d4cd473ba07/ss_6c3556f8ab50f1deafead232d49a5d4cd473ba07.1920x1080.jpg?t=1789591385",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3636520/3084c9e6a78f719c31b291f2a5faa84eb801a022/ss_3084c9e6a78f719c31b291f2a5faa84eb801a022.1920x1080.jpg?t=1789591385",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3636520/aa28702d2f59c65f1af1253c1967a993a6b4b464/ss_aa28702d2f59c65f1af1253c1967a993a6b4b464.1920x1080.jpg?t=1789591385"
+    ],
+    "trailers": [
+      {
+        "name": " Harvest Scream - Early Access Trailer",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/3636520/1690883892/fc3e9d73ac42f4aa46c320cedafb3b21b77e5063/1787614368/dash_h264.mpd?t=1787615280",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257188151/0256f3ff407bd103a75e118c82d8ffa89738919b/movie_600x337.jpg?t=1787615280"
+      }
+    ]
+  },
+  "genres": [
+    "Adventure",
+    "Indie",
+    "Simulation",
+    "Early Access"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+  },
+  "controller_support": null,
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [
+      2,
+      5
+    ],
+    "notes": "This Game may contain content not appropriate for all ages, or may not be appropriate for viewing at work: Frequent Violence or Gore, General Mature Content."
+  },
+  "required_age": 0,
+  "dlc_count": 0,
+  "reviews": {
+    "total_reviews": 7,
+    "total_positive": 5,
+    "total_negative": 2,
+    "review_score_desc": "7 user reviews",
+    "sample": [
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 233,
+        "written_during_early_access": true,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "WatercolorGlitch",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561198835603945/",
+        "text": "Very, very minimal issues, after 4 hours of play.\r\n\r\nI absolutely recommend getting in early to play this one with friends! Huge potential, especially with such a responsive developer taking in bug reports.\r\n\r\nSuper excited to see more dimensions to travel to!"
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 40,
+        "written_during_early_access": true,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "scam",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561199546524549/",
+        "text": "Played for a bit, and I'm honestly surprised of how much fun i was having feeding my little pet dragon. \nSome advices I'd give are : rework the tutorial, as its kind of confusing, add player upgrades like more inventory space, more health etc. and also more variety of loot / rarity. Also more enemies as the chests are pretty weak and the enemy on the second level is quite clunky and not that scary. Maybe giving us the freedom to change our Dragons name would be pretty cool too.\n\nOther than that gameplay is smooth, no bugs found and controls are responsive and feel good.\n\nI'll definitely keep an eye out for future updates. \n\n-Miks from that one Spike Rush on Breeze :)"
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 51,
+        "written_during_early_access": true,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "TurRhetts",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561198206044373/",
+        "text": "Game needs a lot more content. Make it so the shovel can plant from further away. Add a noticeable filled watering can. More frequent monsters and different things to harvest. Make it so the bags don't drop once full if you have spaces open. Flashlights bug out for anyone not host in multiplayer and others can't see them. No need to buy tickets to the new zone every time you come back. Make it so when doing an emote you can tell you are actually doing it. Make it so when we jump we do not see our own helmet and flashlight/items. Great start"
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 50,
+        "written_during_early_access": true,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "Alexthegeneral",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561198827538447/",
+        "text": "funny mimic bites"
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 64,
+        "written_during_early_access": true,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "Zara",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561198392610211/",
+        "text": "What you can expect is simple gameplay loop of > go too dimensions then find seeds as monsters try too kill you and environments that try too slow you down. Then when time limit is up you take your seeds too the teleporter. then go too your farm grow your crops and feed your dragon. There are other dimensions you can buy as you progress. it's very simple and I think it has potential but is by no means a finished game.. so please understand that before buying.\nThe game is abit buggy I'm currently trying too make a list of things I find with my friends too give some feedback. in the discord.\nmy review of the dev and why I supported this game.\nThis is one of the rare cases were Early Access makes since too me. This game is made by a solo dev that wants feedback and is receptive too that feedback. updates the game pretty much everyday.\nWhen I joined the playtest there wasn't a tutorial within 3 minutes he got back too me and helped me out. then added a tutorial level for new players the next day tbh.. That to me shows this dev is worth supporting. I even noticed the amount of creative imagination this dev has. I seen him in real time brainstorming.. which too me feels so real and so refreshing too see someone so willing too share and too listen and ask questions. \nTo me this dev is a gem.."
+      }
+    ]
+  }
+}

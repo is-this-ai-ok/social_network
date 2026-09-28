@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>04 Cut Paper — 4241920</title>
+<link rel="stylesheet" href="deck.css">
+<style>
+  /* Cut-paper stop-motion on a cutting mat, shot "on twos": every move is a run of held keyframes
+     (steps(1) between them, 1/12s apart), so nothing glides. Pieces land a little off-true, the way
+     hands leave them. Light comes from top-left, so every shadow falls down-right. */
+  #stage {
+    --mat: #2b4a3f;
+    --ink: #1f2a22;
+    --kraft: #b48a58;
+    --tape: rgba(232, 219, 178, .86);
+    --type: "American Typewriter", "Courier New", serif;
+    --hand: "Marker Felt", "Chalkboard SE", sans-serif;
+    --grain: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .2  0 0 0 0 .16  0 0 0 0 .1  0 0 0 .55 -.18'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+    --fiber: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='400'%3E%3Cfilter id='f'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.012 .09' numOctaves='2' seed='4'/%3E%3CfeColorMatrix values='0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 .3 -.14'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23f)'/%3E%3C/svg%3E");
+    font-family: var(--type);
+    color: var(--ink);
+  }
+
+  /* ---------- the desk ---------- */
+  .scene {
+    background:
+      var(--grain),
+      linear-gradient(90deg, rgba(235, 240, 225, .2) 0 .22cqw, transparent 0) 3cqw 0 / 25cqw 25cqw,
+      linear-gradient(rgba(235, 240, 225, .2) 0 .22cqw, transparent 0) 0 3cqw / 25cqw 25cqw,
+      linear-gradient(90deg, rgba(235, 240, 225, .08) 0 .14cqw, transparent 0) 3cqw 0 / 5cqw 5cqw,
+      linear-gradient(rgba(235, 240, 225, .08) 0 .14cqw, transparent 0) 0 3cqw / 5cqw 5cqw,
+      var(--mat);
+  }
+  .scene > *, .scene > .step > * { position: absolute; }
+  :where(.scene > .step) { inset: 0; }
+  .diag { left: -20cqw; top: 70cqh; width: 160cqw; height: .22cqw; background: rgba(235, 240, 225, .16); transform: rotate(-45deg); }
+  .ruler { left: 3cqw; top: .6cqh; width: 100cqw; display: flex; font: 2.4cqw/1 Futura, "Avenir Next", sans-serif; color: rgba(235, 240, 225, .45); }
+  .ruler span { width: 25cqw; padding-left: .8cqw; }
+  .lamp { inset: 0; pointer-events: none; z-index: 50; background: radial-gradient(ellipse 90% 60% at 28% 22%, rgba(255, 244, 214, .07), transparent 60%, rgba(0, 0, 0, .38) 100%); }
+
+  /* ---------- paper, tape, shadows ---------- */
+  .pc { filter: drop-shadow(.5cqw .8cqw .35cqw rgba(0, 0, 0, .42)); transform: rotate(var(--r, 0deg)); }
+  .paper { background: var(--grain), var(--fiber), var(--c, #f1ece0); }
+  .tape {
+    position: absolute; width: var(--w, 14cqw); height: 4.2cqw; z-index: 5;
+    background: linear-gradient(90deg, rgba(255, 255, 255, .12), transparent 30%, rgba(255, 255, 255, .1) 70%, transparent), var(--tape);
+    clip-path: polygon(0 8%, 3% 25%, 0 45%, 2.5% 62%, 0 80%, 2% 100%, 98% 100%, 100% 82%, 97.5% 64%, 100% 44%, 97% 26%, 100% 6%);
+    transform: rotate(var(--r, 0deg));
+    box-shadow: inset 0 0 0 100cqw rgba(0, 0, 0, .02);
+  }
+  .torn { padding: 1.8cqw 5cqw; font-size: 5.6cqw; line-height: 1.25; white-space: nowrap; }
+
+  /* ---------- motion, on twos ---------- */
+  .scene [class*="in-"] { animation-timing-function: steps(1, end); animation-fill-mode: both; }
+  /* slide in from the left / right edge, 6 held frames */
+  @keyframes in-left {
+    0% { transform: translate(-130cqw, 2cqh) rotate(-9deg); }
+    16.6% { transform: translate(-78cqw, 1.4cqh) rotate(-7deg); }
+    33.3% { transform: translate(-38cqw, .7cqh) rotate(-5deg); }
+    50% { transform: translate(-12cqw, .2cqh) rotate(calc(var(--r) - 2deg)); }
+    66.6% { transform: translate(-2cqw, 0) rotate(calc(var(--r) - .6deg)); }
+    83.3% { transform: translate(.4cqw, 0) rotate(var(--r)); }
+    100% { transform: translate(0, 0) rotate(var(--r)); }
+  }
+  @keyframes in-right {
+    0% { transform: translate(130cqw, -2cqh) rotate(9deg); }
+    16.6% { transform: translate(74cqw, -1.2cqh) rotate(6deg); }
+    33.3% { transform: translate(34cqw, -.5cqh) rotate(4deg); }
+    50% { transform: translate(10cqw, 0) rotate(calc(var(--r) + 2deg)); }
+    66.6% { transform: translate(1.6cqw, 0) rotate(calc(var(--r) + .5deg)); }
+    83.3% { transform: translate(-.3cqw, 0) rotate(var(--r)); }
+    100% { transform: translate(0, 0) rotate(var(--r)); }
+  }
+  /* dropped from above: the shadow is long and soft while it's in the air, tight once it lands */
+  @keyframes in-drop {
+    0% { transform: translate(-4cqw, -95cqh) rotate(-14deg) scale(1.1); filter: drop-shadow(5cqw 7cqw 3cqw rgba(0, 0, 0, .2)); }
+    14% { transform: translate(-3cqw, -58cqh) rotate(-9deg) scale(1.08); filter: drop-shadow(4.5cqw 6.5cqw 3cqw rgba(0, 0, 0, .22)); }
+    28% { transform: translate(-1.5cqw, -27cqh) rotate(-3deg) scale(1.06); filter: drop-shadow(4cqw 6cqw 2.6cqw rgba(0, 0, 0, .25)); }
+    42% { transform: translate(-.5cqw, -8cqh) rotate(2deg) scale(1.03); filter: drop-shadow(2.4cqw 3.6cqw 1.6cqw rgba(0, 0, 0, .32)); }
+    57% { transform: translate(.4cqw, .6cqh) rotate(7deg) scale(1); filter: drop-shadow(.5cqw .8cqw .35cqw rgba(0, 0, 0, .42)); }
+    71% { transform: translate(.2cqw, -.4cqh) rotate(5.5deg); filter: drop-shadow(.8cqw 1.2cqw .5cqw rgba(0, 0, 0, .38)); }
+    86% { transform: translate(0, 0) rotate(var(--r)); filter: drop-shadow(.5cqw .8cqw .35cqw rgba(0, 0, 0, .42)); }
+    100% { transform: translate(0, 0) rotate(var(--r)); filter: drop-shadow(.5cqw .8cqw .35cqw rgba(0, 0, 0, .42)); }
+  }
+  /* tape pressed down: held above for a frame (bigger, lighter), then stuck */
+  @keyframes in-tape {
+    0% { transform: translate(-1cqw, -1.4cqh) rotate(calc(var(--r) - 5deg)) scale(1.18); opacity: .7; }
+    50% { transform: translate(-.3cqw, -.3cqh) rotate(calc(var(--r) - 1deg)) scale(1.05); opacity: .95; }
+    100% { transform: rotate(var(--r)); opacity: 1; }
+  }
+  /* sticker slapped on */
+  @keyframes in-slap {
+    0% { transform: translate(6cqw, -6cqh) rotate(-34deg) scale(1.5); filter: drop-shadow(3cqw 5cqw 2cqw rgba(0, 0, 0, .25)); }
+    25% { transform: translate(1.5cqw, -1.2cqh) rotate(-18deg) scale(1.16); filter: drop-shadow(1.4cqw 2.2cqw 1cqw rgba(0, 0, 0, .32)); }
+    50% { transform: rotate(-10deg) scale(.98); filter: drop-shadow(.3cqw .5cqw .2cqw rgba(0, 0, 0, .45)); }
+    75%, 100% { transform: rotate(var(--r)) scale(1); filter: drop-shadow(.3cqw .5cqw .2cqw rgba(0, 0, 0, .45)); }
+  }
+
+  .step.on .in-left { animation-name: in-left; animation-duration: .58s; animation-delay: var(--d, 0s); }
+  .step.on .in-right, .clip [data-at].on .in-right { animation-name: in-right; animation-duration: .58s; animation-delay: var(--d, 0s); }
+  .clip [data-at].on .in-left { animation-name: in-left; animation-duration: .58s; animation-delay: var(--d, 0s); }
+  .step.on .in-drop { animation-name: in-drop; animation-duration: .58s; animation-delay: var(--d, 0s); }
+  .step.on .in-tape, .clip [data-at].on .in-tape { animation-name: in-tape; animation-duration: .25s; animation-delay: var(--d, .6s); }
+  .step.on .in-slap { animation-name: in-slap; animation-duration: .33s; animation-delay: var(--d, 0s); }
+
+  /* ---------- INTRO ---------- */
+  #intro .budget { left: 8cqw; top: 8cqh; --r: -2deg; }
+  #intro .budget .tape { left: -4cqw; top: 1.2cqw; --r: -62deg; --w: 9cqw; }
+
+  .bill { left: 10cqw; top: 18cqh; width: 80cqw; height: 37cqw; --r: -3.5deg; }
+  .bill .sheet {
+    position: absolute; inset: 0; --c: #d5dcc4;
+    clip-path: polygon(.4% 1.8%, 99.2% 0, 100% 97.6%, .9% 100%);
+  }
+  .bill .frame { position: absolute; inset: 2.6cqw; border: .45cqw solid #33503a; outline: .2cqw solid #33503a; outline-offset: .8cqw; }
+  .bill .top, .bill .bot { position: absolute; left: 0; right: 0; text-align: center; color: #33503a; letter-spacing: .18em; font: 3cqw/1 Georgia, Times, serif; }
+  .bill .top { top: 4.4cqw; }
+  .bill .bot { bottom: 4.2cqw; font-size: 3.3cqw; }
+  .bill .oval { position: absolute; left: 29cqw; top: 7.6cqw; width: 22cqw; height: 22cqw; border-radius: 48% 52% 50% 50% / 50% 48% 52% 50%; --c: #6f8f69; overflow: hidden; }
+  .bill .oval::before { content: ""; position: absolute; left: 6.6cqw; top: 3.6cqw; width: 8.6cqw; height: 9.4cqw; border-radius: 50%; background: var(--grain), #d5dcc4; }
+  .bill .oval::after { content: ""; position: absolute; left: 3cqw; top: 13.4cqw; width: 16cqw; height: 12cqw; border-radius: 50% 50% 0 0; background: var(--grain), #d5dcc4; }
+  .bill .five { position: absolute; width: 9cqw; height: 9cqw; border-radius: 50%; --c: #eef0e2; display: grid; place-items: center; font: bold 7cqw/1 Georgia, Times, serif; color: #33503a; }
+  .bill .five.a { left: 4.4cqw; top: 4.2cqw; transform: rotate(4deg); }
+  .bill .five.b { right: 4.8cqw; bottom: 3.6cqw; transform: rotate(-6deg); }
+  .bill .five.c { left: 4.6cqw; bottom: 3.8cqw; width: 7cqw; height: 7cqw; font-size: 5cqw; transform: rotate(-3deg); }
+  .bill .five.d { right: 5cqw; top: 4.4cqw; width: 7cqw; height: 7cqw; font-size: 5cqw; transform: rotate(7deg); }
+  .bill .tape.l { left: -5cqw; top: -1.2cqw; --r: -38deg; }
+  .bill .tape.r { right: -5cqw; top: -.4cqw; --r: 33deg; }
+
+  .box { left: 20cqw; top: 35cqh; width: 60cqw; height: 76cqw; --r: 3.5deg; }
+  .box .face { position: absolute; inset: 0; --c: #3d7a4b; clip-path: polygon(0 .6%, 99.4% 0, 100% 99.3%, .5% 100%); }
+  .box .spine { position: absolute; left: 100%; top: 1.4cqw; width: 4.4cqw; height: calc(100% - .4cqw); --c: #2a5836; clip-path: polygon(0 0, 100% 3%, 100% 100%, 0 99%); }
+  .box .diamond { position: absolute; left: 3.5cqw; top: 24cqw; width: 53cqw; height: 40cqw; --c: #e2bd45; clip-path: polygon(50.6% 0, 100% 50.8%, 49.4% 100%, .4% 49.2%); }
+  .box .disc { position: absolute; left: 17cqw; top: 31cqw; width: 26cqw; height: 26cqw; border-radius: 50%; --c: #2e4e86; display: grid; place-items: center; font: 800 21cqw/1 Futura, "Avenir Next", sans-serif; color: #f1ece0; }
+  .box .disc span { transform: translate(.4cqw, 2.6cqw) rotate(-3deg); }
+  .box .band { position: absolute; left: 11cqw; top: 33cqw; width: 38cqw; height: 6.6cqw; --c: #f1ece0; transform: rotate(-9deg); display: grid; place-items: center; font: 800 4.6cqw/1 Futura, "Avenir Next", sans-serif; letter-spacing: .28em; text-indent: .28em; color: #2f6b40; clip-path: polygon(0 10%, 100% 0, 99% 88%, 1% 100%); }
+  .box .title { position: absolute; left: 3.4cqw; right: 3cqw; top: 3.4cqw; padding: 1.8cqw 2cqw 1.4cqw; --c: #f4efe3; transform: rotate(-1.5deg); font: 8cqw/1 var(--hand); color: #1d1d1b; text-align: center; clip-path: polygon(0 3%, 100% 0, 99.2% 100%, .8% 96%); }
+  .box .title b { display: block; font-size: 8cqw; color: #a4332b; letter-spacing: .02em; }
+  .box .dev { position: absolute; left: 3.6cqw; bottom: 3cqw; font: 2.6cqw/1 var(--type); color: #f1ece0; letter-spacing: .1em; }
+  .box .genre { position: absolute; right: 4cqw; bottom: 2.8cqw; padding: .8cqw 1.4cqw; --c: #141414; font: 2.2cqw/1 Futura, "Avenir Next", sans-serif; letter-spacing: .12em; color: #e2bd45; transform: rotate(2deg); }
+  .box .tape.l { left: -6cqw; top: -1cqw; --r: -42deg; }
+  .box .tape.r { right: -7cqw; bottom: 4cqw; --r: -40deg; }
+
+  #intro .dropped { right: 6cqw; top: 81.5cqh; --r: 2.5deg; }
+  #intro .dropped .tape { right: -3.6cqw; top: -1.4cqw; --r: 58deg; --w: 9cqw; }
+  #intro .dropped small { display: block; font-size: 3.6cqw; opacity: .7; }
+
+  .knife { left: 5cqw; top: 93cqh; width: 64cqw; height: 3.6cqw; --r: -11deg; }
+  .knife .handle { position: absolute; left: 0; top: 0; width: 50cqw; height: 100%; border-radius: .6cqw 1.8cqw 1.8cqw .6cqw;
+    background: repeating-linear-gradient(90deg, transparent 0 .5cqw, rgba(0, 0, 0, .18) .5cqw .75cqw) 32cqw 0 / 14cqw 100% no-repeat,
+                linear-gradient(#e8e8e4, #9c9c98 55%, #6e6e6a); }
+  .knife .collet { position: absolute; left: 49cqw; top: -.4cqw; width: 5cqw; height: 4.4cqw; border-radius: .6cqw; background: linear-gradient(#d8d8d2, #7b7b76); }
+  .knife .blade { position: absolute; left: 53.6cqw; top: .5cqw; width: 11cqw; height: 2.6cqw; background: linear-gradient(#f2f2f0, #a9aaa8); clip-path: polygon(0 0, 100% 72%, 100% 100%, 0 100%); }
+  .scrap { --r: 0deg; transform: rotate(var(--r)); filter: drop-shadow(.3cqw .45cqw .2cqw rgba(0, 0, 0, .4)); }
+  .scrap i { display: block; width: var(--w); height: var(--h); background: var(--grain), var(--c); clip-path: var(--cp); }
+
+  /* ---------- TRAILER ---------- */
+  .clip .print { left: -2cqw; right: -2cqw; top: 33cqh; height: 34cqh; --c: #efeadb; }
+  .clip video { z-index: 1; }
+  .clip .corner { z-index: 6; }
+  .clip .corner.tl { left: -2.5cqw; top: 32cqh; --r: -24deg; }
+  .clip .corner.tr { right: -2.5cqw; top: 32.4cqh; --r: 21deg; }
+  .clip .corner.bl { left: -2cqw; top: 64.6cqh; --r: 19deg; }
+  .clip .corner.br { right: -3cqw; top: 64.2cqh; --r: -26deg; }
+  .cap { z-index: 7; }
+  .cap .tape { --w: 11cqw; }
+  .cap.c1 { left: 7cqw; top: 13cqh; --r: -2.5deg; }
+  .cap.c1 .tape { left: -4.6cqw; top: -1cqw; --r: -50deg; }
+  .cap.c2 { left: 8cqw; top: 73cqh; --r: 1.8deg; }
+  .cap.c2 .tape { right: -4.8cqw; top: -1.6cqw; --r: 40deg; }
+  .cap.c3 { right: 6cqw; top: 84cqh; --r: -1.4deg; text-align: right; }
+  .cap.c3 .tape { left: 40%; top: -2.6cqw; --r: 4deg; }
+  .cap small { display: block; font-size: 3.4cqw; opacity: .7; }
+
+  /* ---------- OUTRO ---------- */
+  #outro .head { left: 9cqw; top: 5cqh; --r: -1.5deg; font: 5.4cqw/1 var(--hand); padding: 1.6cqw 5cqw; }
+  #outro .card:not(.on) { visibility: visible; }
+  #outro .card:not(.on) .pay { visibility: hidden; }
+  .card { left: 9cqw; width: 82cqw; height: 12.2cqh; perspective: 140cqw; }
+  .card .flip { position: absolute; inset: 0; transform-style: preserve-3d; transform: rotateY(180deg) rotate(var(--r)); }
+  .card .side { position: absolute; inset: 0; backface-visibility: hidden; box-shadow: .5cqw .8cqw .5cqw rgba(0, 0, 0, .42); }
+  .card .front {
+    --c: #f5f1e6;
+    background:
+      linear-gradient(transparent 0 3.2cqh, rgba(196, 78, 70, .55) 3.2cqh 3.45cqh, transparent 3.45cqh) ,
+      repeating-linear-gradient(transparent 0 2.2cqh, rgba(110, 150, 190, .35) 2.2cqh 2.35cqh) 0 3.45cqh / 100% 100% no-repeat,
+      var(--grain), var(--fiber), var(--c);
+    display: flex; align-items: center; gap: 4cqw; padding: 0 5cqw; box-sizing: border-box;
+  }
+  .card .back { --c: var(--kraft); transform: rotateY(180deg); display: grid; place-items: center; font: 7cqw/1 var(--hand); color: rgba(60, 38, 16, .55); }
+  .card .n { font: 3.2cqw/1 var(--type); color: #a4332b; border: .3cqw solid #a4332b; border-radius: 50%; width: 7cqw; height: 7cqw; display: grid; place-items: center; flex: none; transform: rotate(-8deg); }
+  .card .t { font: 8cqw/1.05 var(--hand); color: #1d1d1b; }
+  .card .t small { display: block; font-size: 4.6cqw; color: #3d3d38; margin-top: .6cqh; }
+  .card.k1 { top: 13cqh; --r: -1.6deg; }
+  .card.k2 { top: 27cqh; left: 7cqw; --r: 1.2deg; }
+  .card.k3 { top: 41cqh; left: 10cqw; --r: -.8deg; }
+  .card.k4 { top: 55cqh; left: 7.5cqw; --r: 1.8deg; }
+  .card.k5 { top: 69cqh; left: 9.5cqw; --r: -1.2deg; }
+  @keyframes flip {
+    0% { transform: rotateY(180deg) rotate(var(--r)); }
+    14% { transform: translateY(-.8cqh) rotateY(152deg) rotate(var(--r)) scale(1.03); }
+    28% { transform: translateY(-1.4cqh) rotateY(118deg) rotate(0deg) scale(1.05); }
+    43% { transform: translateY(-1.6cqh) rotateY(78deg) rotate(0deg) scale(1.05); }
+    57% { transform: translateY(-1cqh) rotateY(40deg) rotate(calc(var(--r) * -1)) scale(1.03); }
+    71% { transform: translateY(-.3cqh) rotateY(12deg) rotate(var(--r)) scale(1.01); }
+    86%, 100% { transform: rotateY(0deg) rotate(var(--r)); }
+  }
+  .card.on .flip { animation: flip .58s steps(1, end) both; }
+
+  .sticker { position: absolute; right: -2cqw; top: -2.6cqh; width: 29cqw; height: 29cqw; --r: -7deg; z-index: 8; }
+  .sticker .dot { position: absolute; inset: 0; border-radius: 50%; --c: #d9502f; display: grid; place-content: center; text-align: center; color: #fbf3e4; box-shadow: inset 0 0 0 1.2cqw #d9502f, inset 0 0 0 1.5cqw rgba(251, 243, 228, .8); }
+  .sticker .dot b { font: 800 8.4cqw/1 Futura, "Avenir Next", sans-serif; letter-spacing: -.02em; }
+  .sticker .dot s { font: 3.2cqw/1 var(--type); opacity: .85; margin-top: .4cqh; }
+  .left { position: absolute; left: 1cqw; top: 16cqh; --r: -2deg; }
+  .left .tape { left: -4cqw; top: -1cqw; --r: -48deg; --w: 10cqw; }
+  .left b { color: #2f6b40; }
+</style>
+</head>
+<body>
+<div id="stage">
+
+  <!-- INTRO — "You've got $5 a month for games." / "And this fiver just dropped." -->
+  <section class="scene" id="intro">
+    <div class="ruler"><span>1</span><span>2</span><span>3</span><span>4</span></div>
+    <div class="diag"></div>
+    <div class="scrap" style="left: 78cqw; top: 8cqh; --r: 22deg"><i style="--w: 14cqw; --h: 2.4cqw; --c: #d5dcc4; --cp: polygon(0 20%, 100% 0, 96% 100%, 4% 80%)"></i></div>
+    <div class="scrap" style="left: 80cqw; top: 86cqh; --r: -30deg"><i style="--w: 7cqw; --h: 6cqw; --c: #e2bd45; --cp: polygon(0 0, 100% 50%, 10% 100%)"></i></div>
+    <div class="scrap" style="left: 4cqw; top: 83cqh; --r: 8deg"><i style="--w: 18cqw; --h: 1.8cqw; --c: #3d7a4b; --cp: polygon(0 0, 100% 30%, 100% 100%, 2% 70%)"></i></div>
+    <div class="knife pc"><div class="handle"></div><div class="collet"></div><div class="blade"></div></div>
+
+    <div class="step">
+      <div class="bill pc in-left">
+        <div class="sheet paper"></div>
+        <div class="frame"></div>
+        <div class="top">GAMING BUDGET</div>
+        <div class="bot">FIVE DOLLARS</div>
+        <div class="oval paper"></div>
+        <div class="five paper a">5</div><div class="five paper b">5</div>
+        <div class="five paper c">5</div><div class="five paper d">5</div>
+        <div class="tape l in-tape" style="--d: .62s"></div>
+        <div class="tape r in-tape" style="--d: .78s"></div>
+      </div>
+      <div class="budget pc in-right" style="--d: .95s">
+        <div class="torn paper">$5 a month. For games.</div>
+        <div class="tape in-tape" style="--d: 1.5s"></div>
+      </div>
+    </div>
+
+    <div class="step">
+      <div class="box pc in-drop">
+        <div class="face paper"></div>
+        <div class="spine paper"></div>
+        <div class="diamond paper"></div>
+        <div class="disc paper"><span>4</span></div>
+        <div class="band paper">BEFORE</div>
+        <div class="title paper">Brazilian Drug<br>Dealer</div>
+        <div class="dev">JOEVENO</div>
+        <div class="genre paper">BOOMER SHOOTER</div>
+        <div class="tape l in-tape" style="--d: .62s"></div>
+        <div class="tape r in-tape" style="--d: .78s"></div>
+      </div>
+      <div class="dropped pc in-right" style="--d: .9s">
+        <div class="torn paper">Just dropped.<small>Sep 16 · $4.49</small></div>
+        <div class="tape in-tape" style="--d: 1.45s"></div>
+      </div>
+    </div>
+    <div class="lamp"></div>
+  </section>
+
+  <!-- TRAILER — PLACEHOLDER captions: swap in your own lines + timings (seconds from clip start). -->
+  <section class="scene clip" id="trailer">
+    <div class="ruler"><span>1</span><span>2</span><span>3</span><span>4</span></div>
+    <div class="print pc paper"></div>
+    <video id="video" src="../../trailer.mp4" preload="auto" playsinline></video>
+    <div class="tape corner tl"></div><div class="tape corner tr"></div>
+    <div class="tape corner bl"></div><div class="tape corner br"></div>
+    <div class="cap c1" data-at="0.3">
+      <div class="pc in-left"><div class="torn paper">Quake engine. The real one.</div></div>
+      <div class="tape in-tape" style="--d: .55s"></div>
+    </div>
+    <div class="cap c2" data-at="3.3">
+      <div class="pc in-left"><div class="torn paper">Movement: "really well<br>balanced."<small>— a Steam review</small></div></div>
+      <div class="tape in-tape" style="--d: .55s"></div>
+    </div>
+    <div class="cap c3" data-at="6.6">
+      <div class="pc in-right"><div class="torn paper">24 hrs logged<br>on launch day.</div></div>
+      <div class="tape in-tape" style="--d: .55s"></div>
+    </div>
+    <div class="lamp"></div>
+  </section>
+
+  <!-- OUTRO — "Go to Steam. Search '…'. Wishlist it, cart it, and for $4.49 buy it." -->
+  <section class="scene" id="outro">
+    <div class="ruler"><span>1</span><span>2</span><span>3</span><span>4</span></div>
+    <div class="diag"></div>
+    <div class="head pc paper" style="--r: -1.5deg">How to spend a fiver:</div>
+    <div class="step card k1"><div class="flip"><div class="side back paper">1</div><div class="side front paper"><span class="n">01</span><span class="t">Go to Steam.</span></div></div></div>
+    <div class="step card k2"><div class="flip"><div class="side back paper">2</div><div class="side front paper"><span class="n">02</span><span class="t">Search<small>"Brazilian Drug Dealer Before 4"</small></span></div></div></div>
+    <div class="step card k3"><div class="flip"><div class="side back paper">3</div><div class="side front paper"><span class="n">03</span><span class="t">Wishlist it.</span></div></div></div>
+    <div class="step card k4"><div class="flip"><div class="side back paper">4</div><div class="side front paper"><span class="n">04</span><span class="t">Cart it.</span></div></div></div>
+    <div class="step card k5">
+      <div class="flip"><div class="side back paper">5</div><div class="side front paper"><span class="n">05</span><span class="t">Buy it.</span></div></div>
+      <div class="pay sticker in-slap" style="--d: .7s"><div class="dot paper"><b>$4.49</b><s>was $4.99</s></div></div>
+      <div class="pay left pc in-left" style="--d: 1.05s">
+        <div class="torn paper">Budget left: <b>$0.51</b></div>
+      </div>
+    </div>
+    <div class="lamp"></div>
+  </section>
+
+</div>
+<script>
+  // Setup only: give every .torn label its own ragged left/right edges (deterministic, so reloads match).
+  (() => {
+    let seed = 7;
+    const r = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
+    for (const el of document.querySelectorAll(".torn")) {
+      const n = 9, L = [], R = [];
+      for (let i = 0; i <= n; i++) {
+        const y = (i / n) * 100;
+        L.push(`${(r() * 1.3).toFixed(2)}cqw ${y.toFixed(1)}%`);
+        R.push(`calc(100% - ${(r() * 1.3).toFixed(2)}cqw) ${y.toFixed(1)}%`);
+      }
+      el.style.clipPath = `polygon(${[...L, ...R.reverse()].join(",")})`;
+    }
+  })();
+</script>
+<script src="deck.js"></script>
+</body>
+</html>

@@ -1,0 +1,129 @@
+{
+  "steam_id": 645860,
+  "title": "Spartan VR",
+  "release_date": "Sep 17, 2026",
+  "developers": [
+    "Immergity"
+  ],
+  "publishers": [
+    "Immergity"
+  ],
+  "contact": {
+    "support_email": "team@immergity.com",
+    "support_url": null,
+    "website": null
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 499,
+    "final_price_usd_cents": 334,
+    "discount_percent": 33,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "Built exclusively for VR. The game puts you in the midst of ancient Greek myths! Become a true Greek hero and fight in real time with swords, shields and spears against legendary Hades's creatures!",
+    "about": "<span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/645860/extras/13463c8addfbe647ed13b625e582cfd9.poster.avif?t=1789670540\" width=640 height=360 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/645860/extras/13463c8addfbe647ed13b625e582cfd9.webm?t=1789670540\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/645860/extras/13463c8addfbe647ed13b625e582cfd9.mp4?t=1789670540\" type=\"video/mp4\"></video></span><br><br><i><strong>With your shield or on it!</strong></i><h2 class=\"bb_tag\" >Gameplay features</h2><ul class=\"bb_ul\"><li>An exciting adventure you will never forget!<br></li><li>Epic, brutal and immersive melee combat!<br></li><li>Block, parry, stab, slice, throw spear and use magic!<br></li><li>Put on the Sandals of Hermes and fly like a bird!<br></li><li>Explore an awesome ancient world in VR with your HTC Vive or Oculus Rift!</li></ul><h2 class=\"bb_tag\" >Story</h2><br>Are you ready to become a Spartan in the world of Ancient Greece? Have you ever wanted to feel what it's like to be in the shoes of legendary Greek heroes?  Spartan VR beckons you to rise to the challenge, sharpen your spears and fight to the end!<br><br>Waking up in the hold of your own ship in shackles and armed with magical artifacts of Hermes, you will under his patronage undergo a series of tests and save the little that survived in the battle of the Titans."
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/645860/header.jpg?t=1789670540",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/645860/ss_440bfab37a4649d3c0f826afbeb219d61a00c42c.1920x1080.jpg?t=1789670540",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/645860/ss_b08551d908b98a27c92993929ff2f42491e89a93.1920x1080.jpg?t=1789670540",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/645860/ss_08ad573a10c8d92d3b2b86d8adeeee6b0949c999.1920x1080.jpg?t=1789670540",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/645860/ss_98db28d3cac49b14f246724422cdc228fce75207.1920x1080.jpg?t=1789670540",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/645860/ss_8dcb9aed590bed292188e19b6fcf21ee27fa4796.1920x1080.jpg?t=1789670540",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/645860/ss_4c84f10612bd1e2fe8dbd80625e2cb9be3eb99ef.1920x1080.jpg?t=1789670540"
+    ],
+    "trailers": [
+      {
+        "name": "Spartan VR - First Official Trailer",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/645860/110745/cc6035cf9cf16ae5119b2d8de98a8f75d454d835/1751123686/dash_h264.mpd?t=1500040950",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256688730/movie.293x165.jpg?t=1500040950"
+      },
+      {
+        "name": "Spartan VR - Beta Gameplay",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/645860/118125/0fbc1f11654948232d617401d9ab27f1e04425fb/1751123686/dash_h264.mpd?t=1502692606",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256692775/movie.293x165.jpg?t=1502692606"
+      }
+    ]
+  },
+  "genres": [
+    "Action",
+    "Adventure",
+    "RPG"
+  ],
+  "tags": {
+    "Adventure": 25,
+    "Action": 24,
+    "RPG": 23,
+    "Violent": 23,
+    "Early Access": 20,
+    "VR": 15
+  },
+  "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+  },
+  "controller_support": null,
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [],
+    "notes": null
+  },
+  "required_age": "13",
+  "dlc_count": 0,
+  "reviews": {
+    "total_reviews": 9,
+    "total_positive": 6,
+    "total_negative": 3,
+    "review_score_desc": "9 user reviews",
+    "sample": [
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 607,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "xxadonisxx",
+        "reviewer_profile_url": "https://steamcommunity.com/id/xxadonisxx/",
+        "text": "Spartan VR is a virtual reality action game built around the fantasy of becoming a warrior in a world inspired by Ancient Greek mythology. Developed and published by Immergity, it was created specifically for VR and places physical interaction at the center of the experience. Instead of relying on conventional button-driven combat, players swing weapons, defend themselves with a shield, throw spears, and use supernatural abilities through motion controls. It is an ambitious concept, especially considering its 2017 origins, although the final experience feels more like a compact showcase of early VR combat ideas than a fully developed mythological epic.\n\nThe adventure begins with the player awakening in chains aboard a ship before becoming connected to Hermes and his magical artifacts. From there, the story provides an excuse to travel through mythological environments, complete trials, and battle various enemies. The narrative is relatively straightforward and does not attempt the elaborate storytelling or character development of a traditional role-playing game. Instead, Greek mythology supplies the atmosphere and gives context to the weapons, powers, creatures, and locations encountered throughout the campaign.\n\nMelee combat is the main attraction. Swords can be physically swung and thrust toward opponents, while shields allow players to protect themselves against incoming attacks. Spears introduce a ranged option because they can be thrown, and magical powers add another layer beyond ordinary weapon fighting. There is satisfaction in successfully defending against an enemy before immediately retaliating with a physical strike. The system is accessible enough to understand quickly, but it also encourages players to move their bodies rather than simply stand still and press controller buttons.\n\nOne of the more memorable mechanics involves the Sandals of Hermes, which provide the ability to fly. Movement through the air complements the supernatural theme and gives the game an identity beyond being another VR sword-fighting arena. Combining aerial movement with conventional weapons and magical abilities creates moments where Spartan VR delivers the heroic power fantasy promised by its setting. There is considerable imagination behind these mechanics even when their implementation does not always have the polish necessary to make them completely convincing.\n\nIts age becomes much more apparent in the overall presentation. Character animations, environmental detail, enemy behavior, and physical interactions are noticeably simpler than those found in newer VR titles. Combat can become repetitive once the novelty of physically swinging weapons begins to fade, while encounters do not always provide enough tactical variety to sustain the concept over extended sessions. The environments establish an appropriate mythological atmosphere but generally lack the density and interactivity that modern VR players may expect.\n\nThe game's history as an Early Access project is also important when setting expectations. Its foundation contains several promising concepts, including multiple locations, arena-style combat, different weapons, magic, and unusual traversal mechanics. However, the experience retains the feeling of a project whose ideas were larger than its eventual scope. There is enjoyable material here, but players expecting a substantial campaign filled with exploration, progression systems, sophisticated physics, and numerous enemy types are likely to find it limited.\n\nSpartan VR was designed for PC virtual reality hardware and requires tracked VR controllers for its core interactions. Standing and room-scale play fit the physical nature of the combat particularly well. The hardware requirements are modest compared with current PC standards, but owning an appropriate PC VR headset and controller setup remains essential. Steam Deck compatibility should therefore be considered unsupported for practical purposes. The Steam Deck itself cannot provide the tracked VR headset and motion-controller environment the game requires, so this is not a title intended for normal handheld Deck play.\n\nAdditional features include Steam achievements, statistics, and leaderboards, giving completion-focused players some extra objectives beyond simply finishing encounters. Multiple interface languages are available, while English also receives broader audio and subtitle support. These features are welcome, although they remain secondary to the physical VR combat that defines the entire experience.\n\nSpartan VR works best when approached as a product of the earlier period of consumer virtual reality. Its greatest strength is the immediate pleasure of stepping into a mythological warrior fantasy, raising a shield, swinging a sword, hurling a spear, using magical abilities, and eventually taking flight. Its weaknesses come from limited depth, dated visuals, repetitive encounters, and an overall lack of refinement compared with later VR action games. The underlying ideas are often more impressive than their execution.\n\nFor players fascinated by Greek mythology or curious about older PC VR experiments, there is still some entertainment to discover. The combination of physical melee combat and supernatural abilities gives it personality, and flying with the powers of Hermes remains an interesting addition. It simply never develops those ingredients into the expansive adventure they could have supported. As a short VR curiosity it has charm, but as a complete action-adventure it leaves considerable room for improvement.\n\nRating: 6/10"
+      },
+      {
+        "voted_up": false,
+        "playtime_at_review_minutes": 46,
+        "written_during_early_access": true,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "i hate blood in vr not optional",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561198113578585/",
+        "text": "i will change my review if the situation change but this game is again a bloody game not for every players \nand there is no story , no tutorial , we arrive in a landscape greece and we can select different stones \nit is the four stage of the game , the goad is to do a blood bath with the same minotaur models as waves just their weapons change as army some and after medusa appears or a  nuber of medusas but we can stay in front her without to be transfomed in stone , just need to run to dodge her attack stone she does with hair \ni can not speak of the magic hermes flying shoes the description speak  i have seen this but but the boat stage is just the same waves as before but on a boat and same for the others levels \nthe fight system is great and the arms enough long to give the impression we have a body but the enemy never do a parry of our attack so the only way to do a sword strike their weapon is to go back and strike directly on their weapon before they attack so the colision system is great but not really used \nthe medusa models are great but to have fun we need to imagine if we see his glance we would be transform in stone so i have had fun to hide me behind my shield and try to not see her but of course it is just in my imagination so it stay disapointed since if we are really in front medusa and in front his glance nothing happen \nwe can move free with a free locomotion added since the first update of the game and the only update since the release \nand since 2017 i have not seen a new answer of the developpers they read but does not answer to my own question too\nso to resume this game with his great models (particulary medusa) his great fight system and colision , and levels design  could be a wonder but with no option for blood wich fall all the time in front of your face as soon you strike a minotaure , no medusa stone eyes power when we are in front her and no story ,no tutorial , no various enemies , no follow on the game (only one update ) Spartan VR stays really disapointed ... it is with a Pinching  i must say i can not recommend for instance..."
+      },
+      {
+        "voted_up": false,
+        "playtime_at_review_minutes": 26,
+        "written_during_early_access": true,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "Hoofster Pony",
+        "reviewer_profile_url": "https://steamcommunity.com/id/hoofsterpony/",
+        "text": "What I write for this review is the experiance I had with the game, everybody will experiance things differently. This is my honest review if you don't like it well tough. Also no game is safe from a review wether its early access or full release. Now onto the review.\n\n\nI bought Spartan VR for one thing, to be a spartan warrior like from 300. Getting to play as of Greek's feared warrior around the 500 BC area. That is the Spartan I thought I was going to play as but instead I am playing Ephialtes of Trachis who can't do crap. Here is why\n\n1.  Your arm's are not postioned in the same spot as they are in real life.\n2. The weapons are not even close to Greek history of the sword & sheild. The spear was close enought but you can only throw it, can't use it as a stab weapon.\n3. The graphic setting don't work, I set it to the highest it can go & nothing changed.\n4. The diffculty setting are the same as well, all enemies are the same, attack the same. I didn't see a differance in their skill.\n5. There are only 4 locations to choose from, 3 husge rooms & 1 ship.\n6.  The game starts just as soon you pick something up wether its a sheild, spear or a sword, once you pick up an item the enemies spawn in.\n7. There is no tourtrial on why your arm gems glow (to find out they are some time of power up or something).\n8. If you use locomotion, you will get stuck in places that you can't walk out of, you hace to reset the game.\n9. The ship sheilds, you hold them from the edge instead your being in sleave of the sheild.\n10. \n\nThe main issue with this game is that it's been out since August 25 2017 & there has been nothing new added. The last update was August 3rd, 2017 & that was for adding motion mode, weapon holding fixed, new sound affects & weapon texture/bug fixes. Again that was August 3rd, 2017 its now September 21st 2018. The game been out for 1 year 1month and little has been done to it. The store videos are a 95% mis-leading. The only truth to them is weapons, location but you can't explore what you saw in the videos & creatures you fight. \n\nI know what your thinking \"maybe the developer had other games to take care of as well\" well Immergity only has two games. Spartan VR & AI Rebellion VR which was released April 18 2017. So in 4 months after Spartan VR was released Immergity released  AI Rebellion VR. What was not a surprise was I couldn't find a single update for  AI Rebellion VR, so ether the develoiper didn't release the info or just didn't do any. \n\nSpartan VR gets a 3/10, what brutally murders this game with a volley of arrows that block out the sun is that the developer have not done a dang thing to Spartan VR. I wanted Spartan VR to be good, game where you can play as a Spartan, cutting climbs off, fight huge battles but honestly Gladius does a good job on that area aspect & has the right weapons that the Spartans used in 500 BC. \n\nThat's the Pony review for Spartan VR."
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 19,
+        "written_during_early_access": true,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "Stewbacca",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561198040643861/",
+        "text": "This is a fun game, but it is not quite worth the money. There are many things that need to be fixed or added before it comes out of early access. First off, I use an oculus rift with the oculus touch controllers. The virtual hands seem to be lined up for vive controllers, so when I hold a weapon it is at an awkward angle, and I have to bend my wrists in a weird way in order for my attacks to be effective. Also, I am new to VR and haven't gotten around to getting a third sensor for my play area, so when I turn around, my body blocks my sensors's view of the controllers. This game has no way to turn around using the controllers, so this is problematic. Finally, there are only two types of enemies; minotaurs and gorgons. Fighting becomes very repetitive very fast. Oh, and also you can't parry with a sword. You need a shield. I came looking for a cheap hack n slash as a new vr user, and this was pretty much what I was looking for. I look forward to seeing improvements from the developers."
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 320,
+        "written_during_early_access": true,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "Pymposter",
+        "reviewer_profile_url": "https://steamcommunity.com/id/realrichardpym/",
+        "text": "A cool game with a great potential! Interesting picturesque areas. I like Gorgons and Minotaurs, but I want more types of enemies. I saw skeletons in achievements hope there are coming soon."
+      }
+    ]
+  }
+}

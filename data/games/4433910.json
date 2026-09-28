@@ -1,0 +1,117 @@
+{
+  "steam_id": 4433910,
+  "title": "CITADEL",
+  "release_date": "Sep 21, 2026",
+  "developers": [
+    "Liam Atkinson"
+  ],
+  "publishers": [
+    "Liam Atkinson"
+  ],
+  "contact": {
+    "support_email": "dev@citadel-game.com",
+    "support_url": "https://citadel-game.com/contact/",
+    "website": "https://citadel-game.com"
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 499,
+    "final_price_usd_cents": 424,
+    "discount_percent": 15,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "Awake from your slumber and venture out to the mighty CITADEL.",
+    "about": "<h2 class=\"bb_tag\" ><i>Light. </i>  <br><i>Brilliant, white light scatters across the surface of the primordial solution suspending my body. </i>  </h2><p class=\"bb_paragraph\" > </p><p class=\"bb_paragraph\" > </p><p class=\"bb_paragraph\" >You awake suspended in a warm, primordial soup with no idea who or where you are. </p><p class=\"bb_paragraph\" > </p><p class=\"bb_paragraph\" > <span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4433910/extras/445f0f036df2c6aa169e173dca99a635.poster.avif?t=1790002898\" width=656 height=318 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4433910/extras/445f0f036df2c6aa169e173dca99a635.webm?t=1790002898\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4433910/extras/445f0f036df2c6aa169e173dca99a635.mp4?t=1790002898\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" > </p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >Breaking free from your watery dwelling, you find yourself in a secluded valley with no sign of life. </p><p class=\"bb_paragraph\" > </p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4433910/extras/7c608f3bf44dca574dbf3c2934b5c800.poster.avif?t=1790002898\" width=656 height=318 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4433910/extras/7c608f3bf44dca574dbf3c2934b5c800.webm?t=1790002898\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4433910/extras/7c608f3bf44dca574dbf3c2934b5c800.mp4?t=1790002898\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" > </p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >A path stretches out before you, illuminating three mysterious buildings and a giant looming tower. </p><p class=\"bb_paragraph\" > </p><p class=\"bb_paragraph\" > <span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4433910/extras/d8101d7d68e881416d34b57c04afa2be.poster.avif?t=1790002898\" width=656 height=318 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4433910/extras/d8101d7d68e881416d34b57c04afa2be.webm?t=1790002898\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4433910/extras/d8101d7d68e881416d34b57c04afa2be.mp4?t=1790002898\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" > </p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >Filled with an unshakeable curiosity, you venture out to the mighty CITADEL to discover the answers to your existence.</p><p class=\"bb_paragraph\" > </p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><picture><source srcset=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4433910/extras/21930fc42a2b513f585b60fc10d1d8f2.webp?t=1790002898\"><img src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4433910/extras/21930fc42a2b513f585b60fc10d1d8f2.poster.avif?t=1790002898\" class=\"bb_img\" width=656 height=319 /></picture></span> </p><p class=\"bb_paragraph\" > </p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >Keep the future in mind as your stumble ahead into the darkness...  </p><p class=\"bb_paragraph\" > </p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline crossorigin=\"anonymous\" poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4433910/extras/0260ca13885268a73c5cf82349fa2488.poster.avif?t=1790002898\" width=656 height=319 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4433910/extras/0260ca13885268a73c5cf82349fa2488.mp4?t=1790002898\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >CITADEL is a philosophical sci-fi visual novel that explores ideas of  morality and existential discovery.<br>It focuses on meaningful choices, heavy atmosphere and mystery.</p><p class=\"bb_paragraph\" ></p><h2 class=\"bb_tag\" ><strong>Key Features:</strong></h2><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" ><strong>Philosophical narrative</strong> – A story-rich tale full of secrets</p></li><li><p class=\"bb_paragraph\" ><strong>Unique art style </strong>– Using stylised &quot;greenscale&quot; pixel art graphics</p></li><li><p class=\"bb_paragraph\" ><strong>Interactivity </strong>–<strong> </strong>Choices that make you think</p></li><li><p class=\"bb_paragraph\" ><strong>Atmosphere</strong> – Heavy atmospheric environments with evocative prose</p></li><li><p class=\"bb_paragraph\" ><strong>Original soundtrack</strong> – Hand-crafted by yours truly</p></li><li><p class=\"bb_paragraph\" ><strong>Multiple Endings </strong>– Replay to find them all<br><br></p></li></ul>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4433910/f0f65a5f7e88d76db873326b35d1eba6b635d9c3/header.jpg?t=1790002898",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4433910/953944429bace0c2a1cbef2da7dc3f9f005be03a/ss_953944429bace0c2a1cbef2da7dc3f9f005be03a.1920x1080.jpg?t=1790002898",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4433910/900cd67deecbcbfded7d4830428100254328f7a7/ss_900cd67deecbcbfded7d4830428100254328f7a7.1920x1080.jpg?t=1790002898",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4433910/cd3798fcde0b19f8f9f00981eff97d77c0ccde9d/ss_cd3798fcde0b19f8f9f00981eff97d77c0ccde9d.1920x1080.jpg?t=1790002898",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4433910/4baf3283e38cf79badadb342bee5f156c7119e3f/ss_4baf3283e38cf79badadb342bee5f156c7119e3f.1920x1080.jpg?t=1790002898",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4433910/31633a3ed8a1e339a81cd9d8ffaa3c002467a7e9/ss_31633a3ed8a1e339a81cd9d8ffaa3c002467a7e9.1920x1080.jpg?t=1790002898"
+    ],
+    "trailers": [
+      {
+        "name": "Announcement Trailer",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/4433910/1077451677/a209c20df5d4cf3cb3c64423d02154f57388cfa4/1788853088/dash_h264.mpd?t=1788853299",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257287928/02a6f8bc4967f86bed05b1f6b6ba6532587e416f/movie_600x337.jpg?t=1788853299"
+      }
+    ]
+  },
+  "genres": [
+    "Adventure",
+    "Indie"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": true,
+    "linux": true
+  },
+  "controller_support": "full",
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [
+      5
+    ],
+    "notes": "This Game may contain content not appropriate for all ages, including: Violence and Disturbing or Unsettling Imagery"
+  },
+  "required_age": 0,
+  "dlc_count": 0,
+  "reviews": {
+    "total_reviews": 11,
+    "total_positive": 11,
+    "total_negative": 0,
+    "review_score_desc": "Positive",
+    "sample": [
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 85,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "JPose",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561198634916647/",
+        "text": "Good game."
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 89,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "pearl",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561198637032167/",
+        "text": "art is fantastic and the music is also rlly nice"
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 66,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "GUAttack",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561198636717144/",
+        "text": "Very immersive, cool visual style and story!"
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 72,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "Sir Viche",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561198638536895/",
+        "text": "A short but memorable journey that can be completed in an afternoon. Excited to see where the dev goes next!"
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 122,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "blazerace23",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561198636794446/",
+        "text": "A short but overall enjoyable experience. \n\nPROS:\n- Very atmospheric, particularly at the the start. Sound design and limited color palette really helped with immersion.\n- Interesting ethical dilemmas. Found myself thinking for a good while about some of these.\n- Sci-fi elements. Worldbuilding towards the end was quite interesting.\n- Music. Really liked some of the later tracks.\n\nCONS:\n- Overexplaining. Some of the writing feels like it tends to \"tell\" rather than \"show\". \n- Choices. Would have liked to see a bit more variety in terms of content. One particular moment towards the end felt underexplored.\n\nOVERALL SCORE:\n7/10"
+      }
+    ]
+  }
+}

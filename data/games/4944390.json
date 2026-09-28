@@ -1,0 +1,72 @@
+{
+  "steam_id": 4944390,
+  "title": "Farther West",
+  "release_date": "Sep 16, 2026",
+  "developers": [
+    "福州玄一智能科技有限公司"
+  ],
+  "publishers": [
+    "福州玄一智能科技有限公司"
+  ],
+  "contact": {
+    "support_email": "18905022083@163.com",
+    "support_url": null,
+    "website": null
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 399,
+    "final_price_usd_cents": 239,
+    "discount_percent": 40,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "Farther West is a Roguelite hack-and-slash set in Journey to the West. Slay hordes of demons, unlock maps and heroes like Sun Wukong, and defeat bosses by finding their weaknesses. Attacks cause dismemberment and elemental explosions. Some dialogue may offend.",
+    "about": "<p class=\"bb_paragraph\" ><strong>Farther West</strong> is a Roguelike hack-and-slash game set in the world of <i>Journey to the West</i>. Players take on the role of a fated scripture pilgrim, embarking on a perilous westward journey through a realm where gods and buddhas have fallen into chaos and demons run rampant. Cut through relentless swarms of divine and demonic foes, all in search of the ever-elusive Lingshan — the sacred mountain that remains forever out of reach.</p><p class=\"bb_paragraph\" >Every run is a fresh trial. Earn rewards from each stage to steadily unlock new maps such as the Flaming Mountains, the Spider Silk Cave, and the Lesser Thunderclap Temple, as well as a roster of distinct heroes like Sun Wukong, Zhu Bajie, and the White Dragon Horse, each equipped with their own signature abilities.</p><p class=\"bb_paragraph\" >A mighty demon king awaits at the end of every stage. Defeating them is never a matter of brute force alone — you must study their attack patterns, exploit the environment and mystical treasures, and discover the one true strategy that can bring them down.</p><p class=\"bb_paragraph\" >Unleash devastating immortal arts, divine powers, and legendary weapons to mow down waves of monstrous enemies. Attacks deliver spectacular knockbacks, shattering impacts, and elemental explosions. Defeated demons may be dismembered, torn apart, or reduced to dust and ashes.</p><p class=\"bb_paragraph\" >Some dialogue from characters and demon kings may contain arrogant, provocative, or contemptuous language.</p>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4944390/7416f6c1a99d7ad7d06b6854ce30fadab15906c0/header.jpg?t=1789898511",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4944390/3cbd7cb82b960f755e372ce4b162a0799042e6e1/ss_3cbd7cb82b960f755e372ce4b162a0799042e6e1.1920x1080.jpg?t=1789898511",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4944390/737565e27bbb4953d13895e8cda59105df5a05bf/ss_737565e27bbb4953d13895e8cda59105df5a05bf.1920x1080.jpg?t=1789898511",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4944390/f7733ad279c16c7b81e0ee6c56bda3e1b5d858df/ss_f7733ad279c16c7b81e0ee6c56bda3e1b5d858df.1920x1080.jpg?t=1789898511",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4944390/8ed172799f5fd62c88ec0bec242e19ec486af2ee/ss_8ed172799f5fd62c88ec0bec242e19ec486af2ee.1920x1080.jpg?t=1789898511",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4944390/25fe55a787825bef8aad315fd9886c6a8b628253/ss_25fe55a787825bef8aad315fd9886c6a8b628253.1920x1080.jpg?t=1789898511",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4944390/215945a3bfa412d1cb4d67ed948e2e72bb345024/ss_215945a3bfa412d1cb4d67ed948e2e72bb345024.1920x1080.jpg?t=1789898511"
+    ],
+    "trailers": [
+      {
+        "name": "《灵山未至》真机实录",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/4944390/143330891/caed83e7793afb3afc7c1f95c3a0b73099725592/1789028352/dash_h264.mpd?t=1789029375",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257421630/213d7b9558ba4c075399e507f1344ceaa1fd8fd5/movie_600x337.jpg?t=1789029375"
+      }
+    ]
+  },
+  "genres": [
+    "Action",
+    "Adventure",
+    "RPG",
+    "Strategy"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+  },
+  "controller_support": null,
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [],
+    "notes": null
+  },
+  "required_age": 0,
+  "dlc_count": 0,
+  "reviews": {
+    "total_reviews": 0,
+    "total_positive": 0,
+    "total_negative": 0,
+    "review_score_desc": "No user reviews",
+    "sample": []
+  }
+}

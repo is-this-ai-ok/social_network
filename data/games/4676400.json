@@ -1,0 +1,78 @@
+{
+  "steam_id": 4676400,
+  "title": "Mom, I'm Really Learning English",
+  "release_date": "Sep 11, 2026",
+  "developers": [
+    "MiracleHeart Studio"
+  ],
+  "publishers": [
+    "MiracleHeart Studio"
+  ],
+  "contact": {
+    "support_email": "ezrealni97@gmail.com",
+    "support_url": null,
+    "website": null
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 399,
+    "final_price_usd_cents": 399,
+    "discount_percent": 0,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "*Mom, I Am Really Learning English* is a combat card game designed specifically for college-level English learners. In the game, you take on the role of a student at a magic academy, where every English word transforms into a female warrior card to form your deck.",
+    "about": "<h2 class=\"bb_tag\" >About This Game</h2><p class=\"bb_paragraph\" ><strong>Mom, I’m Really Learning  English </strong>is a single-player, turn-based learning card battle game designed for players who are studying College English Test Band 4 and Band 6 vocabulary. The game integrates English words, phrases, definitions, and example sentences into the card battle process, allowing players to repeatedly encounter vocabulary while building decks, summoning characters, using skills, and completing battles.</p><h2 class=\"bb_tag\" >Gameplay</h2><p class=\"bb_paragraph\" >The game uses a turn-based card battle system. Both the player and the enemy have their own HP and battle zones. Each turn, the player can choose a card from their hand and place it into a battle position, or use a magic card to influence the battlefield.</p><p class=\"bb_paragraph\" >Characters summoned onto the battlefield will automatically attack the opposing position:</p><p class=\"bb_paragraph\" >If there is an enemy card in the opposing position, the two cards will battle each other.<br>If the opposing position is empty, the character will attack the enemy directly.</p><p class=\"bb_paragraph\" >Players need to choose the right way to play their cards based on current resources, card costs, positioning, the enemy board, and skill effects. Defeating the enemy’s main body wins the battle.</p><h2 class=\"bb_tag\" >Word Cards</h2><p class=\"bb_paragraph\" >Each character card in the game corresponds to an English word. Cards display the word, Chinese definition, example sentence, cost, attack, HP, and skill description. Different words are designed as different types of characters and abilities according to their meanings and parts of speech.</p><p class=\"bb_paragraph\" >For example, words with offensive meanings may be designed as high-attack characters, while words related to recovery, protection, or support may correspond to healing, defense, or resource-based skills. As players repeatedly view, draw, and use these cards, they will continue to encounter the related vocabulary information.</p><h2 class=\"bb_tag\" >Card Types and Skills</h2><p class=\"bb_paragraph\" >The current version includes a variety of card effects, covering offense, defense, healing, control, resource generation, and special triggers. Some cards can attack multiple targets, some can restore HP, and some can trigger extra effects when they die, defeat an enemy, or receive damage.</p><p class=\"bb_paragraph\" >The game also includes part-of-speech-based design. Cards with different parts of speech have different roles in battle. For example, verb cards tend to focus more on action and offense, adverb cards tend to provide enhancement effects, while other types of cards take on defensive, healing, control, or resource-related roles.</p><h2 class=\"bb_tag\" >Launch Version Content</h2><p class=\"bb_paragraph\" >Single-player turn-based card battle system</p><p class=\"bb_paragraph\" >Card designs based on English word meanings</p><p class=\"bb_paragraph\" >SSR-style card gacha system; audio playback for words and example sentences</p><p class=\"bb_paragraph\" >Gallery featuring over a thousand unique cards depicting beautiful women</p><p class=\"bb_paragraph\" >Unique card characteristics driven by randomized attributes, effects based on parts of speech, and combinations of over twenty different skills</p><p class=\"bb_paragraph\" >Vocabulary content aligned with CET-4 and CET-6 standards</p><p class=\"bb_paragraph\" >Magic academy-themed character and environment art</p><p class=\"bb_paragraph\" >Player-created card editor allowing input of words, example sentences, and images; generate custom vocabulary cards with a single click</p><h2 class=\"bb_tag\" >Game Goal</h2><p class=\"bb_paragraph\" >This game is not a traditional test-preparation app, nor does it promise to replace complete English exam preparation. Its goal is to provide a lighter and more feedback-driven way to encounter vocabulary.</p><p class=\"bb_paragraph\" >Players can repeatedly see words, definitions, example sentences, and skill texts during card battles. Through drawing cards, summoning characters, fighting battles, and receiving victory feedback, players can increase the frequency of their contact with English vocabulary.</p><p class=\"bb_paragraph\" >If you enjoy playing games and are also preparing for English learning, this may be a different way to begin your foreign language learning journey.</p>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4676400/9c1ba9dc03bf955516e8dea45dad1a71276279e1/header.jpg?t=1789446890",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4676400/4af7f5a22509bf0a2fad975084a7ddba75c9a9d5/ss_4af7f5a22509bf0a2fad975084a7ddba75c9a9d5.1920x1080.jpg?t=1789446890",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4676400/4d7336141fd145b63f188a20a618765c60e5ca71/ss_4d7336141fd145b63f188a20a618765c60e5ca71.1920x1080.jpg?t=1789446890",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4676400/a81f27d299282a02ca706bd1c984c9e5887a8241/ss_a81f27d299282a02ca706bd1c984c9e5887a8241.1920x1080.jpg?t=1789446890",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4676400/fa8dc6d811bfdb8e9ad7066b0302fbbdc03121ef/ss_fa8dc6d811bfdb8e9ad7066b0302fbbdc03121ef.1920x1080.jpg?t=1789446890",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4676400/b79f29df9636d519e07055036dae5494c88bdadf/ss_b79f29df9636d519e07055036dae5494c88bdadf.1920x1080.jpg?t=1789446890",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4676400/0a36dc14b04817981a3e77dc8fad99e593373d43/ss_0a36dc14b04817981a3e77dc8fad99e593373d43.1920x1080.jpg?t=1789446890",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4676400/8370059a1c54d218b1c68dee6cd5902fa17e4003/ss_8370059a1c54d218b1c68dee6cd5902fa17e4003.1920x1080.jpg?t=1789446890",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4676400/0380d182f4ad0fe11976783b5161e8860136aa8e/ss_0380d182f4ad0fe11976783b5161e8860136aa8e.1920x1080.jpg?t=1789446890",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4676400/ca9ec0e9799facc2f2ede9ad2a560200cffc6f23/ss_ca9ec0e9799facc2f2ede9ad2a560200cffc6f23.1920x1080.jpg?t=1789446890",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4676400/d3d7d68b8724e764d5fce39f5e3216eb004890b1/ss_d3d7d68b8724e764d5fce39f5e3216eb004890b1.1920x1080.jpg?t=1789446890",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4676400/444d5736c3350447c2a9a1009fb7c0ff681ac7b0/ss_444d5736c3350447c2a9a1009fb7c0ff681ac7b0.1920x1080.jpg?t=1789446890",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4676400/0a8d11e3d9f1b9790bb6ac074c7890b1275152b5/ss_0a8d11e3d9f1b9790bb6ac074c7890b1275152b5.1920x1080.jpg?t=1789446890",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4676400/05e79c51af1ea7cfaa1b55de6063060f0027e8cb/ss_05e79c51af1ea7cfaa1b55de6063060f0027e8cb.1920x1080.jpg?t=1789446890"
+    ],
+    "trailers": [
+      {
+        "name": "妈妈，我真的在学外语",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/4676400/2045075705/ad707226792fe93f05d9872058f3a852c6665742/1777297072/dash_h264.mpd?t=1787973538",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257327398/1210a866f28644953abb2a6a2315418c91a0daf9/movie_600x337.jpg?t=1787973538"
+      }
+    ]
+  },
+  "genres": [
+    "Casual",
+    "Simulation",
+    "Strategy"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+  },
+  "controller_support": null,
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [],
+    "notes": null
+  },
+  "required_age": 0,
+  "dlc_count": 0,
+  "reviews": {
+    "total_reviews": 0,
+    "total_positive": 0,
+    "total_negative": 0,
+    "review_score_desc": "No user reviews",
+    "sample": []
+  }
+}

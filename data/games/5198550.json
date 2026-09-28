@@ -1,0 +1,103 @@
+{
+  "steam_id": 5198550,
+  "title": "Pirate Guy 2 New Land",
+  "release_date": "Sep 23, 2026",
+  "developers": [
+    "Valkeala Software"
+  ],
+  "publishers": [
+    "Valkeala Software"
+  ],
+  "contact": {
+    "support_email": "tero.lunkka@gmail.com",
+    "support_url": null,
+    "website": null
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 299,
+    "final_price_usd_cents": 179,
+    "discount_percent": 40,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "Sequel to 2d platfomer game where player controls pirate character, mission is to avoid different enemies and traps and find treasuries end of levels and finish levels. Also boss levels where pirate meet big walking shark boss",
+    "about": "<h2 class=\"bb_tag\" >STORY:</h2><p class=\"bb_paragraph\" >Sequel to Pirate guy 2d platformer with new maps. Now again totally 9 maps. 6 normal maps where mission to find Treasure under limited time and 3 boss level where Brave Pirate meet Big Shark boss. Different themed maps like snow maps, rocky maps, industrial maps etc.</p><p class=\"bb_paragraph\" >Player controls Pirate guy whose mission is to finish levels and find treasure. Finding treasure will finish levels and gives player steam achievements. Pirate guy need avoid shooting cannons and several different enemies. There is skeleton and mini shark enemies. Those can be killed by jumping on top of their heads. Then there are greenlight immortal skeleton which need avoid. Player cant kill that enemy. During levels player can collect health pickups and green diamonds which gives player immortality for short period. Some levels contain also moving platforms and every level there is limited time 2.5minutes to finish level so you need also be fast and avoid same time enemies and traps</p><p class=\"bb_paragraph\" >Falling to gorge will kill player</p><p class=\"bb_paragraph\" >Game contains also 3 boss levels there are big shark boss, which can be killed by jumping 3 times  on top of his head. Shark boss will be sometime get greenlight when he is immortality and he is running same time, so then you need just avoid boss and wait when immortality is lost. Boss levels contain also cannons which shoot pirate guy same time as he fight against big boss</p><p class=\"bb_paragraph\" >So can you be biggest pirate in planet and find all treasuries and beat 3 shark bosses in this 2d platformer</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ></p><h2 class=\"bb_tag\" >FEATURES:</h2><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" >9 different levels. </p><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" >6 levels where time limit to pass levels 2.5minutes avoid traps and find Treasure chest end of level</p></li><li><p class=\"bb_paragraph\" >3 boss levels where pirate guy meet Shark boss. Jump 3 times to his head and level finished. When player hit boss, shark boss is while immortal and he has deathly magnetic field 10 seconds</p></li></ul></li><li><p class=\"bb_paragraph\" >health pickups</p></li><li><p class=\"bb_paragraph\" >When die player respawn to start</p></li><li><p class=\"bb_paragraph\" >green diamonds which will give immortality for a while</p></li><li><p class=\"bb_paragraph\" >Shooting cannons</p></li><li><p class=\"bb_paragraph\" >different enemies, normal skeleton, immortal headless skeleton, mini shark with sword</p></li><li><p class=\"bb_paragraph\" >walling to water or gorge will kill player</p></li><li><p class=\"bb_paragraph\" >Moving platform</p></li></ul>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5198550/b9094aaa818ce1354dc5344128f0e4e194039e4f/header.jpg?t=1790146824",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5198550/c5f1ca9cdcef5ce73b6aef9eabe2abb3d1718f3e/ss_c5f1ca9cdcef5ce73b6aef9eabe2abb3d1718f3e.1920x1080.jpg?t=1790146824",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5198550/72fa9760d2119e2d3a5f1a8adb3f0cd3dde55e4c/ss_72fa9760d2119e2d3a5f1a8adb3f0cd3dde55e4c.1920x1080.jpg?t=1790146824",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5198550/de20945ef783ef7d2a9f4184ca9b8c85d14c5119/ss_de20945ef783ef7d2a9f4184ca9b8c85d14c5119.1920x1080.jpg?t=1790146824",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5198550/f81153081d51db61d6dd32b838a5bdeccfca5c74/ss_f81153081d51db61d6dd32b838a5bdeccfca5c74.1920x1080.jpg?t=1790146824",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5198550/9f3c2f321ce1b290319e9ade98b696d3fdffc965/ss_9f3c2f321ce1b290319e9ade98b696d3fdffc965.1920x1080.jpg?t=1790146824",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5198550/c5f1ca9cdcef5ce73b6aef9eabe2abb3d1718f3e/ss_c5f1ca9cdcef5ce73b6aef9eabe2abb3d1718f3e.1920x1080.jpg?t=1790146824",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5198550/de20945ef783ef7d2a9f4184ca9b8c85d14c5119/ss_de20945ef783ef7d2a9f4184ca9b8c85d14c5119.1920x1080.jpg?t=1790146824",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5198550/72fa9760d2119e2d3a5f1a8adb3f0cd3dde55e4c/ss_72fa9760d2119e2d3a5f1a8adb3f0cd3dde55e4c.1920x1080.jpg?t=1790146824",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5198550/f81153081d51db61d6dd32b838a5bdeccfca5c74/ss_f81153081d51db61d6dd32b838a5bdeccfca5c74.1920x1080.jpg?t=1790146824",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5198550/9f3c2f321ce1b290319e9ade98b696d3fdffc965/ss_9f3c2f321ce1b290319e9ade98b696d3fdffc965.1920x1080.jpg?t=1790146824"
+    ],
+    "trailers": [
+      {
+        "name": "gameplay",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/5198550/1885947774/1e8e776496be42f1460729911da142b5227ea05f/1788094256/dash_h264.mpd?t=1789000513",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257412718/10c131cad0c7c4e85433ed28306b6ca1d7b105eb/movie_600x337.jpg?t=1789000513"
+      }
+    ]
+  },
+  "genres": [
+    "Adventure",
+    "Casual",
+    "Indie"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+  },
+  "controller_support": null,
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [],
+    "notes": null
+  },
+  "required_age": 0,
+  "dlc_count": 0,
+  "reviews": {
+    "total_reviews": 3,
+    "total_positive": 3,
+    "total_negative": 0,
+    "review_score_desc": "3 user reviews",
+    "sample": [
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 767,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "xxadonisxx",
+        "reviewer_profile_url": "https://steamcommunity.com/id/xxadonisxx/",
+        "text": "Pirate Guy 2 New Land is a small-scale 2D platformer that builds its adventure around treasure hunting, timed challenges, environmental dangers, and straightforward boss encounters. Developed and published by Valkeala Software, the game favors immediate arcade-style action over complicated progression or lengthy storytelling. Players take control of a pirate whose main objective is simple: survive each dangerous area, locate the treasure chest before time expires, and overcome the shark bosses blocking further progress. The concept is easy to understand, allowing the platforming itself to remain at the center of the experience.\n\nThe adventure contains nine maps, consisting of six treasure-focused stages and three boss encounters. Regular stages give players roughly two and a half minutes to reach their objective, adding urgency to what could otherwise have been leisurely platforming levels. This time restriction encourages quick movement and familiarity with each environment. Snow-covered areas, rocky landscapes, and industrial locations provide some visual variation, while moving platforms, dangerous gaps, water, cannons, and hostile creatures create obstacles along the way. Falling into water or a gorge results in death and forces a restart from the beginning of the stage, making careless movement costly.\n\nCombat remains deliberately simple. Skeletons and smaller sword-wielding sharks can be defeated by jumping onto their heads, keeping offensive actions closely connected to the platforming mechanics. Glowing skeletons introduce a different challenge because they are effectively immortal, meaning avoidance becomes the only sensible solution. Cannons firing across the environment further complicate traversal, particularly when combined with moving platforms or enemies occupying narrow spaces. The individual hazards are basic, but encountering several of them together can create more demanding sequences where timing and positioning become increasingly important.\n\nPower-ups give players additional options for surviving these challenges. Health pickups restore lost vitality, while green diamonds provide temporary immortality. The latter can be especially valuable when approaching sections filled with enemies, cannon fire, or difficult platforming. Because the protection only lasts for a limited period, collecting one creates an incentive to move aggressively while its effect remains active. This works naturally with the timed nature of the stages and helps establish a rhythm built around taking calculated risks rather than constantly progressing at the safest possible pace.\n\nBoss battles revolve around large sharks that require three successful hits to defeat. Players must strike the boss on the head, but each successful attack triggers a temporary defensive phase. The shark becomes invulnerable and gains a dangerous magnetic field for around ten seconds, forcing the player to concentrate on staying alive rather than immediately attacking again. Cannons can add additional pressure during these encounters. The bosses are mechanically straightforward, but the alternating periods of attacking and evasion give them a different pace from the treasure stages.\n\nOne of the game's most noticeable limitations is its amount of content. With only nine maps and three of those dedicated to shark boss encounters, this is clearly intended as a compact platforming experience rather than a lengthy adventure. There are no indications of elaborate character progression, extensive exploration, deep combat systems, or a large narrative campaign. Instead, the appeal comes from learning short stages, improving movement, avoiding hazards, collecting treasure, and earning the associated Steam achievements. Players who enjoy finishing smaller indie games may appreciate this focused structure, while anyone looking for a substantial platformer may find the experience rather limited.\n\nThe presentation embraces an intentionally playful pirate fantasy. Skeleton enemies, sword-carrying sharks, magical diamonds, cannons, and oversized shark bosses create a lighthearted atmosphere instead of anything approaching historical piracy. The developer also discloses that AI tools were used to create the Steam store logo and cover artwork, along with imagery appearing in the game's menus. It is a detail worth knowing for players who consider the production methods behind visual assets when deciding whether a game interests them.\n\nSteam Deck compatibility is currently best regarded as Unknown or Unverified rather than officially confirmed as Verified or Playable. The game is designed for Windows and has relatively modest hardware requirements, so its technical demands are not particularly high, but low requirements alone do not guarantee proper Steam Deck operation. Controller behavior, interface readability, Proton compatibility, and other handheld-specific factors would need to be considered before treating it as fully compatible.\n\nPirate Guy 2 New Land ultimately works best when viewed as a brief arcade-inspired platformer rather than a feature-heavy sequel. The timer gives otherwise simple treasure hunts a useful sense of pressure, while moving platforms, instant-death hazards, enemies, cannons, health pickups, temporary invulnerability, and boss encounters provide enough variation to keep its core idea from becoming completely repetitive. Its biggest weakness is simply that there does not appear to be much of it. Players comfortable with a modest indie experience may find its uncomplicated treasure-hunting structure entertaining, especially if they enjoy short platforming challenges that reward memorization and increasingly efficient runs.\n\nRating: 6/10"
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 238,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "Peiper",
+        "reviewer_profile_url": "https://steamcommunity.com/id/Peiperissimus/",
+        "text": "Nice 2D scroller / adventure.\n\nSome maps are easy, some hard."
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 38,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "Solitude",
+        "reviewer_profile_url": "https://steamcommunity.com/id/sslitude/",
+        "text": "simple but pretty fun platformer\n\nthe 2.5 minute timer keeps the levels fast and makes you actually pay attention to the traps and enemies. the boss fights are simple but still fun, especially when you have to time your jumps\n\nonly 9 levels so it's a pretty short game, but i enjoyed my time with it."
+      }
+    ]
+  }
+}

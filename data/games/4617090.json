@@ -1,0 +1,70 @@
+{
+  "steam_id": 4617090,
+  "title": "Farm Harbeest",
+  "release_date": "Sep 22, 2026",
+  "developers": [
+    "ShanSi"
+  ],
+  "publishers": [
+    "ShanSi"
+  ],
+  "contact": {
+    "support_email": "909559566@qq.com",
+    "support_url": null,
+    "website": null
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 499,
+    "final_price_usd_cents": 449,
+    "discount_percent": 10,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "Farm Harbeest is a top-down farm shooter with light incremental progression. Become an armed little bee, fight, harvest, collect resources, and keep upgrading as your firepower, efficiency, and harvesting range grow out of control.",
+    "about": "<p class=\"bb_paragraph\" ><strong>Farm Harbeest</strong> is a top-down farm shooter with light incremental progression. Become an armed little bee, leave your cozy home, and set out across wild farms for an all-in-one harvesting adventure!</p><p class=\"bb_paragraph\" ><strong>Frenetic Combat &amp; Harvesting:</strong><br>Take on mischievous farm animals, defeat them for drops, and harvest plant resources across the field. The more you fight and collect, the faster your efficiency grows—and the fuller your backpack becomes.</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" style=\"text-align: center\"><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4617090/extras/44e853a8928f651056ecf7309a72bf35.poster.avif?t=1790078471\" width=426 height=240 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4617090/extras/44e853a8928f651056ecf7309a72bf35.webm?t=1790078471\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4617090/extras/44e853a8928f651056ecf7309a72bf35.mp4?t=1790078471\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><strong>Base Upgrades &amp; Tech Tree:</strong><br>Return home with a pack full of resources, sit down at your computer, and begin your “hacker evolution.” With a huge branching tree of 100 skills, you can shape your own upgrade path: boost damage and fire rate, summon Black Holes for automatic harvesting, push dash speed to the limit, or unleash Split Stingers for overwhelming firepower. Become the strongest bee on the farm!</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" style=\"text-align: center\"><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4617090/extras/0592806f95129d779378de069da97906.poster.avif?t=1790078471\" width=426 height=240 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4617090/extras/0592806f95129d779378de069da97906.webm?t=1790078471\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4617090/extras/0592806f95129d779378de069da97906.mp4?t=1790078471\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><strong>Explore Fantastical Farms:</strong><br>Unlock multiple unique biomes—from lush forests to lively summer beaches, from vibrant autumn valleys to quiet snowy towns. Each area has its own animals and plant resources waiting to be discovered.</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" style=\"text-align: center\"><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4617090/extras/906824e1f2af400c2f4b879995496404.poster.avif?t=1790078471\" width=426 height=240 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4617090/extras/906824e1f2af400c2f4b879995496404.webm?t=1790078471\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4617090/extras/906824e1f2af400c2f4b879995496404.mp4?t=1790078471\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" ></p>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4617090/b5234d04227df96266d9dd0e413d9e8efd857003/header.jpg?t=1790078471",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4617090/75c404e339adc5ce3f2ce300bc37d179fb192036/ss_75c404e339adc5ce3f2ce300bc37d179fb192036.1920x1080.jpg?t=1790078471",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4617090/ab22a1039ed308f2deaa58289de67334949dcd51/ss_ab22a1039ed308f2deaa58289de67334949dcd51.1920x1080.jpg?t=1790078471",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4617090/45460a47f75f28dc3edd633882d98197fe617e92/ss_45460a47f75f28dc3edd633882d98197fe617e92.1920x1080.jpg?t=1790078471",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4617090/4cbd91df35c6f441b2bff1ae0cc850e3d1440819/ss_4cbd91df35c6f441b2bff1ae0cc850e3d1440819.1920x1080.jpg?t=1790078471",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4617090/e2d4e2f123ad1313988d4f9436c338b122febd44/ss_e2d4e2f123ad1313988d4f9436c338b122febd44.1920x1080.jpg?t=1790078471"
+    ],
+    "trailers": [
+      {
+        "name": "Farm Harbeest_PV1",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/4617090/128460424/a40f286f9689394a2ed33830a3a8aaab92b4cc3f/1781071062/dash_h264.mpd?t=1781071494",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257354911/8e074726473ecadcd06642020886607acb80460e/movie_600x337.jpg?t=1781071494"
+      }
+    ]
+  },
+  "genres": [
+    "Adventure",
+    "Casual",
+    "Indie"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": true
+  },
+  "controller_support": null,
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [],
+    "notes": null
+  },
+  "required_age": 0,
+  "dlc_count": 1,
+  "reviews": {
+    "total_reviews": 0,
+    "total_positive": 0,
+    "total_negative": 0,
+    "review_score_desc": "No user reviews",
+    "sample": []
+  }
+}

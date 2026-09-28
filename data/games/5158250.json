@@ -1,0 +1,89 @@
+{
+  "steam_id": 5158250,
+  "title": "The Legend of Water",
+  "release_date": "Sep 18, 2026",
+  "developers": [
+    "HackPOP Games"
+  ],
+  "publishers": [
+    "HackPOP Games"
+  ],
+  "contact": {
+    "support_email": "nakaue333@gmail.com",
+    "support_url": null,
+    "website": null
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 399,
+    "final_price_usd_cents": 239,
+    "discount_percent": 40,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "You are a single drop of water that fell onto a leaf. Dive into the goal before you evaporate and disappear! A 3D action adventure where you roll, slide, and bounce your way through. Face fully randomized courses — and a system that grows harder with every run!",
+    "about": "<p class=\"bb_paragraph\" >You are a single drop of water that fell onto a leaf.</p><p class=\"bb_paragraph\" >Dive into the goal before you evaporate and disappear!</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5158250/extras/672cd8f6dd737e0b9fdc9f4a22796489.avif?t=1789723904\" width=462 height=174 /></span></p><p class=\"bb_paragraph\" >Your water won't wait for you. Roll, slide down slopes, and launch off bouncing leaves — every second, push a little further before you're gone.</p><h2 class=\"bb_tag\" >Leaf to leaf. Reach the goal before you dry out.</h2><p class=\"bb_paragraph\" >Various kinds of footing await you on the course. Ordinary leaves that hold firm, dry leaves that drain your water the instant you land, slick lotus leaves that won't let you stop, moving leaves that carry you along, bouncing leaves that launch you skyward the moment you touch down, crumbling leaves that give way on a timer — read each leaf's nature in an instant, and leap.</p><p class=\"bb_paragraph\" >Every course is randomly generated - and it's not just random. The leaves you slip on most will show up more often in your next run. This game remembers what you're bad at.</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5158250/extras/1318f58468f720992f4b7eef696aee59.avif?t=1789723904\" data-big-src=https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5158250/extras_big/1318f58468f720992f4b7eef696aee59.avif?t=1789723904 width=1560 height=878 /></span></p><h2 class=\"bb_tag\" >Three Modes</h2><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" ><strong>TUTORIAL</strong> — Learn the basics. A hint appears before every gimmick, so dive in without fear.</p></li><li><p class=\"bb_paragraph\" ><strong>HERO</strong> — Ten randomly generated stages, back to back. Each one longer and harsher than the last, as the sky and the music grow darker. Beyond the tenth stage, a withered flower waits - bring it back to life.</p></li><li><p class=\"bb_paragraph\" ><strong>ENDLESS</strong> — Unlocks after you clear HERO mode. Maximum difficulty from stage one. Three lives, no do-overs - see how many stages you can clear.</p></li></ul><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5158250/extras/7bcd769920033a8acf6f7d34d5c5b182.avif?t=1789723904\" data-big-src=https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5158250/extras_big/7bcd769920033a8acf6f7d34d5c5b182.avif?t=1789723904 width=1560 height=878 /></span></p><p class=\"bb_paragraph\" >One drop, alone, across the leaves.</p>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5158250/d7dbf5ebbad7a48560ffb5be6837b27b332740ec/header.jpg?t=1789723904",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5158250/c1cfe86ec1f335e360ee5df3283669e76a785dc6/ss_c1cfe86ec1f335e360ee5df3283669e76a785dc6.1920x1080.jpg?t=1789723904",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5158250/072762fdab93eff6f581428f54122031a90c7180/ss_072762fdab93eff6f581428f54122031a90c7180.1920x1080.jpg?t=1789723904",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5158250/5d0e377251895d00001d319eabfe2fa05868fa8a/ss_5d0e377251895d00001d319eabfe2fa05868fa8a.1920x1080.jpg?t=1789723904",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5158250/bc0cb19ce1d21e109705df69a3e6737e1e283779/ss_bc0cb19ce1d21e109705df69a3e6737e1e283779.1920x1080.jpg?t=1789723904",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5158250/ba79b782631211db233b635110b068bfc00b4db7/ss_ba79b782631211db233b635110b068bfc00b4db7.1920x1080.jpg?t=1789723904"
+    ],
+    "trailers": [
+      {
+        "name": "The Legend of Water - Trailer",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/5158250/1232779427/294764769c23c825243e81ce8279bc7cc119384a/1787801362/dash_h264.mpd?t=1788582006",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257409825/a2348fc6f482ae2cf0c11b6bb03b3765c5447464/movie_600x337.jpg?t=1788582006"
+      }
+    ]
+  },
+  "genres": [
+    "Action",
+    "Adventure",
+    "Indie"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": true,
+    "linux": false
+  },
+  "controller_support": null,
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [],
+    "notes": null
+  },
+  "required_age": 0,
+  "dlc_count": 0,
+  "reviews": {
+    "total_reviews": 2,
+    "total_positive": 2,
+    "total_negative": 0,
+    "review_score_desc": "2 user reviews",
+    "sample": [
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 767,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "xxadonisxx",
+        "reviewer_profile_url": "https://steamcommunity.com/id/xxadonisxx/",
+        "text": "The Legend of Water takes an ordinary drop of water and turns its short existence into the foundation for an inventive 3D action-platforming experience. Instead of controlling a conventional hero capable of freely running and jumping, players guide a tiny droplet across a dangerous landscape of leaves while constantly fighting against evaporation. The premise sounds simple, but nearly every major mechanic supports it. Movement, environmental hazards, time pressure, and the ultimate objective all revolve around the properties of water, giving the game a surprisingly cohesive identity. It was developed and published by HackPOP Games.\n\nControlling the droplet is primarily about understanding momentum. Rolling down slopes builds speed, surfaces influence traction, and poorly judged movements can easily send the droplet somewhere unintended. Different varieties of leaves introduce their own behaviors and hazards. Ordinary leaves provide relatively dependable surfaces, while dry leaves accelerate the loss of water and discourage lingering. Lotus leaves are extremely slippery, moving leaves function as temporary platforms, bouncing leaves launch the droplet through the air, and fragile leaves crumble after being touched. Learning how these surfaces interact with the movement physics gradually becomes more important than simply reacting quickly.\n\nEvaporation adds constant pressure to every stage. Remaining stationary for too long is rarely a good strategy because the droplet is continuously disappearing. This forces the player to balance careful navigation with forward momentum. Rushing through an unfamiliar section can result in an immediate mistake, yet excessive caution can be equally damaging. The resulting tension gives even relatively straightforward obstacles some urgency. Successful runs depend on becoming comfortable enough with the physics to make quick decisions without losing control.\n\nOne of the game's more interesting ideas is its approach to procedural course generation. Hero mode consists of ten generated stages that become progressively more demanding. More unusually, the game can recognize which obstacles repeatedly cause problems and increase their presence in future stages. Instead of quietly reducing difficulty when the player struggles, it can repeatedly confront them with troublesome mechanics. This creates a rather mischievous form of adaptive challenge, but it also encourages genuine improvement because weaknesses cannot always be avoided. Procedural layouts also mean that memorizing one perfect route is less useful than developing a broader understanding of the game's movement.\n\nThree modes provide a sensible progression. Tutorial mode teaches the fundamentals and introduces the different environmental mechanics with hints, making it useful for understanding how the unusual movement system works. Hero mode represents the main journey, taking the droplet through ten increasingly difficult courses. The changing atmosphere helps communicate progression, with darker skies and increasingly tense music accompanying the harder portions of the adventure. At the end waits a withered flower that desperately needs water, providing a simple but fitting reason for the droplet's difficult journey.\n\nEndless mode provides the more demanding long-term challenge. It begins at maximum difficulty and limits the player to three lives, with the objective being to survive and complete as many stages as possible. This format works naturally with the procedural generation because every attempt can create different combinations of hazards. Steam leaderboards add a competitive element for players interested in improving their records, while 12 achievements offer additional objectives. The overall amount of handcrafted narrative content appears deliberately modest, so replay value will depend primarily on enjoying the movement physics, randomized courses, escalating difficulty, and pursuit of better performances.\n\nThe presentation complements the unusual concept effectively. Viewing an environment from the perspective of a tiny droplet makes ordinary leaves feel like substantial terrain, while the different leaf properties give the scenery practical importance beyond decoration. The transition from brighter surroundings toward darker skies as the challenge intensifies also provides a welcome sense of journey. The visual direction is uncomplicated, but that clarity benefits a game where recognizing surfaces and judging movement quickly are important.\n\nHardware requirements are relatively modest, which is appropriate for a compact physics-oriented platformer. Steam Deck compatibility, however, does not currently have an official Valve compatibility rating listed, so it should be regarded as Unknown or Unverified rather than confirmed as Verified or Playable. The lightweight PC requirements suggest that raw performance may not necessarily be the primary concern, but controller behavior, interface readability, and Proton compatibility should still be considered unconfirmed until Valve or sufficient testing establishes otherwise.\n\nThe Legend of Water succeeds most strongly because it commits thoroughly to its central idea. Evaporation functions as a timer, water physics influence movement, leaves become obstacles with distinct physical properties, and the final destination gives the droplet's survival a small thematic purpose. Its procedural structure and unusual system of emphasizing obstacles that trouble the player give repeated attempts more personality than a completely random sequence might provide. The main limitation is that its intentionally narrow concept may eventually become repetitive for players who need constant mechanical expansion or substantial narrative progression. For those who enjoy momentum-based platforming, short repeated runs, procedural challenges, leaderboard competition, and mastering tricky physics, however, it offers a distinctive variation on the genre.\n\nRating: 6/10"
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 59,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "Sosich",
+        "reviewer_profile_url": "https://steamcommunity.com/id/sosich24/",
+        "text": "This precision platformer has you guiding a drop of water toward a vortex before you completely dry up. The stages are short but randomized, with platforms in the form of leaves that come with different effects. Some bounce you into the air, others have low traction and can easily send you sliding off the edge, while some drop away shortly after you land on them.\n\nBouncers are the most deceptive since they look just like normal leaves. You might think you are about to land safely, only to get launched into the air. The problem becomes even more noticeable on smaller leaves because there is no shadow underneath your drop. This makes it difficult to judge the distance and tell whether you are actually above a platform or a few centimeters away from it, which usually means falling into the water below.\n\nDistance is another issue. Some platforms are positioned slightly higher, and a normal jump does not always give you enough height to reach them. In those situations, you need to use a running jump. It carries you farther, but it also consumes a larger amount of your water, so you have to balance reaching the next platform with conserving enough water to make it through the stage.\n\nFalling costs one of your extra lives and sends you back to the beginning of the stage. The same happens when you run out of water and evaporate. You can delay this by collecting water cubes, which restore a small amount of your water. Rare red cubes also give you an extra life, although they do not appear in every stage.\n\nAside from a sunbeam that drains your water faster, there are no other major threats. Surprisingly, one of the biggest causes of death is a mushroom that appears on certain leaves. Its danger comes from its bouncy effect. Touching it from the side can send you flying off the edge, while jumping directly on top of it produces a similar effect to the bouncy leaves. However, the bounce is not strong enough to help you clear gaps, so mushrooms are generally best avoided.\n\nThe goal is to make it through ten stages, and each stage gives you two extra lives to work with, meaning you can afford to make a few mistakes. Any collected extra life carries over. Since stages are randomized, however, the difficulty and resources can vary considerably. You might encounter a challenging layout right from the first stage, find water cubes every few leaves, or breeze through several easy stages in a row.\n\nUnfortunately, the randomization can also create situations that are impossible to solve, with platforms sometimes placed so far apart that there is no way to reach the next one. Once you complete the ten stage mode, you unlock an endless mode where the goal is simply to keep going for as long as possible."
+      }
+    ]
+  }
+}

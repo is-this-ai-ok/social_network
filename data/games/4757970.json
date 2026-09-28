@@ -1,0 +1,120 @@
+{
+  "steam_id": 4757970,
+  "title": "Cube Boy",
+  "release_date": "Sep 15, 2026",
+  "developers": [
+    "Penguin Pyramid"
+  ],
+  "publishers": [
+    "Penguin Pyramid"
+  ],
+  "contact": {
+    "support_email": "ovidiu.dragos@gmail.com",
+    "support_url": "https://x.com/Hamsterspit1",
+    "website": "https://x.com/Hamsterspit1"
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 299,
+    "final_price_usd_cents": 299,
+    "discount_percent": 0,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "A point-and-click puzzle adventure set in a surreal cursed house, with a whimsical spooky-comedy tone.",
+    "about": "<p class=\"bb_paragraph\" >Your late uncle left behind a strange house filled with secrets. Explore a surreal black-and-white world in this cozy spooky point-and-click puzzle adventure inspired by classic cartoon horror and dreamlike mystery. As a small cube-like boy, you’ll wander through bizarre interconnected rooms, uncover hidden passages, solve strange mechanisms, and piece together clues scattered throughout your uncle’s notes and diary pages.</p><p class=\"bb_paragraph\" >Featuring hidden-object puzzles, symbolic ciphers, inventory-based challenges, and unusual interactions, the game focuses on atmospheric exploration and discovery without combat or chase sequences.</p><h2 class=\"bb_tag\" >Features</h2><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" >A surreal black-and-white low-poly world with a cozy spooky, cartoon-inspired visual style</p></li><li><p class=\"bb_paragraph\" >A variety of puzzles including hidden-object challenges, ciphers, mechanisms, and inventory-based problem solving</p></li><li><p class=\"bb_paragraph\" >Optional hint system to help guide players through more challenging puzzles without giving full solutions</p></li><li><p class=\"bb_paragraph\" >A Mahjong-inspired mini-game woven into the experience</p></li></ul>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4757970/9639ee4ab96f3a0a8d54e02601eb78a6b7ad0406/header.jpg?t=1789457721",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4757970/a1ec31b42388a656aa43f6eee79580836d24322b/ss_a1ec31b42388a656aa43f6eee79580836d24322b.1920x1080.jpg?t=1789457721",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4757970/4f650f00d9243444a74b5b5d6b6177574f37befb/ss_4f650f00d9243444a74b5b5d6b6177574f37befb.1920x1080.jpg?t=1789457721",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4757970/756174e2f863df165d541ac5a47e87db1d509b26/ss_756174e2f863df165d541ac5a47e87db1d509b26.1920x1080.jpg?t=1789457721",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4757970/0ed8d4669ff5aaffb3865ce04acea8632ec13ef1/ss_0ed8d4669ff5aaffb3865ce04acea8632ec13ef1.1920x1080.jpg?t=1789457721",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4757970/e53a353043a9a92737f2c7e9f544615d2f66b972/ss_e53a353043a9a92737f2c7e9f544615d2f66b972.1920x1080.jpg?t=1789457721",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4757970/f89b3011987d1433c591991b89d527d88b19377a/ss_f89b3011987d1433c591991b89d527d88b19377a.1920x1080.jpg?t=1789457721",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4757970/42e4a635ad6cd3afd52622d5802428629fc1163a/ss_42e4a635ad6cd3afd52622d5802428629fc1163a.1920x1080.jpg?t=1789457721",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4757970/cee28f9155d1cc58e12d69e898d1212616d76bb0/ss_cee28f9155d1cc58e12d69e898d1212616d76bb0.1920x1080.jpg?t=1789457721",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4757970/5d39a7743ced5e694d4a6389ba66f8eb05b705b2/ss_5d39a7743ced5e694d4a6389ba66f8eb05b705b2.1920x1080.jpg?t=1789457721"
+    ],
+    "trailers": [
+      {
+        "name": "Cube Boy",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/4757970/602237465/baa5d8d3a3b3fb54e92e131a111a6d822a66a991/1784833008/dash_h264.mpd?t=1784834803",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257383467/d5505a21d58bfbfa1310e681bef624430f479cb4/movie_600x337.jpg?t=1784834803"
+      }
+    ]
+  },
+  "genres": [
+    "Indie"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+  },
+  "controller_support": null,
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [
+      5
+    ],
+    "notes": "The game contains mild cartoon-style fantasy violence and themes related to life and death. Players explore a surreal cursed house environment, including interactions with graves as part of environmental puzzle-solving"
+  },
+  "required_age": 0,
+  "dlc_count": 0,
+  "reviews": {
+    "total_reviews": 6,
+    "total_positive": 6,
+    "total_negative": 0,
+    "review_score_desc": "6 user reviews",
+    "sample": [
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 122,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "Kyo",
+        "reviewer_profile_url": "https://steamcommunity.com/id/whiteflamekyo/",
+        "text": "A simple, short point'n'click. Puzzles are often too vague and random for my taste, especially when it's easy to miss an item or interactive spot. Still, it's fun enough and looks nice.\n\n[spoiler]Objectively:[/spoiler] 6.7/10"
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 189,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "CindyK_JA",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561198200161774/",
+        "text": "Cube Boy is a delightful puzzler that features (surprise!) a smiling cube with arms and legs. Although our cubical friend has no obvious gender, we shall refer to him as a “he” in keeping with the title of the game.\n\nThis adventure is pure point and click, moving our square buddy around each room and controlling his access to hot spots by proximity. Room exits are marked with an arrow which is activated as puzzles are solved and you gain entry to the next area.\n\nMost scenes have a light bulb that is clicked for a hint. These are not provided for the lazy gamer or the cheater. Instead, you are expected to assemble the scrambled hint and figure out the visual clues that are given. Some are more straightforward than others, but all are needed to move the story along.\n\nThe game is simple, but not easy. It is charming and fun, and I was quite pleased with myself when I solved an enigma and got to proceed to the next room. Most puzzles are solved by matching patterns, finding combinations, or simply interpreting hints and performing the correct action. You do this with a nice soundtrack of synthesized music. There are no voice-overs. \n\nSteam achievements are supported. A few can be missed, but most will be earned as you progress through the house to reach your ultimate goal (which I will not reveal here).\n\nI enjoyed my romp with Cube Boy. The black and white environments are delightful and any game with a chicken coop is guaranteed to make me smile.  I completed the game in about 2 ½ hours.  I only got stuck once when I did not recognize that I needed to click and hold the mouse button rather than just clicking.\n\nI recommend Cube Boy to those who enjoy fairly short adventures with unique artwork and who don’t mind having a companion with all the right angles.\n\n[quote][url=https://store.steampowered.com/curator/32732116-IndieGems/]Follow [b]IndieGems[/b] if you enjoyed this review and want to see more like it.[/url][/quote]"
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 340,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "lancelot",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561198188443251/",
+        "text": "Cube Boy is a short puzzle adventure game. I'm not even sure the \"adventure\" part applies here, as there is almost no story and almost no interactions with NPCs. The written notes are optional, so Cube Boy can be played as a wordless puzzle game.\n\nIt has some nice environmental puzzles with a couple of Aha! moments. Most of the puzzles are quite simple. Those which are more difficult are sometimes difficult for the wrong reasons. Some active zones are easy to miss either because they blend with their surroundings or because it's in no way obvious that that particular bit is interactive. Sometimes it's not clear that clicking is not the only way of interacting with an object.\n\nThe UI design is strange. Some objects get highlighted (which means they become interactive) only when standing close enough to them. To approach an object, it's necessary to click on the floor, not on the object itself or anything else in the environment. Even the exit arrows work the same way. So first my clicks do nothing, and when I think I finally found a good spot next to the target, the player character gets too close and obscures the hotspot. Besides, the object highlighting is fiddly, so it can be unclear whether the character is still standing in a wrong spot or the highlighted outline just failed to pop up."
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 70,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "Kyro",
+        "reviewer_profile_url": "https://steamcommunity.com/id/kyromatic/",
+        "text": ":>"
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 154,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "Druogz",
+        "reviewer_profile_url": "https://steamcommunity.com/id/ruogz/",
+        "text": "Cube Boy is a point & click puzzle adventure set in a surreal black and white world where you’ll play music with a spider’s web string, boop a dog’s nose a [redacted] amount of times, play mahjong and whack-a-mole, and more, in order to solve some cleverly designed puzzles. All of the rooms are interconnected, so you’ll have to collect everything and remember the puzzle locations and their solutions once you find them. There are hints in each room, but they don’t give away the answer and instead make you think for it, which is very much appreciated. The game can take 1-2 hours to play through.\nAlien Tech/10."
+      }
+    ]
+  }
+}

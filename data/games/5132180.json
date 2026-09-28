@@ -1,0 +1,80 @@
+{
+  "steam_id": 5132180,
+  "title": "忍牌忍战大师Ninja Cards and Ninja Battle Master",
+  "release_date": "Sep 19, 2026",
+  "developers": [
+    "Ldk"
+  ],
+  "publishers": [
+    "Ldk"
+  ],
+  "contact": {
+    "support_email": "aaddaa0@163.com",
+    "support_url": null,
+    "website": null
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 499,
+    "final_price_usd_cents": 499,
+    "discount_percent": 0,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "You can clear all floors through the Ninja Card Mode and the Ninja Battle Mode. The Ninja Card Mode features a unique laid-back attribute-restraint scoring gameplay. After clearing all floors, you can become a Ninja Card Master or a Ninja Battle Master!",
+    "about": "<p class=\"bb_paragraph\" >There are 2 featured modes for &quot;Ninja Card &amp; Ninja Battle Master&quot; to choose from.</p><p class=\"bb_paragraph\" >1.Ninja Card Master</p><p class=\"bb_paragraph\" >This mode is designed for players who prefer a laid-back card game experience.</p><p class=\"bb_paragraph\" >You compete against opponents to earn points using 5 mutually-restraining attribute cards, which fall into 5 categories: Thunder Magnet, Water Ice, Wind Hurricane, Flame Melt and Gold Bullet, with each category having Level 1 and Level 2 cards. You get high points for restraining the opponent, low points when being restrained, and regular points when there is no restraining relationship. There are also other support cards: Flower, Void, Curse, Stone, Illusion, Nothingness, Heart and Sound, each also available in Level 1 and Level 2 versions.</p><p class=\"bb_paragraph\" >Each round where both you and the opponent play a card counts as 1 small round, and 8 small rounds make up 1 big round. The final settlement is conducted at the 11th big round, and the side with the highest HP gets 1 win. There is no time limit, and the game comes with cozy music and backgrounds for a totally relaxed experience. As long as you get 3 wins in total on the current floor, the clearance gate of this floor will appear.</p><p class=\"bb_paragraph\" >2.Ninja Battle Master</p><p class=\"bb_paragraph\" >This mode is tailored for players who want to enjoy a casual ninja-skill monster-clearing experience.</p><p class=\"bb_paragraph\" >You use various ninjutsu to defeat monsters on each floor to clear the level, and you will unlock a new ninjutsu after clearing each floor. The operation is simple, and you can freely choose your ninjutsu.</p><p class=\"bb_paragraph\" >In the Easy difficulty mode, you can obtain 12 types of Level 1 escape ninjutsu: Thunder, Gold, Void, Flame, Illusion, Grass, Water, Wind, Curse, Stone, Sound and Heart.</p><p class=\"bb_paragraph\" >In the Special difficulty mode, you can obtain 12 types of Level 2 escape ninjutsu: Magnet, Bullet, Void, Melt, Illusion 2, Flower, Ice, Qi, Nether, Ghost, Music and Heart.</p><p class=\"bb_paragraph\" >In addition, after clearing the Easy difficulty and then challenging the Special difficulty, you can get 2 extra Level 2 secret ninjutsu rewards: Nothingness and Hurricane.</p>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5132180/8467a1508eac59c2a5f823c522e6e1d8dafe6258/header.jpg?t=1789876907",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5132180/5ca7a1ffb9e45fba62e84c4c4c1f245bad1f5846/ss_5ca7a1ffb9e45fba62e84c4c4c1f245bad1f5846.1920x1080.jpg?t=1789876907",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5132180/fa1ea1a323cd6ea959cce1f281aa79e391b932d7/ss_fa1ea1a323cd6ea959cce1f281aa79e391b932d7.1920x1080.jpg?t=1789876907",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5132180/6abb61242ad939f3792dd4964e8cc2e2202685cc/ss_6abb61242ad939f3792dd4964e8cc2e2202685cc.1920x1080.jpg?t=1789876907",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5132180/1d18d4cbc05f47b6c32c82685136fb62faf53845/ss_1d18d4cbc05f47b6c32c82685136fb62faf53845.1920x1080.jpg?t=1789876907",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5132180/7ce37ed359fea91a1319ff021faaceac3d7be8c3/ss_7ce37ed359fea91a1319ff021faaceac3d7be8c3.1920x1080.jpg?t=1789876907"
+    ],
+    "trailers": [
+      {
+        "name": "Ninja Card Presentation",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/5132180/1807548995/ffb22ada9637e5114ed3f2522e3cf42d0fc8116c/1789137404/dash_h264.mpd?t=1789187127",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257403716/9b39fa6eb9fa125c40cb4fcc8a2d5516427273e2/movie_600x337.jpg?t=1789187127"
+      },
+      {
+        "name": "Ninja Card Presentation2",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/5132180/1801892226/09895ced6e848f360c0665df2c7e0e0b96ecb518/1787972245/dash_h264.mpd?t=1788449023",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257403724/fa1ea1a323cd6ea959cce1f281aa79e391b932d7/movie_600x337.jpg?t=1788449023"
+      },
+      {
+        "name": "Ninja Battle Demonstration",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/5132180/978584972/251f1cba55e9c80f0a0e606100ef4d18686ece6e/1788932770/dash_h264.mpd?t=1788974964",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257403726/df7e05f3cad628241bc76c8df66d538578be96f0/movie_600x337.jpg?t=1788974964"
+      }
+    ]
+  },
+  "genres": [
+    "Action",
+    "Casual",
+    "Strategy"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+  },
+  "controller_support": null,
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [],
+    "notes": null
+  },
+  "required_age": 0,
+  "dlc_count": 0,
+  "reviews": {
+    "total_reviews": 0,
+    "total_positive": 0,
+    "total_negative": 0,
+    "review_score_desc": "No user reviews",
+    "sample": []
+  }
+}

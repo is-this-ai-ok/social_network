@@ -1,0 +1,80 @@
+{
+  "steam_id": 4282360,
+  "title": "Kill Spewy",
+  "release_date": "Sep 10, 2026",
+  "developers": [
+    "Sun Monster FxxL"
+  ],
+  "publishers": [
+    "Sun Monster FxxL"
+  ],
+  "contact": {
+    "support_email": "sunmonsterfasl@outlook.com",
+    "support_url": null,
+    "website": null
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 100,
+    "final_price_usd_cents": 100,
+    "discount_percent": 0,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "Collect components. Build the flow. Kill Spewy. A cozy idle game where your only goal is to kill Spewy as many times as possible, earn Breadcrumbs, and unlock endlessly growing component builds.",
+    "about": "<p class=\"bb_paragraph\" ><strong>Kill Spewy</strong> is a relaxing idle game focused on <strong>component collection</strong>, <strong>flow assembly</strong>, and the simple joy of watching Spewy get eliminated—again and again.</p><p class=\"bb_paragraph\" >There’s no rush, no stress, and no complicated controls. <br>Just collect your components, build your activation flow, and let the system do the rest.</p>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4282360/21857fcd523a69c3770e325a5de8d9f2481b685b/header.jpg?t=1789453283",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4282360/a32adc21c43deb541fbfd20a41142ae73efe613c/ss_a32adc21c43deb541fbfd20a41142ae73efe613c.1920x1080.jpg?t=1789453283",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4282360/caa07a0cd0ab218d0665969f15ce729c763c7a56/ss_caa07a0cd0ab218d0665969f15ce729c763c7a56.1920x1080.jpg?t=1789453283",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4282360/3d708f093ff65a98da473dd08517d84a471d8f0f/ss_3d708f093ff65a98da473dd08517d84a471d8f0f.1920x1080.jpg?t=1789453283",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4282360/9dac5a1766f3860f5b7097b7b97deef49c056817/ss_9dac5a1766f3860f5b7097b7b97deef49c056817.1920x1080.jpg?t=1789453283",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4282360/c196a5021cb7a7e4e19d8ecec36e7f20e9788514/ss_c196a5021cb7a7e4e19d8ecec36e7f20e9788514.1920x1080.jpg?t=1789453283"
+    ],
+    "trailers": [
+      {
+        "name": "intro",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/4282360/2093420400/aab1df99583a9cc26408f471a556784ead618127/1788240359/dash_h264.mpd?t=1788240512",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257414468/ced35062e7f19abd3f451fe39d760a833cfa395d/movie_600x337.jpg?t=1788240512"
+      }
+    ]
+  },
+  "genres": [
+    "Casual",
+    "Indie",
+    "Strategy"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+  },
+  "controller_support": null,
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [],
+    "notes": null
+  },
+  "required_age": 0,
+  "dlc_count": 0,
+  "reviews": {
+    "total_reviews": 1,
+    "total_positive": 1,
+    "total_negative": 0,
+    "review_score_desc": "1 user reviews",
+    "sample": [
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 213,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "myself",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561198773795822/",
+        "text": "I played the demo for many hours and with the full release of the game, there have been major additions to items, effects and overall gameplay. It is incredibly fun to be able to create an assembly line of effects that arc of other effects into a massive final nuke hit. The game is complicated despite its small size, but that opens it up to a large variety of synergies that can be used. Though there are occasions when the game seemingly freezes and I am forced to close the game and reopen it. I am confident that the small issue I have discovered will be fixed relatively quickly. Overall, it is a fun unique game that i recommend to anyone that enjoys this style of gameplay."
+      }
+    ]
+  }
+}

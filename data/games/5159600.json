@@ -1,0 +1,92 @@
+{
+  "steam_id": 5159600,
+  "title": "Refund Me TD",
+  "release_date": "Sep 10, 2026",
+  "developers": [
+    "LoneDragonDev"
+  ],
+  "publishers": [
+    "LoneDragonDev"
+  ],
+  "contact": {
+    "support_email": "midjourneysubscriber@gmail.com",
+    "support_url": "https://x.com/LoneDragonDev",
+    "website": null
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 499,
+    "final_price_usd_cents": 499,
+    "discount_percent": 0,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "A build-your-own-maze tower defence with one dare: clear all 50 levels in under two hours. Fence off a meadow to make the road long, put eight towers beside it, and hold against rogues, knights and skeletons. Sappers blow towers up. Flocks fly over the maze. Beat the clock and it asks: refund?",
+    "about": "<h2 class=\"bb_tag\" >Two hours. That is the whole deal.</h2><br>Fifty levels. One run. Two hours in total, counted while the game is open. The clock pauses when you close the game and resumes when you return. Starting another run does not reset it.<br><br>Clear all fifty before it runs out and the game asks you a question it has been building towards the entire time: do you want your money back?<h2 class=\"bb_tag\" >The maze IS the game</h2><br>There is no fixed path. There is a meadow, a gate they come in through, and a gate they are trying to reach. Everything between the two is up to you.<br><br>Every fence you plant makes the road longer. A good maze can turn a twenty-cell walk into a hundred-cell one, and every extra cell is another second your towers get to work. Wall it off completely and the game will not let you — but it will let you get cruelly close.<h2 class=\"bb_tag\" >Eight towers, none of them a stat block</h2><br>A beehive that throws bees. A bread oven that lobs something heavy and leaves a crater. A quench barrel whose mist hangs in the air and slows what walks through it. A watchtower that hits everything on a line at once. A fire lookout on stilts that lands the single hardest hit in the game. A fire pit whose embers drift upward. A windmill that makes its neighbours better at their jobs. A market stall that just quietly makes you money.<br><br>You can tell them apart from across the board, which is the point.<h2 class=\"bb_tag\" >They come on foot, and in armour</h2><br>Rogues come fast and in ones and twos. Knights and barbarians come slow and take a frankly unreasonable amount of killing. Skeleton minions come in numbers, and mages come with them.<br><br>And every eighth level, sappers. Their own species, hauling a keg, far tougher than anything else on the field — and they are not interested in your lives. They want your towers. One reaches a cluster and that cluster is gone: no repair, no refund, no rebuilding it cheaply. Just a crater where your best three towers used to be, for the rest of the run.<br><br>And twice in a run, flyers. A flock that crosses the meadow in a straight line, gate to gate, over every fence you laid — the one wave your maze does nothing about. Only the Watchtower and the Fire Lookout can reach them; every other tower says so on its card. You are told a level ahead. What you do with that level is the game.<br><br>They arrive in mixed health, too, so they do not all die in the same place. Planning for the front one is how you lose the back one.<h2 class=\"bb_tag\" >Every run is a different deck</h2><br>Towers and upgrades arrive one card at a time. You never get everything, so a run is a shape rather than a checklist — go wide and take a modifier that pays for breadth, or go deep on three towers and take the one that rewards it.<h2 class=\"bb_tag\" >The board will not hold still</h2><br>Six times in a run the meadow grows, and never evenly. North first. Then east, then south, then west, then both ends at once, then every side together. You are told a level in advance and it never lands on the same level as the sappers — but knowing it is coming and having a maze that survives it are two very different things.<br><br>One rare card grows all four sides on top of that, if you are lucky enough to be offered it.<h2 class=\"bb_tag\" >No catches</h2><br><ul class=\"bb_ul\"><li> No ads, no purchases, no currency, nothing to unlock over time<br></li><li> Single player, offline, plays in a window while you do something else<br></li><li> Runs on a potato</li></ul><br>And if you beat the clock and take the refund: good. That is the deal, and I made it on purpose. Two great hours is what this game is for.<br><br>The clock is the only thing this game wants from you."
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5159600/9301f06116091452ecc3dc723163093682ba6698/header.jpg?t=1789041316",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5159600/1e9e36375ca7e774ca8a128b38e0ec279a8c86d2/ss_1e9e36375ca7e774ca8a128b38e0ec279a8c86d2.1920x1080.jpg?t=1789041316",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5159600/30b2d2d4767773ffda69bc104a148ea976d8ff4a/ss_30b2d2d4767773ffda69bc104a148ea976d8ff4a.1920x1080.jpg?t=1789041316",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5159600/ddc73ef81f17a27f41f5334f7227988b252063b5/ss_ddc73ef81f17a27f41f5334f7227988b252063b5.1920x1080.jpg?t=1789041316",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5159600/6528424a6d6e3160d0223bfd0b4c25e505658755/ss_6528424a6d6e3160d0223bfd0b4c25e505658755.1920x1080.jpg?t=1789041316",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5159600/ee6044b93209d9eb63fd2275b57ae8e940404f38/ss_ee6044b93209d9eb63fd2275b57ae8e940404f38.1920x1080.jpg?t=1789041316",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5159600/506186249f966ed31236a66f083f592b1a69f539/ss_506186249f966ed31236a66f083f592b1a69f539.1920x1080.jpg?t=1789041316",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5159600/90076f4e73744dafa2331ccd7ae589ca092d94da/ss_90076f4e73744dafa2331ccd7ae589ca092d94da.1920x1080.jpg?t=1789041316",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5159600/8fe523fec61bc3f09b58f6d57debca3e9d1c2f3f/ss_8fe523fec61bc3f09b58f6d57debca3e9d1c2f3f.1920x1080.jpg?t=1789041316",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5159600/d3ea74d64579db2c7a26bf53a4de69b37245cf26/ss_d3ea74d64579db2c7a26bf53a4de69b37245cf26.1920x1080.jpg?t=1789041316"
+    ],
+    "trailers": [
+      {
+        "name": "LoneDragonDev",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/5159600/1621532853/387653d2c6e03ed591ef8d23330a7d1d0b4dace8/1788779921/dash_h264.mpd?t=1788780186",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257406299/73ac1152cd09daf817a903fddc3b6069588d6e19/movie_600x337.jpg?t=1788780186"
+      }
+    ]
+  },
+  "genres": [
+    "Indie",
+    "Strategy"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+  },
+  "controller_support": null,
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [],
+    "notes": null
+  },
+  "required_age": 0,
+  "dlc_count": 0,
+  "reviews": {
+    "total_reviews": 2,
+    "total_positive": 2,
+    "total_negative": 0,
+    "review_score_desc": "2 user reviews",
+    "sample": [
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 12,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "SupremeMaster",
+        "reviewer_profile_url": "https://steamcommunity.com/id/SupremeMasterr/",
+        "text": "Good game for its price, cozy atmosphere and acceptable replability with different modifiers and lots of enemy types that will force you to make strategic decisions on the board.\n\nI just don't get the refund idea, Is it going to be so addictive and player is going to play more than the accepted refund time or just to show confidence in the project? Because if you are naming your game this way it should have been about the core mechanic of the game in some way.\n\nIf you are a fan of tower defense games and looking for a cozy/soothing atmosphere, you can check it out :) You have the refund timer in the game anyway xD"
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 15,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "WarSong26",
+        "reviewer_profile_url": "https://steamcommunity.com/id/warsong26/",
+        "text": "The game is called Refund Me TD, but after playing it, a refund was the last thing on my mind. Fun, addictive, and surprisingly deeper than it first appears. Worth checking out."
+      }
+    ]
+  }
+}

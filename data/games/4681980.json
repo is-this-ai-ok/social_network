@@ -1,0 +1,119 @@
+{
+  "steam_id": 4681980,
+  "title": "Discremental",
+  "release_date": "Sep 7, 2026",
+  "developers": [
+    "Elite Gorgon Games"
+  ],
+  "publishers": [
+    "Elite Gorgon Games"
+  ],
+  "contact": {
+    "support_email": "elitegorgongames@gmail.com",
+    "support_url": "https://x.com/WOF_Steam",
+    "website": null
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 499,
+    "final_price_usd_cents": 499,
+    "discount_percent": 0,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "Discremental is a short idle and incremental game where you primarily upgrade your disk, along with other equipment.",
+    "about": "<p class=\"bb_paragraph\" >Starting with a single disk, you can unlock new abilities with the resources you earn from each loot. You can also purchase the equipment you've unlocked during loot phases, growing stronger as you progress through the floors.</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >Start with a single disk. <span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4681980/extras/f92879e13b9cb872e81e9d6c106737fe.poster.avif?t=1788789610\" width=800 height=450 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4681980/extras/f92879e13b9cb872e81e9d6c106737fe.mp4?t=1788789610\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >Use the resources you earn from each loot to unlock new abilities and weapons, or upgrade their stats.</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4681980/extras/2de7412cc86be566a8d77575b7e8ef9d.poster.avif?t=1788789610\" width=800 height=450 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4681980/extras/2de7412cc86be566a8d77575b7e8ef9d.mp4?t=1788789610\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >Purchase new weapons and face off with the enemies.</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4681980/extras/7b345faf40b1076d79741b16ea8530c7.poster.avif?t=1788789610\" width=800 height=450 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4681980/extras/7b345faf40b1076d79741b16ea8530c7.mp4?t=1788789610\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" ></p><h2 class=\"bb_tag\" >Features</h2><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" >Auto Idle mode for background farming</p></li><li><p class=\"bb_paragraph\" >Trading system to speed up your progress</p></li><li><p class=\"bb_paragraph\" >Over 100 skill tree nodes</p></li><li><p class=\"bb_paragraph\" >Boosters to accelerate progression</p></li><li><p class=\"bb_paragraph\" >Purchasable weapons to improve looting speed</p></li></ul>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4681980/8cf015bc9074981e4f5b2233b2eb7625dfc0d262/header.jpg?t=1788789610",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4681980/7f9d1d855a790b733f4c461a39705a0b9196f1e4/ss_7f9d1d855a790b733f4c461a39705a0b9196f1e4.1920x1080.jpg?t=1788789610",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4681980/1072e8a876d2b4e3afd19fbec702cf40f6cfd234/ss_1072e8a876d2b4e3afd19fbec702cf40f6cfd234.1920x1080.jpg?t=1788789610",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4681980/bc7863cd9482fa8c3295a0a5dc65032e493ac6c3/ss_bc7863cd9482fa8c3295a0a5dc65032e493ac6c3.1920x1080.jpg?t=1788789610",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4681980/5da0b2617b13a677871e94cd3730e4c5d8e4d40d/ss_5da0b2617b13a677871e94cd3730e4c5d8e4d40d.1920x1080.jpg?t=1788789610",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4681980/723ccc576473aba0a23e6d38e1b6abd0e1bc65df/ss_723ccc576473aba0a23e6d38e1b6abd0e1bc65df.1920x1080.jpg?t=1788789610",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4681980/b0a0db971a31986fdf1f25d0eb5a83d0c08cbd3b/ss_b0a0db971a31986fdf1f25d0eb5a83d0c08cbd3b.1920x1080.jpg?t=1788789610",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4681980/431bdc7f99dbb85c389aace0e407375306ef843c/ss_431bdc7f99dbb85c389aace0e407375306ef843c.1920x1080.jpg?t=1788789610"
+    ],
+    "trailers": [
+      {
+        "name": "11-07",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/4681980/1152530295/8ff61e8fd06d401439cfed33ba8c44190c1e9134/1783796979/dash_h264.mpd?t=1783797844",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257375150/e7e284da6cc4cc35fc54ee6a6bd88e5883285145/movie_600x337.jpg?t=1783797844"
+      }
+    ]
+  },
+  "genres": [
+    "Casual",
+    "Indie",
+    "Simulation",
+    "Strategy"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+  },
+  "controller_support": null,
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [],
+    "notes": null
+  },
+  "required_age": 0,
+  "dlc_count": 0,
+  "reviews": {
+    "total_reviews": 21,
+    "total_positive": 12,
+    "total_negative": 9,
+    "review_score_desc": "Mixed",
+    "sample": [
+      {
+        "voted_up": false,
+        "playtime_at_review_minutes": 150,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "Första",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561198021335770/",
+        "text": "3h complete. And i cleaned up my room and took a shower while running the game. not much there"
+      },
+      {
+        "voted_up": false,
+        "playtime_at_review_minutes": 120,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "moatadidjilali",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561198745120700/",
+        "text": "The game is to fast to finish i did it in 2 hours but good gameplay"
+      },
+      {
+        "voted_up": false,
+        "playtime_at_review_minutes": 74,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "mercenaryai",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561198054438418/",
+        "text": "Not my proudest gaming session.\nIt's dull in all aspects and not worth the attention needed to 'play' it."
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 37,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "nabLa",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561198063042963/",
+        "text": "Be careful with the boss. If you don’t hit it right in the head, it won’t die. Made it to the second floor. Recommended."
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 113,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "UE_Siurana",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561198126022652/",
+        "text": "It was alright, ought to be cheaper as it does not have much innovation and is rather short."
+      }
+    ]
+  }
+}

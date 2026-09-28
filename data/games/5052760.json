@@ -1,0 +1,73 @@
+{
+  "steam_id": 5052760,
+  "title": "Goddess Must Survive!",
+  "release_date": "Sep 22, 2026",
+  "developers": [
+    "Magnos Games"
+  ],
+  "publishers": [
+    "Magnos Games"
+  ],
+  "contact": {
+    "support_email": null,
+    "support_url": "https://sites.google.com/view/gms-contact",
+    "website": "https://magnosgames.com/"
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 499,
+    "final_price_usd_cents": 449,
+    "discount_percent": 10,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "Survive the Weird West in a 2D isometric action roguelite where three equipment slots and fully random card draws challenge you to adapt, combine, and evolve",
+    "about": "<p class=\"bb_paragraph\" ><strong>Goddess Must Survive!</strong> is a 2D isometric action roguelite set in the Weird West.</p><p class=\"bb_paragraph\" >Survive the relentless hordes—and bring down the bosses that stand in your way.</p><h2 class=\"bb_tag\" >Three Slots. A Different Build Every Run.</h2><p class=\"bb_paragraph\" >You can equip only three things: one Weapon, one Element, and one Relic.</p><p class=\"bb_paragraph\" >A perfect build is never guaranteed. True skill lies in making the best of the cards you’re dealt.</p><h2 class=\"bb_tag\" >Absorb. Combine. Evolve.</h2><p class=\"bb_paragraph\" >Hold on to the power you have—or gamble on a new possibility.</p><p class=\"bb_paragraph\" >Reassemble powers scattered by chance, forge a build of your own, and fight your way through the Weird West.</p>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5052760/bb95e0c3630700771256c80501f25cd99781ef98/header.jpg?t=1790085631",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5052760/e7bdfa46c124cf01fc9f856a1ed61cd370391d15/ss_e7bdfa46c124cf01fc9f856a1ed61cd370391d15.1920x1080.jpg?t=1790085631",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5052760/dc46b032fe7a4937206ab8448d9cd19eaec262bd/ss_dc46b032fe7a4937206ab8448d9cd19eaec262bd.1920x1080.jpg?t=1790085631",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5052760/e3fcc0b320b3ed128d5172d838b1607808dc8a9a/ss_e3fcc0b320b3ed128d5172d838b1607808dc8a9a.1920x1080.jpg?t=1790085631",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5052760/d435a6b045c438fbec3bfaa92410ee88c722385f/ss_d435a6b045c438fbec3bfaa92410ee88c722385f.1920x1080.jpg?t=1790085631",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5052760/63bc9c3ea6bae5f9e385e041851e8925ad8dd706/ss_63bc9c3ea6bae5f9e385e041851e8925ad8dd706.1920x1080.jpg?t=1790085631"
+    ],
+    "trailers": [
+      {
+        "name": "GMS_en",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/5052760/1425853521/b5e5b5066307e0ea487cb09098f6c1b082c8a20c/1789300097/dash_h264.mpd?t=1789300740",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257401098/f1cebe0820576ad7d7634aee6ea9fd180b0b978b/movie_600x337.jpg?t=1789300740"
+      },
+      {
+        "name": "GMS_en_Trailers",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/5052760/1429116880/38d71134d8ef9d89b94d75ba990f321568e3162c/1789477911/dash_h264.mpd?t=1789479027",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257425698/e353e1cd7e8c9149e29b48088847261e997edae6/movie_600x337.jpg?t=1789479027"
+      }
+    ]
+  },
+  "genres": [
+    "Action"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+  },
+  "controller_support": null,
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [],
+    "notes": null
+  },
+  "required_age": 0,
+  "dlc_count": 0,
+  "reviews": {
+    "total_reviews": 0,
+    "total_positive": 0,
+    "total_negative": 0,
+    "review_score_desc": "No user reviews",
+    "sample": []
+  }
+}

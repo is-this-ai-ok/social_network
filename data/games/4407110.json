@@ -1,0 +1,92 @@
+{
+  "steam_id": 4407110,
+  "title": "FRAWL",
+  "release_date": "Sep 10, 2026",
+  "developers": [
+    "Canalside Studios"
+  ],
+  "publishers": [
+    "Canalside Studios"
+  ],
+  "contact": {
+    "support_email": "css@hud.ac.uk",
+    "support_url": null,
+    "website": "https://www.canalsidestudios.com/"
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 433,
+    "final_price_usd_cents": 433,
+    "discount_percent": 0,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "FRAWL is an action-packed, party brawler, grab up to 3 friends and battle it out as magical frogs to see who hops out on top.",
+    "about": "<p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4407110/extras/6cdad2c2b2f23d7be44b2abbe34665b2.avif?t=1789053425\" width=1249 height=204 /></span></p><h2 class=\"bb_tag\" ><strong>Local:</strong></h2><p class=\"bb_paragraph\" >Frawl was built from the ground up for 2 to 4 players to duke it out in well crafted arena maps! Gather 3 other friends to brawl and find out who amongst you is the victor!</p><h2 class=\"bb_tag\" ><strong>Steam Remote Play:</strong></h2><p class=\"bb_paragraph\" >Frawl has been tested on steam remote play and should allow you to brawl against even your long distance friends! </p><p class=\"bb_paragraph\" >Note that internet connection and network lag can interfere with gameplay.</p><p class=\"bb_paragraph\" ></p><h2 class=\"bb_tag\" > </h2><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4407110/extras/d37b2468f46372f38346ffd58cece573.avif?t=1789053425\" width=1249 height=204 /></span></p><h2 class=\"bb_tag\" ><strong>Melee:</strong></h2><p class=\"bb_paragraph\" >Magic isn't your only weapon in Frawl, swing your staff wildly around to bash and beat your opponents! </p><h2 class=\"bb_tag\" ><strong>Magic:</strong></h2><p class=\"bb_paragraph\" >Scattered across the maps are spells you can collect and summon to decimate your friends. From unstable black holes to paths of scorching fire, you have endless powerful spells at your disposal.</p><h2 class=\"bb_tag\" ><strong>Dodging:</strong></h2><p class=\"bb_paragraph\" >To avoid being obliterated by your flailing friend or a powerful spell, you can dive into a roll, dodging incoming damage while getting far away from the danger!</p><h2 class=\"bb_tag\" ><strong>Throwables:</strong></h2><p class=\"bb_paragraph\" >Throughout the arenas, there are several pots and crates you can grab with your tongue. Hurl these into your friends for a quick ranged attack.</p><h2 class=\"bb_tag\" ><strong>Traps:</strong></h2><p class=\"bb_paragraph\" >Dangers are hidden throughout the maps, floor spikes and flamethrowers can spring at any moment, evade them or even outsmart your friends and trick them into running right though them!</p><h2 class=\"bb_tag\" ><strong>Cosmetics:</strong></h2><p class=\"bb_paragraph\" >Frawl allows you to customise your frog's colour, hat and staff; giving you over 2000 appearance combinations!</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4407110/extras/5daa89ab5dd27f99c244a32b151b95f9.avif?t=1789053425\" data-big-src=https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4407110/extras_big/5daa89ab5dd27f99c244a32b151b95f9.webp?t=1789053425 width=1560 height=979 /></span></p><p class=\"bb_paragraph\" >Face off across a variety of arenas set around a fantastical castle; but watch out, lethal traps are still set across every map. Dodge and weave through the arenas to secure your victory!</p><h2 class=\"bb_tag\" ></h2>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4407110/4d298f916cdc1c82909f5f44529edcb92b7595f6/header.jpg?t=1789053425",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4407110/e3e55c2b9c972c9ed431b769dc61eab98cca2b5d/ss_e3e55c2b9c972c9ed431b769dc61eab98cca2b5d.1920x1080.jpg?t=1789053425",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4407110/68e46417e1adf8dd642d144f750e0af2d7ed1389/ss_68e46417e1adf8dd642d144f750e0af2d7ed1389.1920x1080.jpg?t=1789053425",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4407110/e690a153d603e7d5dec63616cc372b4e80d7b170/ss_e690a153d603e7d5dec63616cc372b4e80d7b170.1920x1080.jpg?t=1789053425",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4407110/9150652d65d3fc06679184640f9565a7559aa184/ss_9150652d65d3fc06679184640f9565a7559aa184.1920x1080.jpg?t=1789053425",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4407110/1b8e954eb89770d76ff73d99a6af89318ba0c5a3/ss_1b8e954eb89770d76ff73d99a6af89318ba0c5a3.1920x1080.jpg?t=1789053425",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4407110/098a203e2086286833f69e80992970fdf8cf4b30/ss_098a203e2086286833f69e80992970fdf8cf4b30.1920x1080.jpg?t=1789053425",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4407110/21633896929dbed59fa3e089d6f9b8a95452e970/ss_21633896929dbed59fa3e089d6f9b8a95452e970.1920x1080.jpg?t=1789053425",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4407110/f95a20164a753754b69c3dc40a6cb46f982d5072/ss_f95a20164a753754b69c3dc40a6cb46f982d5072.1920x1080.jpg?t=1789053425"
+    ],
+    "trailers": [
+      {
+        "name": "Gameplay Trailer",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/4407110/438350671/46cb245ebfbc22ab01de553536265cbea2261c57/1787662609/dash_h264.mpd?t=1787662864",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257408112/1da7546cae7e12addf75ee4b976094445317f451/movie_600x337.jpg?t=1787662864"
+      }
+    ]
+  },
+  "genres": [
+    "Action",
+    "Casual",
+    "Indie"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+  },
+  "controller_support": null,
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [],
+    "notes": null
+  },
+  "required_age": 0,
+  "dlc_count": 0,
+  "reviews": {
+    "total_reviews": 2,
+    "total_positive": 2,
+    "total_negative": 0,
+    "review_score_desc": "2 user reviews",
+    "sample": [
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 990,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "NOIR",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561199276104166/",
+        "text": "I heard the developers are pretty cool guys :) \nBanger!"
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 14,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "zakalwe",
+        "reviewer_profile_url": "https://steamcommunity.com/id/zakalwe76/",
+        "text": "Frogtastic! Toadally brilliant! Lots of fun!"
+      }
+    ]
+  }
+}

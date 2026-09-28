@@ -1,0 +1,90 @@
+{
+  "steam_id": 4916790,
+  "title": "Idle Survival: Last Haven",
+  "release_date": "Sep 16, 2026",
+  "developers": [
+    "WishHaveFun OPC"
+  ],
+  "publishers": [
+    "WishHaveFun OPC"
+  ],
+  "contact": {
+    "support_email": "treethane.zhang@gmail.com",
+    "support_url": null,
+    "website": null
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 499,
+    "final_price_usd_cents": 499,
+    "discount_percent": 0,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "The world ended. Your shelter didn't. Last Haven is a post-apocalyptic idle survival RPG: scavenge, craft, fight, and rebuild while you're away. Dungeons, vehicles, talent trees, and deep incremental progression — at your own pace.",
+    "about": "<p class=\"bb_paragraph\" >Build the last shelter in the ashes. Scavenge, craft, fight, and explore — your haven keeps running while you're away. An idle post-apocalyptic survival game with dungeons, vehicles, pets, and deep incremental progression.</p><p class=\"bb_paragraph\" ><br>Shelter：</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4916790/extras/65e0ef58971d6a6dba92224bd74995f0.avif?t=1789767517\" data-big-src=https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4916790/extras_big/65e0ef58971d6a6dba92224bd74995f0.avif?t=1789767517 width=1560 height=878 /></span></p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >Idle：</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4916790/extras/43240907e583089f93a9ecdd853f86ab.avif?t=1789767517\" data-big-src=https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4916790/extras_big/43240907e583089f93a9ecdd853f86ab.avif?t=1789767517 width=1560 height=878 /></span></p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >Get stronger：</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4916790/extras/97d3c04e12ee650c68cb8eaa28c7a391.avif?t=1789767517\" data-big-src=https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4916790/extras_big/97d3c04e12ee650c68cb8eaa28c7a391.avif?t=1789767517 width=1560 height=878 /></span><br><br>Even cook：</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4916790/extras/5dc2f2bcd8c2ac5fba21a997e9f56836.avif?t=1789767517\" data-big-src=https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4916790/extras_big/5dc2f2bcd8c2ac5fba21a997e9f56836.avif?t=1789767517 width=1560 height=878 /></span></p><p class=\"bb_paragraph\" ></p>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4916790/9b9cba74d48e817de710fa19136ea519dfa0215d/header.jpg?t=1789767517",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4916790/67be7bd53d0d45437f9f1c5446e0d6a01f763e7b/ss_67be7bd53d0d45437f9f1c5446e0d6a01f763e7b.1920x1080.jpg?t=1789767517",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4916790/470b2c6663ecdb8b02eded609f8af9644eab2fcc/ss_470b2c6663ecdb8b02eded609f8af9644eab2fcc.1920x1080.jpg?t=1789767517",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4916790/09a9e0c8a544580a31a347e2cb98d68259411a19/ss_09a9e0c8a544580a31a347e2cb98d68259411a19.1920x1080.jpg?t=1789767517",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4916790/5b754ca0f40462c52a78e949925081f69bcfb74e/ss_5b754ca0f40462c52a78e949925081f69bcfb74e.1920x1080.jpg?t=1789767517",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4916790/69306bd0ccccb76db4f270539b3cb0f253601e93/ss_69306bd0ccccb76db4f270539b3cb0f253601e93.1920x1080.jpg?t=1789767517"
+    ],
+    "trailers": [
+      {
+        "name": "Last Haven: Idle Survival",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/4916790/191900750/3afbc238fa25c42cf98dfe06313844b3237abe68/1788711160/dash_h264.mpd?t=1788711499",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257418479/49177007ff4a536f0e4fd998657ed52c5a0e5db7/movie_600x337.jpg?t=1788711499"
+      }
+    ]
+  },
+  "genres": [
+    "Adventure",
+    "Casual",
+    "Indie",
+    "Simulation"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+  },
+  "controller_support": null,
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [],
+    "notes": null
+  },
+  "required_age": 0,
+  "dlc_count": 0,
+  "reviews": {
+    "total_reviews": 2,
+    "total_positive": 0,
+    "total_negative": 2,
+    "review_score_desc": "2 user reviews",
+    "sample": [
+      {
+        "voted_up": false,
+        "playtime_at_review_minutes": 238,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "SAO",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561198314466431/",
+        "text": "Game is somewhat fun.... but you can craft items with like 50 points of killing monsters i have like 12k points you can just craft super rare gear at your max level it doesn't look like there's a limit on how powerful you can get cause its really easy to get max rarity gear with 1-2 rolls\n\nthe game is boring after you've created every housing or city houses, i just gain resources that i can't use for the housing \n\ncombat is mediocre\ngaining resources is easy \nhaving talent tree is also too easy\ntoo many menus for no reason\nattack seems strange cause i hit 500 on enemies with 2,000+ health ??? on a low level monster\ndefence is alright i never get hit that much with 130 defence i get hit for 0 most of the time versus monster of my level\nsurvivability is way too high i never got hit that much that could kill me easily\nthe game is boring like i said after a few hours\nyou can't really see which action you are doing cause there's no side menu where it says you are doing something you need to search on every *bullcrap menu to cancel.\nthe first menu is just like a picture book and it looks cool but it does absolutely nothing.\nthe other menus are all crap compared to the first cause there's no picture that much\nyou have quest but when you get to level 30 after 4 hours gear cost 15,000 to upgrade and all i get for money to sell my gear is 100 lol so i need to sell 150 gear to upgrade my level 30 one to +1 enhance\nnot for me."
+      },
+      {
+        "voted_up": false,
+        "playtime_at_review_minutes": 1322,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "Ironman_Isomer",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561198039399209/",
+        "text": "Save your money"
+      }
+    ]
+  }
+}

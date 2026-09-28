@@ -1,0 +1,71 @@
+{
+  "steam_id": 4719560,
+  "title": "Escape! House of Bonds",
+  "release_date": "Sep 14, 2026",
+  "developers": [
+    "UNYAUNYA GAMES"
+  ],
+  "publishers": [
+    "UNYAUNYA GAMES"
+  ],
+  "contact": {
+    "support_email": "unagi11@naver.com",
+    "support_url": "https://unagi11.github.io/unyaunyagames/",
+    "website": null
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 399,
+    "final_price_usd_cents": 399,
+    "discount_percent": 0,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "Escape! House of Bonds is a yandere escape-room adventure. Explore the locked home of your kind neighbor Yeon, combine items, and solve puzzles to find a way out. Her cute yet unsettling affection awaits you in every room. Will she really let you leave?",
+    "about": "<h2 class=\"bb_tag\" >Welcome. I've been waiting for you.</h2><br>You're here to return the food container, right?<br>I thought it'd be a shame to send you home right away, so I made curry.<br><br>You must have been pretty tired, though.<br>You fell asleep right after eating.<br><br>Don't worry.<br>I carried you to bed so you could sleep comfortably.<br><br>Oh, and I made sure to lock the front door.<br>Now no one can bother us.<h2 class=\"bb_tag\" >You want to go home?</h2><br>Then go ahead and look for a way out.<br><br>There are clues hidden in every room.<br>Pick up anything that looks useful and try combining things.<br>You might be able to make a new tool.<br><br>Use what you find to pick locks,<br>and look through the records scattered around the house.<br>You may just figure out how to open the locked door.<br><br>Of course, I can't promise<br>I'll just let you leave.<h2 class=\"bb_tag\" >Features</h2><br><ul class=\"bb_ul\"><li>An unfamiliar neighbor's home rendered strange and unsettling in retro-style pixel art<br></li><li>Point-and-click escape room gameplay centered on observation and item combinations<br></li><li>A variety of puzzles, including lock picking, code deduction, and digital door locks<br></li><li>Multiple endings shaped by what you investigate and the choices you make<br></li><li>Available in Korean, English, Japanese, Simplified Chinese, and Traditional Chinese</li></ul>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4719560/5d4cec057e6843f0f5d057d835c6c1f13ca35ded/header.jpg?t=1789460164",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4719560/9ac482cc303607ddb96e879a79387cb1655312c6/ss_9ac482cc303607ddb96e879a79387cb1655312c6.1920x1080.jpg?t=1789460164",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4719560/f6b7e971da59407c9561b96dd3e681f8a5b11a80/ss_f6b7e971da59407c9561b96dd3e681f8a5b11a80.1920x1080.jpg?t=1789460164",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4719560/b034b299dd35a081cb5e1c454de7886763c8e1dd/ss_b034b299dd35a081cb5e1c454de7886763c8e1dd.1920x1080.jpg?t=1789460164",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4719560/da4d2640e35bf5e88f0ef60c5107650145c5145a/ss_da4d2640e35bf5e88f0ef60c5107650145c5145a.1920x1080.jpg?t=1789460164",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4719560/1ac15cdd4cadfaa01e960305c888574b6a80643b/ss_1ac15cdd4cadfaa01e960305c888574b6a80643b.1920x1080.jpg?t=1789460164"
+    ],
+    "trailers": [
+      {
+        "name": "Gameplay Trailer",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/4719560/1802183344/f886a94a697758c025d5cd4083e65ca42b7c85a0/1787830881/dash_h264.mpd?t=1788190381",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257410157/464ce0d9d0b68a526fe70293780df4ab15fbdd11/movie_600x337.jpg?t=1788190381"
+      }
+    ]
+  },
+  "genres": [
+    "Adventure",
+    "Indie"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+  },
+  "controller_support": null,
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [
+      5
+    ],
+    "notes": "This game contains themes of stalking, unlawful entry, confinement, implied drugging, and brief non-graphic violence. Certain endings include pixel-art or textual depictions of threats with a blunt object, restraint, and injury. There is no explicit blood, gore, nudity, or sexual content."
+  },
+  "required_age": 0,
+  "dlc_count": 0,
+  "reviews": {
+    "total_reviews": 0,
+    "total_positive": 0,
+    "total_negative": 0,
+    "review_score_desc": "No user reviews",
+    "sample": []
+  }
+}

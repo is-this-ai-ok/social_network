@@ -1,0 +1,90 @@
+{
+  "steam_id": 4289410,
+  "title": "BuGarden",
+  "release_date": "Sep 21, 2026",
+  "developers": [
+    "西梅树工作室"
+  ],
+  "publishers": [
+    "西梅树工作室",
+    "3DM Games"
+  ],
+  "contact": {
+    "support_email": "pupuproject@sina.com",
+    "support_url": null,
+    "website": null
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 499,
+    "final_price_usd_cents": 399,
+    "discount_percent": 20,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "BuGarden is a cozy flower garden that lives at the bottom of your screen! Plant seeds, water and fertilise them at your own pace, harvest cute fruits and flowers, and swat some pesky bugs. No stress, no mess. A friendly companion moving at a snail’s pace.",
+    "about": "<p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4289410/extras/4dacd92901fc5fb8a221f22ec6dc62f7.avif?t=1790050993\" width=1000 height=149 /></span></p><p class=\"bb_paragraph\" >BuGarden is a tiny garden in the corner of your screen, where lovely flowers sway happily in the sunlight you bring them! Plant seeds and watch them slowly bloom as you work, study, or just hang out with your little snail companion.</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4289410/extras/1bbcef1cfaebabc2c3c4c36d232bc622.poster.avif?t=1790050993\" width=780 height=324 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4289410/extras/1bbcef1cfaebabc2c3c4c36d232bc622.webm?t=1790050993\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4289410/extras/1bbcef1cfaebabc2c3c4c36d232bc622.mp4?t=1790050993\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4289410/extras/c93c49d239a57fea5e708f4367d03835.avif?t=1790050993\" width=1000 height=149 /></span></p><p class=\"bb_paragraph\" >Use water and fertilizer to nourish your seeds. Feeling lazy? No worries – the little snail will help water them for you too! As your garden grows you’ll unlock new seeds and tools, and even decorations for your desktop.</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4289410/extras/86e14d6a9e70feb8d55f48ce5439411c.poster.avif?t=1790050993\" width=780 height=324 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4289410/extras/86e14d6a9e70feb8d55f48ce5439411c.webm?t=1790050993\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4289410/extras/86e14d6a9e70feb8d55f48ce5439411c.mp4?t=1790050993\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4289410/extras/32e425287222c61b6767aaf8151b2886.avif?t=1790050993\" width=1000 height=149 /></span></p><p class=\"bb_paragraph\" >Rest assured – since this is a desktop companion, you can hide all the annoying stuff with a single click, leaving only your favorite flowers quietly keeping you company.</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4289410/extras/18e24e16bcdcacc6d0877984d19882b9.poster.avif?t=1790050993\" width=780 height=324 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4289410/extras/18e24e16bcdcacc6d0877984d19882b9.webm?t=1790050993\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4289410/extras/18e24e16bcdcacc6d0877984d19882b9.mp4?t=1790050993\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><strong>Features:</strong></p><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" >An idle gardening game that lives at the corner of your screen</p></li><li><p class=\"bb_paragraph\" >Friendly snail companion with customizable shell</p></li><li><p class=\"bb_paragraph\" >Unlock tools, seeds and decorations as your garden grows</p></li><li><p class=\"bb_paragraph\" >Distraction-free mode for when you need to focus</p></li><li><p class=\"bb_paragraph\" >No stress, timers, fail state etc.</p></li></ul>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4289410/75c44fc15c78405cee2442ec67ccc464baaa4e49/header.jpg?t=1790050993",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4289410/99b779ef4400ecb7f4ae4e9412ca34ad95dea34a/ss_99b779ef4400ecb7f4ae4e9412ca34ad95dea34a.1920x1080.jpg?t=1790050993",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4289410/2862bfb39b3e1b4ffa8ffbbec9b1d989ee4966a1/ss_2862bfb39b3e1b4ffa8ffbbec9b1d989ee4966a1.1920x1080.jpg?t=1790050993",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4289410/103555223a508bdd24a1ad87e07fb5185c20d1ba/ss_103555223a508bdd24a1ad87e07fb5185c20d1ba.1920x1080.jpg?t=1790050993",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4289410/f83e2b83bd0a9928a3e6b98fc481e3a0f92864ec/ss_f83e2b83bd0a9928a3e6b98fc481e3a0f92864ec.1920x1080.jpg?t=1790050993",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4289410/504117c3fd5b66612e87ee1767eb69026838eac9/ss_504117c3fd5b66612e87ee1767eb69026838eac9.1920x1080.jpg?t=1790050993",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4289410/a33c9ef2e7158e03530b608422988ff490657df5/ss_a33c9ef2e7158e03530b608422988ff490657df5.1920x1080.jpg?t=1790050993",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4289410/36714ce54d2c769ba8634a2714bae224db0991cc/ss_36714ce54d2c769ba8634a2714bae224db0991cc.1920x1080.jpg?t=1790050993",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4289410/ecb37e35cfbb74e22f8b9d163a4181ecc7a1fe9b/ss_ecb37e35cfbb74e22f8b9d163a4181ecc7a1fe9b.1920x1080.jpg?t=1790050993",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4289410/02a699c43195f27b7c8e554470320e8f8acf5112/ss_02a699c43195f27b7c8e554470320e8f8acf5112.1920x1080.jpg?t=1790050993"
+    ],
+    "trailers": [
+      {
+        "name": "Release PV",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/4289410/310320842/0e13726849a179917c64bafc10eb1be8c09e22bd/1790047381/dash_h264.mpd?t=1790050991",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257431168/29791f32be7c90e249b5ccf9222e2133de2c534e/movie_600x337.jpg?t=1790050991"
+      },
+      {
+        "name": "公布版本pv",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/4289410/1324460973/9aa6b2f54744380a8d14cb920612f81bb24d0b52/1785213745/dash_h264.mpd?t=1785214146",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257266190/4a932dac08ca34cb5ecf3fffcd5e60637bf41fc9/movie_600x337.jpg?t=1785214146"
+      }
+    ]
+  },
+  "genres": [
+    "Casual",
+    "Indie",
+    "Simulation"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": true,
+    "linux": false
+  },
+  "controller_support": null,
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [],
+    "notes": null
+  },
+  "required_age": 0,
+  "dlc_count": 0,
+  "reviews": {
+    "total_reviews": 1,
+    "total_positive": 1,
+    "total_negative": 0,
+    "review_score_desc": "1 user reviews",
+    "sample": [
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 28,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "Øueen",
+        "reviewer_profile_url": "https://steamcommunity.com/id/QueenOfAvalon/",
+        "text": "I played the demo and was excited about the release. Recently I got into desktop companions and this one is a really sweet, beautifully drawn and animated game. I bought it straight away. I am sure I will have lots of fun with it :3"
+      }
+    ]
+  }
+}

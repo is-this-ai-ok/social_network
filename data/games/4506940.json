@@ -1,0 +1,109 @@
+{
+  "steam_id": 4506940,
+  "title": "Spinnopoly",
+  "release_date": "Sep 18, 2026",
+  "developers": [
+    "Roedant"
+  ],
+  "publishers": [
+    "Roedant"
+  ],
+  "contact": {
+    "support_email": "spinnopoly@gmail.com",
+    "support_url": null,
+    "website": null
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 299,
+    "final_price_usd_cents": 239,
+    "discount_percent": 20,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "One reel away from glory. Starting with a 1 in 178 billion chance, some people would have given up by now. Your whole life you have always been a loser, is it gonna be different this time?",
+    "about": "<p class=\"bb_paragraph\" >You have spent years in the dim glow of the screen chasing the one big win that would clear your name and your debts. But the numbers never added up and the debt only grew. You eventually collapsed from exhaustion with the sound of the spinning reels being the last thing you heard. You woke up here in a void of shifting colors and humming machinery standing before a machine that feels more alive than you are.</p><p class=\"bb_paragraph\" >Spinnopoly is a short incremental clicker about a gambling addict’s desperate attempt to escape a rigged purgatory. The game practices true randomness. Starting with a 1 in 178 billion chance of a jackpot the odds are effectively impossible. In this strange space your luck is at absolute zero.</p><p class=\"bb_paragraph\" >As you play you realize the rules of reality have thinned. You can earn enough to rig the system slowly changing the inner workings of the reels to give yourself an edge. You can polish the symbols for higher payouts or force the jackpot closer to existence. But be warned because the more you pull the machine’s strings the more the space begins to glitch. The void does not like to be cheated and it will do everything in its power to keep you in your place.</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4506940/extras/2c6edb7ed328bada616ccf2bc5d5a56e.poster.avif?t=1789762127\" width=1170 height=658 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4506940/extras/2c6edb7ed328bada616ccf2bc5d5a56e.webm?t=1789762127\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4506940/extras/2c6edb7ed328bada616ccf2bc5d5a56e.mp4?t=1789762127\" type=\"video/mp4\"></video></span></p>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4506940/2356a7c3bb9ebafccdb368678f6819a9886d7df3/header.jpg?t=1789762127",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4506940/892632606d6241a632368ecbb4e6112c5522fc97/ss_892632606d6241a632368ecbb4e6112c5522fc97.1920x1080.jpg?t=1789762127",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4506940/9c2f160686bb9b4e683903454b525b6f8f29c42c/ss_9c2f160686bb9b4e683903454b525b6f8f29c42c.1920x1080.jpg?t=1789762127",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4506940/4245894679ea8a02d2bd3f3a265ef56d5f027b79/ss_4245894679ea8a02d2bd3f3a265ef56d5f027b79.1920x1080.jpg?t=1789762127",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4506940/b33f016b1615180fdabab7323fbe53253978ba32/ss_b33f016b1615180fdabab7323fbe53253978ba32.1920x1080.jpg?t=1789762127",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4506940/3f4d99d52295a80c56351ff73313b4a4593d4684/ss_3f4d99d52295a80c56351ff73313b4a4593d4684.1920x1080.jpg?t=1789762127",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4506940/c0397561602655532502e60a10c5ac75bdea02ba/ss_c0397561602655532502e60a10c5ac75bdea02ba.1920x1080.jpg?t=1789762127",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4506940/1457063a64e8b344de306db17da780ff81a28340/ss_1457063a64e8b344de306db17da780ff81a28340.1920x1080.jpg?t=1789762127"
+    ],
+    "trailers": [
+      {
+        "name": "Official Gameplay Trailer",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/4506940/1332032480/87275614b0ceda4bde1fa8e618f20843e6ef2b19/1772996136/dash_h264.mpd?t=1773185636",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257299912/d28a03485144b042a64d9bcc7335c28c2d52df9b/movie_600x337.jpg?t=1773185636"
+      }
+    ]
+  },
+  "genres": [
+    "Casual",
+    "Indie",
+    "Simulation"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+  },
+  "controller_support": null,
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [],
+    "notes": null
+  },
+  "required_age": 0,
+  "dlc_count": 0,
+  "reviews": {
+    "total_reviews": 4,
+    "total_positive": 3,
+    "total_negative": 1,
+    "review_score_desc": "4 user reviews",
+    "sample": [
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 184,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "mike",
+        "reviewer_profile_url": "https://steamcommunity.com/id/thedoinkhitter/",
+        "text": "honestly bought it on a whim because i was looking for something new to kill time with, and it completely succeeds in that respect. my only issue with it is that it seems to lag sometimes? otherwise this is exactly the kind of thing i needed. a good turn your brain off while im doing other things kind of game"
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 66,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "Ben",
+        "reviewer_profile_url": "https://steamcommunity.com/id/aceywolf3/",
+        "text": "If you're not willing to put in the time for this game, then it's not for you.\n\nThis is one of the games which you play/click in the background whilst you're watching a movie/series, I don't think you'll be able to play this as a \"game\", there's not enough going on inside the game.\n\nProgression is slow, which is why you need to put the time into it.\nAll you're doing is a clicking a \"spin\" button and watching the reels spin, there is NO auto clicker/spinner, you're there simply to click the button.\n\nPersonally, I like this game, I'm playing it whilst a movie on the second screen, I'll continue to play this until I 100% the game, but I'll need to find something to watch whilst doing it."
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 37,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "☆ NOCTURNE ☆",
+        "reviewer_profile_url": "https://steamcommunity.com/id/NOCTURNE_UK/",
+        "text": "GG good game, enjoying it, bought it out of pure bordem and actually enjoying it\n"
+      },
+      {
+        "voted_up": false,
+        "playtime_at_review_minutes": 120,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "kusti420",
+        "reviewer_profile_url": "https://steamcommunity.com/id/kusti420/",
+        "text": "achievements arent working"
+      }
+    ]
+  }
+}

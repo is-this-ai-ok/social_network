@@ -1,0 +1,70 @@
+{
+  "steam_id": 5132570,
+  "title": "Melaka 1511: The Malay Chronicles - Before The Storm",
+  "release_date": "Sep 15, 2026",
+  "developers": [
+    "SYAHIR BAHIRAN HILMI"
+  ],
+  "publishers": [
+    "MULTIPDPKIT"
+  ],
+  "contact": {
+    "support_email": "matsyahir@yahoo.com",
+    "support_url": null,
+    "website": null
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 299,
+    "final_price_usd_cents": 299,
+    "discount_percent": 0,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "Explore Melaka in 1511 through an educational historical adventure combining interactive 3D environments, cinematic storytelling, photorealistic visuals and historical challenges. Discover the people, places and events surrounding the fall of the Melaka Sultanate.",
+    "about": "<p class=\"bb_paragraph\" ><strong>Step into Melaka in 1511 — before the storm changed its history forever.</strong></p><p class=\"bb_paragraph\" ><i>Melaka1511: The Malay Chronicles – Before The Storm</i> is a historical educational exploration experience that brings players into a digital reconstruction inspired by the Melaka Sultanate during the arrival of the Portuguese in 1511.</p><p class=\"bb_paragraph\" >Explore the port, city, royal palace and defensive areas while discovering the people, places and events surrounding one of the most significant turning points in Malay history.</p><p class=\"bb_paragraph\" ><strong>EXPLORE MELAKA 1511</strong></p><p class=\"bb_paragraph\" >Walk through reconstructed historical environments and experience Melaka from the perspective of a visitor within the world.</p><p class=\"bb_paragraph\" ><strong>CINEMATIC HISTORICAL EXPERIENCE</strong></p><p class=\"bb_paragraph\" >Follow the unfolding story through cinematic sequences and photorealistic historical visualisations inspired by historical events.</p><p class=\"bb_paragraph\" ><strong>DISCOVER HISTORY</strong></p><p class=\"bb_paragraph\" >Interact with checkpoints, explore historical locations and uncover information about Melaka, its society, defence and maritime world.</p><p class=\"bb_paragraph\" ><strong>HISTORICAL GALLERY</strong></p><p class=\"bb_paragraph\" >Unlock and revisit cinematic videos and photorealistic images collected throughout your journey.</p><p class=\"bb_paragraph\" ><strong>HISTORICAL CHALLENGE</strong></p><p class=\"bb_paragraph\" >Test your knowledge through an integrated historical quiz and challenge yourself to achieve a higher score.</p><p class=\"bb_paragraph\" ><strong>AN EDUCATIONAL DIGITAL EXPERIENCE</strong></p><p class=\"bb_paragraph\" >Developed as an educational historical experience, <i>Melaka1511</i> combines 3D environments, interactive exploration, cinematic storytelling and digital learning elements to encourage interest in the history of Melaka.</p><p class=\"bb_paragraph\" ><strong>Key Features</strong></p><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" >Single-player historical exploration</p></li><li><p class=\"bb_paragraph\" >Interactive 3D environments</p></li><li><p class=\"bb_paragraph\" >Cinematic storytelling</p></li><li><p class=\"bb_paragraph\" >Photorealistic historical visualisations</p></li><li><p class=\"bb_paragraph\" >Historical Gallery</p></li><li><p class=\"bb_paragraph\" >Historical Challenge</p></li><li><p class=\"bb_paragraph\" >Educational content</p></li><li><p class=\"bb_paragraph\" >English and Bahasa Melayu support</p></li></ul><h2 class=\"bb_tag\" ></h2>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5132570/3618de5c516532433475890fe63fd2f0073dd923/header.jpg?t=1789492497",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5132570/a69dae882655e60debb71105ef3e969f997e5d26/ss_a69dae882655e60debb71105ef3e969f997e5d26.1920x1080.jpg?t=1789492497",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5132570/ac5ffc2956340b34eb3bf733bb6c14c58e014d9f/ss_ac5ffc2956340b34eb3bf733bb6c14c58e014d9f.1920x1080.jpg?t=1789492497",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5132570/9a714639687d3cf60d7ecf97b4f26a8d6283e515/ss_9a714639687d3cf60d7ecf97b4f26a8d6283e515.1920x1080.jpg?t=1789492497",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5132570/ae8ee82f813eead43dcdc5d66998fa05a9e9512d/ss_ae8ee82f813eead43dcdc5d66998fa05a9e9512d.1920x1080.jpg?t=1789492497",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5132570/962b38fc4a6d63c900989df1e22dbddc8bc5425d/ss_962b38fc4a6d63c900989df1e22dbddc8bc5425d.1920x1080.jpg?t=1789492497"
+    ],
+    "trailers": [
+      {
+        "name": "Melaka 1511: The Malay Chronicles - Before The Storm Official Trailer",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/5132570/847393144/5c3be242ce4bb4e51e05ad41215dbc00f029ee57/1788656379/dash_h264.mpd?t=1788657357",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257418111/0a99cfce4b8abeb06a691dd9c31091a3a023f02c/movie_600x337.jpg?t=1788657357"
+      }
+    ]
+  },
+  "genres": [
+    "Adventure",
+    "Indie",
+    "Simulation"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+  },
+  "controller_support": null,
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [],
+    "notes": null
+  },
+  "required_age": 0,
+  "dlc_count": 0,
+  "reviews": {
+    "total_reviews": 0,
+    "total_positive": 0,
+    "total_negative": 0,
+    "review_score_desc": "No user reviews",
+    "sample": []
+  }
+}

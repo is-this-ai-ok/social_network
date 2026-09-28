@@ -1,0 +1,88 @@
+{
+  "steam_id": 4875650,
+  "title": "Idle Block Breaker",
+  "release_date": "Sep 20, 2026",
+  "developers": [
+    "Posh Panda"
+  ],
+  "publishers": [
+    "Posh Panda"
+  ],
+  "contact": {
+    "support_email": "poshpandagamestudio@outlook.com",
+    "support_url": null,
+    "website": null
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 500,
+    "final_price_usd_cents": 500,
+    "discount_percent": 0,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "Sit back and enjoy this Idle Block Breaking game where you can take control and break blocks yourself or turn it to idle mode and watch the game play itself!",
+    "about": "<h2 class=\"bb_tag\" >Overview</h2><p class=\"bb_paragraph\" >Sit back and enjoy this Idle Block Breaking game where you can take control and break blocks yourself or turn it to idle mode and watch the game play itself! Break your way into each phase of the game where each Block Breaking game gets more blocks, buffs, and upgrades! </p><h2 class=\"bb_tag\" >Features</h2><p class=\"bb_paragraph\" >Unlock bricks, upgrades, and temporary buffs while watching Idle Block Breaker run in on your spare monitor or while controlling the game yourself! Journey through multiple phases of the game that change how each Block Breakout game plays.</p><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" >17 unlock-able upgrades (92 cumulative levels)</p></li><li><p class=\"bb_paragraph\" >8 block types</p></li><li><p class=\"bb_paragraph\" >4 temporary buffs</p></li><li><p class=\"bb_paragraph\" >2 vending machines that unlock blocks and buffs</p></li><li><p class=\"bb_paragraph\" >4 phases</p></li><li><p class=\"bb_paragraph\" >Prestige System</p></li></ul><h2 class=\"bb_tag\" >Posh Panda</h2><p class=\"bb_paragraph\" >Thank you for checking out my first published solo-dev game! Let me know if you think it's neat! I have created multiple forms on the community page for feedback for game owners to contribute to.</p><p class=\"bb_paragraph\" >Have Fun!</p>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4875650/1f12ff60b25c78a0216043fa1b01c9a5957c4192/header.jpg?t=1790000977",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4875650/f46ff2598faec634567413c5e0418f34cd192d05/ss_f46ff2598faec634567413c5e0418f34cd192d05.1920x1080.jpg?t=1790000977",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4875650/81c701ef84fc3f81840d52f30085005a861ddd4f/ss_81c701ef84fc3f81840d52f30085005a861ddd4f.1920x1080.jpg?t=1790000977",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4875650/1dc6c2e8895658d07304722817c298f57f938660/ss_1dc6c2e8895658d07304722817c298f57f938660.1920x1080.jpg?t=1790000977",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4875650/8f5ae123b4b11e36a88e8f303559c06b5f233df9/ss_8f5ae123b4b11e36a88e8f303559c06b5f233df9.1920x1080.jpg?t=1790000977",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4875650/cec6c0e295647626cbe89ab7c625d7063429daaa/ss_cec6c0e295647626cbe89ab7c625d7063429daaa.1920x1080.jpg?t=1790000977"
+    ],
+    "trailers": [
+      {
+        "name": "Early Access Trailer",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/4875650/2110269103/73ccaa8e4df43e457367ed0c4c259d6655864d81/1784611038/dash_h264.mpd?t=1784611393",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257374844/9de8589b1dd11d661bd4c4c7b02939e56590b153/movie_600x337.jpg?t=1784611393"
+      }
+    ]
+  },
+  "genres": [
+    "Casual",
+    "Indie"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": true,
+    "linux": true
+  },
+  "controller_support": null,
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [],
+    "notes": null
+  },
+  "required_age": 0,
+  "dlc_count": 0,
+  "reviews": {
+    "total_reviews": 2,
+    "total_positive": 2,
+    "total_negative": 0,
+    "review_score_desc": "2 user reviews",
+    "sample": [
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 501,
+        "written_during_early_access": true,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "Phyrol",
+        "reviewer_profile_url": "https://steamcommunity.com/id/phyrol/",
+        "text": "Absolute banger for just a few bucks. The progression is great and had me excited for each phase up. The different upgrades and buffs are fun, and it's very satisfying when a bunch of blocks break at once from the explosion upgrade."
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 744,
+        "written_during_early_access": true,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "GarBear",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561198135272566/",
+        "text": "Great game to play while focusing on other things. Love the upgrades, and I could listen to the music for hours on end!"
+      }
+    ]
+  }
+}

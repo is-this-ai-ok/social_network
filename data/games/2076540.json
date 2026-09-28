@@ -1,0 +1,182 @@
+{
+  "steam_id": 2076540,
+  "title": "Spiritus Astrum",
+  "release_date": "Sep 14, 2026",
+  "developers": [
+    "Phoenix Game Development"
+  ],
+  "publishers": [
+    "Phoenix Game Development"
+  ],
+  "contact": {
+    "support_email": "contact@phoenixgamedevelopment.com",
+    "support_url": "http://www.phoenixgamedevelopment.com/forum/",
+    "website": "http://www.PhoenixGameDevelopment.com"
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 499,
+    "final_price_usd_cents": 374,
+    "discount_percent": 25,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "Spiritus Astrum is a persistent, open-world roleplaying sandbox with multiplayer support. It features an infinite, procedurally generated universe which players are free to explore without restriction. Spiritus Astrum is more than a game, it is a world.",
+    "about": "<p class=\"bb_paragraph\" >Spiritus Astrum, or &quot;Spirit of the Stars&quot; is a persistent, open-world, roleplaying sandbox, with multiplayer support. It features an infinite, procedurally generated universe which players are free to explore without restriction.</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >Spiritus Astrum is an indie title created by a single developer, passionate about games.</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >Please be advised that Spiritus Astrum is currently in an early, beta, state. There are bugs! </p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >Currently, the SteamDeck is not supported.</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >Solar systems, Stellar phenomena, and planets, are realistically scaled, and players can land and explore, craft, and build at their leisure, using a variety of spaceships, vehicles, and tools. </p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >Spiritus Astrum is designed around emergent gameplay, with randomised NPC's, quests, enemies, and resources. </p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >Combat in Spiritus Astrum is optional, the game features diplomacy, trading, and stealth in addition to combat. Conflict between players is not allowed, players may work together to explore or build, but may not engage in coflict. This encourages a cooperative, roleplaying atmosphere. </p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >In addition to customising their characters appearance, players can choose traits and a background for their character. They can be a trader, a diplomat, an explorer, a war veteran, and more.</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >The game features &quot;life simulation&quot;, players will need to eat, drink and sleep, in addition to training their various skills.</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >The Skill system is also dynamic, over-training some skills will reduce others, this prevents the &quot;grind&quot; often seen in other games of this type.</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >In Spiritus Astrum, players may live a  true &quot;virtual life&quot;. Players can purchase apartments, land, build homes, and even own their own ringworlds or entire planets! </p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >Players can spend their time travelling the stars on board their ship, living within a densly populated city, or exploring vast worlds alone or with AI or human friends.</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >Spiritus Astrum is persistent, the players actions and choices matter, and will affect how NPC's and factions perceive them. If the player has a positive relationship with an NPC, they may agree to join your crew, or give you a discount on store purchases. However, with a negative relationship, they may not talk to the player at all!</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >In the future, Spiritus Astrum will also feature the ability for players to create their own stories to share with other players, and the ability to use the games tools to create unique enemies, weapons, and items.</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >Spiritus Astrum is more than a game, it is a world.</p>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2076540/3aca34fb458b325719b96a6fb8a493a2f0e9539b/header.jpg?t=1789593586",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2076540/ss_451e1dc678ccc1a4b635d8e54d575cebc383d94c.1920x1080.jpg?t=1789593586",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2076540/ss_28509bb1e6325dcd9b9e607b5599f30bb449718b.1920x1080.jpg?t=1789593586",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2076540/ss_ba99c9404313c03d93f64db97e348663e40293f4.1920x1080.jpg?t=1789593586",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2076540/ss_bf81421f78d8cb3e501fa90e1496dca719e11b20.1920x1080.jpg?t=1789593586",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2076540/ss_421cfb7a9c53665c551a706cac57286b835300c5.1920x1080.jpg?t=1789593586",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2076540/ss_763d3d517e6aad51482131069befe807c2aa14d0.1920x1080.jpg?t=1789593586",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2076540/ss_0b433fd7c473646c8e981263728bc3776b8117e9.1920x1080.jpg?t=1789593586",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2076540/ss_4f673f98e459f3d089f1ccbcd084e71de09d971b.1920x1080.jpg?t=1789593586",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2076540/ss_5e82e274d2d118b5ba597f90e0421771d7b27d85.1920x1080.jpg?t=1789593586",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2076540/ss_434333f9aeb6996a06b192ca5fe242ea77fb4228.1920x1080.jpg?t=1789593586",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2076540/ss_ebcd7ae403b8d383d5f5ec1095625a859d88e720.1920x1080.jpg?t=1789593586",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2076540/ss_9591947cc30827dc69dd82440c77dc7d9c9d3988.1920x1080.jpg?t=1789593586",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2076540/ss_2ff46ed133c3b2f94164ea0bfa3768642b0d8f89.1920x1080.jpg?t=1789593586",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2076540/ss_db7098cfd41063e308ac587967e6d679f04a8a6e.1920x1080.jpg?t=1789593586",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2076540/ss_a81451965ecfb0e881999b67da6fa48d76951bbd.1920x1080.jpg?t=1789593586",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2076540/ss_7989b087323e18a0cd5c6a29c6ab402705b66be8.1920x1080.jpg?t=1789593586",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2076540/ss_ee0acf9285244b74682682f058eae365cd63be20.1920x1080.jpg?t=1789593586",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2076540/ss_993fdf157b723476c40c6340769146468fefe956.1920x1080.jpg?t=1789593586",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2076540/ss_279097f757fd86d2ade1b4f18f10cca3444bed88.1920x1080.jpg?t=1789593586",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2076540/ss_00f7ef576bdfbb01c7f0842422729806650fbeb2.1920x1080.jpg?t=1789593586",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2076540/ss_642edacdf38671870e2c9d55cf6a16599ac06d25.1920x1080.jpg?t=1789593586",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2076540/ss_ef83b8418fdf29441edaa2758ca7fe2ccc95bcf0.1920x1080.jpg?t=1789593586",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2076540/ss_52819216fa293c8df32b4a69ef6ccaa4e1654aab.1920x1080.jpg?t=1789593586",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2076540/ss_c40309db903d43c408b4329ba86baacf1f87be93.1920x1080.jpg?t=1789593586",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2076540/ss_9bb663bb9cac5deb90008ca9665127c98358bdf4.1920x1080.jpg?t=1789593586",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2076540/ss_176cb4acfc8bae0d539c4635b302b8dd734a4242.1920x1080.jpg?t=1789593586",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2076540/ss_7031961d2a969d56a235876d2f9f744d9bd6a0b5.1920x1080.jpg?t=1789593586",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2076540/ss_6c1f5a43c0b810ebb5307ae0bd259c3869edcf89.1920x1080.jpg?t=1789593586",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2076540/ss_21cf5080f34fe16ef6be498e1f91d724cd819056.1920x1080.jpg?t=1789593586",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2076540/ss_c175238cba684e4bbf490fa96dce2ef4243101bb.1920x1080.jpg?t=1789593586",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2076540/ss_9a685a359e0b7a2804ee7068f505b7135a67c7da.1920x1080.jpg?t=1789593586",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2076540/ss_28f83dfd88e1dc9eaa2683bde7496a016085ad57.1920x1080.jpg?t=1789593586",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2076540/ss_dcd146ecaced6b1c52c52216441bbf45e0a667d3.1920x1080.jpg?t=1789593586",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2076540/ss_3a63500928a9dcb1097f951eb341d17fb0ede289.1920x1080.jpg?t=1789593586",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2076540/ss_1237352f129ad0fedd83e232114e5d9d3938422d.1920x1080.jpg?t=1789593586",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2076540/ss_17ad68045530901af580f15518d323c18b64643c.1920x1080.jpg?t=1789593586",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2076540/ss_bc638a913411c04b4fc54dbdb0e738b06bd9d4e6.1920x1080.jpg?t=1789593586",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2076540/ss_6dccc4e9b4d24167191a7caf70040a34cf0da051.1920x1080.jpg?t=1789593586",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2076540/ss_7e2c52c04ba83d8c90e39ae51a75811c0a3ebc7c.1920x1080.jpg?t=1789593586",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2076540/ss_a5f661157b69f5c276fe253e1d311293b733b008.1920x1080.jpg?t=1789593586",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2076540/ss_bdc756ad7d4f26fc056d8808d1017872a1d2248b.1920x1080.jpg?t=1789593586",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2076540/ss_94a48238b7a1b13055b6afee530f73b673c9f683.1920x1080.jpg?t=1789593586",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2076540/ss_cc057b54da6e789a443dfc888ed4073426fe1cc8.1920x1080.jpg?t=1789593586",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2076540/ss_b25f74da7549bc17c99f5f203b40667b5170d9f9.1920x1080.jpg?t=1789593586",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2076540/ss_4c2e163b96a01c5303ea3d233a381686028b1315.1920x1080.jpg?t=1789593586",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2076540/ss_f2b45a637b39312f28b1ae2a765718ff480eb6ba.1920x1080.jpg?t=1789593586",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2076540/ss_3c436700fc30e99d8805616492f4fcd09681e71d.1920x1080.jpg?t=1789593586",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2076540/ss_bc7d5e4ae2a1fd3d0a3e067856bf1414b4409f1a.1920x1080.jpg?t=1789593586",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2076540/ss_8fdda653bec60ecc5c442ea64bbeb7f3a7c2e4d2.1920x1080.jpg?t=1789593586",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2076540/ss_94b295b1b2662d17317b29a9e252558111ba9578.1920x1080.jpg?t=1789593586",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2076540/ss_06d756ccbb7285b88fb795b755723393377b94b0.1920x1080.jpg?t=1789593586",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2076540/ss_9171da109a4e4570ddf08ca8db984f9a46f12cb3.1920x1080.jpg?t=1789593586",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2076540/ss_ca83eeea9f00a240f0348dad5c1c0ea94fedbf78.1920x1080.jpg?t=1789593586",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2076540/ss_b03559a2a36a64a8206a2780daa04bdee1787ec6.1920x1080.jpg?t=1789593586",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2076540/ss_6fe68dd63b7944fc310c5c0ac49874a64c8e006a.1920x1080.jpg?t=1789593586",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2076540/ss_e573f5ce2407b179ec341842cd81b51db670df6a.1920x1080.jpg?t=1789593586",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2076540/ss_71a884946f745fe95417cfadd17c0834cd2cf828.1920x1080.jpg?t=1789593586",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2076540/ss_fb2e543f8ce1c88f1e66aaef6b8bed0ad009627e.1920x1080.jpg?t=1789593586",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2076540/ss_a445c5f785e250d72f9ddb51db3a753f15c7a07a.1920x1080.jpg?t=1789593586",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2076540/ss_09b3998dc5cb38035b30958f371d6a5acca8ea05.1920x1080.jpg?t=1789593586"
+    ],
+    "trailers": [
+      {
+        "name": "Early Access Trailer",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/2076540/1628425227/64c8cb163bda49ef5aa03cfa3f8d3b0e08406cf7/1788777041/dash_h264.mpd?t=1788779425",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257418961/a6df9b1c03d8794487ba4af77478bd4877aadfc9/movie_600x337.jpg?t=1788779425"
+      },
+      {
+        "name": "SpiritusAstrumTrailer1",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/2076540/744541/a83cbeb25ffeb5f263467a6b34e16d237a612323/1751072318/dash_h264.mpd?t=1724451161",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257048667/movie.293x165.jpg?t=1724451161"
+      },
+      {
+        "name": "Spiritus Astrum Intro",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/2076540/1258440864/a4840d089b01e79b4f0a4e985c346c1fd737f082/1761790732/dash_h264.mpd?t=1761792704",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257223917/6679f7f4d45e90ee70afb35aba651448df321536/movie_600x337.jpg?t=1761792704"
+      }
+    ]
+  },
+  "genres": [
+    "Indie",
+    "RPG",
+    "Simulation",
+    "Early Access"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+  },
+  "controller_support": null,
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [],
+    "notes": null
+  },
+  "required_age": 0,
+  "dlc_count": 0,
+  "reviews": {
+    "total_reviews": 14,
+    "total_positive": 10,
+    "total_negative": 4,
+    "review_score_desc": "Mostly Positive",
+    "sample": [
+      {
+        "voted_up": false,
+        "playtime_at_review_minutes": 10,
+        "written_during_early_access": true,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "Mexe",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561199048443696/",
+        "text": "The controls and ui is very confusing."
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 7,
+        "written_during_early_access": true,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "Link",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561198241370402/",
+        "text": "Tentatively recommend.  Definitely worth the 3.74 the dev is currently asking. Reminds of Derek Smart games but actually fun."
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 40,
+        "written_during_early_access": true,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "QuadGod4444",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561198067785106/",
+        "text": "Keep up the good work man! There is real potential here that I would love to see realized. Also allowing for refunds for people that were having technical issues was an insanely classy and ethical move. Something that I haven't seen in a long time. You got this! Best of luck on your amazing game!"
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 25,
+        "written_during_early_access": true,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "Chryseus",
+        "reviewer_profile_url": "https://steamcommunity.com/id/chryseus/",
+        "text": "A very promising game but at the moment there is a lot of severe bugs, weirdness and many areas that need improvement, definitely worth keeping an eye on."
+      },
+      {
+        "voted_up": false,
+        "playtime_at_review_minutes": 18,
+        "written_during_early_access": true,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "dickie",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561198027035083/",
+        "text": "Sorry - while I appreciate the effort, this is an absolute mess. Unplayable. Pop up screens won't go away, input is inconsistent. Player character seems to be walking on slippery ice while within the spaceship. Simple movement is clunky and odd. It's just no where near ready for publication yet. I'll keep checking back on it - this is the sort of game I enjoy."
+      }
+    ]
+  }
+}

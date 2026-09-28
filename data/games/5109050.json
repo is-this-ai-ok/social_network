@@ -1,0 +1,79 @@
+{
+  "steam_id": 5109050,
+  "title": "AstroTennis",
+  "release_date": "Sep 19, 2026",
+  "developers": [
+    "DogSeal"
+  ],
+  "publishers": [
+    "DogSeal"
+  ],
+  "contact": {
+    "support_email": "dogsealgames@gmail.com",
+    "support_url": null,
+    "website": null
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 99,
+    "final_price_usd_cents": 89,
+    "discount_percent": 10,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "Choose your suit and play against the most famous astronauts. Beat all of them to win the tournament or play with a friend in local multiplayer.",
+    "about": "<p class=\"bb_paragraph\" >Beat astronauts on the tournament to unlock their suits and get to face against the hardest rival: Laika! The objective is simple: don't let the ball bounce twice on your field. First to 7 points wins. </p><p class=\"bb_paragraph\" >Also available to play against your friends in local multiplayer!</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >Features:</p><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" >Single player tournament: Beat 8 astronauts and 1 dog to win and unlock all suits</p></li><li><p class=\"bb_paragraph\" >Local PvP: Play against a friend.</p></li><li><p class=\"bb_paragraph\" >5 astronaut suits to unlock</p></li></ul><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5109050/extras/b63d25d33652e1337989405bb70db2ab.poster.avif?t=1789836316\" width=1170 height=658 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5109050/extras/b63d25d33652e1337989405bb70db2ab.webm?t=1789836316\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5109050/extras/b63d25d33652e1337989405bb70db2ab.mp4?t=1789836316\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" ></p>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5109050/b6007bd018ca667f6adc3f58c6fb8ac272a2640f/header.jpg?t=1789836316",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5109050/932e97f3b58c41b4af204b60e06ad7e2e79bfc87/ss_932e97f3b58c41b4af204b60e06ad7e2e79bfc87.1920x1080.jpg?t=1789836316",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5109050/4afe54b09ca08cbf13a233e2cefd4c48aa573c51/ss_4afe54b09ca08cbf13a233e2cefd4c48aa573c51.1920x1080.jpg?t=1789836316",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5109050/6b65212066f9b2d7e8c2f2fd8fc588c83dcb9ed9/ss_6b65212066f9b2d7e8c2f2fd8fc588c83dcb9ed9.1920x1080.jpg?t=1789836316",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5109050/0e31be106d466437f7506b52fa0a7a086ccb3f6c/ss_0e31be106d466437f7506b52fa0a7a086ccb3f6c.1920x1080.jpg?t=1789836316",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5109050/a812373fe3870893074616385b8586f9f70a92a9/ss_a812373fe3870893074616385b8586f9f70a92a9.1920x1080.jpg?t=1789836316"
+    ],
+    "trailers": [
+      {
+        "name": "AstroTennis trailer",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/5109050/762842643/ca9ad03bdcfe0b4983fc4e2b9f7262d3c9b6f9bb/1788552395/dash_h264.mpd?t=1788553026",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257417505/e8470695430a44f55f6d17d4fe1d628d792be868/movie_600x337.jpg?t=1788553026"
+      }
+    ]
+  },
+  "genres": [
+    "Casual",
+    "Sports"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+  },
+  "controller_support": null,
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [],
+    "notes": null
+  },
+  "required_age": 0,
+  "dlc_count": 0,
+  "reviews": {
+    "total_reviews": 1,
+    "total_positive": 1,
+    "total_negative": 0,
+    "review_score_desc": "1 user reviews",
+    "sample": [
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 15,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "ethan.parker9222",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561198639166449/",
+        "text": "a really cool game that gives amazing joy from playing"
+      }
+    ]
+  }
+}

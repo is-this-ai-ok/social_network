@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>02 Receipt Printer — 4241920</title>
+<link rel="stylesheet" href="deck.css">
+<style>
+  /* A thermal receipt feeding out of a counter printer. One monospace face, one ink, paper does the work.
+     Each .ln is one printed row: it grows from 0 to one row tall (stepper-motor steps), which pushes the
+     whole receipt up out of the slot. --d = delay after its scene/step starts. */
+  #stage {
+    --paper: #f1ede4;
+    --ink: #2e2b27;
+    --row: 6.9cqw;                                 /* one printed row */
+    --mono: "Andale Mono", Menlo, "Courier New", monospace;
+    --slot: 21cqh;                                 /* distance of the printer slot from the bottom */
+    font-family: var(--mono);
+    background: #1b1917;
+  }
+  #stage::before {                                 /* counter top: warm dark, a lamp somewhere above */
+    content: ""; position: absolute; inset: 0;
+    background:
+      radial-gradient(120% 70% at 50% 30%, rgba(255, 236, 205, .09), transparent 70%),
+      url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .5 0'/%3E%3C/filter%3E%3Crect width='300' height='300' filter='url(%23n)'/%3E%3C/svg%3E");
+  }
+  .scene.clip { background: #000; }
+
+  /* ---------- the receipt ---------- */
+  .feed {
+    position: absolute; left: 6cqw; right: 6cqw; top: -20cqh; bottom: var(--slot);
+    display: flex; flex-direction: column; justify-content: flex-end;
+    transform: rotate(-.7deg); transform-origin: 50% 100%;
+    filter: drop-shadow(0 1.2cqw 1.6cqw rgba(0, 0, 0, .45));
+  }
+  .paper {
+    --z: 1.3cqw;                                   /* tooth size of the torn edges */
+    position: relative; padding: 5cqw 4.5cqw 7cqw;
+    background:
+      linear-gradient(90deg, rgba(90, 70, 40, .10), transparent 9%, transparent 88%, rgba(90, 70, 40, .13)),
+      linear-gradient(to top, rgba(0, 0, 0, .10), transparent 6cqw),
+      var(--paper);
+    color: var(--ink);
+    font-size: 5cqw; line-height: var(--row);
+    transform: perspective(90cqh) rotateX(7deg); transform-origin: 50% 100%;   /* top leans away: curl */
+    -webkit-mask:
+      conic-gradient(from 135deg at top, #0000, #000 1deg 89deg, #0000 90deg) top / calc(var(--z) * 2) var(--z) repeat-x,
+      linear-gradient(#000 0 0) center / 100% calc(100% - var(--z) * 2) no-repeat,
+      conic-gradient(from -45deg at bottom, #0000, #000 1deg 89deg, #0000 90deg) bottom / calc(var(--z) * 2) var(--z) repeat-x;
+  }
+  .paper::before {                                 /* paper fibre */
+    content: ""; position: absolute; inset: 0; pointer-events: none; mix-blend-mode: multiply; opacity: .5;
+    background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='p'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.55 .08' numOctaves='3' seed='4'/%3E%3CfeColorMatrix values='0 0 0 0 .55 0 0 0 0 .5 0 0 0 0 .42 0 0 0 .35 0'/%3E%3C/filter%3E%3Crect width='240' height='240' filter='url(%23p)'/%3E%3C/svg%3E");
+  }
+  .print {                                         /* thermal head runs a little cold on the right */
+    position: relative;
+    -webkit-mask: linear-gradient(90deg, #000 0%, #000 45%, rgba(0, 0, 0, .8) 100%);
+    text-shadow: .08cqw 0 0 currentColor;          /* heavier dots than the font draws */
+  }
+  .ln { display: block; height: var(--row); overflow: hidden; white-space: pre; }
+  .ln.faint { opacity: .72; }
+  .ln.x2 { height: calc(var(--row) * 2); }
+  .ln.x2 > span { display: inline-block; transform: scaleY(2); transform-origin: 0 0; }   /* double-height mode */
+  .ln.w2 > span { display: inline-block; font-size: 2em; line-height: calc(var(--row) * 2); vertical-align: top; }  /* double-width+height */
+  .ln.w2 { height: calc(var(--row) * 2); }
+  .ln.mid { text-align: center; }
+  .ln.gap { height: calc(var(--row) * .6); }
+  .ln.bar { height: calc(var(--row) * 2.2); }
+  .ln.bar i {
+    display: block; height: calc(var(--row) * 1.6); width: 52cqw; margin: calc(var(--row) * .3) auto 0;
+    background: repeating-linear-gradient(90deg,
+      var(--ink) 0 .35cqw, transparent 0 .8cqw, var(--ink) 0 1.6cqw, transparent 0 1.9cqw, var(--ink) 0 2.1cqw,
+      transparent 0 2.7cqw, var(--ink) 0 3cqw, transparent 0 3.2cqw, var(--ink) 0 4.1cqw, transparent 0 4.5cqw,
+      var(--ink) 0 4.7cqw, transparent 0 5.3cqw);
+    opacity: .85;
+  }
+  .ln.id { text-align: center; font-size: 3cqw; }
+  .c { display: block; text-align: center; }
+
+  .step:not(.on) { display: none; }
+  .scene.play .ln { animation: feed .16s steps(5, end) var(--d, 0s) both; }
+  .ln.static { animation: none !important; }
+  @keyframes feed { from { height: 0; } }
+
+  /* ---------- the printer ---------- */
+  .printer {
+    position: absolute; left: 4cqw; right: 4cqw; bottom: -2cqh; height: calc(var(--slot) + 2cqh);
+    border-radius: 3cqw 3cqw 0 0;
+    background: linear-gradient(#34312d, #262421 12%, #1f1d1b);
+    box-shadow: 0 -.3cqw 0 #45413c inset, 0 -1cqw 3cqw rgba(0, 0, 0, .5);
+  }
+  .printer::before {                               /* tear bar: a strip of blunt metal teeth */
+    content: ""; position: absolute; left: 5cqw; right: 5cqw; top: -1cqw; height: 2cqw;
+    background:
+      conic-gradient(from 135deg at top, #0000, #7d7972 1deg 89deg, #0000 90deg) top / 1.6cqw .8cqw repeat-x,
+      linear-gradient(#7d7972, #5b5853) bottom / 100% 1.2cqw no-repeat;
+  }
+  .printer::after {                                /* seam of the paper-roll lid */
+    content: ""; position: absolute; left: 3cqw; right: 3cqw; top: 9.5cqh; height: .3cqw;
+    background: #151412; box-shadow: 0 .3cqw 0 #35322e;
+  }
+  .printer .label {
+    position: absolute; left: 7cqw; top: 5cqh; font: 2.4cqw/1 "Helvetica Neue", Arial, sans-serif;
+    letter-spacing: .3em; color: #57524b; text-shadow: 0 .15cqw 0 #151412;
+  }
+  .printer .led { position: absolute; right: 8cqw; top: 5.1cqh; width: 1.3cqw; height: 1.3cqw; border-radius: 50%; background: #6f9a5a; }
+  .printer .feedbtn { position: absolute; right: 13cqw; top: 4.4cqh; width: 7cqw; height: 2.8cqw; border-radius: .8cqw; background: #2e2b28; box-shadow: 0 .2cqw 0 #121110, 0 -.15cqw 0 #3f3b36 inset; }
+
+  /* ---------- trailer: strips torn off the receipt, laid in the letterbox ---------- */
+  .strip {
+    position: absolute; padding: 2.4cqw 6cqw 2.6cqw;
+    background:
+      linear-gradient(to bottom, rgba(0, 0, 0, .05), transparent 30%, transparent 75%, rgba(0, 0, 0, .07)),
+      var(--paper);
+    color: var(--ink); font-size: 5.2cqw; line-height: 1.35; white-space: pre-line;
+    text-shadow: .08cqw 0 0 currentColor;
+    transform: rotate(var(--r));
+    clip-path: polygon(1.2% 0, 98.6% 0, 97.4% 14%, 99.4% 27%, 98% 41%, 100% 55%, 97.8% 69%, 99.2% 84%, 98.1% 100%,
+                       0.8% 100%, 2.4% 86%, 0 71%, 1.9% 57%, .3% 43%, 2.6% 29%, .6% 15%);
+    box-shadow: 0 .8cqw 1.6cqw rgba(0, 0, 0, .5);
+  }
+  .strip.on { animation: lay .2s ease-out both; }
+  .strip .faint { opacity: .7; }
+  @keyframes lay { from { opacity: 0; transform: translateY(-1.5cqh) rotate(calc(var(--r) * 2.5)) scale(1.04); } }
+
+  /* ---------- outro: when "buy" prints, the receipt tears off and lifts away from the bar ---------- */
+  #outro .feed { transition: none; }
+  #outro.play .feed:has(.tear.on) { animation: tear .5s cubic-bezier(.2, .7, .3, 1) 1.45s both; }
+  .stub {                                          /* what's left of the roll after the tear */
+    position: absolute; left: 6cqw; right: 6cqw; bottom: calc(var(--slot) + .2cqw); height: 2.2cqw;
+    background: var(--paper); transform: rotate(-.7deg); visibility: hidden;
+    -webkit-mask: conic-gradient(from 135deg at top, #0000, #000 1deg 89deg, #0000 90deg) top / 2.6cqw 1.3cqw repeat-x,
+                  linear-gradient(#000 0 0) bottom / 100% .4cqw no-repeat;
+  }
+  #outro.play:has(.tear.on) .stub { animation: show 1ms 1.5s both; }
+  @keyframes show { to { visibility: visible; } }
+  @keyframes tear {
+    0%   { transform: rotate(-.7deg); }
+    12%  { transform: translateY(-1.2cqh) rotate(-2.4deg); }
+    100% { transform: translateY(-5cqh) rotate(-3deg); }
+  }
+</style>
+</head>
+<body>
+<div id="stage">
+
+  <!-- INTRO — "You've got $5 a month for games." / "And this fiver just dropped." -->
+  <section class="scene" id="intro">
+    <div class="feed">
+      <div class="paper"><div class="print">
+        <span class="ln w2 mid" style="--d: .15s"><span>FIVER MART</span></span>
+        <span class="ln" style="--d: .35s"><span class="c">ONE GAME/MONTH. NO REFUNDS</span></span>
+        <span class="ln faint" style="--d: .5s"><span class="c">STORE 005 REG 01 SEP 2026</span></span>
+        <span class="ln" style="--d: .65s">--------------------------</span>
+        <div class="step">
+          <span class="ln x2" style="--d: .05s"><span>MONTHLY GAME BUDGET  $5.00</span></span>
+        </div>
+        <div class="step">
+          <span class="ln gap" style="--d: 0s"> </span>
+          <span class="ln faint" style="--d: .1s">NEW RELEASE       09/16/26</span>
+          <span class="ln" style="--d: .25s"><span class="c">** JUST DROPPED **</span></span>
+          <span class="ln x2" style="--d: .45s"><span>1 BRAZILIAN DRUG DEALER</span></span>
+          <span class="ln x2" style="--d: .65s"><span>  BEFORE 4</span></span>
+          <span class="ln faint" style="--d: .85s">  QUAKE ENGINE / JOEVENO</span>
+        </div>
+      </div></div>
+    </div>
+    <div class="printer"><span class="label">FIVER-80</span><span class="feedbtn"></span><span class="led"></span></div>
+  </section>
+
+  <!-- TRAILER — PLACEHOLDER captions: swap in your own lines + timings (seconds from clip start). -->
+  <section class="scene clip" id="trailer">
+    <video id="video" src="../../trailer.mp4" preload="auto" playsinline></video>
+    <div class="strip" data-at="0.3" style="left: 5cqw; top: 6cqh; --r: -1.8deg">1 x QUAKE-ENGINE
+    BOOMER SHOOTER</div>
+    <div class="strip" data-at="3.3" style="right: 4cqw; top: 19.5cqh; --r: 1.4deg">NOTE: MOVEMENT "REALLY
+      WELL BALANCED."</div>
+    <div class="strip" data-at="6.6" style="left: 8cqw; top: 72cqh; --r: -1deg">LAUNCH DAY PLAYTIME
+<span class="faint">SERVED:</span> 24.0 HRS</div>
+  </section>
+
+  <!-- OUTRO — "Go to Steam. Search '…'. Wishlist it, cart it, and for $4.49 buy it." -->
+  <section class="scene" id="outro">
+    <div class="feed">
+      <div class="paper"><div class="print">
+        <span class="ln static x2"><span>1 BRAZILIAN DRUG DEALER</span></span>
+        <span class="ln static x2"><span>  BEFORE 4</span></span>
+        <span class="ln static faint">  QUAKE ENGINE / JOEVENO</span>
+        <span class="ln" style="--d: .1s">--------------------------</span>
+        <span class="ln w2" style="--d: .25s"><span>HOW TO REDEEM</span></span>
+        <span class="ln" style="--d: .4s">--------------------------</span>
+        <div class="step"><span class="ln" style="--d: 0s">1  GO TO STEAM</span></div>
+        <div class="step">
+          <span class="ln" style="--d: 0s">2  SEARCH "BRAZILIAN DRUG</span>
+          <span class="ln" style="--d: .15s">   DEALER BEFORE 4"</span>
+        </div>
+        <div class="step"><span class="ln" style="--d: 0s">3  WISHLIST IT</span></div>
+        <div class="step"><span class="ln" style="--d: 0s">4  CART IT</span></div>
+        <div class="step tear">
+          <span class="ln" style="--d: 0s">5  BUY IT</span>
+          <span class="ln" style="--d: .15s">--------------------------</span>
+          <span class="ln w2" style="--d: .3s"><span>TOTAL    4.49</span></span>
+          <span class="ln" style="--d: .5s">BUDGET                5.00</span>
+          <span class="ln x2" style="--d: .6s"><span>CHANGE                0.51</span></span>
+          <span class="ln gap" style="--d: .7s"> </span>
+          <span class="ln faint" style="--d: .8s"><span class="c">SEE YOU NEXT MONTH.</span></span>
+          <span class="ln bar" style="--d: .95s"><i></i></span>
+          <span class="ln id faint" style="--d: 1.15s">APP 4241920</span>
+        </div>
+      </div></div>
+    </div>
+    <div class="stub"></div>
+    <div class="printer"><span class="label">FIVER-80</span><span class="feedbtn"></span><span class="led"></span></div>
+  </section>
+
+</div>
+<script src="deck.js"></script>
+</body>
+</html>

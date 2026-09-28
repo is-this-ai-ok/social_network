@@ -1,0 +1,114 @@
+{
+  "steam_id": 4953300,
+  "title": "Dear Diary",
+  "release_date": "Sep 22, 2026",
+  "developers": [
+    "NightinGames"
+  ],
+  "publishers": [
+    "NightinGames"
+  ],
+  "contact": {
+    "support_email": "contact@nightingames.com",
+    "support_url": null,
+    "website": null
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 499,
+    "final_price_usd_cents": 299,
+    "discount_percent": 40,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "Dear Diary is a short atmospheric first-person exploration game about the memories of a girl. Explore a small room and uncover five hidden objects while the story slowly unfolds.",
+    "about": "<p class=\"bb_paragraph\" ><strong>Dear Diary</strong> is a short and atmospheric first-person experience about forgotten memories and denial. <strong>Find five hidden objects to reveal pieces of the story.</strong></p><p class=\"bb_paragraph\" >Can you piece together the memories hidden in this room?</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4953300/extras/34f30e493e89f4feb2771e09234cab21.avif?t=1790095700\" data-big-src=https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4953300/extras_big/34f30e493e89f4feb2771e09234cab21.avif?t=1790095700 width=1560 height=194 /></span></p><p class=\"bb_paragraph\" ><strong>Exploration and Puzzles</strong></p><p class=\"bb_paragraph\" >Explore the bedroom of a teenage girl and discover her personal belongings that hold fragments of her memories. Interact with objects scattered throughout the room and solve some simple puzzles to piece together the story of what happened that day.</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4953300/extras/ff729d32c6b5d2e3bfa5103e7ea08e68.avif?t=1790095700\" data-big-src=https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4953300/extras_big/ff729d32c6b5d2e3bfa5103e7ea08e68.avif?t=1790095700 width=1560 height=194 /></span></p><p class=\"bb_paragraph\" ><strong>No enemies to fight. No ticking clock.</strong> </p><p class=\"bb_paragraph\" >Just a small room, a story waiting to be uncovered and the freedom to explore at your own pace.</p><p class=\"bb_paragraph\" >A short and intimate gameplay experience designed to be played in one sitting, lasting approximately  around 30 minutes.</p>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4953300/a97ae5ead014ce8b6b9bf370a70d7ab29742f83b/header.jpg?t=1790095700",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4953300/33214a55ae1df9f328623cc24ac89b7f239cdcda/ss_33214a55ae1df9f328623cc24ac89b7f239cdcda.1920x1080.jpg?t=1790095700",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4953300/66df6d07fedfdf500db22287ad0db88641e4dd96/ss_66df6d07fedfdf500db22287ad0db88641e4dd96.1920x1080.jpg?t=1790095700",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4953300/a375802dab62396361f3aea1de606865bfcf5147/ss_a375802dab62396361f3aea1de606865bfcf5147.1920x1080.jpg?t=1790095700",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4953300/1ba83b6180b1a258bd3f737418a64b611a9c71c8/ss_1ba83b6180b1a258bd3f737418a64b611a9c71c8.1920x1080.jpg?t=1790095700",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4953300/a0db88392af884993f05aad71c3a13b46cad961d/ss_a0db88392af884993f05aad71c3a13b46cad961d.1920x1080.jpg?t=1790095700"
+    ],
+    "trailers": [
+      {
+        "name": "Dear Diary Trailer",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/4953300/97348354/4bffb0825370d0030c34a7d3c54230ac895eb7c1/1788443564/dash_h264.mpd?t=1788762774",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257416536/a06270ae3ca75caf9166da6cab6a19c9609c031c/movie_600x337.jpg?t=1788762774"
+      }
+    ]
+  },
+  "genres": [
+    "Adventure"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+  },
+  "controller_support": null,
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [],
+    "notes": null
+  },
+  "required_age": 0,
+  "dlc_count": 0,
+  "reviews": {
+    "total_reviews": 8,
+    "total_positive": 8,
+    "total_negative": 0,
+    "review_score_desc": "8 user reviews",
+    "sample": [
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 96,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "Daniel",
+        "reviewer_profile_url": "https://steamcommunity.com/id/FauloLio/",
+        "text": "Like Gone Home, if Gone Home was only 1 room. Just as heartfelt tho. 💔"
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 43,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "sasq",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561198415291222/",
+        "text": "sehr liebevoll gestaltet"
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 33,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "pouyanach",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561199141260004/",
+        "text": "I really liked both the style and the music of the game. I recommend it.\na great experience at a reasonable price."
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 64,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "Wavet",
+        "reviewer_profile_url": "https://steamcommunity.com/id/w4v3t/",
+        "text": "A short game for everyone who likes exploring a room, where every object has a story to tell."
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 85,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "TheProphecyIsTrue",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561198052298835/",
+        "text": "Like the plottwist and the VA, but the game is way too short"
+      }
+    ]
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "steam_id": 5101560,
+  "title": "Mellow Flavor Alley",
+  "release_date": "Sep 20, 2026",
+  "developers": [
+    "Pallang Studio"
+  ],
+  "publishers": [
+    "Pallang Studio"
+  ],
+  "contact": {
+    "support_email": "pallang.kr@gmail.com",
+    "support_url": null,
+    "website": null
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 299,
+    "final_price_usd_cents": 299,
+    "discount_percent": 0,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "A tiny food alley that sits quietly at the bottom of your screen. Customers wander in, take a seat, eat, pay up, and head back out. Get the ingredients in place and the alley runs itself — while you work, while you watch something.",
+    "about": "<h2 class=\"bb_tag\" >A little alley appears at the bottom of your screen</h2><p class=\"bb_paragraph\" >Start it up and a small window settles in along the bottom of your screen. It won't jump in front of you, won't ping you with notifications.</p><p class=\"bb_paragraph\" >It's just there. While you work, while you watch something, the alley gets through its day all on its own.</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >A customer comes walking up.</p><p class=\"bb_paragraph\" >Stops right in front of an eatery they like, opens the door, slips inside and takes a seat.</p><p class=\"bb_paragraph\" >When the dish comes out they dig in, pay up, and head back out looking pleased with themselves.</p><p class=\"bb_paragraph\" >Meanwhile morning turns to afternoon, the sun goes down, night rolls in. And the alley is still right there.</p><p class=\"bb_paragraph\" ></p><h2 class=\"bb_tag\" >More and more to look at</h2><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" ><strong>15 eateries</strong> — start with a little toast stand and work up to cafes, burgers, ramen, pizza, sushi, curry, dumplings, pancakes.</p></li><li><p class=\"bb_paragraph\" ><strong>45 dishes</strong> — every eatery has its own cooking, and every customer has their own favorite</p></li><li><p class=\"bb_paragraph\" ><strong>18 kinds of customers</strong> — each with their own regular haunt and their own budget.</p></li><li><p class=\"bb_paragraph\" ><strong>Morning to night</strong> — the alley changes color with the hour, and so does who walks by</p></li></ul><p class=\"bb_paragraph\" ></p><h2 class=\"bb_tag\" >If you feel like digging deeper</h2><p class=\"bb_paragraph\" >The whole alley shares <strong>one 8x8 pantry</strong>. Every ingredient for every eatery comes out of that one place.</p><p class=\"bb_paragraph\" >And if something runs out? The customer just sits there and waits. Forever. That seat is tied up until you sort it out.</p><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" >Where to put your <strong>54 ingredients</strong> — once you start seeing which eatery eats what, and how fast, the answer shows up</p></li><li><p class=\"bb_paragraph\" ><strong>20 wisps</strong> to summon — place one in the pantry and it works on every ingredient within its range. Finding where those ranges overlap is the best part</p></li><li><p class=\"bb_paragraph\" >Unlock more slots, open more eateries, and redo your layout — grow your alley and find the setup that works best.</p><p class=\"bb_paragraph\" >Your alley runs just fine on its own. But a smart setup makes it noticeably faster.</p></li></ul><p class=\"bb_paragraph\" ></p><h2 class=\"bb_tag\" >A good fit if you</h2><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" >like keeping something cute running in the corner of your screen</p></li><li><p class=\"bb_paragraph\" >want an idle game without the endless clicking</p></li><li><p class=\"bb_paragraph\" >enjoy staring at numbers until a layout falls into place</p></li></ul><p class=\"bb_paragraph\" ></p><h2 class=\"bb_tag\" >Good to know</h2><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" >Time only passes while the game is running. There's no offline progress.</p></li><li><p class=\"bb_paragraph\" >Fully single-player. No connection, no account needed.</p></li><li><p class=\"bb_paragraph\" >Saves sync through Steam Cloud.</p></li></ul>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5101560/fcabdf711af69be1f675a2f18b87a1b91f477609/header.jpg?t=1789957456",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5101560/99e3f049da01bfd8847e7eef74f02f1d0fb27a76/ss_99e3f049da01bfd8847e7eef74f02f1d0fb27a76.1920x1080.jpg?t=1789957456",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5101560/cfaec643b38fabb4ebfa42ef76cda33831c59bc2/ss_cfaec643b38fabb4ebfa42ef76cda33831c59bc2.1920x1080.jpg?t=1789957456",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5101560/b7cdc368088b8216531d7c2bb7f269c9b00bc5f5/ss_b7cdc368088b8216531d7c2bb7f269c9b00bc5f5.1920x1080.jpg?t=1789957456",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5101560/b6be88135eb70668e142c87cf4f3042183aea978/ss_b6be88135eb70668e142c87cf4f3042183aea978.1920x1080.jpg?t=1789957456",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5101560/2eea55e8c5b8d201c79a4bfc596c31a1afe87804/ss_2eea55e8c5b8d201c79a4bfc596c31a1afe87804.1920x1080.jpg?t=1789957456",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5101560/1ddf56c633243e7d90025144e2db1b1fee390561/ss_1ddf56c633243e7d90025144e2db1b1fee390561.1920x1080.jpg?t=1789957456",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5101560/be391dec517ed5b4e64319fe1190a99b833f855d/ss_be391dec517ed5b4e64319fe1190a99b833f855d.1920x1080.jpg?t=1789957456",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5101560/f234e6ddfd37c6aca476d3ddc91b2db9b401a548/ss_f234e6ddfd37c6aca476d3ddc91b2db9b401a548.1920x1080.jpg?t=1789957456",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5101560/5ad72081e651f8db4fb26026b877b6bb81203a20/ss_5ad72081e651f8db4fb26026b877b6bb81203a20.1920x1080.jpg?t=1789957456"
+    ],
+    "trailers": [
+      {
+        "name": "Mellow Flavor Alley Launch Trailer",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/5101560/1636073331/480334027bf39f728022dd5759810569baa4d2b2/1788904240/dash_h264.mpd?t=1788905387",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257420180/e5d13aa202c4f6c56ea0cc3bfb94c712d10f958e/movie_600x337.jpg?t=1788905387"
+      }
+    ]
+  },
+  "genres": [
+    "Casual",
+    "Indie",
+    "Simulation"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+  },
+  "controller_support": null,
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [],
+    "notes": null
+  },
+  "required_age": 0,
+  "dlc_count": 0,
+  "reviews": {
+    "total_reviews": 1,
+    "total_positive": 1,
+    "total_negative": 0,
+    "review_score_desc": "1 user reviews",
+    "sample": [
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 49,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "♡ Peach ♡",
+        "reviewer_profile_url": "https://steamcommunity.com/id/iblis_nightbane/",
+        "text": "A really lovely idle game. Its so relaxing to see the customers wandering along the taskbar and having a drink or a snack. You rarely have to click something and so, in my eyes, its one of the actual Idle games."
+      }
+    ]
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "steam_id": 4486180,
+  "title": "Ollie Ninja Slash",
+  "release_date": "Sep 17, 2026",
+  "developers": [
+    "7 Moon Studio"
+  ],
+  "publishers": [
+    "holo Indie"
+  ],
+  "contact": {
+    "support_email": "nakano.sho.vtuber@gmail.com",
+    "support_url": null,
+    "website": null
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 199,
+    "final_price_usd_cents": 199,
+    "discount_percent": 0,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "Ninja Ollie jumps and slashes through obstacles to look for Kaela! A difficult platformer game that will test your skill to the limit, jump and slash and reach the scroll at the end of each level. Get good, or get angry!",
+    "about": "<p class=\"bb_paragraph\" >Ninja Ollie jumps and slashes through obstacles to look for Kaela!</p><p class=\"bb_paragraph\" >Kaela took scrolls from Ollie's  dojo's library, but for what purpose? Play as Ollie and travel through many obstacles following the trail of ninja scrolls to find Kaela.</p><p class=\"bb_paragraph\" >A platformer rage game where the levels are your enemy, use the crystals in the air to dash diagonally and reach the scroll at the end of the level. Each level will have their own challenge and way to send you to the game over screen, ranging from enemies to spikes. If you get hit by any of them, then that's the end of the line for you!</p><p class=\"bb_paragraph\" >Jump, slash, don't die!</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><u><strong>How to play</strong></u></p><p class=\"bb_paragraph\" >Walk left and right with the left and right move button</p><p class=\"bb_paragraph\" >jump with the jump button</p><p class=\"bb_paragraph\" >and cut through the air with the slash button</p><p class=\"bb_paragraph\" >(you can customize these buttons in the game's option menu)</p><p class=\"bb_paragraph\" >This game's gameplay is separated in levels, <strong>with a total of more than 30 challenging levels</strong>, your goal is to reach the ninja scroll at each level to progress to the next one. Be careful, one mistake and you lose, which means you're going back to the very beginning.</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >This game is a participant in the indie game brand &quot;holo Indie&quot; (※2), developed by CCMC Inc. (※1.).</p><p class=\"bb_paragraph\" >It has been approved for distribution and monetization under the guidelines and regulations of &quot;holo Indie&quot;.</p><p class=\"bb_paragraph\" >Please note that the monetization of derivative games using content owned by Cover Corporation outside of &quot;holo Indie&quot; is not permitted.</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >※1. About CCMC Corp.</p><p class=\"bb_paragraph\" >CCMC Corp. is entrusted with website management (ex: Steam) including, examination, publishing and other necessary tasks by Cover Corp.</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >※2. About &quot;holo Indie&quot;</p><p class=\"bb_paragraph\" >holo Indie's objective is to cooperate with hololive production fans and creators.</p><p class=\"bb_paragraph\" >It is a game brand that offers &quot;Game Creator Support Program&quot; for the derivative work games.</p><p class=\"bb_paragraph\" >For more details about &quot;holo Indie&quot;, Please refer to the Cover Corp.'s &quot;Derivative work guidelines&quot;.</p>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4486180/a0c0f06fbe0b55538a5621f51e751b7e307f40c2/header.jpg?t=1789699783",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4486180/b3614df8d4dbe441bfd20c0ca26303cf9965b168/ss_b3614df8d4dbe441bfd20c0ca26303cf9965b168.1920x1080.jpg?t=1789699783",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4486180/a8ad569e11f1af125f1ba809a4cb25682d0c62a2/ss_a8ad569e11f1af125f1ba809a4cb25682d0c62a2.1920x1080.jpg?t=1789699783",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4486180/54fd6fefbefcdac4b6c51d805b52c054a96aaab8/ss_54fd6fefbefcdac4b6c51d805b52c054a96aaab8.1920x1080.jpg?t=1789699783",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4486180/4cca021f85544742bbd7a104244b1d4fc4b467bd/ss_4cca021f85544742bbd7a104244b1d4fc4b467bd.1920x1080.jpg?t=1789699783",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4486180/15b2cf1d6bde6e27b355aebb899d9e8459974fa7/ss_15b2cf1d6bde6e27b355aebb899d9e8459974fa7.1920x1080.jpg?t=1789699783",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4486180/2df4a4506ac7f4c5ffc3dda1cf171e271c5c9504/ss_2df4a4506ac7f4c5ffc3dda1cf171e271c5c9504.1920x1080.jpg?t=1789699783",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4486180/c1d963509192983704090c7b78f55ed18f2e1ef9/ss_c1d963509192983704090c7b78f55ed18f2e1ef9.1920x1080.jpg?t=1789699783",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4486180/b3614df8d4dbe441bfd20c0ca26303cf9965b168/ss_b3614df8d4dbe441bfd20c0ca26303cf9965b168.1920x1080.jpg?t=1789699783",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4486180/a8ad569e11f1af125f1ba809a4cb25682d0c62a2/ss_a8ad569e11f1af125f1ba809a4cb25682d0c62a2.1920x1080.jpg?t=1789699783",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4486180/54fd6fefbefcdac4b6c51d805b52c054a96aaab8/ss_54fd6fefbefcdac4b6c51d805b52c054a96aaab8.1920x1080.jpg?t=1789699783",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4486180/4cca021f85544742bbd7a104244b1d4fc4b467bd/ss_4cca021f85544742bbd7a104244b1d4fc4b467bd.1920x1080.jpg?t=1789699783",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4486180/15b2cf1d6bde6e27b355aebb899d9e8459974fa7/ss_15b2cf1d6bde6e27b355aebb899d9e8459974fa7.1920x1080.jpg?t=1789699783",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4486180/2df4a4506ac7f4c5ffc3dda1cf171e271c5c9504/ss_2df4a4506ac7f4c5ffc3dda1cf171e271c5c9504.1920x1080.jpg?t=1789699783",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4486180/c1d963509192983704090c7b78f55ed18f2e1ef9/ss_c1d963509192983704090c7b78f55ed18f2e1ef9.1920x1080.jpg?t=1789699783"
+    ],
+    "trailers": [
+      {
+        "name": "Gameplay trailer",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/4486180/1699801373/d5d188bdaff4de0548da2f43a9f6c74dd5fac94a/1781163602/dash_h264.mpd?t=1788148309",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257324804/cca5c335f664bfb506b17ed049cbccd172e2e6ce/movie_600x337.jpg?t=1788148309"
+      }
+    ]
+  },
+  "genres": [
+    "Action",
+    "Casual",
+    "Indie"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+  },
+  "controller_support": null,
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [],
+    "notes": null
+  },
+  "required_age": 0,
+  "dlc_count": 0,
+  "reviews": {
+    "total_reviews": 1,
+    "total_positive": 0,
+    "total_negative": 1,
+    "review_score_desc": "1 user reviews",
+    "sample": [
+      {
+        "voted_up": false,
+        "playtime_at_review_minutes": 5,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "mixboy203",
+        "reviewer_profile_url": "https://steamcommunity.com/id/mixboy203/",
+        "text": "Running the game at a low resolution and then showing it in fullscreen is a pretty clever way of achieving pixel perfect graphics.\nOther than that, resetting all of the progress from dying to the finicky controls is stupid, and also\nhttps://store.steampowered.com/app/589510/Shovel_Knight_Specter_of_Torment/\n\nBtw, this game really brings the question of holo indie being too open as an easy money opportunity for amateur creators, like DeviantArt"
+      }
+    ]
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "steam_id": 4953340,
+  "title": "Mars 2099",
+  "release_date": "Sep 18, 2026",
+  "developers": [
+    "Oldschool Tobias"
+  ],
+  "publishers": [
+    "Bramhed Studio"
+  ],
+  "contact": {
+    "support_email": "mail@bramhed.com",
+    "support_url": "www.bramhed.com",
+    "website": "https://www.bramhed.com/"
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 199,
+    "final_price_usd_cents": 199,
+    "discount_percent": 0,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "Defend humanity's first Mars colony in this fast-paced modern arcade space shooter. Battle asteroid storms, hostile UFOs, complete challenging missions, and master skill-based gameplay inspired by the golden age of arcade classics.",
+    "about": "<h2 class=\"bb_tag\" >Humanity has reached Mars. Survival is in your hands.</h2><p class=\"bb_paragraph\" >The year is <strong>2099</strong>. Humanity has established its first colony on Mars, but the journey to a new world is anything but safe. As the pilot of the colony's advanced defense fighter, your mission is clear: protect the settlement from relentless asteroid storms, hostile UFOs, and the unknown dangers of deep space.</p><p class=\"bb_paragraph\" ><strong>MARS 2099</strong> is a fast-paced <strong>modern arcade space shooter</strong> inspired by the golden age of classic arcade games. Combining responsive controls, satisfying gameplay, and beautiful retro-inspired visuals, it delivers an experience that's easy to pick up—but incredibly rewarding to master.</p><p class=\"bb_paragraph\" >Every mission pushes your reflexes, precision, and decision-making to the limit. Destroy waves of asteroids, battle increasingly dangerous enemies, discover powerful upgrades, and fight to survive long enough to secure humanity's future on the Red Planet.</p><p class=\"bb_paragraph\" >Whether you're chasing the perfect score or simply trying to survive one more mission, every second counts.</p><h2 class=\"bb_tag\" >Features</h2><p class=\"bb_paragraph\" >🚀 <strong>Classic Arcade Action, Reimagined</strong> <br>Inspired by timeless arcade classics while introducing modern visuals, smooth controls, and polished gameplay.</p><p class=\"bb_paragraph\" >🎯 <strong>Skill-Based Gameplay</strong> <br>No grinding. No shortcuts. Success depends entirely on your reflexes, accuracy, and ability to stay calm under pressure.</p><p class=\"bb_paragraph\" >🌌 <strong>Defend Humanity's First Mars Colony</strong> <br>Protect the future of mankind through increasingly challenging missions across the Martian frontier.</p><p class=\"bb_paragraph\" >☄️ <strong>Battle Dynamic Asteroid Storms</strong> <br>Face unpredictable asteroid waves that require quick thinking and precise movement.</p><p class=\"bb_paragraph\" >👽 <strong>Fight Hostile UFOs</strong> <br>Survive encounters with dangerous alien enemies that demand new strategies and fast reactions.</p><p class=\"bb_paragraph\" >⚡ <strong>Collect Powerful Upgrades</strong> <br>Discover random power-ups that can dramatically change the course of each mission.</p><p class=\"bb_paragraph\" >🏆 <strong>Compete for High Scores</strong> <br>Every enemy destroyed and every mission completed brings you closer to the top. Can you become the ultimate Mars defender?</p><p class=\"bb_paragraph\" >🎮 <strong>Easy to Learn. Hard to Master.</strong> <br>Accessible for new players while offering endless replayability for arcade veterans seeking the perfect run.</p><h2 class=\"bb_tag\" >Built for Arcade Fans</h2><p class=\"bb_paragraph\" >If you love fast gameplay, high-score chasing, and the excitement of classic arcade games, <strong>MARS 2099</strong> delivers a modern experience that captures the spirit of the genre while introducing its own unique identity.</p><p class=\"bb_paragraph\" >Every run is different. <br>Every point matters. <br>Every mission could be your last.</p><p class=\"bb_paragraph\" ><strong>Welcome to Mars.</strong></p>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4953340/95303df92d0e6cce870cafaeb110786123a4b1f5/header.jpg?t=1789745226",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4953340/8d8a9b25ff37c54ec2235a2ac8ae7c4b73153557/ss_8d8a9b25ff37c54ec2235a2ac8ae7c4b73153557.1920x1080.jpg?t=1789745226",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4953340/a9e5d627387ea61e940174e99dfcdf49d0679778/ss_a9e5d627387ea61e940174e99dfcdf49d0679778.1920x1080.jpg?t=1789745226",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4953340/1fd9c0a2b50d2991963eda8bcb3c735bcc84b27b/ss_1fd9c0a2b50d2991963eda8bcb3c735bcc84b27b.1920x1080.jpg?t=1789745226",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4953340/7af761da79937c566bb2eb09355c75e5b1685480/ss_7af761da79937c566bb2eb09355c75e5b1685480.1920x1080.jpg?t=1789745226",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4953340/3ab8023a80a765d6c5b0cafef264669c9ef6cd39/ss_3ab8023a80a765d6c5b0cafef264669c9ef6cd39.1920x1080.jpg?t=1789745226"
+    ],
+    "trailers": [
+      {
+        "name": "Mars 2099 - Trailer",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/4953340/1044088035/e6e92bfd71653c61e444e605a63ade8a039a54a6/1789305257/dash_h264.mpd?t=1789745225",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257374544/74725ab17ad778088ae7f8ad9fec73f1e40b2130/movie_600x337.jpg?t=1789745225"
+      }
+    ]
+  },
+  "genres": [
+    "Action"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": true
+  },
+  "controller_support": "full",
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [],
+    "notes": null
+  },
+  "required_age": 0,
+  "dlc_count": 0,
+  "reviews": {
+    "total_reviews": 0,
+    "total_positive": 0,
+    "total_negative": 0,
+    "review_score_desc": "No user reviews",
+    "sample": []
+  }
+}

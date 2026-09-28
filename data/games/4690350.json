@@ -1,0 +1,118 @@
+{
+  "steam_id": 4690350,
+  "title": "Rungeon Tails",
+  "release_date": "Sep 11, 2026",
+  "developers": [
+    "Yazan ili pika"
+  ],
+  "publishers": [
+    "QuanticXero"
+  ],
+  "contact": {
+    "support_email": "quanticxerostudios@gmail.com",
+    "support_url": "quanticxero.com",
+    "website": null
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 299,
+    "final_price_usd_cents": 299,
+    "discount_percent": 0,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "Fight through endless pixel dungeons as a brave bunny, cat, dog, or mouse Rungeon Tails is a top-down rogue-like where every run feels different. Dungeons are randomly built from rooms and corridors, enemies guard each chamber, and treasure chests drop coins you need to survive.",
+    "about": "<h2 class=\"bb_tag\" >Fight through endless pixel dungeons as a brave bunny, cat, dog, or mouse</h2><p class=\"bb_paragraph\" >Rungeon Tails is a top-down rogue-like where every run feels different. Dungeons are randomly built from rooms and corridors, enemies guard each chamber, and treasure chests drop coins you need to survive.</p><p class=\"bb_paragraph\" >Choose your hero and weapon, then blast or slash your way through five dungeon worlds. Find hidden shops to buy potions and power-ups. Manage your mana, clear every room, and escape through the portal before your health runs out.</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >Features:</p><p class=\"bb_paragraph\" >Random dungeon generation every run</p><p class=\"bb_paragraph\" >4 heroes with unique stats</p><p class=\"bb_paragraph\" >9 weapons — guns </p><p class=\"bb_paragraph\" >Shop upgrades and loot chests</p>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4690350/ca691a73d1484a450332931edd2ead2e8ce3e2d4/header.jpg?t=1789128474",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4690350/a2beba9b4b58927f5bd37f26a09b00711ea15717/ss_a2beba9b4b58927f5bd37f26a09b00711ea15717.1920x1080.jpg?t=1789128474",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4690350/97ec343696fd337017bef3b4e89a4fdac29a7b9e/ss_97ec343696fd337017bef3b4e89a4fdac29a7b9e.1920x1080.jpg?t=1789128474",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4690350/87c49f47a3e76c7f4d81e65f257bbe265824b460/ss_87c49f47a3e76c7f4d81e65f257bbe265824b460.1920x1080.jpg?t=1789128474",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4690350/2b7dbdecad31f61eb5e1adda9cd7a4bb483996fc/ss_2b7dbdecad31f61eb5e1adda9cd7a4bb483996fc.1920x1080.jpg?t=1789128474",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4690350/78f4eed20dc7ea4fa11588836a82c9c186a9f3b8/ss_78f4eed20dc7ea4fa11588836a82c9c186a9f3b8.1920x1080.jpg?t=1789128474",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4690350/a4e669aa633ef013548a8cd34903f2229f5fa959/ss_a4e669aa633ef013548a8cd34903f2229f5fa959.1920x1080.jpg?t=1789128474"
+    ],
+    "trailers": [
+      {
+        "name": "Trailer",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/4690350/531135933/ec33e570473ac32361bcbe7b74a3baf29018dc69/1785185275/dash_h264.mpd?t=1786047323",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257386186/cd09a86ea22e27ee6906c273df1cecbdc787138f/movie_600x337.jpg?t=1786047323"
+      }
+    ]
+  },
+  "genres": [
+    "Action",
+    "Adventure",
+    "Casual",
+    "Indie"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+  },
+  "controller_support": null,
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [],
+    "notes": null
+  },
+  "required_age": 0,
+  "dlc_count": 0,
+  "reviews": {
+    "total_reviews": 14,
+    "total_positive": 14,
+    "total_negative": 0,
+    "review_score_desc": "Positive",
+    "sample": [
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 28,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "SakuraWitchGaming",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561199792973566/",
+        "text": "I had a lot of fun on this game. In the game you can pick from 4 different animals and various weapons. It’s a Rogue Like game so every floors rooms and enemies are random. I love the pixel art style of this game and it’s made very well. It was a lot of fun and the power ups are useful."
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 64,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "cielusachi",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561199191747377/",
+        "text": "a very cute and satisfy game to kill time!"
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 99,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "MekaXKitty",
+        "reviewer_profile_url": "https://steamcommunity.com/id/KitKatTheGorgeous/",
+        "text": "Really fun and cute game!!"
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 60,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "IAmEllieBunTTV",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561198352068979/",
+        "text": "Overall, the game is a lot of fun! Surprisingly, very challenging and also a good way to kill time. Only minor complaint is the fact that it beams you all the way back to the beginning if you die. You don't lose everything, which cushions the restart, but I wish it would just beam you back to the first level of the area you were in.\n\nLook forward to what this developer comes up with in the future!"
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 63,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "Sachi",
+        "reviewer_profile_url": "https://steamcommunity.com/id/Sachi_Chirisu/",
+        "text": "Pretty Fun! I feel like the game is a tad to easy but its still good especially for fans of dungeon crawlers or people who want a good place to start the genre"
+      }
+    ]
+  }
+}

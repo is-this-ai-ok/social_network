@@ -1,0 +1,126 @@
+{
+  "steam_id": 5120650,
+  "title": "Paver: Tidy Up Together",
+  "release_date": "Sep 18, 2026",
+  "developers": [
+    "Games Together"
+  ],
+  "publishers": [
+    "Games Together",
+    "Gamersky Games"
+  ],
+  "contact": {
+    "support_email": "gamestogetherdev@gmail.com",
+    "support_url": null,
+    "website": null
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 499,
+    "final_price_usd_cents": 449,
+    "discount_percent": 10,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "Transform a chaotic area into a satisfying work of art. Follow the paver layout plan and place 4,064 pavers in their correct locations. Work alone or together with friends, develop useful skills, and restore the plaza piece by piece.",
+    "about": "<p class=\"bb_paragraph\" ><strong>Paver: Tidy Up Together</strong> is a satisfying first-person organizing game where you sort and place pavers to rebuild a plaza. Work at your own pace, follow the correct patterns, unlock useful skills, and watch a chaotic area gradually transform into a perfectly restored plaza.</p><h2 class=\"bb_tag\" ><strong>Game Modes</strong></h2><p class=\"bb_paragraph\" >Play <strong>solo or together in online co-op</strong>.</p><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" ><strong>Normal Mode</strong>: Progress normally and unlock new skills as you play.</p></li><li><p class=\"bb_paragraph\" ><strong>Sandbox Mode</strong>: Jump straight in with all the skills unlocked. </p></li><li><p class=\"bb_paragraph\" ><strong>No-Skill Mode</strong>: Challenge yourself with all skills disabled and complete the layout manually.</p></li></ul><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5120650/extras/f014d1ab213051f2fe1e36d85af5589e.poster.avif?t=1789743649\" width=720 height=250 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5120650/extras/f014d1ab213051f2fe1e36d85af5589e.webm?t=1789743649\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5120650/extras/f014d1ab213051f2fe1e36d85af5589e.mp4?t=1789743649\" type=\"video/mp4\"></video></span></p><h2 class=\"bb_tag\" ><strong>Paver Layout Plan</strong></h2><p class=\"bb_paragraph\" >The restoration of the old castle is nearly complete—but the grand plaza is still unfinished. During the renovation, all pavers are mixed across the ground. Fortunately, you have the original <strong>paver layout plan</strong>. Your task is to place <strong>4,064</strong> pavers in the correct places. There are pavers with different colors, and also different shapes like rectangle, square, octagon, trapezoid, H-shaped, triangle, hexagon, trihex, and radial.</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5120650/extras/217c7da3a84160e94f66c3708a126a74.poster.avif?t=1789743649\" width=720 height=250 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5120650/extras/217c7da3a84160e94f66c3708a126a74.webm?t=1789743649\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5120650/extras/217c7da3a84160e94f66c3708a126a74.mp4?t=1789743649\" type=\"video/mp4\"></video></span></p><h2 class=\"bb_tag\" >Skills</h2><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" ><strong>Highlighting Paver Layout: </strong>Highlights the correct place for the topmost paver in your hand</p></li><li><p class=\"bb_paragraph\" ><strong>Auto-Placement: </strong>Automatically places your pavers in the correct places</p></li><li><p class=\"bb_paragraph\" ><strong>Auto-Collect: </strong>Automatically collects the same pavers as the topmost paver in your hand</p></li></ul><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5120650/extras/8d4a580ad284c8ca77fd80d863354a91.poster.avif?t=1789743649\" width=720 height=250 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5120650/extras/8d4a580ad284c8ca77fd80d863354a91.webm?t=1789743649\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5120650/extras/8d4a580ad284c8ca77fd80d863354a91.mp4?t=1789743649\" type=\"video/mp4\"></video></span></p>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5120650/537d4a67acc6baf4c02f205f272705d54f41ddb9/header.jpg?t=1789743649",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5120650/eeffa5e437ca7e1f8053f2f981857ed6ea9313e2/ss_eeffa5e437ca7e1f8053f2f981857ed6ea9313e2.1920x1080.jpg?t=1789743649",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5120650/73ff3e733b973fd84c51d7149b1e46985e3ae3e1/ss_73ff3e733b973fd84c51d7149b1e46985e3ae3e1.1920x1080.jpg?t=1789743649",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5120650/98b7678ff5c758aa85ef02870ac43950a5fbd6cc/ss_98b7678ff5c758aa85ef02870ac43950a5fbd6cc.1920x1080.jpg?t=1789743649",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5120650/ada66d7446b268304da09af0401d3dd8ac2e15ae/ss_ada66d7446b268304da09af0401d3dd8ac2e15ae.1920x1080.jpg?t=1789743649",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5120650/47a03e08de175b7c388704b24829e31a45ad2bf9/ss_47a03e08de175b7c388704b24829e31a45ad2bf9.1920x1080.jpg?t=1789743649",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5120650/3b0a9c16dad80cec4955c7a6ea9a731a99b419ea/ss_3b0a9c16dad80cec4955c7a6ea9a731a99b419ea.1920x1080.jpg?t=1789743649",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5120650/c810900d673a1c0e9b596fa7af5d47cd8e634144/ss_c810900d673a1c0e9b596fa7af5d47cd8e634144.1920x1080.jpg?t=1789743649",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5120650/256747a3fb127fbea421386b13e92ebda10a0ddb/ss_256747a3fb127fbea421386b13e92ebda10a0ddb.1920x1080.jpg?t=1789743649",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5120650/716e0eac091c69b2192899c3f6d0f5f6c75423af/ss_716e0eac091c69b2192899c3f6d0f5f6c75423af.1920x1080.jpg?t=1789743649",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5120650/796a6448833a3049beb274bdec73a84f806f5454/ss_796a6448833a3049beb274bdec73a84f806f5454.1920x1080.jpg?t=1789743649",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5120650/01968d3c265420098f2bbe59908b9ddb20ccfb66/ss_01968d3c265420098f2bbe59908b9ddb20ccfb66.1920x1080.jpg?t=1789743649",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5120650/dca354ae8894f778604420ab121a6ab4e9ae48c9/ss_dca354ae8894f778604420ab121a6ab4e9ae48c9.1920x1080.jpg?t=1789743649",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5120650/71f4fdce55ed563c2376a6b412bb5a0569e16cc7/ss_71f4fdce55ed563c2376a6b412bb5a0569e16cc7.1920x1080.jpg?t=1789743649",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5120650/7626691b7efbf278f72a55e8378b250972cafbab/ss_7626691b7efbf278f72a55e8378b250972cafbab.1920x1080.jpg?t=1789743649"
+    ],
+    "trailers": [
+      {
+        "name": "Trailer - Paver: Tidy Up Together",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/5120650/470113662/0136d4874f383219e9e886f5e94c9b8d8c7370ac/1786873650/dash_h264.mpd?t=1787571279",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257400609/d6435ee0c26b23f7943c54111c8686dfaa0cde1b/movie_600x337.jpg?t=1787571279"
+      }
+    ]
+  },
+  "genres": [
+    "Casual",
+    "Indie",
+    "Simulation"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+  },
+  "controller_support": "full",
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [],
+    "notes": null
+  },
+  "required_age": 0,
+  "dlc_count": 0,
+  "reviews": {
+    "total_reviews": 113,
+    "total_positive": 96,
+    "total_negative": 17,
+    "review_score_desc": "Very Positive",
+    "sample": [
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 990,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "jeacarroll",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561198364942442/",
+        "text": "I love this game. Lets have more please!"
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 1662,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "caz13",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561198984518149/",
+        "text": "Love all the Tidy Up Together games!"
+      },
+      {
+        "voted_up": false,
+        "playtime_at_review_minutes": 6,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "HolyBastard",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561198058739248/",
+        "text": "buggy mess\nhijacks the audio device and prevents any other apps (mediaplayer, browser, etc) from audio playback while this game is running\neven when \"Voice Chat\" is disabled, the app still accesses the microphone\n\nbegone"
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 136,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "TinaMarie64",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561198302637010/",
+        "text": "I find this game kind of Meh, the skill tree leaves a bit to be desired. I find myself getting bored with it after like 30 minutes. I have had no issues running the game. I did not want to give it a thumbs down, because I do use it as an in between game to break up getting bored with other games. At the price of the game trying it really isn't losing you much."
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 453,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "🐼 Paapurup",
+        "reviewer_profile_url": "https://steamcommunity.com/id/24P7/",
+        "text": "Thank you Keymailer & Games Together for a free review copy of this product.\n\nThe old castle is nearly complete, but the grand plaza is still unfinished. As a paver master, your job is to place 4,064 scattered pavers in the correct layout. Don't worry, there's a layout plan to make the job easier. You can play solo or in co-op with up to 4 players.\n\nThe game offers 3 modes:\n[olist]\n[*][b]Normal Mode:[/b] Earn points as you progress to unlock skills.\n[*][b]Sandbox Mode:[/b] All skills are unlocked and always ready to use.\n[*][b]No-Skill Mode:[/b] No skills to unlock or use, just pure tidying.\n[/olist]\n\nThe game offers 3 skills:\n[olist]\n[*][b]Highlight Paver:[/b] Highlights the correct area for the topmost paver in your hand.\n[*][b]Auto Placement:[/b] Automatically places your pavers in the correct spots.\n[*][b]Auto Collect:[/b] Automatically collects all pavers matching the topmost paver in your hand.\n[/olist]\n\nUnfortunately, in early game, there's no skill for highlighting pavers that match the topmost paver in my hand, so I had to search through the scattered pavers manually. You can carry up to 5 extra pavers, which means, early game you can grab 10 pavers and max 15 pavers.\n\nAs my first experience playing tidy-up game, and it's fun and easy to get into. You just collect pavers by its shape and color, and it's easy to get so focused that I forget to upgrade your skills.\n\nOnce all skills are fully upgraded, here's my efficient loop: Grab any 1 paver, use Auto Collect, then Auto Placement, then grab the same paver again and repeat.\n\nhttps://steamcommunity.com/sharedfiles/filedetails/?id=3806078514"
+      }
+    ]
+  }
+}

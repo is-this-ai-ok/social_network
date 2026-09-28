@@ -1,0 +1,72 @@
+{
+  "steam_id": 4486350,
+  "title": "Fantasy Bird Woods",
+  "release_date": "Sep 13, 2026",
+  "developers": [
+    "SouthBoat Games"
+  ],
+  "publishers": [
+    "SouthBoat Games",
+    "3DM Games"
+  ],
+  "contact": {
+    "support_email": "531362238@qq.com，contact@3dmgame.com",
+    "support_url": null,
+    "website": null
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 399,
+    "final_price_usd_cents": 399,
+    "discount_percent": 0,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "Fantasy Bird Woods is a desktop idle game. Observe and guide mystical birds on the right side of your screen. They evolve alongside your work or study without window-switching. Enjoy light interaction and a sense of companionship during breaks with these evolving digital pets.",
+    "about": "<p class=\"bb_paragraph\" ><strong>Fantasy Bird Woods:</strong> <strong>The Saga of Evolving Wings.</strong> </p><p class=\"bb_paragraph\" >Experience wonders on your screen. Watch tiny chicks transform into legendary creatures as you go about your day. With dozens of fantasy species to discover, observe unique avian forms and explore endless evolutionary paths in your own desktop sanctuary.</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4486350/extras/8f45ed357e4e515f1d0a95eaa50c29f9.avif?t=1789717612\" data-big-src=https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4486350/extras_big/8f45ed357e4e515f1d0a95eaa50c29f9.webp?t=1789717612 width=1560 height=360 /></span><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4486350/extras/32965076165c56b3738b09f52e5ad608.poster.avif?t=1789717612\" width=960 height=540 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4486350/extras/32965076165c56b3738b09f52e5ad608.webm?t=1789717612\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4486350/extras/32965076165c56b3738b09f52e5ad608.mp4?t=1789717612\" type=\"video/mp4\"></video></span><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4486350/extras/4780237c6f17a887e3dbb3f9d907cb16.avif?t=1789717612\" data-big-src=https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4486350/extras_big/4780237c6f17a887e3dbb3f9d907cb16.webp?t=1789717612 width=1560 height=360 /></span><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4486350/extras/0a417fbda41476ff8aeecea113af67dd.poster.avif?t=1789717612\" width=960 height=540 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4486350/extras/0a417fbda41476ff8aeecea113af67dd.webm?t=1789717612\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4486350/extras/0a417fbda41476ff8aeecea113af67dd.mp4?t=1789717612\" type=\"video/mp4\"></video></span><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4486350/extras/74f18d96b9a07733911cf9225b2d7508.avif?t=1789717612\" data-big-src=https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4486350/extras_big/74f18d96b9a07733911cf9225b2d7508.webp?t=1789717612 width=1560 height=360 /></span><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4486350/extras/a87dfdc7cc4b3063161f3d0ee392d7b1.poster.avif?t=1789717612\" width=960 height=540 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4486350/extras/a87dfdc7cc4b3063161f3d0ee392d7b1.webm?t=1789717612\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4486350/extras/a87dfdc7cc4b3063161f3d0ee392d7b1.mp4?t=1789717612\" type=\"video/mp4\"></video></span><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4486350/extras/d04eb3bd1fedcaa8169858ccd8779594.avif?t=1789717612\" data-big-src=https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4486350/extras_big/d04eb3bd1fedcaa8169858ccd8779594.webp?t=1789717612 width=1560 height=360 /></span><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4486350/extras/956b8ca811889b1a848123df3838362a.poster.avif?t=1789717612\" width=960 height=540 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4486350/extras/956b8ca811889b1a848123df3838362a.webm?t=1789717612\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4486350/extras/956b8ca811889b1a848123df3838362a.mp4?t=1789717612\" type=\"video/mp4\"></video></span><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4486350/extras/2ae4b1cebc4c6c775fdd0e07a1fb076e.avif?t=1789717612\" data-big-src=https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4486350/extras_big/2ae4b1cebc4c6c775fdd0e07a1fb076e.webp?t=1789717612 width=1560 height=360 /></span><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4486350/extras/20c07691a2d9c00df39dce810d2e0402.poster.avif?t=1789717612\" width=960 height=540 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4486350/extras/20c07691a2d9c00df39dce810d2e0402.webm?t=1789717612\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4486350/extras/20c07691a2d9c00df39dce810d2e0402.mp4?t=1789717612\" type=\"video/mp4\"></video></span></p>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4486350/e306c1dd0bab0c76328bfd6b4c43b6146f1db81d/header.jpg?t=1789717612",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4486350/4697957b5189b4475375cee48c09238fe812664d/ss_4697957b5189b4475375cee48c09238fe812664d.1920x1080.jpg?t=1789717612",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4486350/d214dd022d346d4d11e13fb3b379743271225b2f/ss_d214dd022d346d4d11e13fb3b379743271225b2f.1920x1080.jpg?t=1789717612",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4486350/8d651886707b6316e3a447a274e8e0cf5938b631/ss_8d651886707b6316e3a447a274e8e0cf5938b631.1920x1080.jpg?t=1789717612",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4486350/0710c73583ec90f398f021925dc9ec96c90055dd/ss_0710c73583ec90f398f021925dc9ec96c90055dd.1920x1080.jpg?t=1789717612",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4486350/2bd748028910bcda3aa1701298f29e5eae1f6d1a/ss_2bd748028910bcda3aa1701298f29e5eae1f6d1a.1920x1080.jpg?t=1789717612",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4486350/2ab2befa8ce458095825e6c91922ff40ad159497/ss_2ab2befa8ce458095825e6c91922ff40ad159497.1920x1080.jpg?t=1789717612",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4486350/0b6b96ac2d517ca6cdbb1a680c44d5110b879e63/ss_0b6b96ac2d517ca6cdbb1a680c44d5110b879e63.1920x1080.jpg?t=1789717612"
+    ],
+    "trailers": [
+      {
+        "name": "FantasyBird",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/4486350/1987060898/51858d84c23f01d5c833c7cfbbe669eb6fab2efd/1781593300/dash_h264.mpd?t=1781593638",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257299386/e10adc75db3c1630e2d804bd62d061f3fe689f36/movie_600x337.jpg?t=1781593638"
+      }
+    ]
+  },
+  "genres": [
+    "Casual",
+    "Indie"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+  },
+  "controller_support": null,
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [],
+    "notes": null
+  },
+  "required_age": 0,
+  "dlc_count": 0,
+  "reviews": {
+    "total_reviews": 0,
+    "total_positive": 0,
+    "total_negative": 0,
+    "review_score_desc": "No user reviews",
+    "sample": []
+  }
+}

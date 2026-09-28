@@ -1,0 +1,107 @@
+{
+  "steam_id": 4980100,
+  "title": "Slayer Queen",
+  "release_date": "Sep 21, 2026",
+  "developers": [
+    "Xenty"
+  ],
+  "publishers": [
+    "Xenty"
+  ],
+  "contact": {
+    "support_email": "rockinhellofficial@gmail.com",
+    "support_url": null,
+    "website": null
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 200,
+    "final_price_usd_cents": 140,
+    "discount_percent": 30,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "A bullet heaven roguelite where rock music, alternative fashion, and the chaos of purgatory collide in intense 3-minute runs. Create powerful weapon builds and fight to the sound of a licensed soundtrack featuring emerging independent artists.",
+    "about": "<h2 class=\"bb_tag\" >About This Game</h2><p class=\"bb_paragraph\" ><strong>Slayer Queen</strong> is a <i>bullet heaven roguelite</i> where rock music, alternative fashion, and the chaos of purgatory collide in intense 3-minute runs. Fight through endless hordes of enemies, create devastating weapon and ability builds, and battle to the sound of a licensed soundtrack featuring emerging independent artists.</p><p class=\"bb_paragraph\" >Play as <strong>Helena St. Clair</strong>, a teenage girl who has just arrived in the afterlife. Lost in purgatory and searching for a new identity that will define the rest of her eternity, she'll carve her way through corrupted souls while collecting the things she loves most: alternative fashion, new accessories, and the perfect soundtrack for her new life.</p><p class=\"bb_paragraph\" >Survive relentless waves of enemies, collect Souls and Coins to upgrade your arsenal, and experiment with different combinations of weapons and abilities. Every run is a new opportunity to refine your strategy, unlock new content, and prove you have what it takes to become the ultimate <strong>Slayer Queen</strong>.</p><h2 class=\"bb_tag\" >Features</h2><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" >Fast-paced <strong>3-minute runs</strong> packed with action.</p></li><li><p class=\"bb_paragraph\" >Select your best build among <strong>10 unique weapons</strong>, each with its own combat style.</p></li><li><p class=\"bb_paragraph\" >Unlock outfits and accessories to customize Helena's look.</p></li><li><p class=\"bb_paragraph\" >Discover a licensed soundtrack featuring <strong>emerging independent artists</strong> as you expand your music collection.</p></li><li><p class=\"bb_paragraph\" >Experiment with different combinations of weapons, abilities, and upgrades to create your own playstyle.</p></li><li><p class=\"bb_paragraph\" >Replay stages to unlock new content and overcome increasingly difficult challenges.</p></li></ul>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4980100/e40c56b587f7ab2136899899bab641636ac73968/header.jpg?t=1790008223",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4980100/eeed9432fcc1ae2080871271d8092f975f283ab3/ss_eeed9432fcc1ae2080871271d8092f975f283ab3.1920x1080.jpg?t=1790008223",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4980100/b7cb3bedfe947eef163871c6e7c221483326171b/ss_b7cb3bedfe947eef163871c6e7c221483326171b.1920x1080.jpg?t=1790008223",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4980100/0efb64421e5c1cb02d10423a381846ff1c4fcf9a/ss_0efb64421e5c1cb02d10423a381846ff1c4fcf9a.1920x1080.jpg?t=1790008223",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4980100/7ebbf095bc836fd274724f4aab8c4bc3ce6090fc/ss_7ebbf095bc836fd274724f4aab8c4bc3ce6090fc.1920x1080.jpg?t=1790008223",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4980100/b8b164e9fa7c38296af6c54a63d9770dcc9b561f/ss_b8b164e9fa7c38296af6c54a63d9770dcc9b561f.1920x1080.jpg?t=1790008223"
+    ],
+    "trailers": [
+      {
+        "name": "Slayer Queen :Gameplay Trailer",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/4980100/984930660/4869bba621d8770cd42fb92c9cc7a49246fc63ff/1788540575/dash_h264.mpd?t=1788541026",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257417421/eeed9432fcc1ae2080871271d8092f975f283ab3/movie_600x337.jpg?t=1788541026"
+      }
+    ]
+  },
+  "genres": [
+    "Action",
+    "Casual",
+    "Indie"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+  },
+  "controller_support": "full",
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [],
+    "notes": null
+  },
+  "required_age": 0,
+  "dlc_count": 0,
+  "reviews": {
+    "total_reviews": 4,
+    "total_positive": 4,
+    "total_negative": 0,
+    "review_score_desc": "4 user reviews",
+    "sample": [
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 324,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "Eonia_Danigochi",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561197998869120/",
+        "text": "Love it! This game has the catchiest music I’ve heard in a long time, and it all is pure gold. Props to the music curator and to the talented musicians behind this jewel of a game. Gameplay-wise, I had some trouble accepting the self-triggering base sword, but the core of the gameplay actually lies in how to combine the powers and to choose your power ups correctly. I actually had a hard time in some levels. In general, I love all about Slayer Queen. It has heart, it has soul, and it delivers great fun. Would love to have some sort of dash or sprint, or some way to dodge the enemies when surrounded, but it just might be my playstyle. I highly recommend it to pretty much anyone."
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 19,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "Refered",
+        "reviewer_profile_url": "https://steamcommunity.com/id/refered/",
+        "text": "de pelos\nBaila bien cabula la monita 10/10"
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 12,
+        "written_during_early_access": false,
+        "primarily_steam_deck": true,
+        "reviewer_personaname": "Pablo Naop",
+        "reviewer_profile_url": "https://steamcommunity.com/id/pablonaop/",
+        "text": "¡Excelente manera de promover el talento de bandas mexicanas! Aunque el juego sea algo simple, me parece genial el concepto de limitar los niveles a la duración de una canción.\n\n¡Mi unica queja es que no es un roguelite! Jajaja"
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 51,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "Trodhir",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561198113708754/",
+        "text": "I really enjoyed playing! Super fun gameplay with amazing soundtrack!\nIt is actually a challenge!"
+      }
+    ]
+  }
+}

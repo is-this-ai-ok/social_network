@@ -1,0 +1,80 @@
+{
+  "steam_id": 4975430,
+  "title": "Gunmetal Orbit",
+  "release_date": "Sep 10, 2026",
+  "developers": [
+    "Austin Spraggins"
+  ],
+  "publishers": [
+    "LineCrush Games"
+  ],
+  "contact": {
+    "support_email": "austin@linecrush.com",
+    "support_url": "https://games.linecrush.com/support",
+    "website": "https://games.linecrush.com/gunmetal-orbit"
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 499,
+    "final_price_usd_cents": 499,
+    "discount_percent": 0,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "Fly a heavy mining exosuit through a 2.5D asteroid field, stack up to six auto-firing weapons, and fight while you mine. Risk your cargo for bigger payouts, build an orbital outpost, and push through 10 to 30 waves of roguelite chaos, or keep going in Endless.",
+    "about": "<strong>I made Gunmetal Orbit because I love Brotato and other roguelite bullet hell games.</strong><br><br>I love the short runs, auto-firing weapons, ridiculous builds, and that point where the whole screen fills up and somehow you are still alive.<br><br>But, I wanted to make my own and change the loop in a few ways. So, I put it in a 2.5D asteroid field, gave you a heavy mining exosuit with up to six weapons, and made mining, risky cargo, and a growing orbital outpost part of the run.<br><br>That became Gunmetal Orbit.<h2 class=\"bb_tag\" >FLY, FIGHT, AND MINE AT THE SAME TIME</h2><br>Your weapons fire automatically. Everything else is on you. Fly with twin-stick controls, dodge incoming fire, dash through openings, crack asteroids, collect ore, and decide when it is finally time to head back to the station.<br><br>And the ore is not just another pickup. Carrying more increases the payout, but a full hold slows you down and taking a real hit knocks chunks back into the field for a few seconds. A heavy cargo hold also draws Corsairs that want it. Bank early and stay safe? Or get greedy, hang around too long, and try to bring home one more load?<h2 class=\"bb_tag\" >BUILD SOMETHING RIDICULOUS</h2><ul class=\"bb_ul\"><li>Equip up to six auto-firing weapons from an arsenal of 28. At full load, two are in your hands and four are carried by articulated gun arms mounted to your suit. And yes, six SMGs at once is a real build.<br></li><li>Fill open slots with duplicate weapons or combine matching copies through four tiers. Tiers III and IV change how weapons fight with extra projectiles, forking beams, more blades, larger drone swarms, deeper burns and freezes, etc.<br></li><li>Stack level-up stats, passive items, weapon tags, ultimates, lifesteal, attack speed, mining power, cargo bonuses, and more until the run starts getting completely out of hand.<br></li><li>Pick from nine spacers. Some are straightforward. Some change the rules, like doubling cargo greed, rewarding empty weapon slots, or charging an ultimate through near-misses instead of kills.</li></ul><h2 class=\"bb_tag\" >YOUR STATION IS PART OF THE BUILD</h2><br>Every run starts around a small orbital station. As you clear waves, it grows through sentry, shield, refinery, forge, drone, and launch modules. Upgrade them, evolve one into a specialized branch, and eventually choose a command protocol for the entire outpost.<br><br>Placement matters too. The outpost has eight compass positions, and your defenses work from the slots where you install them. Move the important pieces toward the next attack lane, or build around mining and cargo instead. The station can fight, block bolts, recover ore, and overclock your gear, but it will never clear the wave for you.<h2 class=\"bb_tag\" >MAKE EACH RUN FIT THE TIME YOU HAVE</h2><ul class=\"bb_ul\"><li>Standard runs scale from 10 waves at Hazard 0 to 30 waves at Hazard 5. Higher hazards bring earlier elites, denser waves, more boss pressure, and richer payouts.<br></li><li>Mining Rush turns the loop into 10 shorter 45-second waves. Endless keeps going until your build finally breaks. Union Rules locks the shop to mining tools and asks you to make it work anyway.<br></li><li>The Daily Contract gives every pilot the same spacer, sector, hazard, and seeded 14-wave run. One attempt each day. One score on your Service Record.<br></li><li>Choose THE DRIFT and let the belt change as the run goes, or pin the whole run to a sector built around dense salvage, ion surges, crystal clusters, wrecked ships, or radiation pulses.<br></li><li>Bosses rotate between four different machines, and they are not just larger enemies. One launches mortar volleys. One blinks across the field. One tries to swallow the asteroids before you can mine them. And Hazard 5 ends with two bosses at once.</li></ul><h2 class=\"bb_tag\" >KEEP THE THINGS YOU EARN</h2><br>Wins and lifetime feats unlock new spacers, prototype weapons, relics, and sectors. No meta currency. You earn new options by actually doing something in the game.<br><br>Your Service Record keeps every run, your commendations, Daily Contract scores, and a permanent WIN MATRIX that tracks every spacer against every hazard. A hull breach ends the run for real. Docking checkpoints your run, and if you stop mid-wave you will return to the last checkpoint. Three save slots can hold three separate runs.<h2 class=\"bb_tag\" >BUILT FOR STEAM DECK FIRST</h2><ul class=\"bb_ul\"><li>Gamepad-first twin-stick controls with native button prompts. Keyboard and mouse are fully supported too.<br></li><li>Native 1280x800 with the UI designed around a 7-inch screen.<br></li><li>Short waves and dock checkpoints make it easy to stop after one round or keep pushing for a few more.<br></li><li>A hard-hitting dubstep soundtrack keeps playing through the fight and the Outfitter.</li></ul>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4975430/6492f1a98d6aa85608ab4dd8708b16236e81e91e/header.jpg?t=1789239586",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4975430/d3d22b53dd5850edfe8c02f4b7b51d9ede6fe747/ss_d3d22b53dd5850edfe8c02f4b7b51d9ede6fe747.1920x1080.jpg?t=1789239586",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4975430/cac4623e5a55274facb9d2861a4371fe1745980e/ss_cac4623e5a55274facb9d2861a4371fe1745980e.1920x1080.jpg?t=1789239586",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4975430/d92edb37aca6f6c939a9c8edba89efde26bbde22/ss_d92edb37aca6f6c939a9c8edba89efde26bbde22.1920x1080.jpg?t=1789239586",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4975430/c32a5132ed252bc15b3e27524cadab5a40231f77/ss_c32a5132ed252bc15b3e27524cadab5a40231f77.1920x1080.jpg?t=1789239586",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4975430/0d166540a96ba487d2623393a8e891bd5856b0e8/ss_0d166540a96ba487d2623393a8e891bd5856b0e8.1920x1080.jpg?t=1789239586",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4975430/40b0b1323aa8bd2727a17e942bae45211c85c24d/ss_40b0b1323aa8bd2727a17e942bae45211c85c24d.1920x1080.jpg?t=1789239586"
+    ],
+    "trailers": [
+      {
+        "name": "Gunmetal Orbit Gameplay Trailer 2",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/4975430/1778767183/991662cd4b98d73f36a8dd30d1186a59bad319ed/1788979751/dash_h264.mpd?t=1788980988",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257421092/176e9884662843610ebf97ffcb5442d5227dad07/movie_600x337.jpg?t=1788980988"
+      }
+    ]
+  },
+  "genres": [
+    "Action",
+    "Indie"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": true
+  },
+  "controller_support": "full",
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [],
+    "notes": null
+  },
+  "required_age": 0,
+  "dlc_count": 0,
+  "reviews": {
+    "total_reviews": 1,
+    "total_positive": 1,
+    "total_negative": 0,
+    "review_score_desc": "1 user reviews",
+    "sample": [
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 42,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "docanthrax",
+        "reviewer_profile_url": "https://steamcommunity.com/id/docanthrax/",
+        "text": "I play a lot of Survivor/Bullet Heaven games. The creator of the game advertised on Reddit for testers and I offered. However it was in my wishlist already so I probably would have bought it.\n\nLets get the bad stuff out the way. \n\nAI assets. I mean its not a huge no no for me, but I understand some people are put off on it. It does become noticeable in the weapons selection, when some of the different guns have the same picture.\n\nThere's not really much information telling you what to do with the mining aspect. Hit rocks, bring back to base for some credits I think. Gives you a combo as well.\n\nThe difficulty scaling seems a bit off. On the easy difficulty, the boss is near impossible to take down. A minute of battering it with max upgraded weapons did nothing really.\n\n Good bits.\n\nIts pretty much a Brotato clone in how it plays. And I love Brotato, so it makes it easy to play.\n\nI stuck to guns pretty much on my runs, but I did see a lot of interesting melee and tech/magic weapons. Some of the unique items as well made the game interesting to play. Theres an array of characters. Each character can dash, and has a special ability.\n\nIts in space. Space Bullet Heaven games seem to be a rarity - well playable ones anyway. This one is playable. I enjoyed the couple of runs I had. I'll play it some more, no doubt.\n\nIs it worth the price? Its under a £5. I'd say so. I mean you can barely get a cup of coffee for that, and this will last longer than that.\n\nSo its a positive from me.\n\n"
+      }
+    ]
+  }
+}

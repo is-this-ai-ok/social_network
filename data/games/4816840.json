@@ -1,0 +1,91 @@
+{
+  "steam_id": 4816840,
+  "title": "At Face Value",
+  "release_date": "Sep 18, 2026",
+  "developers": [
+    "SplishSplash Games"
+  ],
+  "publishers": [
+    "SplishSplash Games"
+  ],
+  "contact": {
+    "support_email": "SplishSplashGames@gmail.com",
+    "support_url": null,
+    "website": null
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 499,
+    "final_price_usd_cents": 399,
+    "discount_percent": 20,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "Look, it's a deck of cards. Click it. Get Points. Make the number BIG. Stack four suits that all do different jobs, print gold, and feed an upgrade tree that seems endless, until a humble 52-card deck is doing things a deck of cards should not.",
+    "about": "<h2 class=\"bb_tag\" >The Goal.</h2><p class=\"bb_paragraph\" ><strong>Look, it's a deck of cards. Click it. Get Points. Make the numbers <i><u>BIG</u></i>!</strong></p><p class=\"bb_paragraph\" >At Face Value is an <strong>idle-ish</strong> incremental card game about turning a humble 52-card deck into a screaming gold-printing machine. Cards drop, suits combo, numbers climb, and suddenly it’s 2 AM. <i><u>(Not sorry, I lost sleep making it)</u></i>.</p><h2 class=\"bb_tag\" >Every Suit Pulls Its Weight</h2><p class=\"bb_paragraph\" >This isn't watch-a-bar-fill idling. Stacking suit mechanics is the whole game:</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4816840/extras/04372599be2b084d2195578e5a521194.webp?t=1789821055\" alt=\"\"width=16 height=16 /></span> <strong><i>Hearts</i></strong> add flat value to every card's base score.</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4816840/extras/126f0a87fdbe8918ea8cf6f41694b9b1.webp?t=1789821055\" alt=\"\"width=16 height=16 /></span> <strong><i>Spades</i></strong> multiply that base value into the stratosphere.</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4816840/extras/d138fac5cb0288becf9f7a93b3ff013e.webp?t=1789821055\" alt=\"\"width=16 height=16 /></span> <strong><i>Diamonds</i></strong> carry a slice of each card's value over onto the next one.</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4816840/extras/07924587841deb6d428269568f286a45.webp?t=1789821055\" alt=\"\"width=16 height=16 /></span> <strong><i>Clubs</i></strong> stack multipliers when cards match suit or value back-to-back.</p><p class=\"bb_paragraph\" >Get all four running at once and the deck stops making sense in the best possible way.</p><h2 class=\"bb_tag\" >Build the Money Machine</h2><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" >Click &amp; Print: Feed Points into the Vending Machine to automate your Gold production.</p></li><li><p class=\"bb_paragraph\" >Thicken the Deck: Add upgrades until it's less <i>&quot;deck&quot;</i> and more <i>&quot;brick&quot;</i></p></li><li><p class=\"bb_paragraph\" >Hire a Wingman: Let the Coin flip in the background while you do literally anything else.</p></li><li><p class=\"bb_paragraph\" >Break Reality: Eventually run multiple decks at once. (Yes. Multiple.)</p></li></ul><h2 class=\"bb_tag\" >Two Extra Tables, Zero Excuses</h2><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" >The War Table: Pit your card against a rival's. Build a streak for Gold and Gems. Lose once, go back to zero. You're fine. It's normal.</p></li><li><p class=\"bb_paragraph\" >The Matching Board: Flip cards and chain pair combos to farm rare Gems.</p></li><li><p class=\"bb_paragraph\" >Gem Warning: Gems buy the deepest upgrades, but they <i>do not</i> survive a Prestige. Spend them or lose them.</p></li></ul><h2 class=\"bb_tag\" >Prestige and Dress the Table</h2><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" >Burn it Down: Reset your Points, Gold, Gems, and base upgrades at the threshold.</p></li><li><p class=\"bb_paragraph\" >Compounding Multipliers: Walk away with permanent, global multipliers that scale harder every run.</p></li><li><p class=\"bb_paragraph\" >Earn Shards: Collect a passive currency dedicated entirely to bragging rights.</p></li><li><p class=\"bb_paragraph\" >Pure Cosmetics: Spend Shards on custom felts, borders, and card backs. They affect zero stats. You will buy them anyway.</p></li></ul><h2 class=\"bb_tag\" >Legitimate Cheating Allowed</h2><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" >Auto-Clicker Support: Fully built-in, if you can pay the toll.</p></li><li><p class=\"bb_paragraph\" >Permanent Access: Do it once, and hands-free clicking is yours for good. (Until you close the game) Refuse, and the card will wait forever.</p></li></ul><h2 class=\"bb_tag\" >What's Inside</h2><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" >A deceptively deep suit-scoring system with four suits that actually do different things.</p></li><li><p class=\"bb_paragraph\" >An upgrade tree that will legitimately make you say <i>&quot;Why is there so many upgrades?&quot;</i></p></li><li><p class=\"bb_paragraph\" >The War Table and the Matching Board, for when clicking one thing gets old.</p></li><li><p class=\"bb_paragraph\" >Three currencies, one of which you should really stop hoarding.</p></li><li><p class=\"bb_paragraph\" >Cozy pixel-art, a sit-down-and-relax vibe, and exactly one deck pushed catastrophically beyond its limits.</p></li></ul><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >Deep in the upgrade tree is a button that changes how the whole thing multiplies. <i>That's all you get. When you find it, you'll know.</i></p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><strong>Your deck is waiting!</strong></p>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4816840/845406ea7f03d053318e7a6a3c30f97c8093b428/header.jpg?t=1789821055",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4816840/5cf550d060281bdbe7a2e1bf708299b3df5822b9/ss_5cf550d060281bdbe7a2e1bf708299b3df5822b9.1920x1080.jpg?t=1789821055",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4816840/8db3f22b7f61e9d83b411de3d10171d153deb28e/ss_8db3f22b7f61e9d83b411de3d10171d153deb28e.1920x1080.jpg?t=1789821055",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4816840/8a9fbac08061da94486a681997cc2b091a6769d8/ss_8a9fbac08061da94486a681997cc2b091a6769d8.1920x1080.jpg?t=1789821055",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4816840/debd09630b80c9c01e8acebac5f667bc611e2fcc/ss_debd09630b80c9c01e8acebac5f667bc611e2fcc.1920x1080.jpg?t=1789821055",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4816840/adafa0feca0d7d9ce702c327ad1a542d8962052b/ss_adafa0feca0d7d9ce702c327ad1a542d8962052b.1920x1080.jpg?t=1789821055",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4816840/1aee8e7214b792623e23b8af088bfcf32218997e/ss_1aee8e7214b792623e23b8af088bfcf32218997e.1920x1080.jpg?t=1789821055",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4816840/cd4e41093021dce0ae0e9875b694db9248125909/ss_cd4e41093021dce0ae0e9875b694db9248125909.1920x1080.jpg?t=1789821055",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4816840/716b942dabe87aa69c65039ff3d69ab6a241d423/ss_716b942dabe87aa69c65039ff3d69ab6a241d423.1920x1080.jpg?t=1789821055"
+    ],
+    "trailers": [
+      {
+        "name": "At Face Value Trailer 1",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/4816840/1026751605/6b054e9993d6cab9fe4d1afaaffe5f8896eb5510/1789820726/dash_h264.mpd?t=1789821054",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257360869/033f31ad2f635ddbb585c455c18a6b66fa349cc4/movie_600x337.jpg?t=1789821054"
+      }
+    ]
+  },
+  "genres": [
+    "Casual",
+    "Indie"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+  },
+  "controller_support": null,
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [],
+    "notes": null
+  },
+  "required_age": 0,
+  "dlc_count": 0,
+  "reviews": {
+    "total_reviews": 2,
+    "total_positive": 2,
+    "total_negative": 0,
+    "review_score_desc": "2 user reviews",
+    "sample": [
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 513,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "Big Tank",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561198315018265/",
+        "text": "Awesome clicking game. Love that you can customize it a bit and as you play it unlocks even more things and minigames to play. You can choose to continue to do them or turn them into idle clickers."
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 116,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "Scraffti",
+        "reviewer_profile_url": "https://steamcommunity.com/id/Scraffti/",
+        "text": "funny number keeps growing and growing."
+      }
+    ]
+  }
+}

@@ -1,0 +1,130 @@
+{
+  "steam_id": 4815930,
+  "title": "The Door Factory",
+  "release_date": "Sep 18, 2026",
+  "developers": [
+    "David Gallardo"
+  ],
+  "publishers": [
+    "HeadArrow"
+  ],
+  "contact": {
+    "support_email": null,
+    "support_url": "https://headarrow.com",
+    "website": "https://headarrow.com"
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 499,
+    "final_price_usd_cents": 449,
+    "discount_percent": 10,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "The Door Factory is a first-person horror game where you inspect mysterious doors before they are sent into production. Step inside, observe the environment, spot anomalies, and decide whether each door should be approved or reported.",
+    "about": "<h2 class=\"bb_tag\" >Approximate playtime 1 hour</h2><p class=\"bb_paragraph\" ><strong>The Door Factory</strong> is a first-person horror game where you work as an inspector in a strange factory where doors arrive one by one.</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >Each door leads to a different place. Your job is to bring the door in, step inside, carefully inspect the room, and decide if everything looks normal. If the area seems safe, you can approve the door for production. If something feels wrong, you must report it.</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >The gameplay is built around observation, tension, and decision-making. Some rooms may look normal at first glance, but small details can reveal that something is wrong. Objects out of place, strange presences, subtle changes, or impossible situations can turn a routine inspection into something far more disturbing.</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >Every decision matters: approving a defective door can have consequences, but reporting a safe one can also hurt your performance.</p><p class=\"bb_paragraph\" ></p><h2 class=\"bb_tag\" >Features</h2><p class=\"bb_paragraph\" ></p><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" >Inspect doors that lead to unknown places.</p></li><li><p class=\"bb_paragraph\" >Explore each room and look for anomalies.</p></li><li><p class=\"bb_paragraph\" >Approve safe doors or report suspicious ones.</p></li><li><p class=\"bb_paragraph\" >Psychological horror focused on atmosphere, tension, and subtle details.</p></li><li><p class=\"bb_paragraph\" >First-person gameplay built around observation and inspection.</p></li></ul>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4815930/5d211e425cdc59c4dba58719d4f208758dd986db/header.jpg?t=1789761153",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4815930/3413c82a20bd86f8e577b12e6cebe0f1fe53bbf4/ss_3413c82a20bd86f8e577b12e6cebe0f1fe53bbf4.1920x1080.jpg?t=1789761153",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4815930/e5a3c78aec7216cd25ad6538f1bf879954121f65/ss_e5a3c78aec7216cd25ad6538f1bf879954121f65.1920x1080.jpg?t=1789761153",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4815930/6fb5033bdecd9f616be7f29ea0cccc65ebf377b1/ss_6fb5033bdecd9f616be7f29ea0cccc65ebf377b1.1920x1080.jpg?t=1789761153",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4815930/122183b6227b0f5de80193b6d424525e83e6b175/ss_122183b6227b0f5de80193b6d424525e83e6b175.1920x1080.jpg?t=1789761153",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4815930/4fa04e868864f947f0c32647bbc4a6b3df5bce86/ss_4fa04e868864f947f0c32647bbc4a6b3df5bce86.1920x1080.jpg?t=1789761153",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4815930/92780da6abfaa785b248d444335339d2e2391cda/ss_92780da6abfaa785b248d444335339d2e2391cda.1920x1080.jpg?t=1789761153",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4815930/dd822fcf4b6bc3aa8759cbb884eb6dbdea774eb8/ss_dd822fcf4b6bc3aa8759cbb884eb6dbdea774eb8.1920x1080.jpg?t=1789761153",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4815930/4c74c94bd11139cccd3e036053cabc0816229a7b/ss_4c74c94bd11139cccd3e036053cabc0816229a7b.1920x1080.jpg?t=1789761153",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4815930/6e493ebc9f3d3056f0b3a069e87e9e1142bd1b02/ss_6e493ebc9f3d3056f0b3a069e87e9e1142bd1b02.1920x1080.jpg?t=1789761153",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4815930/0918cc1e0cd45d96671e03c1133bb0173c9469c7/ss_0918cc1e0cd45d96671e03c1133bb0173c9469c7.1920x1080.jpg?t=1789761153",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4815930/1d169d445bbc80076bd0ad0c55a757472312be6e/ss_1d169d445bbc80076bd0ad0c55a757472312be6e.1920x1080.jpg?t=1789761153",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4815930/424bd59ac2a82fc4eaba1d2f8bcafe96cc869b90/ss_424bd59ac2a82fc4eaba1d2f8bcafe96cc869b90.1920x1080.jpg?t=1789761153",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4815930/d4745c398a8fbcdfd09499c8d2c3b2ba88a9b5c8/ss_d4745c398a8fbcdfd09499c8d2c3b2ba88a9b5c8.1920x1080.jpg?t=1789761153",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4815930/44851a4d1a32c1ccfbfb59eeb898a0038c64553e/ss_44851a4d1a32c1ccfbfb59eeb898a0038c64553e.1920x1080.jpg?t=1789761153"
+    ],
+    "trailers": [
+      {
+        "name": "Release trailer",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/4815930/338272867/1f712971fbfe091aad5704ead64c52b894ff1109/1780796305/dash_h264.mpd?t=1780932305",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257352445/d056f8d291858e4fcfb63cbb283495ea5f7cc640/movie_600x337.jpg?t=1780932305"
+      },
+      {
+        "name": "Gameplay trailer",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/4815930/743813995/ca40a8149d3b824674c163a6c2cf01b3e15bfc01/1780517279/dash_h264.mpd?t=1780932306",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257349757/bef78ac6ebebbf5baeee907defd215ed9d75f5ea/movie_600x337.jpg?t=1780932306"
+      }
+    ]
+  },
+  "genres": [
+    "Action",
+    "Indie",
+    "Simulation"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+  },
+  "controller_support": "full",
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [],
+    "notes": null
+  },
+  "required_age": 0,
+  "dlc_count": 0,
+  "reviews": {
+    "total_reviews": 33,
+    "total_positive": 17,
+    "total_negative": 16,
+    "review_score_desc": "Mixed",
+    "sample": [
+      {
+        "voted_up": false,
+        "playtime_at_review_minutes": 41,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "kalebwakeup",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561199038095672/",
+        "text": "This is potentially the worst anomaly spotting game EVER, but mainly because it totally abandons the core mechanic of spotting anomalies.\n\nUnderstanding anomaly spotting games, you know that the goal is to scrutinize the area and pay close attention to any small detail changes or if anything is off and act based on that.\n\nIn this game though... You. Can't. SEE. ANYTHING. There is basically no point to looking at your surroundings or memorizing anything, the anomaly is more or less just given to you on a platter or not at all, and is almost always just some vague silhouette.\n\nLiterally the entire playthrough just feels like you are fumbling around in the dark, and the devs just prank on you by putting a flashlight in the game that you can't even pick up.\n\nAs far as the anomalies themselves go, they are mostly boring but INSANELEY LAZY. There are multiple anomalies in the game that are just copy and pasted versions of one another with slight changes. Oh there was a creepy doll in the closet? Well for this anomaly it's a puppet! (Otherwise it is LITERALLY the exact same in every way, even standing in the same spot). Even the \"cool\" anomalies that change up the room or take you to another place are just copied or re-skinned versions of each other.\n\nI played this game on stream, and loads of people were losing interest or criticizing the game because THEY CAN'T SEE ANYTHING! If it's hard enough for me to see on my computer screen, imagine what it looks like for someone scrolling on their phone. It's just crazy to me how out of the loop or out of touch that design choice is coming from the developers.\n\nI DO NOT recommend this game!"
+      },
+      {
+        "voted_up": false,
+        "playtime_at_review_minutes": 337,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "KayliasX",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561199389821313/",
+        "text": "Only reason I am putting a thumbs down is because of a couple bugs I experienced,  on the 11th anomaly I think a red bouncy ball is supposed to roll to me and I hear it but it never actually does which unfortunately made it so I couldn't progress in the game I did try and restart from the beginning again and suddenly I couldn't get the door for the second backroom anomaly to work so I could leave. Hopefully this gets patched up would love to finish the game."
+      },
+      {
+        "voted_up": false,
+        "playtime_at_review_minutes": 40,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "TTV HeyyLesliee",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561199391527246/",
+        "text": "Such a boring rip off of monsters INC lol Cabin Factory was better."
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 70,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "Casper",
+        "reviewer_profile_url": "https://steamcommunity.com/id/CasperIsCat1/",
+        "text": "This game was overall decent. I do have criticism though. The setting of where the gameplay happens, (what is behind the doors) never changes, which by the time you have done the 30 anomalies, it's very visually monotonous, and the game could have benefit from a new room every time you complete a set of anomalies. Also, I think i understood the ending, and I hate when I have to read a lot in a game, but the game could have benefit from a couple notes around the room as you progress to explain some type of story, even if there never was one, just make it up. Final critique, the main room where you determine if the door has an anomaly; The fact that there was never ANYTHING scary that happened outside of the door, severely changed the vibe of the game. For example, if you just pressed the anomaly button and got it right, some footsteps, random laughing, or just a glimpse of someone peeking a corner would have gone a long way. Nothing needs to actually happen, just something to make that room not feel entirely safe. (also add more jumpscares)"
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 46,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "PocketPhoenix_",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561198393619802/",
+        "text": "This game was an enjoyable, and simple anomaly game. The horror drove me to be apprehensive on opening next door, out of both concern and wonder."
+      }
+    ]
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "steam_id": 4244590,
+  "title": "GRID/",
+  "release_date": "Sep 14, 2026",
+  "developers": [
+    "NoeNoe Games"
+  ],
+  "publishers": [
+    "NoeNoe Games"
+  ],
+  "contact": {
+    "support_email": "noe02.games@gmail.com",
+    "support_url": "https://x.com/noenoe_games",
+    "website": "https://x.com/noenoe_games"
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 499,
+    "final_price_usd_cents": 499,
+    "discount_percent": 0,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "A fast-paced boss rush on a 7×6 grid! Dodge tiles in enemy attack zones, then strike back with a devastating Rush skill and Ultimate! 9 bosses, 3 weapons. Each fight lasts just a few minutes, but packs a real challenge! Jump in like an arcade game and enjoy tense, thrilling battles!",
+    "about": "<p class=\"bb_paragraph\" ><strong>GRID/</strong> is a simple, arcade-style boss rush action game focused entirely on combat.<br>Take on the role of the &quot;youngest Visual Debugger&quot; and battle Bug Entities—the source of system trouble.</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><strong>9 Boss Battles:</strong> Face a diverse lineup of challenging bosses. Dash across a 7×6 grid, avoid tiles within enemy attack zones, and strike back with the incredibly powerful RUSH and ULT!<br><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4244590/extras/cb6102f64f9b5ea8c1158f38ea8bde33.poster.avif?t=1789921095\" width=480 height=270 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4244590/extras/cb6102f64f9b5ea8c1158f38ea8bde33.webm?t=1789921095\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4244590/extras/cb6102f64f9b5ea8c1158f38ea8bde33.mp4?t=1789921095\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><strong>3 Weapons:</strong> As you progress through the game, you'll unlock new &quot;Debug Tools&quot; to use as weapons.<br>Switch between them based on your preferred playstyle or the boss you're facing, and master each one.</p><p class=\"bb_paragraph\" >SWORD: The most basic and well-balanced tool. Fast movement and quick attacks leave you with little downtime. Its easy-to-use ULT sweeps across a wide area.</p><p class=\"bb_paragraph\" >GUNNER: A powerful long-range tool. Reloading leaves you wide open, making it a risky choice, but its ability to attack from a distance makes it useful in many situations.</p><p class=\"bb_paragraph\" >HAMMER: A hard-hitting tool built for raw power. Its slow movement and heavy animations make it more challenging to master, but it can withstand boss attacks, knock enemies back, and use &quot;Pulse Plasma&quot; to erase incoming projectiles.<br><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4244590/extras/73c0722f926f73974736b54f9fc6cd03.poster.avif?t=1789921095\" width=480 height=270 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4244590/extras/73c0722f926f73974736b54f9fc6cd03.webm?t=1789921095\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4244590/extras/73c0722f926f73974736b54f9fc6cd03.mp4?t=1789921095\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><strong>Recommended for players who:</strong><br>・Enjoy grid-based movement and positioning action<br>・Like simple boss rush games without complicated systems<br>・Want a dense, satisfying game experience that can be enjoyed in short sessions</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><strong>Streaming / Gameplay Videos</strong><br>Streaming and gameplay videos are more than welcome!<br>We'd greatly appreciate it if you included a link to the Steam store page in the description 🙏 (Optional)</p><p class=\"bb_paragraph\" >When streaming, please use the hashtag #GRIDSlash.</p>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4244590/bae90fa843cbd7a8ba06304fef695ad198750216/header.jpg?t=1789921095",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4244590/e75b5c3df38fee5a659bab7d3794dc907e7ac1d7/ss_e75b5c3df38fee5a659bab7d3794dc907e7ac1d7.1920x1080.jpg?t=1789921095",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4244590/c2f5fce56512ebdd058976616d7a1fcedb75e33f/ss_c2f5fce56512ebdd058976616d7a1fcedb75e33f.1920x1080.jpg?t=1789921095",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4244590/4b6e73d242730ed1b300ec4afa41caf3a74a4232/ss_4b6e73d242730ed1b300ec4afa41caf3a74a4232.1920x1080.jpg?t=1789921095",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4244590/a8422887dd9ec23876a503ac15b5474805a89210/ss_a8422887dd9ec23876a503ac15b5474805a89210.1920x1080.jpg?t=1789921095",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4244590/aa2f257766d9130ec30f272d20f7a0110d367a02/ss_aa2f257766d9130ec30f272d20f7a0110d367a02.1920x1080.jpg?t=1789921095",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4244590/ae4d3538bb374db2cdb7b3d323cf3a15800ddcc0/ss_ae4d3538bb374db2cdb7b3d323cf3a15800ddcc0.1920x1080.jpg?t=1789921095"
+    ],
+    "trailers": [
+      {
+        "name": "ReleaseTrailer",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/4244590/2104000185/c17934cfe99081885005caf8cd6832b8a160688a/1789392079/dash_h264.mpd?t=1789392689",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257424676/0cdfe4a90e13f8f7b416a93d76db12128bc9d437/movie_600x337.jpg?t=1789392689"
+      }
+    ]
+  },
+  "genres": [
+    "Action",
+    "Indie",
+    "Strategy"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": true,
+    "linux": false
+  },
+  "controller_support": null,
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [],
+    "notes": null
+  },
+  "required_age": 0,
+  "dlc_count": 0,
+  "reviews": {
+    "total_reviews": 1,
+    "total_positive": 1,
+    "total_negative": 0,
+    "review_score_desc": "1 user reviews",
+    "sample": [
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 159,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "Bort",
+        "reviewer_profile_url": "https://steamcommunity.com/id/bortram/",
+        "text": "A perfect example on how to do boss rush styled games. Each boss scales perfectly difficulty wise as you unlock them, every weapon really shakes up how each boss is fought, gameplay is smooth and zero wait time between retries never leaves you frustrated.  All that is paired with the good music and great art direction.\n\nEdit: Forgot to mention it runs perfectly on steam deck.\n\nA fantistic game at a bargain price. \n"
+      }
+    ]
+  }
+}

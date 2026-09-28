@@ -1,0 +1,79 @@
+{
+  "steam_id": 4853840,
+  "title": "Leaving school story",
+  "release_date": "Sep 17, 2026",
+  "developers": [
+    "THE FOOL CREATE"
+  ],
+  "publishers": [
+    "THE FOOL CREATE"
+  ],
+  "contact": {
+    "support_email": "fooloo.game.0120@gmail.com",
+    "support_url": null,
+    "website": null
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 299,
+    "final_price_usd_cents": 254,
+    "discount_percent": 15,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "Walk home from school — and step into a different story every time. Talk to the people you pass in town, or take a closer look at the things around you, and a new tale begins.",
+    "about": "<p class=\"bb_paragraph\" ><strong>&quot;I just wanted to go home. That's all it was...&quot;</strong></p><p class=\"bb_paragraph\" >The protagonist encounters strange events on the way home from school. Will he be able to make it home safely?</p><p class=\"bb_paragraph\" ><strong>■ Explore the Town</strong></p><p class=\"bb_paragraph\" >The rule of the game is simple: just go home. But along the way, there are people you can talk to and objects you can examine, and by finding them you can experience mysterious stories.</p><p class=\"bb_paragraph\" >From slightly horror-tinged tales to stories that feel oddly familiar, enjoy the various stories you get swept up in on your way home from school.</p><p class=\"bb_paragraph\" ><strong>■ Controls</strong></p><p class=\"bb_paragraph\" >Move: WASD<br>Camera: Mouse<br>Interact: E<br>Pause/Settings Menu: Esc</p><p class=\"bb_paragraph\" ><strong>※ Regarding the Use of Generative AI</strong></p><p class=\"bb_paragraph\" >This game uses generative AI for the textures and images of some objects.</p><p class=\"bb_paragraph\" ><strong>※ Regarding Streaming Permissions</strong></p><p class=\"bb_paragraph\" >Video uploads and live streaming of this game are permitted without contacting the developer. Monetization on video platforms is also allowed. However, commercial or for-profit use of the content itself is not permitted.</p>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4853840/97a0c21a2a5b57fdacf561e08cae18cb0de3219a/header.jpg?t=1789655784",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4853840/29a6aadf806bbaeff5f2be7daa1d922666ffc852/ss_29a6aadf806bbaeff5f2be7daa1d922666ffc852.1920x1080.jpg?t=1789655784",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4853840/7db1f02ab3cfd3a5b9e94f4bf4646adf6f83102d/ss_7db1f02ab3cfd3a5b9e94f4bf4646adf6f83102d.1920x1080.jpg?t=1789655784",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4853840/c8ff00f63b750b56cf6aa30ea65e586d1bd287b2/ss_c8ff00f63b750b56cf6aa30ea65e586d1bd287b2.1920x1080.jpg?t=1789655784",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4853840/2bf0725b309d05d61e07058776f6d51782ee8191/ss_2bf0725b309d05d61e07058776f6d51782ee8191.1920x1080.jpg?t=1789655784",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4853840/31cc6c03c651f20f20b1b46cd4809a48eea673fd/ss_31cc6c03c651f20f20b1b46cd4809a48eea673fd.1920x1080.jpg?t=1789655784"
+    ],
+    "trailers": [
+      {
+        "name": "下校怪奇譚 ~Gekoukaikitan~ プロモーション2",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/4853840/858230650/d5182428cdedb3bc909e195097c6d791aa090501/1785391529/dash_h264.mpd?t=1786539225",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257388169/ab0b725a6c1b50a1ae47817196dc0b14ce283b18/movie_600x337.jpg?t=1786539225"
+      }
+    ]
+  },
+  "genres": [
+    "Adventure",
+    "Casual"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+  },
+  "controller_support": null,
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [],
+    "notes": null
+  },
+  "required_age": 0,
+  "dlc_count": 0,
+  "reviews": {
+    "total_reviews": 1,
+    "total_positive": 1,
+    "total_negative": 0,
+    "review_score_desc": "1 user reviews",
+    "sample": [
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 43,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "nana",
+        "reviewer_profile_url": "https://steamcommunity.com/id/bhnanaz/",
+        "text": "I shouldn't have trusted the cat..."
+      }
+    ]
+  }
+}

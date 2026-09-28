@@ -1,0 +1,78 @@
+{
+  "steam_id": 5022690,
+  "title": "Grill & Spill",
+  "release_date": "Sep 9, 2026",
+  "developers": [
+    "DAIGELWORKS"
+  ],
+  "publishers": [
+    "DAIGELWORKS"
+  ],
+  "contact": {
+    "support_email": "support@daigelworks.com",
+    "support_url": null,
+    "website": null
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 399,
+    "final_price_usd_cents": 399,
+    "discount_percent": 0,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "Grill &amp; Spill is a hilarious grilling simulation where you open your very own backyard restaurant. Chaos, physics, fire, and food poisoning: all this and many more absurd situations await you in this strictly fun-first simulator.",
+    "about": "<p class=\"bb_paragraph\" ><strong>Grill &amp; Spill</strong> is an absurd and hilarious grilling &quot;simulation.&quot;</p><p class=\"bb_paragraph\" >Transform your backyard into a bustling little BBQ joint and serve your hungry customers. Keep your garden clean and looking sharp, serve top-tier food, and watch the good reviews roll in. Rack up those ratings to attract even more guests!</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5022690/extras/b1e1b485be5e371785bd5ee63a8eced4.poster.avif?t=1788984403\" width=600 height=338 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5022690/extras/b1e1b485be5e371785bd5ee63a8eced4.webm?t=1788984403\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5022690/extras/b1e1b485be5e371785bd5ee63a8eced4.mp4?t=1788984403\" type=\"video/mp4\"></video></span></p><h2 class=\"bb_tag\" ><strong>Physics &amp; Chaos</strong></h2><p class=\"bb_paragraph\" >Keep an eye on incoming orders and don't hoard too many ingredients at once: you actually have to store them somewhere. Or are you just going to stack your meat outdoors right next to the grill? Place items wherever your heart desires... or just toss them in the trash.</p><h2 class=\"bb_tag\" ><strong>Beware of the Flames</strong></h2><p class=\"bb_paragraph\" >Keeping a fire extinguisher handy is non-negotiable. The dynamic fire system knows no mercy: often, a single flicked cigarette butt from a customer is enough to cause catastrophic damage. Alternatively, you could just drink enough to keep a full bladder ready at all times...</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5022690/extras/6aee1a0db6666f25f4659e256f4f419e.poster.avif?t=1788984403\" width=600 height=338 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5022690/extras/6aee1a0db6666f25f4659e256f4f419e.webm?t=1788984403\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5022690/extras/6aee1a0db6666f25f4659e256f4f419e.mp4?t=1788984403\" type=\"video/mp4\"></video></span></p><h2 class=\"bb_tag\" ><strong>Quality is Everything</strong></h2><p class=\"bb_paragraph\" >Always keep fresh ingredients chilled, unless you're eager to mop up your guests' vomit.</p><p class=\"bb_paragraph\" >And don't leave your food on the grill for too long: turns out people aren't huge fans of eating charcoal.</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5022690/extras/4a0bf41d8fb0ef344f7a7c19582016e4.poster.avif?t=1788984403\" width=600 height=338 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5022690/extras/4a0bf41d8fb0ef344f7a7c19582016e4.webm?t=1788984403\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5022690/extras/4a0bf41d8fb0ef344f7a7c19582016e4.mp4?t=1788984403\" type=\"video/mp4\"></video></span></p><h2 class=\"bb_tag\" ><strong>Day &amp; Night</strong></h2><p class=\"bb_paragraph\" >Feel free to keep your restaurant open through the night! Just make sure to provide enough light by ordering lamps from the virtual shop. Spoiler: they’re not just for decoration!</p><h2 class=\"bb_tag\" ><strong>All for the GOLD!</strong></h2><p class=\"bb_paragraph\" >Buy yourself the Golden Grill. It doesn't actually do anything special, but it looks awesome. And yes: it costs an absolute fortune!</p>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5022690/8ca44a0f0a5a578fd5bccd09e091fa2a5835aa76/header.jpg?t=1788984403",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5022690/da498e4569f8d02674e6db7a43fa4ddf6f832c34/ss_da498e4569f8d02674e6db7a43fa4ddf6f832c34.1920x1080.jpg?t=1788984403",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5022690/7e1c5ce66651ef34be6971b165f1006c38a64bce/ss_7e1c5ce66651ef34be6971b165f1006c38a64bce.1920x1080.jpg?t=1788984403",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5022690/dfc4ef572a67238e0745c47961bac8e99f019f0f/ss_dfc4ef572a67238e0745c47961bac8e99f019f0f.1920x1080.jpg?t=1788984403",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5022690/1f4e4ddf0eab1f2e6a8295db366cb23082133c39/ss_1f4e4ddf0eab1f2e6a8295db366cb23082133c39.1920x1080.jpg?t=1788984403",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5022690/b87d9ff216b02c9a8d7e989ada7856794b9fb5f6/ss_b87d9ff216b02c9a8d7e989ada7856794b9fb5f6.1920x1080.jpg?t=1788984403",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5022690/5d2948e597bfa08f2c7e3b8c103bad615aa3252f/ss_5d2948e597bfa08f2c7e3b8c103bad615aa3252f.1920x1080.jpg?t=1788984403",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5022690/97dc93b107f2449af2a1127ff8b681980266cc01/ss_97dc93b107f2449af2a1127ff8b681980266cc01.1920x1080.jpg?t=1788984403",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5022690/497ebcf9f101fe1cc77d6d2debbe44155a20235e/ss_497ebcf9f101fe1cc77d6d2debbe44155a20235e.1920x1080.jpg?t=1788984403",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5022690/5f4311e79013c4e5d7d79fed6c11596647ea6497/ss_5f4311e79013c4e5d7d79fed6c11596647ea6497.1920x1080.jpg?t=1788984403",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5022690/1396b202ed901fc974112c7c5b94d0349c146c38/ss_1396b202ed901fc974112c7c5b94d0349c146c38.1920x1080.jpg?t=1788984403",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5022690/a93d79fc348bf9a83951d3cf49034036bc138572/ss_a93d79fc348bf9a83951d3cf49034036bc138572.1920x1080.jpg?t=1788984403"
+    ],
+    "trailers": [
+      {
+        "name": "Announce Trailer",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/5022690/1825628538/0374be24550e0911d75d9a3ef45bdd5ecb88855c/1785760959/dash_h264.mpd?t=1786379740",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257390946/4d19e55d76c329d5561a0cb182deae79339e208a/movie_600x337.jpg?t=1786379740"
+      }
+    ]
+  },
+  "genres": [
+    "Casual",
+    "Indie",
+    "Simulation"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": true
+  },
+  "controller_support": null,
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [
+      5
+    ],
+    "notes": "Guests can accidentally burn to death"
+  },
+  "required_age": 0,
+  "dlc_count": 0,
+  "reviews": {
+    "total_reviews": 0,
+    "total_positive": 0,
+    "total_negative": 0,
+    "review_score_desc": "No user reviews",
+    "sample": []
+  }
+}

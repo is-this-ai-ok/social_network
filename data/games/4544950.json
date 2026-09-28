@@ -1,0 +1,93 @@
+{
+  "steam_id": 4544950,
+  "title": "Lamp Clicker",
+  "release_date": "Sep 11, 2026",
+  "developers": [
+    "Source Byte"
+  ],
+  "publishers": [
+    "Source Byte"
+  ],
+  "contact": {
+    "support_email": "admin@source-byte.com",
+    "support_url": "https://source-byte.com/contacts",
+    "website": "https://source-byte.com/"
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 199,
+    "final_price_usd_cents": 169,
+    "discount_percent": 15,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "Lamp Clicker is a simple and addictive incremental / idle clicker game where your goal is to build your own… lamp empire.",
+    "about": "<h2 class=\"bb_tag\" ><strong>Lamp Clicker</strong> is a simple and addictive incremental / idle clicker game where your goal is to build your own… lamp empire.</h2><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><i>You click the lamp.</i></p><p class=\"bb_paragraph\" ><i>The lamp starts to glow.</i></p><p class=\"bb_paragraph\" ><i>Your earnings increase.</i></p><p class=\"bb_paragraph\" ><i>You feel satisfaction.</i></p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >You unlock new lamps — from ordinary candles and oil lamps… to increasingly bizarre creations you’d rather not question (yes, we’re looking at you, Toilet Lamp).</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" style=\"text-align: center\"><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4544950/extras/c31cd06732c2d1794de770b26dc48238.avif?t=1789152347\" alt=\"Toilet Image\" width=325 height=432 /></span></p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >You start to wonder… does this make any sense?</p><p class=\"bb_paragraph\" ><i>You keep clicking…</i></p>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4544950/3205b9ac37cd1bc509f44a5406911df908447e25/header.jpg?t=1789152347",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4544950/eb3ca61fefc9d5128bfc166486ab966ac79fcddb/ss_eb3ca61fefc9d5128bfc166486ab966ac79fcddb.1920x1080.jpg?t=1789152347",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4544950/e158d827c5b8785cfb2bcf3577496a82ae09c985/ss_e158d827c5b8785cfb2bcf3577496a82ae09c985.1920x1080.jpg?t=1789152347",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4544950/4e0e4949b6ece7b9aaa143bb4329ad6297e9d27b/ss_4e0e4949b6ece7b9aaa143bb4329ad6297e9d27b.1920x1080.jpg?t=1789152347",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4544950/cd71685bd20c3cfaad596d317cae546ea6199e92/ss_cd71685bd20c3cfaad596d317cae546ea6199e92.1920x1080.jpg?t=1789152347",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4544950/76d71d0c5bbe1d83f94ad34870e3602e73943ab9/ss_76d71d0c5bbe1d83f94ad34870e3602e73943ab9.1920x1080.jpg?t=1789152347",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4544950/4dd13533c0a0a126bda23a6d3814bb2c8bd72db8/ss_4dd13533c0a0a126bda23a6d3814bb2c8bd72db8.1920x1080.jpg?t=1789152347",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4544950/988b36f1f716a5aed6da4b769b44aab0a0543a64/ss_988b36f1f716a5aed6da4b769b44aab0a0543a64.1920x1080.jpg?t=1789152347",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4544950/922c1f8cfb4dca73138f4544218dcb7c1cfbdb54/ss_922c1f8cfb4dca73138f4544218dcb7c1cfbdb54.1920x1080.jpg?t=1789152347",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4544950/eda4431902f7801b9b3ed3bf84d5c9265e1eed52/ss_eda4431902f7801b9b3ed3bf84d5c9265e1eed52.1920x1080.jpg?t=1789152347"
+    ],
+    "trailers": [
+      {
+        "name": "Gameplay",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/4544950/1285282344/70e257a3149c739f42da02f5c9caaec31b3678dc/1785979844/dash_h264.mpd?t=1785981019",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257392647/85bb7674266f04ec1776887a9bbfb2be19592077/movie_600x337.jpg?t=1785981019"
+      }
+    ]
+  },
+  "genres": [
+    "Action",
+    "Casual",
+    "Indie"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+  },
+  "controller_support": null,
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [],
+    "notes": null
+  },
+  "required_age": 0,
+  "dlc_count": 2,
+  "reviews": {
+    "total_reviews": 2,
+    "total_positive": 1,
+    "total_negative": 1,
+    "review_score_desc": "2 user reviews",
+    "sample": [
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 256,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "semperswett",
+        "reviewer_profile_url": "https://steamcommunity.com/id/semperswett/",
+        "text": "Awesome little clicker game. My favorite part is when you get to click the lamp!"
+      },
+      {
+        "voted_up": false,
+        "playtime_at_review_minutes": 9,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "Lee",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561197990720932/",
+        "text": "absolute garbage, don't bother. its the most boring game (if you can call it that) that i have ever played in my life"
+      }
+    ]
+  }
+}

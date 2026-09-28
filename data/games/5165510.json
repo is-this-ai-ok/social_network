@@ -1,0 +1,85 @@
+{
+  "steam_id": 5165510,
+  "title": "Black Hole Grow Forever",
+  "release_date": "Sep 18, 2026",
+  "developers": [
+    "bksilgames"
+  ],
+  "publishers": [
+    "bksilgames"
+  ],
+  "contact": {
+    "support_email": "qhrtlfdl99@gmail.com",
+    "support_url": null,
+    "website": null
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 199,
+    "final_price_usd_cents": 159,
+    "discount_percent": 20,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "Break asteroids, feed your black hole, and choose upgrades between short rounds. Grow valuable cores, combine elements in a chemical laboratory, and unleash enormous explosions. End a universe to earn lasting Transcendence upgrades.",
+    "about": "<h2 class=\"bb_tag\" >Feed the void. Break the universe. Grow forever.</h2><p class=\"bb_paragraph\" >Move the mouse to break asteroids. Their fragments feed your black hole.</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5165510/extras/9094b0b16ef1a4b4933d393264ae6dad.poster.avif?t=1789783718\" width=640 height=360 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5165510/extras/9094b0b16ef1a4b4933d393264ae6dad.webm?t=1789783718\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5165510/extras/9094b0b16ef1a4b4933d393264ae6dad.mp4?t=1789783718\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >Spend each round’s resources on damage, critical hits, lasers, gravity and other skills.</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5165510/extras/2cc8e1556d0ebccabd8f00d3337a449c.poster.avif?t=1789783718\" width=640 height=360 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5165510/extras/2cc8e1556d0ebccabd8f00d3337a449c.webm?t=1789783718\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5165510/extras/2cc8e1556d0ebccabd8f00d3337a449c.mp4?t=1789783718\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >Let cores grow for greater rewards, then choose when to destroy them. Equip relics to change your attacks.</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5165510/extras/429e0b668df6c1e165ee07aad1d0dedd.poster.avif?t=1789783718\" width=640 height=360 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5165510/extras/429e0b668df6c1e165ee07aad1d0dedd.webm?t=1789783718\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5165510/extras/429e0b668df6c1e165ee07aad1d0dedd.mp4?t=1789783718\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >In the chemical laboratory, arrange element blocks and discover reactions leading to hydrogen or atomic explosions.</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline crossorigin=\"anonymous\" poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5165510/extras/171c1b989c3ed0062cb6844da28422ca.poster.avif?t=1789783718\" width=640 height=360 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5165510/extras/171c1b989c3ed0062cb6844da28422ca.mp4?t=1789783718\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5165510/extras/c78d0f60ffe76cd8d85677bcd90eaf25.poster.avif?t=1789783718\" width=640 height=360 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5165510/extras/c78d0f60ffe76cd8d85677bcd90eaf25.webm?t=1789783718\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5165510/extras/c78d0f60ffe76cd8d85677bcd90eaf25.mp4?t=1789783718\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >Finish a universe and earn one Transcendence point. Ordinary skill upgrades and relics reset for the next universe; Transcendence carries over.</p><p class=\"bb_paragraph\" ></p><h2 class=\"bb_tag\" >FEATURES</h2><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" >Short action rounds and upgrade choices</p></li><li><p class=\"bb_paragraph\" >Growing cores with stronger rewards</p></li><li><p class=\"bb_paragraph\" >Relic loadouts that change combat</p></li><li><p class=\"bb_paragraph\" >Element blocks, reactions and two nuclear routes</p></li><li><p class=\"bb_paragraph\" >Lasting Transcendence across universes</p></li></ul>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5165510/c5fdf7bbecb05e286f61ab04ff4a46beca78c3d1/header.jpg?t=1789783718",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5165510/45e2d5284d217f1e6133f26d491484effc15f530/ss_45e2d5284d217f1e6133f26d491484effc15f530.1920x1080.jpg?t=1789783718",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5165510/aafed3d0395700653b40400910ecae0bb242ea0b/ss_aafed3d0395700653b40400910ecae0bb242ea0b.1920x1080.jpg?t=1789783718",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5165510/f09423cf6db2981c2dcaa9cbb11cc51f2d2effc3/ss_f09423cf6db2981c2dcaa9cbb11cc51f2d2effc3.1920x1080.jpg?t=1789783718",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5165510/21f69d5baa0b3fd1c282c3020050d037f1319083/ss_21f69d5baa0b3fd1c282c3020050d037f1319083.1920x1080.jpg?t=1789783718",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5165510/948cb0392e2c6aceeec570a52baa5063fe227b69/ss_948cb0392e2c6aceeec570a52baa5063fe227b69.1920x1080.jpg?t=1789783718",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5165510/4265edcf308bc7ae82301e6310dda3bae2ad8705/ss_4265edcf308bc7ae82301e6310dda3bae2ad8705.1920x1080.jpg?t=1789783718",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5165510/bee97b4b00e852880ac303c0de24be312c7626f0/ss_bee97b4b00e852880ac303c0de24be312c7626f0.1920x1080.jpg?t=1789783718",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5165510/b07452fcae4adecfaab62e7a2899107fde1eedbb/ss_b07452fcae4adecfaab62e7a2899107fde1eedbb.1920x1080.jpg?t=1789783718",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5165510/14eb7136d1fefdda7f29df678c458cb9f5afabdc/ss_14eb7136d1fefdda7f29df678c458cb9f5afabdc.1920x1080.jpg?t=1789783718",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5165510/07870aa42baf03c373425d9ff776c61e2fb88008/ss_07870aa42baf03c373425d9ff776c61e2fb88008.1920x1080.jpg?t=1789783718"
+    ],
+    "trailers": [
+      {
+        "name": "Black Hole Grow Forever - Gameplay Trailer",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/5165510/662457151/bfa30f81c69e7869f0d788fb27457fd3abf6b341/1789573102/dash_h264.mpd?t=1789574787",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257406798/21f69d5baa0b3fd1c282c3020050d037f1319083/movie_600x337.jpg?t=1789574787"
+      }
+    ]
+  },
+  "genres": [
+    "Action",
+    "Casual",
+    "Indie"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+  },
+  "controller_support": null,
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [],
+    "notes": null
+  },
+  "required_age": 0,
+  "dlc_count": 0,
+  "reviews": {
+    "total_reviews": 1,
+    "total_positive": 1,
+    "total_negative": 0,
+    "review_score_desc": "1 user reviews",
+    "sample": [
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 1196,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "addisontopher",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561199477486978/",
+        "text": "Pretty good game i love the music so 9/10 overall"
+      }
+    ]
+  }
+}

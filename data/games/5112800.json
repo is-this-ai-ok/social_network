@@ -1,0 +1,106 @@
+{
+  "steam_id": 5112800,
+  "title": "Don't Stop Cutting The Trees!",
+  "release_date": "Sep 14, 2026",
+  "developers": [
+    "Wovley Games"
+  ],
+  "publishers": [
+    "Wovley Games"
+  ],
+  "contact": {
+    "support_email": "joeemade@gmail.com",
+    "support_url": null,
+    "website": null
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 399,
+    "final_price_usd_cents": 399,
+    "discount_percent": 0,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "Don’t Stop Cutting the Trees! is a colorful incremental game where you play as a determined lumberjack journeying through increasingly dangerous forest regions. Cutting down trees, collecting Wood, earning XP, unlocking skills, recruiting companions, and chopping down Boss Trees.",
+    "about": "<p class=\"bb_paragraph\" ><i>Don’t Stop Cutting the Trees!</i> is a colorful incremental game where you play as a determined lumberjack journeying through increasingly dangerous forest regions. Cutting down trees, collecting Wood, earning XP, unlocking skills, recruiting companions, and chopping down enormous Boss Trees.</p><p class=\"bb_paragraph\" >The lumberjack handles walking and chopping automatically. The player’s role is to manage progression, collect resources, choose upgrades, activate special abilities, and decide which region and companions to bring into the next run.<br><br><br><strong>Cut Down Trees</strong></p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5112800/extras/6d85984d0a1c567ffcdd75c82c3299a9.poster.avif?t=1789406695\" width=800 height=450 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5112800/extras/6d85984d0a1c567ffcdd75c82c3299a9.webm?t=1789406695\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5112800/extras/6d85984d0a1c567ffcdd75c82c3299a9.mp4?t=1789406695\" type=\"video/mp4\"></video></span><br>Cut the trees to progress through the region and unlock new maps!</p><p class=\"bb_paragraph\" ><br><strong>Unlock Skill Tree Nodes</strong></p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5112800/extras/ae8c78b4690387e7ab661184c2ffba54.poster.avif?t=1789406695\" width=800 height=450 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5112800/extras/ae8c78b4690387e7ab661184c2ffba54.webm?t=1789406695\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5112800/extras/ae8c78b4690387e7ab661184c2ffba54.mp4?t=1789406695\" type=\"video/mp4\"></video></span><br>Upgrade your Skill Tree to progress further.</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><strong>Active Abilities</strong></p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5112800/extras/d7908ea08bed23f99c083dfa4d0efc73.poster.avif?t=1789406695\" width=800 height=450 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5112800/extras/d7908ea08bed23f99c083dfa4d0efc73.webm?t=1789406695\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5112800/extras/d7908ea08bed23f99c083dfa4d0efc73.mp4?t=1789406695\" type=\"video/mp4\"></video></span>Use Active abilities during a run to help you progress faster.</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><strong>Companions</strong></p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5112800/extras/a4d15d8b3d68b08243f95789169918fb.poster.avif?t=1789406695\" width=800 height=450 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5112800/extras/a4d15d8b3d68b08243f95789169918fb.webm?t=1789406695\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5112800/extras/a4d15d8b3d68b08243f95789169918fb.mp4?t=1789406695\" type=\"video/mp4\"></video></span>Bring companions along with you, to help you out during a run.</p>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5112800/4b5f693bcdc5a131a9e1f9430160b7f8891535af/header.jpg?t=1789406695",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5112800/e167a6f11bdb8c77635966fb5b68f3026072c0f6/ss_e167a6f11bdb8c77635966fb5b68f3026072c0f6.1920x1080.jpg?t=1789406695",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5112800/f051bbf5f2a8e337a49a1d46690e0fcc28393d45/ss_f051bbf5f2a8e337a49a1d46690e0fcc28393d45.1920x1080.jpg?t=1789406695",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5112800/7335c745d21fc071d134aaa85071eb1b0e483c2d/ss_7335c745d21fc071d134aaa85071eb1b0e483c2d.1920x1080.jpg?t=1789406695",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5112800/6e268273ad50e85ebb2501cc3a55b18768299289/ss_6e268273ad50e85ebb2501cc3a55b18768299289.1920x1080.jpg?t=1789406695",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5112800/df7fcedddcc95662436df37a8ccf3a00ca7e6baf/ss_df7fcedddcc95662436df37a8ccf3a00ca7e6baf.1920x1080.jpg?t=1789406695",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5112800/919589085e5019fed82d4ff5cc91c55706aa78f6/ss_919589085e5019fed82d4ff5cc91c55706aa78f6.1920x1080.jpg?t=1789406695"
+    ],
+    "trailers": [
+      {
+        "name": "Official Trailer",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/5112800/321567858/6e94d3ef2b521501c8f09d57cae5ae152491ce89/1789406299/dash_h264.mpd?t=1789406568",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257424886/f1e82b5060bbc9e3d9405865cb0618ed1c0641a8/movie_600x337.jpg?t=1789406568"
+      }
+    ]
+  },
+  "genres": [
+    "Casual"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+  },
+  "controller_support": null,
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [],
+    "notes": null
+  },
+  "required_age": 0,
+  "dlc_count": 1,
+  "reviews": {
+    "total_reviews": 4,
+    "total_positive": 4,
+    "total_negative": 0,
+    "review_score_desc": "4 user reviews",
+    "sample": [
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 86,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "Zim",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561197987874052/",
+        "text": "100% in 86 minutes, for $5 it's a fun game that mostly plays itself if thats what your after it's decent, I wont refund but it may be too short for your liking for the money"
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 95,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "MorSAviS",
+        "reviewer_profile_url": "https://steamcommunity.com/id/morsavis/",
+        "text": "Fun little game but too short. Took about 1h - 1h30m to max it."
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 120,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "Sosich",
+        "reviewer_profile_url": "https://steamcommunity.com/id/sosich24/",
+        "text": "You have a lumberjack who automatically walks forward, chopping down every tree standing in his path. Both walking and chopping consume stamina, and once the stamina meter is completely depleted, the run comes to an end.\n\nTrees have their own health bars, and as you progress further, they become tougher and require more axe swings to bring down. Every felled tree drops wood on the ground, which you have to collect by moving the mouse cursor over it. Chopping trees also grants experience, allowing the lumberjack to level up and earn skill points.\n\nWood is used to unlock upgrades through an upgrade tree that follows familiar incremental game mechanics. You begin with a single upgrade in the center, and purchasing it reveals the nodes directly connected to it. Buying those upgrades then reveals even more nodes, gradually opening up the entire tree. Each upgrade is different, which adds a nice sense of discovery since you never quite know what you are going to unlock next.\n\nMost upgrades can be purchased multiple times, with the cost increasing after every purchase. Unfortunately, the upgrade tree does not do a particularly good job of showing which upgrades are currently available. Some nodes that you cannot afford are still displayed as unlocked, while others are darkened, making the system somewhat inconsistent. Fully upgraded nodes receive a useful golden highlight, though.\n\nThere are also more specialized upgrades that require both wood and skill points. Others remain locked until you reach a certain level in a connected upgrade. Thankfully, progression is fairly generous overall. You can improve your walking and chopping speed, increase the amount of wood you collect, gain chances to receive double wood, increase the chance of chopping down a tree in a single strike, expand your stamina, and unlock plenty of other useful bonuses.\n\nThe game features seven regions that must be completed in order. Each region requires you to chop down several regular trees before facing a much tougher boss tree at the end. Completing the first region is particularly rewarding because it unlocks two helpers. One assists with chopping the boss tree, while the other is arguably much more useful because it automatically collects wood for you. This removes the tedious need to manually move the mouse over every piece of wood. Both helpers also have their own small upgrade trees, although these can be maxed out fairly quickly.\n\nIn terms of length, the game is definitely on the shorter side, which is actually one of its strengths. It respects your time rather than forcing you into an unnecessarily long grind. The first region is quite slow and requires a fair number of runs, but once you purchase some upgrades and unlock the helpers, you can start clearing several of the following regions in a single run.\n\nBy that point, you will also have access to some of the strongest upgrades in the tree. After a few additional grinding runs, you can eventually afford everything the game has to offer. All of the upgrades are required to beat the last region, which has annoying trees that suck your stamina. It takes around two hours, but one of the achievements - beating all bosses without the helper- is broken."
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 77,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "Thesealeater",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561198297245484/",
+        "text": "Short game only took me about an hour to 100% but super fun!"
+      }
+    ]
+  }
+}

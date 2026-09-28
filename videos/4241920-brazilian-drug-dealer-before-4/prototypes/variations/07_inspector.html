@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>07 Inspector — 4241920</title>
+<link rel="stylesheet" href="deck.css">
+<style>
+  /* Generic dark engine editor, rebuilt at phone density: few panels, big rows. */
+  #stage {
+    --bg: #191919;
+    --panel: #262626;
+    --panel2: #2d2d2d;
+    --line: #111;
+    --text: #d4d4d4;
+    --dim: #8c8c8c;
+    --sel: #2b5b86;
+    --accent: #4c93d8;
+    --ok: #8fb35e;
+    --warn: #d9a441;
+    --sans: -apple-system, "Helvetica Neue", Helvetica, Arial, sans-serif;
+    --mono: Menlo, Monaco, monospace;
+    font-family: var(--sans); color: var(--text);
+    background: var(--bg);
+  }
+  .scene.active { display: block; }
+
+  /* Toolbar with play controls */
+  .toolbar {
+    position: absolute; left: 0; right: 0; top: 0; height: 11cqw; box-sizing: border-box; padding: 0 4cqw;
+    display: flex; align-items: center; justify-content: space-between;
+    background: #1f1f1f; border-bottom: .3cqw solid var(--line); font-size: 3.2cqw; color: var(--dim);
+  }
+  .toolbar .proj b { color: var(--text); font-weight: 600; }
+  .transport { display: flex; gap: .5cqw; }
+  .transport span { width: 8cqw; height: 6.4cqw; display: grid; place-items: center; background: #333; border-radius: .6cqw; }
+  .transport span.live { background: var(--accent); }
+  .tri { width: 0; height: 0; border-left: 2.4cqw solid #ddd; border-top: 1.5cqw solid transparent; border-bottom: 1.5cqw solid transparent; }
+  .bars { width: 2.2cqw; height: 2.8cqw; border-left: .8cqw solid #ddd; border-right: .8cqw solid #ddd; box-sizing: border-box; }
+  .stepico { display: flex; align-items: center; gap: .3cqw; }
+  .stepico::after { content: ""; width: .6cqw; height: 2.8cqw; background: #ddd; }
+  .stepico .tri { border-left-width: 2cqw; border-top-width: 1.4cqw; border-bottom-width: 1.4cqw; }
+
+  .panel {
+    position: absolute; left: 2cqw; right: 2cqw; box-sizing: border-box;
+    background: var(--panel); border: .3cqw solid var(--line); border-radius: .8cqw; overflow: hidden;
+  }
+  .ptabs { height: 7.4cqw; display: flex; align-items: stretch; background: #1d1d1d; border-bottom: .3cqw solid var(--line); font-size: 3.6cqw; }
+  .ptabs span { padding: 0 3.6cqw; display: flex; align-items: center; color: var(--dim); }
+  .ptabs span.cur { background: var(--panel); color: #eee; font-weight: 600; box-shadow: inset 0 .5cqw 0 var(--accent); }
+  .ptabs .r { margin-left: auto; font-size: 3cqw; }
+
+  /* Hierarchy */
+  .tree { position: relative; padding: 1.2cqw 0; font-size: 4.4cqw; }
+  .tree div { height: 7.4cqw; display: flex; align-items: center; gap: 2cqw; padding-left: 4cqw; position: relative; z-index: 1; }
+  .tree .kid { padding-left: 11cqw; }
+  .tree .off { color: #666; font-style: italic; }
+  .cube { width: 3.2cqw; height: 3.2cqw; border: .35cqw solid #9aa4ad; box-sizing: border-box; border-radius: .3cqw; flex: none; }
+  .off .cube { border-color: #555; }
+  .scn { width: 3.4cqw; height: 3.4cqw; background: #9aa4ad; border-radius: .4cqw; flex: none; }
+  .sel { position: absolute; left: 0; right: 0; top: calc(1.2cqw + 7.4cqw); height: 7.4cqw; background: var(--sel); visibility: hidden; z-index: 0; }
+
+  /* Inspector */
+  .objhd { padding: 3cqw 3.6cqw 2.4cqw; border-bottom: .3cqw solid var(--line); }
+  .objhd .name { display: flex; align-items: center; gap: 2.4cqw; font-size: 4.6cqw; }
+  .field-box { flex: 1; background: #1c1c1c; border: .3cqw solid #3a3a3a; border-radius: .6cqw; padding: 1.2cqw 2cqw; color: #f0f0f0; }
+  .objhd .tags { display: flex; gap: 5cqw; margin-top: 2cqw; font-size: 3.2cqw; color: var(--dim); }
+  .objhd .tags b { color: var(--text); font-weight: 400; }
+  .chk { width: 4.4cqw; height: 4.4cqw; flex: none; box-sizing: border-box; border: .35cqw solid #555; border-radius: .6cqw; background: #1c1c1c; display: grid; place-items: center; font-size: 3.6cqw; line-height: 1; color: #fff; font-weight: 700; }
+  .chk.on { background: var(--accent); border-color: var(--accent); }
+  .comp { height: 7.8cqw; display: flex; align-items: center; gap: 2.4cqw; padding: 0 3.6cqw; background: var(--panel2); border-bottom: .3cqw solid var(--line); font-size: 4.2cqw; font-weight: 600; }
+  .comp .car { color: var(--dim); font-size: 3cqw; width: 2.6cqw; }
+  .comp .dots { margin-left: auto; color: var(--dim); letter-spacing: .3em; }
+  .comp.collapsed { font-weight: 400; color: var(--dim); }
+  .script { width: 3.6cqw; height: 4.2cqw; box-sizing: border-box; border: .35cqw solid #9ec3e6; border-radius: .3cqw; flex: none; position: relative; }
+  .script::after { content: "#"; position: absolute; inset: 0; font: 700 2.4cqw/3.5cqw var(--mono); text-align: center; color: #9ec3e6; }
+  .fields { padding: 1.6cqw 0 2cqw; }
+  .f { min-height: 8.6cqw; display: flex; align-items: center; padding: 0 3.6cqw; gap: 2cqw; font-size: 4.3cqw; }
+  .f .lab { width: 27cqw; flex: none; color: var(--text); }
+  .f .field-box { font-family: var(--mono); font-size: 4.1cqw; min-height: 6.2cqw; box-sizing: border-box; display: flex; align-items: center; }
+  .f .field-box.multi { line-height: 1.3; padding: 1.4cqw 2cqw; }
+  .f .unit { color: var(--dim); font-size: 3.6cqw; }
+  .f .num { flex: 0 0 22cqw; }
+  .addc { margin: 1.6cqw auto 0; width: 52cqw; text-align: center; padding: 2.2cqw 0; background: #3a3a3a; border: .3cqw solid #1a1a1a; border-radius: .8cqw; font-size: 3.8cqw; }
+
+  /* Intro state machine: s1 = select + budget, s2 = the rest. Values stay blank until their turn. */
+  #intro .step { display: none; }
+  #intro .insp-body, #intro .v { visibility: hidden; }
+  #intro .empty { position: absolute; left: 0; right: 0; top: 40cqw; text-align: center; color: #666; font-size: 4cqw; }
+  #intro:has(.s1.on) .sel { animation: appear 1ms both, walk .5s steps(1, end) both; }
+  #intro:has(.s1.on) .insp-body { animation: appear 1ms .55s both; }
+  #intro:has(.s1.on) .empty { animation: hide 1ms .55s both; }
+  #intro:has(.s1.on) .v-budget { animation: appear 1ms .9s both; }
+  #intro:has(.s1.on) .f-budget .field-box { animation: focus .6s .75s steps(1, end) both; }
+  #intro:has(.s2.on) .v-title { visibility: visible; }
+  #intro:has(.s2.on) .v-title .ch { animation: appear 1ms calc(var(--i) * 18ms) both; }
+  #intro .v-title .ch { visibility: hidden; }
+  #intro:has(.s2.on) .v-price { animation: appear 1ms .75s both; }
+  #intro:has(.s2.on) .v-rel { animation: appear 1ms .95s both; }
+  #intro:has(.s2.on) .chk-ok { animation: tick 1ms 1.2s both; }
+  #intro:has(.s2.on) .v-ok { animation: appear 1ms 1.2s both; }
+  @keyframes walk {
+    0% { transform: translateY(0); }
+    25% { transform: translateY(7.4cqw); }
+    50% { transform: translateY(14.8cqw); }
+    75%, 100% { transform: translateY(22.2cqw); }
+  }
+  @keyframes focus { 0% { border-color: var(--accent); } 99% { border-color: var(--accent); } }
+  @keyframes tick { to { background: var(--accent); border-color: var(--accent); } }
+  @keyframes appear { from { visibility: hidden; } to { visibility: visible; } }
+  @keyframes hide { from { visibility: visible; } to { visibility: hidden; } }
+
+  /* ---------- TRAILER: Game view + Console ---------- */
+  .clip .viewtabs { position: absolute; left: 0; right: 0; top: 12.6cqw; height: 7.4cqw; display: flex; background: #1d1d1d; border-bottom: .3cqw solid var(--line); font-size: 3.6cqw; }
+  .clip .viewtabs span { padding: 0 3.6cqw; display: flex; align-items: center; color: var(--dim); }
+  .clip .viewtabs span.cur { background: var(--panel); color: #eee; font-weight: 600; box-shadow: inset 0 .5cqw 0 var(--accent); }
+  .clip .viewtabs .r { margin-left: auto; font-size: 3cqw; }
+  .clip #video { inset: auto; top: 20cqw; left: 0; width: 100cqw; height: 56.25cqw; background: #000; }
+  .clip .console { top: 79cqw; bottom: 3cqw; }
+  .ctools { height: 7cqw; display: flex; align-items: center; gap: 4.4cqw; padding: 0 3.6cqw; border-bottom: .3cqw solid var(--line); font-size: 3.3cqw; color: var(--dim); }
+  .ctools .cnt { margin-left: auto; display: flex; gap: 3cqw; }
+  .ctools .cnt i { font-style: normal; display: inline-flex; align-items: center; gap: 1cqw; }
+  .ic { width: 3.4cqw; height: 3.4cqw; border-radius: 50%; background: #c9c9c9; color: #262626; font: 700 2.6cqw/3.4cqw Georgia, serif; text-align: center; font-style: italic; flex: none; display: inline-block; }
+  .ic.w { background: var(--warn); border-radius: .3cqw; font: 700 2.6cqw/3.4cqw var(--sans); font-style: normal; }
+  .log { display: flex; gap: 3cqw; padding: 2.6cqw 3.6cqw; border-bottom: .3cqw solid #1d1d1d; }
+  .log:nth-child(even) { background: #2a2a2a; }
+  .log .ic { width: 5cqw; height: 5cqw; font-size: 3.6cqw; line-height: 5cqw; margin-top: .4cqw; }
+  .log .msg { font-size: 4.6cqw; line-height: 1.3; color: #eaeaea; }
+  .log .ts { color: var(--dim); font-family: var(--mono); font-size: 3.6cqw; }
+  .log .src { display: block; font-family: var(--mono); font-size: 3cqw; color: #7a7a7a; margin-top: 1cqw; }
+  .clip .log.on .msg .ch { animation: appear 1ms calc(var(--i) * 14ms) both; }
+
+  /* ---------- OUTRO: Build & Run dialog ---------- */
+  #outro .brow.step:not(.on) { visibility: visible; }
+  .dim-editor { position: absolute; inset: 0; z-index: 9; background: rgba(0, 0, 0, .55); }
+  .dialog {
+    position: absolute; left: 4cqw; right: 4cqw; top: 17cqw; box-sizing: border-box; z-index: 10;
+    background: #2b2b2b; border: .3cqw solid #0c0c0c; border-radius: 1.4cqw; overflow: hidden;
+    box-shadow: 0 3cqw 8cqw rgba(0, 0, 0, .7);
+  }
+  .dtitle { height: 8.6cqw; display: flex; align-items: center; justify-content: center; position: relative; background: #202020; border-bottom: .3cqw solid var(--line); font-size: 4cqw; font-weight: 600; }
+  .dtitle .lights { position: absolute; left: 3cqw; display: flex; gap: 1.6cqw; }
+  .dtitle .lights i { width: 2.6cqw; height: 2.6cqw; border-radius: 50%; background: #4a4a4a; }
+  .dbody { padding: 4.4cqw 4.4cqw 4cqw; }
+  .target { font-size: 3.4cqw; color: var(--dim); }
+  .target b { color: #eee; font-weight: 600; font-family: var(--mono); }
+  .status { margin-top: 3.4cqw; height: 5.4cqw; font-size: 4.2cqw; display: flex; justify-content: space-between; }
+  .status span { display: none; }
+  .status .frac { color: var(--dim); font-family: var(--mono); font-size: 3.8cqw; }
+  .bar { margin-top: 1.6cqw; height: 4.4cqw; background: #1a1a1a; border: .3cqw solid #0c0c0c; border-radius: .6cqw; overflow: hidden; }
+  .bar i { display: block; height: 100%; width: 0; background: var(--accent); }
+  .brows { margin-top: 4cqw; border-top: .3cqw solid #1f1f1f; }
+  .brow { display: flex; gap: 3.2cqw; padding: 2.4cqw 0; border-bottom: .3cqw solid #1f1f1f; align-items: flex-start; color: #777; }
+  .brow .mk { width: 5cqw; height: 5cqw; flex: none; box-sizing: border-box; border: .4cqw solid #555; border-radius: 50%; display: grid; place-items: center; font-size: 3.4cqw; font-weight: 700; color: #1b1b1b; margin-top: .2cqw; }
+  .brow .what { font-size: 4.8cqw; line-height: 1.15; }
+  .brow .det { display: block; font-family: var(--mono); font-size: 3.2cqw; line-height: 1.35; color: #6c6c6c; margin-top: 1cqw; }
+  .brow .t { margin-left: auto; font-family: var(--mono); font-size: 3.4cqw; color: var(--dim); visibility: hidden; margin-top: .8cqw; }
+  .brow.on { animation: rowdone 1ms .35s both; }
+  .brow.on .mk { animation: mkdone 1ms .35s both; }
+  .brow.on .mk::after { content: "✓"; visibility: hidden; animation: appear 1ms .35s both; }
+  .brow.on .det { animation: detdone 1ms .35s both; }
+  .brow.on .t { animation: appear 1ms .35s both; }
+  @keyframes rowdone { to { color: #eee; } }
+  @keyframes mkdone { to { background: var(--ok); border-color: var(--ok); } }
+  @keyframes detdone { to { color: #a8a8a8; } }
+  .money { color: var(--ok); }
+  .result { margin-top: 3.8cqw; min-height: 13cqw; display: flex; gap: 3cqw; align-items: flex-start; padding: 3cqw; border-radius: .8cqw; background: #222; visibility: hidden; }
+  .result .ic { width: 5.2cqw; height: 5.2cqw; background: var(--ok); color: #1b1b1b; font: 700 3.6cqw/5.2cqw var(--sans); font-style: normal; margin-top: .3cqw; }
+  .result .msg { font-size: 4.8cqw; line-height: 1.3; color: #fff; }
+  .result .msg b { font-family: var(--mono); color: var(--ok); }
+  .dbtns { display: flex; justify-content: flex-end; gap: 2.4cqw; margin-top: 4cqw; }
+  .dbtns span { padding: 2cqw 5cqw; border-radius: .8cqw; background: #3a3a3a; border: .3cqw solid #1a1a1a; font-size: 3.8cqw; }
+  .dbtns .close { visibility: hidden; background: var(--accent); color: #fff; }
+  .statusbar { z-index: 11; position: absolute; left: 0; right: 0; bottom: 0; height: 7cqw; box-sizing: border-box; padding: 0 3.6cqw; display: flex; align-items: center; gap: 2cqw; background: #1c1c1c; border-top: .3cqw solid var(--line); font-size: 3.3cqw; color: var(--dim); }
+  .statusbar .done { visibility: hidden; color: var(--text); display: inline-flex; gap: 2cqw; align-items: center; }
+  .statusbar .done .ic { background: var(--ok); font-style: normal; font-family: var(--sans); }
+
+  #outro .x0 { display: inline; }
+  #outro:has(.b1.on) .x0 { display: none; }
+  #outro:has(.b1.on) .x1, #outro:has(.b2.on) .x2, #outro:has(.b3.on) .x3, #outro:has(.b4.on) .x4, #outro:has(.b5.on) .x5 { display: inline; }
+  #outro:has(.b2.on) .x1, #outro:has(.b3.on) .x2, #outro:has(.b4.on) .x3, #outro:has(.b5.on) .x4 { display: none; }
+  #outro:has(.b1.on) .bar i { animation: p1 .4s ease-out both; }
+  #outro:has(.b2.on) .bar i { animation: p2 .4s ease-out both; }
+  #outro:has(.b3.on) .bar i { animation: p3 .4s ease-out both; }
+  #outro:has(.b4.on) .bar i { animation: p4 .4s ease-out both; }
+  #outro:has(.b5.on) .bar i { animation: p5 .4s ease-out both; }
+  @keyframes p1 { from { width: 0; } to { width: 20%; } }
+  @keyframes p2 { from { width: 20%; } to { width: 40%; } }
+  @keyframes p3 { from { width: 40%; } to { width: 60%; } }
+  @keyframes p4 { from { width: 60%; } to { width: 80%; } }
+  @keyframes p5 { from { width: 80%; } to { width: 100%; background: var(--ok); } }
+  #outro:has(.b5.on) .result, #outro:has(.b5.on) .dbtns .close, #outro:has(.b5.on) .statusbar .done { animation: appear 1ms .6s both; }
+  #outro:has(.b5.on) .dbtns .cancel { animation: hide 1ms .6s both; }
+  #outro:has(.b5.on) .statusbar .idle { animation: hide 1ms .6s both; }
+</style>
+</head>
+<body>
+<div id="stage">
+
+  <!-- INTRO — "You've got $5 a month for games." / "And this fiver just dropped." -->
+  <section class="scene" id="intro">
+    <div class="toolbar">
+      <span class="proj"><b>fiver_project</b> — Month_2026_09</span>
+      <div class="transport"><span><i class="tri"></i></span><span><i class="bars"></i></span><span class="stepico"><i class="tri"></i></span></div>
+    </div>
+
+    <div class="panel" style="top: 13cqw; height: 55cqw;">
+      <div class="ptabs"><span class="cur">Hierarchy</span><span>Project</span></div>
+      <div class="tree">
+        <i class="sel"></i>
+        <div><span class="car">▾</span><i class="scn"></i>Month_2026_09</div>
+        <div class="kid"><i class="cube"></i>Rent</div>
+        <div class="kid"><i class="cube"></i>Groceries</div>
+        <div class="kid"><i class="cube"></i>Bus Pass</div>
+        <div class="kid"><i class="cube"></i>ThisMonthsFiver</div>
+        <div class="kid off"><i class="cube"></i>Savings</div>
+      </div>
+    </div>
+
+    <div class="panel" style="top: 70cqw; bottom: 2cqw;">
+      <div class="ptabs"><span class="cur">Inspector</span><span>Lighting</span></div>
+      <div class="empty">Nothing selected</div>
+      <div class="insp-body">
+        <div class="objhd">
+          <div class="name"><span class="chk on">✓</span><span class="field-box">ThisMonthsFiver</span></div>
+          <div class="tags"><span>Tag <b>Untagged</b></span><span>Layer <b>Default</b></span></div>
+        </div>
+        <div class="comp collapsed"><span class="car">▸</span>Transform</div>
+        <div class="comp"><span class="car">▾</span><i class="script"></i>Fiver (Script)<span class="dots">···</span></div>
+        <div class="fields">
+          <div class="f f-budget"><span class="lab">Budget</span><span class="field-box num"><span class="v v-budget">5.00</span></span><span class="unit">/ mo</span></div>
+          <div class="f"><span class="lab">Title</span><span class="field-box multi"><span class="v v-title" data-split>Brazilian Drug Dealer Before 4</span></span></div>
+          <div class="f"><span class="lab">Price</span><span class="field-box num"><span class="v v-price">4.49</span></span><span class="unit v v-price">USD</span></div>
+          <div class="f"><span class="lab">Released</span><span class="field-box"><span class="v v-rel">2026-09-16</span></span></div>
+          <div class="f"><span class="lab">Budget OK</span><span class="chk chk-ok"><span class="v v-ok">✓</span></span></div>
+        </div>
+        <div class="addc">Add Component</div>
+      </div>
+    </div>
+    <i class="step s1"></i><i class="step s2"></i>
+  </section>
+
+  <!-- TRAILER — PLACEHOLDER captions: swap in your own lines + timings (seconds from clip start). -->
+  <section class="scene clip" id="trailer">
+    <div class="toolbar">
+      <span class="proj"><b>fiver_project</b> — Month_2026_09</span>
+      <div class="transport"><span class="live"><i class="tri"></i></span><span><i class="bars"></i></span><span class="stepico"><i class="tri"></i></span></div>
+    </div>
+    <div class="viewtabs"><span>Scene</span><span class="cur">Game</span><span class="r">Free Aspect · Scale 1x</span></div>
+    <video id="video" src="../../trailer.mp4" preload="auto" playsinline></video>
+    <div class="panel console">
+      <div class="ptabs"><span class="cur">Console</span><span>Project</span></div>
+      <div class="ctools"><span>Clear</span><span>Collapse</span><span>Error Pause</span><span class="cnt"><i><b class="ic">i</b>3</i><i><b class="ic w">!</b>0</i></span></div>
+      <div class="logs">
+        <div class="log" data-at="0.3"><b class="ic">i</b><div class="msg"><span class="ts">[10:00:00]</span> <span data-split>Quake engine (id Tech 2). Boomer shooter.</span><span class="src">Fiver.cs:12</span></div></div>
+        <div class="log" data-at="3.3"><b class="ic">i</b><div class="msg"><span class="ts">[10:00:03]</span> <span data-split>Movement: "really well balanced." — Steam review</span><span class="src">Reviews.cs:40</span></div></div>
+        <div class="log" data-at="6.6"><b class="ic">i</b><div class="msg"><span class="ts">[10:00:06]</span> <span data-split>24 hrs logged on launch day.</span><span class="src">Playtime.cs:7</span></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- OUTRO — "Go to Steam. Search '…'. Wishlist it, cart it, and for $4.49 buy it." -->
+  <section class="scene" id="outro">
+    <div class="toolbar">
+      <span class="proj"><b>fiver_project</b> — Month_2026_09</span>
+      <div class="transport"><span><i class="tri"></i></span><span><i class="bars"></i></span><span class="stepico"><i class="tri"></i></span></div>
+    </div>
+    <div class="panel" style="top: 13cqw; height: 55cqw;">
+      <div class="ptabs"><span class="cur">Hierarchy</span><span>Project</span></div>
+      <div class="tree">
+        <i class="sel" style="visibility: visible; transform: translateY(22.2cqw);"></i>
+        <div><span class="car">▾</span><i class="scn"></i>Month_2026_09</div>
+        <div class="kid"><i class="cube"></i>Rent</div>
+        <div class="kid"><i class="cube"></i>Groceries</div>
+        <div class="kid"><i class="cube"></i>Bus Pass</div>
+        <div class="kid"><i class="cube"></i>ThisMonthsFiver</div>
+        <div class="kid off"><i class="cube"></i>Savings</div>
+      </div>
+    </div>
+    <div class="panel" style="top: 70cqw; bottom: 9cqw;"><div class="ptabs"><span class="cur">Inspector</span><span>Lighting</span></div></div>
+    <div class="statusbar"><span class="idle">Ready</span><span class="done"><b class="ic">✓</b>Build succeeded — 4.49 spent, 0.51 remaining</span></div>
+    <div class="dim-editor"></div>
+
+    <div class="dialog">
+      <div class="dtitle"><span class="lights"><i></i><i></i><i></i></span>Build &amp; Run</div>
+      <div class="dbody">
+        <div class="target">Target <b>ThisMonthsFiver</b> · Platform <b>Steam</b></div>
+        <div class="status">
+          <span class="x0">Ready to build</span>
+          <span class="x1">Opening Steam…</span><span class="x2">Searching…</span><span class="x3">Wishlisting…</span>
+          <span class="x4">Adding to cart…</span><span class="x5">Done</span>
+          <b class="frac"><span class="x0">0/5</span><span class="x1">1/5</span><span class="x2">2/5</span><span class="x3">3/5</span><span class="x4">4/5</span><span class="x5">5/5</span></b>
+        </div>
+        <div class="bar"><i></i></div>
+        <div class="brows">
+          <div class="brow step b1"><i class="mk"></i><div><span class="what">Open Steam</span><span class="det">store.steampowered.com</span></div><span class="t">0.4s</span></div>
+          <div class="brow step b2"><i class="mk"></i><div><span class="what">Search</span><span class="det">"Brazilian Drug Dealer Before 4"</span></div><span class="t">1.1s</span></div>
+          <div class="brow step b3"><i class="mk"></i><div><span class="what">Wishlist</span><span class="det">app 4241920</span></div><span class="t">0.2s</span></div>
+          <div class="brow step b4"><i class="mk"></i><div><span class="what">Add to Cart</span><span class="det">qty 1</span></div><span class="t">0.2s</span></div>
+          <div class="brow step b5"><i class="mk"></i><div><span class="what">Buy</span><span class="det">charge <span class="money">$4.49</span></span></div><span class="t">0.3s</span></div>
+        </div>
+        <div class="result"><b class="ic">✓</b><div class="msg">Build succeeded —<br><b>4.49</b> spent, <b>0.51</b> remaining</div></div>
+        <div class="dbtns"><span class="cancel">Cancel</span><span class="close">Close</span></div>
+      </div>
+    </div>
+  </section>
+
+</div>
+<script src="deck.js"></script>
+</body>
+</html>

@@ -1,0 +1,80 @@
+{
+  "steam_id": 4982640,
+  "title": "Groober",
+  "release_date": "Sep 11, 2026",
+  "developers": [
+    "SMART PUNK GAMES"
+  ],
+  "publishers": [
+    "SMART PUNK GAMES"
+  ],
+  "contact": {
+    "support_email": "handsontableinc@gmail.com",
+    "support_url": null,
+    "website": null
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 399,
+    "final_price_usd_cents": 399,
+    "discount_percent": 0,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "A Reigns-like game about the algorithm of a taxi service. A small, mischievous story-driven game with plenty of swearing, cultural references, and cringe.",
+    "about": "<p class=\"bb_paragraph\" >Raining? Raise the prices.</p><p class=\"bb_paragraph\" >Friday night? Raise the prices.</p><p class=\"bb_paragraph\" >People need to get home? You get the idea.</p><p class=\"bb_paragraph\" >Groober is a satirical Reigns-like about a taxi app's algorithm. You were built</p><p class=\"bb_paragraph\" >to squeeze out the maximum. Sounds like an easy job. It is not an easy job.</p><p class=\"bb_paragraph\" ><strong># FOUR FORCES, ALL PULLING DIFFERENT WAYS</strong></p><p class=\"bb_paragraph\" >The Owners. They need money. Then more money. Then your job.</p><p class=\"bb_paragraph\" >The Regulator. Wants you switched off. Sometimes with good reason.</p><p class=\"bb_paragraph\" >The Passengers. They blackmail, they complain, they give birth in the back seat.</p><p class=\"bb_paragraph\" >The Drivers. Your workforce. Twelve hours behind the wheel and not one reason</p><p class=\"bb_paragraph\" >to like you.</p><p class=\"bb_paragraph\" >Every bar lives between two edges. Zero is death. One hundred is also death,</p><p class=\"bb_paragraph\" >just a different one.</p><p class=\"bb_paragraph\" ><strong># YOU HAVE NO PRICE DIAL. YOU HAVE A FORMULA</strong></p><p class=\"bb_paragraph\" >Base: five steps from DUMPING to ROBBERY.</p><p class=\"bb_paragraph\" >Multipliers: toggles for rain, commission, unpaid waiting, district, loyalty</p><p class=\"bb_paragraph\" >and the passenger's battery level. Each one makes money and hits its own faction.</p><p class=\"bb_paragraph\" >Under every active multiplier a red bar grows. That is attention.</p><p class=\"bb_paragraph\" >When it fills, a scandal arrives, named after that multiplier.</p><p class=\"bb_paragraph\" >A disabled multiplier cools down.</p><p class=\"bb_paragraph\" >That is the whole rhythm: turn on the dirty stuff, hit the plan, switch it off</p><p class=\"bb_paragraph\" >before it blows.</p><p class=\"bb_paragraph\" ><strong># CITIES, PLANS, ROLLBACKS</strong></p><p class=\"bb_paragraph\" >Six cities, from a dying factory town to head office. Meet the plan and you go</p><p class=\"bb_paragraph\" >up. Miss it and you get rolled back, and some of you goes missing.</p><p class=\"bb_paragraph\" >Between cities there is a weight shop: perks that change not your numbers but</p><p class=\"bb_paragraph\" >your character.</p><p class=\"bb_paragraph\" ><strong># WHAT'S INSIDE</strong></p><p class=\"bb_paragraph\" >・Around 200 cards and fifty characters with arcs that run across the whole game</p><p class=\"bb_paragraph\" >・Three minigames: the downpour, the payment outage, taking over the wheel</p><p class=\"bb_paragraph\" >・Five endings, one of them hidden and requiring you to do something algorithms</p><p class=\"bb_paragraph\" >  normally refuse to do</p><p class=\"bb_paragraph\" >・Six languages: English, Russian, Simplified and Traditional Chinese, Japanese,</p><p class=\"bb_paragraph\" >  Korean</p><p class=\"bb_paragraph\" >・A living log that remembers everything you did</p><p class=\"bb_paragraph\" ><strong># CONTENT WARNING</strong></p><p class=\"bb_paragraph\" >Crude and stereotypical humor, strong language, themes of alcohol and drugs.</p><p class=\"bb_paragraph\" >If that bothers you, it will bother you.</p><p class=\"bb_paragraph\" >Special thanks for the inspiration: sticky seats, dirty cars, rudeness, padded</p><p class=\"bb_paragraph\" >fares and ads that do not match reality.</p><p class=\"bb_paragraph\" >Wishlist it to be the first to hear the release date.</p>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4982640/e55d62b93e12bf85b36771179073576c12360a98/header.jpg?t=1789224401",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4982640/60b9a7da8b00058f7bd14a34e678cb28d8c84405/ss_60b9a7da8b00058f7bd14a34e678cb28d8c84405.1920x1080.jpg?t=1789224401",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4982640/e87dc65862512a603ff12ec7af7f401e889b3eb1/ss_e87dc65862512a603ff12ec7af7f401e889b3eb1.1920x1080.jpg?t=1789224401",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4982640/4f0a7238ccad5950e10063c8ab7b29c1fce69b8f/ss_4f0a7238ccad5950e10063c8ab7b29c1fce69b8f.1920x1080.jpg?t=1789224401",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4982640/3d0b6052925cf9ee65e3ae89b13dd563cfb8d572/ss_3d0b6052925cf9ee65e3ae89b13dd563cfb8d572.1920x1080.jpg?t=1789224401",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4982640/dfed395209dddf3009abad7f375e7437129b6888/ss_dfed395209dddf3009abad7f375e7437129b6888.1920x1080.jpg?t=1789224401"
+    ],
+    "trailers": [
+      {
+        "name": "Teaser",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/4982640/157590773/91fbf3563c49bde23751cce41de2d7de5cd47250/1788534905/dash_h264.mpd?t=1788535141",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257417342/e6a93da58187913eab7c9c6a9d60bb016afe8427/movie_600x337.jpg?t=1788535141"
+      }
+    ]
+  },
+  "genres": [
+    "Indie",
+    "Simulation",
+    "Strategy"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+  },
+  "controller_support": null,
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [],
+    "notes": null
+  },
+  "required_age": 0,
+  "dlc_count": 0,
+  "reviews": {
+    "total_reviews": 1,
+    "total_positive": 0,
+    "total_negative": 1,
+    "review_score_desc": "1 user reviews",
+    "sample": [
+      {
+        "voted_up": false,
+        "playtime_at_review_minutes": 96,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "Ultraxan",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561198292890695/",
+        "text": "I enjoyed my playtime with the game. Its funny, interesting, and pretty difficult for new players.\nMost of the gameplay is reading and then saying yes or no to the prompt, which would have been fine. However, all of the text in this game (at least for the english language setting, i cannot say for the others) is very difficult to read. \n\nI'm not sure if its ai text -- although it seems like it is -- but regardless its very difficult to understand what some of the people are saying, and what some of the options even mean.. I routinely died because I thought the 'yes' option would help my standing with the regulator, but then I ended up completely misreading the prompt and it would LOWER the standing with him instead, etc etc.\n\nIt reads almost exactly like the discription posted below the game, if you can somehow read that perfectly first try and understand what they mean, then by all means disregard my review. However if you are like me and struggle parsing it, then I cannot recommend the game."
+      }
+    ]
+  }
+}

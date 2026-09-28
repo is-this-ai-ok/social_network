@@ -1,0 +1,119 @@
+{
+  "steam_id": 5148260,
+  "title": "Seed Shop: Tidy Up!",
+  "release_date": "Sep 15, 2026",
+  "developers": [
+    "meteor008"
+  ],
+  "publishers": [
+    "meteor008 "
+  ],
+  "contact": {
+    "support_email": "fountain_woods@hotmail.com",
+    "support_url": null,
+    "website": null
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 499,
+    "final_price_usd_cents": 499,
+    "discount_percent": 0,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "Restore a vintage seed shop by sorting thousands of scattered seed packets, bulbs, potted plants, and saplings. Read the labels, carry stacks, fill more than 300 plant slots, and unlock faster ways to bring order back one shelf at a time.",
+    "about": "<p class=\"bb_paragraph\" >The seed shop is buried under a mountain of misplaced stock.</p><p class=\"bb_paragraph\" >Seed packets, bulb boxes, potted plants, and saplings are scattered across the floors and counters. Every product has its own labeled place somewhere in the shop. Pick them up, check their names and illustrations, and return them to the correct display.</p><p class=\"bb_paragraph\" ><i><strong>Seed Shop: Tidy Up!</strong></i> is a relaxing first-person organizing game about transforming a cluttered two-storey shop into a complete, colorful display.</p><h2 class=\"bb_tag\" >Sort 320 Real-World Plant Varieties</h2><p class=\"bb_paragraph\" >Work through thousands of scattered products, representing 320 real-world plants and cultivars. Start with familiar tomatoes, peppers, carrots, and herbs, then move on to tulips, climbing roses, ferns, fruit trees, tropical plants, tea, coffee, cacao, and more.</p><p class=\"bb_paragraph\" >Each product has its own name, illustration, color, department, and designated slot. You do not need to know every plant in advance: shelf labels, and department signs provide the information you need. If you come across an unfamiliar product, take it to the scanner and let Dr. Mint tell you more ( = w = ). Match products by name, illustration, color, and package type as you gradually learn your way around the shop.</p><h2 class=\"bb_tag\" >Make the Job Easier</h2><p class=\"bb_paragraph\" >Carry several products at once and switch between them as you work. As you make progress, unlock practical abilities that help you carry larger stacks, spot matching products, and put repeated items away more quickly.</p><h2 class=\"bb_tag\" >Watch the Shop Return to Order</h2><p class=\"bb_paragraph\" >Every correctly placed product visibly restores the shop. Bare wooden displays fill with neat rows of illustrated packages and pots, while the towering piles on the floor gradually disappear. What began as a chaotic jumble becomes an orderly, colorful store—one row at a time.</p>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5148260/ce149796a062b71c6db149cc20e7a3594a067490/header.jpg?t=1789538657",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5148260/bdc3ca3e252f9127ec68e802e5662fcd0642ef5f/ss_bdc3ca3e252f9127ec68e802e5662fcd0642ef5f.1920x1080.jpg?t=1789538657",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5148260/484076c9fcfd7a7c3c3740e339080d8317ece844/ss_484076c9fcfd7a7c3c3740e339080d8317ece844.1920x1080.jpg?t=1789538657",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5148260/033d74c909d415164b7d2770867ecd1eb2737db6/ss_033d74c909d415164b7d2770867ecd1eb2737db6.1920x1080.jpg?t=1789538657",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5148260/1ea90b6e3ca7d673448a840984b71c5c08073cda/ss_1ea90b6e3ca7d673448a840984b71c5c08073cda.1920x1080.jpg?t=1789538657",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5148260/85f010889ec7db707fac94587dcf8f771e95bf1b/ss_85f010889ec7db707fac94587dcf8f771e95bf1b.1920x1080.jpg?t=1789538657",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5148260/2743861d12c2a6e23aa5e7d04ce75b50b4e2a7f6/ss_2743861d12c2a6e23aa5e7d04ce75b50b4e2a7f6.1920x1080.jpg?t=1789538657",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5148260/78f09333fa363c64698f026f9cb3fad014fe0ac0/ss_78f09333fa363c64698f026f9cb3fad014fe0ac0.1920x1080.jpg?t=1789538657",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5148260/c015c86f0b84c2cc3ea1c0857c8a78a037a6d1d2/ss_c015c86f0b84c2cc3ea1c0857c8a78a037a6d1d2.1920x1080.jpg?t=1789538657"
+    ],
+    "trailers": [
+      {
+        "name": "LaunchTrailer",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/5148260/530275777/63f4f9d751a3c9160a4b0bbd2bb1261c8f8d372d/1789229596/dash_h264.mpd?t=1789231197",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257423480/91fd5e93404582a98f7dae399ebe3cd8687c00b2/movie_600x337.jpg?t=1789231197"
+      }
+    ]
+  },
+  "genres": [
+    "Casual",
+    "Indie",
+    "Simulation"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+  },
+  "controller_support": "full",
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [],
+    "notes": null
+  },
+  "required_age": 0,
+  "dlc_count": 0,
+  "reviews": {
+    "total_reviews": 8,
+    "total_positive": 7,
+    "total_negative": 1,
+    "review_score_desc": "8 user reviews",
+    "sample": [
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 594,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "fliff",
+        "reviewer_profile_url": "https://steamcommunity.com/id/fliffyfliffen/",
+        "text": "It's an okay game, but lacking.\nThe game play wasn't any different from other tidy up style games.  The interface was ugly and amateurish. I really wish the plants were modeled. The endless tubes and boxes got boring really quick. I would have liked some indicator that I shelved items in the wrong place.\nOver all the game is exactly what I expected of a $5 game."
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 499,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "dconnell80",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561198082999949/",
+        "text": "I liked it overall, but would be better if the skill points were harder to get, the game got really easy too fast. Also, please, let users rebind keys."
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 173,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "Mardiray",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561198017234432/",
+        "text": "Nice art, no bugs, but short."
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 224,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "emilie.newberry",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561198765068882/",
+        "text": "I love this game. It brings back memories of going to shop for flowers with my late grandma. The nostalgia coupled with the comfort of sorting everything is incredible.\r\nI highly recommend"
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 143,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "paisah",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561198416386096/",
+        "text": "This game is a satisfying and relaxing organization game that scratches that specific tidying itch. The sheer variety of items scattered across the shop floor keeps sorting engaging rather than repetitive, and clearing through the massive piles of stock feels genuinely rewarding. It is great to see native controller support included for general movement and grabbing items right at launch, making the hands on tidying process comfortable to play through.\n\nThat said, the controller implementation has a few rough edges that clearly need a developer patch. The vertical camera control defaults to inverted, and the \"Controller Invert Y\" setting in the menu is wired backward. You have to check the box just to get normal vertical look controls. On top of that, gamepad support drops out whenever an interface pops up. You cannot navigate or make selections in the pause menu using a controller, and the Skills upgrade screen has the exact same issue, forcing you to reach for a mouse whenever you want to tweak settings or spend skill points.\n\nOverall, the core gameplay loop and item variety make this an easy recommendation for fans of cozy sorting games. Once the developers push a small update to fix the inverted toggle logic and add proper menu navigation for controllers, the whole experience will be in great shape."
+      }
+    ]
+  }
+}

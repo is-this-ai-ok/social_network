@@ -1,0 +1,136 @@
+{
+  "steam_id": 5208380,
+  "title": "Visual Novel: EVENING BROADCAST",
+  "release_date": "Sep 19, 2026",
+  "developers": [
+    "Reanim Games"
+  ],
+  "publishers": [
+    "STuNT"
+  ],
+  "contact": {
+    "support_email": "almaztokarev50@gmail.com",
+    "support_url": null,
+    "website": null
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 99,
+    "final_price_usd_cents": 69,
+    "discount_percent": 30,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "Late evening in 1989. A student receives an old Soviet television with one warning: &quot;Don't watch it in the evening. Anyone watching in the dark remains inside.&quot;",
+    "about": "<p class=\"bb_paragraph\" >1989. Yura Laptev, a student at a technical institute, receives an old television from a mysterious old man. The old man gives one warning: &quot;Don't watch it in the evening. Anyone watching in the evening remains inside.&quot;</p><p class=\"bb_paragraph\" >Yura ignores the warning. In the evening, he turns on the television—and finds himself trapped.</p><p class=\"bb_paragraph\" >Now he finds himself inside the screen, in a world of static and forgotten television studios. Around him is a labyrinth of abandoned Soviet television studios, once bustling with life. Then the airwaves were shut down. The programs were forgotten. But they didn't disappear—they remained inside. Waiting. Hungry.</p><p class=\"bb_paragraph\" >Ten Meetings, Ten Choices</p><p class=\"bb_paragraph\" >Yura understands: to escape, he must go through all the studios. But each meeting is a test. Each presenter plays their own game. Each has their own rules, their own logic, their own understanding of how the world works.</p><p class=\"bb_paragraph\" >And in every studio, there's a choice. To act or to refuse. To believe or to doubt. To watch or to close your eyes. To join the game or to stand aside.</p><p class=\"bb_paragraph\" >The wrong choice—and Yura will remain here. To become part of the show. An eternal spectator or an eternal actor.</p><p class=\"bb_paragraph\" >The Logic of Survival</p><p class=\"bb_paragraph\" >It's not about strength or dexterity. It's about understanding people. Understanding what they want. Why they're desperate. Where their weaknesses lie.</p><p class=\"bb_paragraph\" >Every encounter is a puzzle. Sometimes the solution is to act. Sometimes it's to refuse. Sometimes it's simply to look into their eyes and not look away. Sometimes it's to leave, not playing at all.</p><p class=\"bb_paragraph\" >Every choice has consequences. Every ending tells a story.</p><p class=\"bb_paragraph\" >Every studio is a place of silent melancholy. Every presenter was once needed. Now they're static.</p><p class=\"bb_paragraph\" >Psychological horror through dialogue—Characters don't scream or attack. They persuade, manipulate, and play with words. Every phrase can become a trap or a salvation.</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >GAME FEATURES</p><p class=\"bb_paragraph\" >A choice system with irreversible consequences — Every decision carries weight. The wrong word, the wrong look, the wrong refusal — and you're trapped inside forever. No second chances in a single playthrough.</p><p class=\"bb_paragraph\" >Multiple trap endings — Dozens of different bad endings, each showing how you become part of the broadcast. Each has its own logic and horror.</p><p class=\"bb_paragraph\" >Changing studios and atmospheres — From the silence of static to cardboard sets, from icy walls to sticky floors, from empty chairs to mirrored reflections. Each location creates a new trap.</p><p class=\"bb_paragraph\" >One night, one story — A complete journey from turning on the TV to either exiting or dissolving into static. A coherent story that can be completed in a single evening and replayed for different endings.</p><p class=\"bb_paragraph\" >Choices based on understanding — There are no right answers, only logical ones. You must understand why each character is desperate, what they want, and where their weakness lies. The solution comes not from action, but from reflection.</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >WARNING</p><p class=\"bb_paragraph\" >The game contains intense psychological horror with themes of imprisonment, manipulation, and loss of identity; scenes of deformation and transformation of the human body, including graphic images of human organs; threats of surgical intervention without anesthesia; scenes of suffocation by steam and suffocation; hanging from a trapeze; tying with ribbons and ropes; death by hypothermia and burns; deformed and disfigured characters with inhuman features; disturbing scenes involving food; characters turning into parts of a television broadcast; themes of oblivion, loneliness, and inability to escape; a claustrophobic atmosphere and a feeling of confinement.</p>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5208380/4a62a8c5e6ea089c3398479689747860250eeef0/header.jpg?t=1789803225",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5208380/da9b2925353f60a9f42e525b4253a08d8984964b/ss_da9b2925353f60a9f42e525b4253a08d8984964b.1920x1080.jpg?t=1789803225",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5208380/9ffbbf68757c5bb018e7e7f6f125a312059e2112/ss_9ffbbf68757c5bb018e7e7f6f125a312059e2112.1920x1080.jpg?t=1789803225",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5208380/79568d4ceec7cd83cb2f42a934930c93019a34d2/ss_79568d4ceec7cd83cb2f42a934930c93019a34d2.1920x1080.jpg?t=1789803225",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5208380/810b236f256bdb5984adc05c66cca9cac4e61a8b/ss_810b236f256bdb5984adc05c66cca9cac4e61a8b.1920x1080.jpg?t=1789803225",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5208380/cbd2117ecdfcc352446847289e1f5a2c5102f681/ss_cbd2117ecdfcc352446847289e1f5a2c5102f681.1920x1080.jpg?t=1789803225",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5208380/625322a8f8a66fbd391e836e7d585f1b1c48d922/ss_625322a8f8a66fbd391e836e7d585f1b1c48d922.1920x1080.jpg?t=1789803225",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5208380/95fa30d3ac3badce8ec6eaeb7515903d5d082276/ss_95fa30d3ac3badce8ec6eaeb7515903d5d082276.1920x1080.jpg?t=1789803225",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5208380/6396a833608899319c70d36a128c95deef2e0b1a/ss_6396a833608899319c70d36a128c95deef2e0b1a.1920x1080.jpg?t=1789803225",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5208380/1cb43c645a2934c2badebeac8d36ae800d686db9/ss_1cb43c645a2934c2badebeac8d36ae800d686db9.1920x1080.jpg?t=1789803225",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5208380/f2115ffed43431aa31052fcc59af594733ae2113/ss_f2115ffed43431aa31052fcc59af594733ae2113.1920x1080.jpg?t=1789803225",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5208380/43c37a3c32f35eda8546ec6bc3c9357aeb5245a1/ss_43c37a3c32f35eda8546ec6bc3c9357aeb5245a1.1920x1080.jpg?t=1789803225",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5208380/25c1a01c6cff0d47e9765efbb36e104aa48932a0/ss_25c1a01c6cff0d47e9765efbb36e104aa48932a0.1920x1080.jpg?t=1789803225",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5208380/889056a1111fa0f65438549ac66b60e7cdba2094/ss_889056a1111fa0f65438549ac66b60e7cdba2094.1920x1080.jpg?t=1789803225",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5208380/13034b852235766545408ddc22fce58c4106ea9b/ss_13034b852235766545408ddc22fce58c4106ea9b.1920x1080.jpg?t=1789803225",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5208380/52d42795bcb17bc0976429a37ce1c612379d157d/ss_52d42795bcb17bc0976429a37ce1c612379d157d.1920x1080.jpg?t=1789803225",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5208380/4e815340c5eab23fe202073d615f6bd5d13961a7/ss_4e815340c5eab23fe202073d615f6bd5d13961a7.1920x1080.jpg?t=1789803225",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5208380/6009f18d00dd841552a69fba9cdbe06b19585a95/ss_6009f18d00dd841552a69fba9cdbe06b19585a95.1920x1080.jpg?t=1789803225",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5208380/084dc8e0c6c40844a0f7186a909f44c2fa35dccb/ss_084dc8e0c6c40844a0f7186a909f44c2fa35dccb.1920x1080.jpg?t=1789803225",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5208380/f3854e009c298bba732f518e18cd5ea32cca1b4d/ss_f3854e009c298bba732f518e18cd5ea32cca1b4d.1920x1080.jpg?t=1789803225",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5208380/83b30abf1c4beef349a0ab22ebe11c8ecb721a9c/ss_83b30abf1c4beef349a0ab22ebe11c8ecb721a9c.1920x1080.jpg?t=1789803225",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5208380/92d61f65331caccca8c37ac7b11031a8404d1e31/ss_92d61f65331caccca8c37ac7b11031a8404d1e31.1920x1080.jpg?t=1789803225"
+    ],
+    "trailers": [
+      {
+        "name": "Visual Novel: EVENING BROADCAST",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/5208380/2042615985/4209de58f1b9a9d69923bfe8159311205627ffec/1788257489/dash_h264.mpd?t=1788662554",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257414658/6f073dd75085cea0c7064b413871a930da0ce1a1/movie_600x337.jpg?t=1788662554"
+      }
+    ]
+  },
+  "genres": [
+    "Action",
+    "Adventure",
+    "Casual",
+    "Indie",
+    "RPG"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+  },
+  "controller_support": null,
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [
+      5
+    ],
+    "notes": "This game is intended for mature players (18+) only. We recommend choosing with caution.\r\n\r\nThe game contains scenes of smoking, weapons, and alcohol. It also features scenes of murder and dismemberment. It also features extremely violent scenes of murder. \r\nBecause the game is set in a harsh, ruthless criminal underworld, players will encounter scenes of explicit violence. This includes blood, the use of weapons, murder, and physical interrogations. The plot also depicts alcohol consumption, the use of medical sedatives, and encounters with characters struggling with drug addiction.\r\n\r\nAll characters involved in adult scenes are over 21 years of age and are fictitious."
+  },
+  "required_age": 0,
+  "dlc_count": 0,
+  "reviews": {
+    "total_reviews": 6,
+    "total_positive": 6,
+    "total_negative": 0,
+    "review_score_desc": "6 user reviews",
+    "sample": [
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 60,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "Craftswoman",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561198165834018/",
+        "text": "Late evening in 1989. A student receives an old Soviet television with one warning: \"Don't watch it tonight. Those who watch in the dark remain inside.\" Yura ignores the warning. That evening, he turns on the television—and finds himself trapped. Now he's inside the screen, in a world of static and forgotten television studios. Around him is a labyrinth of abandoned Soviet television studios, once bustling with life. Then the airwaves were shut down. The programs were forgotten. But they didn't disappear—they remained inside. Waiting. Hungry."
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 132,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "MineBuilder",
+        "reviewer_profile_url": "https://steamcommunity.com/id/MineBuilder_/",
+        "text": "[b]Okay, that was scary.[/b]\n\nIn this visual novel, we follow Yura’s adventures, or rather, the dangers he faces. One wrong choice and it's ggs, so you have to think carefully about every decision.\n\nThe story is interesting and the visuals perfectly match the atmosphere. I picked it up because of the lottery curator, but stayed for the mad doctor.\n\n[code]If you read the review and liked it, don't forget to give it a thumbsup;)[h3][i]The further - The better♥️[/i][/h3][/code]"
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 92,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "cotenckon",
+        "reviewer_profile_url": "https://steamcommunity.com/id/steamnika/",
+        "text": "Late evening of 1989. A student receives an old Soviet TV with one warning: “Don’t watch it in the evening. Whoever watches it in the dark stays inside.”"
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 90,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "Boy",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561198865929025/",
+        "text": "Damn this hit different... trapped in old Soviet studios full of static and forgotten hosts who just wanna talk you into staying forever. Choices actually matter, no ♥♥♥♥♥♥♥♥ redo. Atmosphere is pure melancholy and I loved every second of the mind games."
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 81,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "Wakken",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561198134853630/",
+        "text": "Really liked the atmosphere here. The story feels mysterious without trying too hard, and the evening broadcast concept gives the whole visual novel a really unique vibe. Definitely worth checking out."
+      }
+    ]
+  }
+}

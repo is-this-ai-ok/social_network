@@ -1,0 +1,111 @@
+{
+  "steam_id": 4724910,
+  "title": "Level P",
+  "release_date": "Sep 12, 2026",
+  "developers": [
+    "Jinakuma"
+  ],
+  "publishers": [
+    "Jinakuma"
+  ],
+  "contact": {
+    "support_email": "jinakumagames@gmail.com",
+    "support_url": null,
+    "website": null
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 499,
+    "final_price_usd_cents": 499,
+    "discount_percent": 0,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "You are lost in an underground car park with one way out. Find your car, follow your pings, and don’t get caught.",
+    "about": "<p class=\"bb_paragraph\" ><strong>A</strong> <strong>car park anomaly game. </strong></p><p class=\"bb_paragraph\" >There are 6 car park floors.<br>Press your key fob to make your car chirp. Follow the sound, but move quickly. Every press tells something else where you were.</p><p class=\"bb_paragraph\" >Use geometry to evade sight.</p><p class=\"bb_paragraph\" >The car park will try to fool you with false sounds, shadows and fake signs.</p><p class=\"bb_paragraph\" >Determine the anomalies, figure out what’s real, and escape before the monster catches you.</p><p class=\"bb_paragraph\" >Your starting floor, car location and encounters change every run.</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><strong>Play Time</strong></p><p class=\"bb_paragraph\" >Short replayable game.</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><strong>Headphones</strong></p><p class=\"bb_paragraph\" >Strongly recommended.</p>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4724910/d2922570693bb950eef07a47842e79e27b53fbef/header.jpg?t=1790062255",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4724910/fa4174e9b33b98d4b2c7e18057fa5060e7dff573/ss_fa4174e9b33b98d4b2c7e18057fa5060e7dff573.1920x1080.jpg?t=1790062255",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4724910/5661e42e9d5ba97e0499851150dd1854ad46cb93/ss_5661e42e9d5ba97e0499851150dd1854ad46cb93.1920x1080.jpg?t=1790062255",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4724910/42878304ff31a7a81dbbb52e7eb741f38e665a61/ss_42878304ff31a7a81dbbb52e7eb741f38e665a61.1920x1080.jpg?t=1790062255",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4724910/e4a6ad655b11eda46b6fa7c53c97b557f8f40e21/ss_e4a6ad655b11eda46b6fa7c53c97b557f8f40e21.1920x1080.jpg?t=1790062255",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4724910/275babf9289a7e187b7a1cd2036551c28f7691f0/ss_275babf9289a7e187b7a1cd2036551c28f7691f0.1920x1080.jpg?t=1790062255",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4724910/960021cd7b905db515906fc4515804c8aa1b0d42/ss_960021cd7b905db515906fc4515804c8aa1b0d42.1920x1080.jpg?t=1790062255",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4724910/8ac840064fc2a99b844b0c9ea3e28196417fe5d0/ss_8ac840064fc2a99b844b0c9ea3e28196417fe5d0.1920x1080.jpg?t=1790062255"
+    ],
+    "trailers": [
+      {
+        "name": "LEVEL P Promo",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/4724910/39835651/6b567e0f88cd01cae39d63ee59867ffdb818945c/1789919278/dash_h264.mpd?t=1789919716",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257400181/f46fab8046ac414617e3d308af2c3c556185c51d/movie_600x337.jpg?t=1789919716"
+      }
+    ]
+  },
+  "genres": [
+    "Action",
+    "Adventure",
+    "Indie"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+  },
+  "controller_support": null,
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [
+      5
+    ],
+    "notes": "Psychological horror containing disturbing imagery, corpses, implied violence and death, frightening hallucinations, and hanging imagery that may be interpreted as suicide or self-harm. No sexual content."
+  },
+  "required_age": 0,
+  "dlc_count": 0,
+  "reviews": {
+    "total_reviews": 4,
+    "total_positive": 3,
+    "total_negative": 1,
+    "review_score_desc": "4 user reviews",
+    "sample": [
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 55,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "athlononecore",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561198640862319/",
+        "text": "Very cool premise for a game. What stands out the most is the environment and sound design. Gameplay mechanics are fun and scary which is good. Game keeps you on edge. Recommend"
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 42,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "SautEADust",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561198637720855/",
+        "text": "Scary game but pretty fun. Fun to speedrun I got like 4:52 mins my quickest time. The entity is hilarious and gimicky. spooky environment, hallucinations add to the spookyness. There does seem to be some lore or story element behind what's happening, but it seems to be more for intepretation. Although the radios tell a full story. Very cool aspect of a game!"
+      },
+      {
+        "voted_up": false,
+        "playtime_at_review_minutes": 33,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "FreshWaterFern",
+        "reviewer_profile_url": "https://steamcommunity.com/id/FernMakesGames/",
+        "text": "It was pretty spooky and I managed to beat it on my 3rd try. My biggest gripe with this game that there is literally 0 payoff for escaping. Like it just ends. Just a black screen and some stats. There were some implications of lore lying around but unfortunately we don't get to see any of that get fleshed out."
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 97,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "SquiggleFump",
+        "reviewer_profile_url": "https://steamcommunity.com/id/stolenhospitalmedication/",
+        "text": "The story seems interesting, what's going on in game is quite interesting, but I'm not entirely sure how to actually play the game, I understand the key fab a bit, but the light I find confusing. It took me about a hour to actually figure out the entity itself, the atmosphere is amazing and creepy! I was quite scared for the first while of it, but afterwards it slowed down and I started getting a tad bit frustrated with not being able to seemingly make any progress in a hour and a half, dying gave small hints but a lot of them were what I already knew. It seems really fun and is a nifty idea, it's quite challenging, I do think it's a great game, just you have to take some real time to learn it because of its random aspect you feel like for a while you're just wandering around not knowing what's going on."
+      }
+    ]
+  }
+}

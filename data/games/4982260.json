@@ -1,0 +1,116 @@
+{
+  "steam_id": 4982260,
+  "title": "Loop 9",
+  "release_date": "Sep 11, 2026",
+  "developers": [
+    "SMENA"
+  ],
+  "publishers": [
+    "SMENA"
+  ],
+  "contact": {
+    "support_email": "support@smena.games",
+    "support_url": "https://smena.games/#support",
+    "website": "https://smena.games/loop9/"
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 499,
+    "final_price_usd_cents": 499,
+    "discount_percent": 0,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "A psychological horror game about spotting subtle changes across a looping government office, choosing the right elevator, and deciding whether to trust Dragojlo—the AI coworker who listens, remembers how you treat him, and shapes one of six endings.",
+    "about": "<h2 class=\"bb_tag\" >THE SECOND FLOOR SHOULD NOT REPEAT</h2><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >It is 2003. Your shift is over, but the government office will not let you leave.</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >The second floor keeps repeating. Every time you return, something may have changed: a missing object, a chair facing the wrong way, a light flickering when it should not, or something moving through the halls. </p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >Learn what normal looks like. Trust your memory. Then choose the correct elevator.</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><strong>THE LIT ELEVATOR</strong> — something changed. Reset the loop.</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><strong>THE DARK ELEVATOR</strong> — everything is normal. Move forward.</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >Choose incorrectly, and you return to the beginning.</p><p class=\"bb_paragraph\" ></p><h2 class=\"bb_tag\" >THE VOICE ON THE PHONE</h2><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >Dragojlo, a tired coworker from another department, is trapped here too. Talk to him in your own words and ask for help—but decide carefully how much you trust him.</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >Dragojlo is powered by a language model and responds in character in real time. There are no predefined dialogue trees. He notices kindness, contempt, trust and suspicion, and the relationship you build influences which of six endings awaits you.</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >Sometimes he helps.</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >Sometimes he needs you more than you need him.</p><p class=\"bb_paragraph\" ></p><h2 class=\"bb_tag\" >FEATURES</h2><p class=\"bb_paragraph\" ></p><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" >A psychological time-loop horror game built around observation and memory</p></li><li><p class=\"bb_paragraph\" >A familiar office that changes through sixteen kinds of visual, environmental and dangerous anomalies </p></li><li><p class=\"bb_paragraph\" >A conversational AI character who responds to your own words</p></li><li><p class=\"bb_paragraph\" >Elevator decisions where every mistake sends you back to the beginning</p></li><li><p class=\"bb_paragraph\" >Six endings shaped by your choices and relationship with Dragojlo</p></li><li><p class=\"bb_paragraph\" >Hidden anomalies, persistent progression and Steam achievements</p></li><li><p class=\"bb_paragraph\" >English, Serbian, French, German and Russian interface localization</p></li><li><p class=\"bb_paragraph\" >Designed for multiple playthroughs</p></li></ul><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><i>The first loop is clean. Learn what normal looks like.</i></p><p class=\"bb_paragraph\" ><i></i></p><p class=\"bb_paragraph\" ><i>You may not see normal again.</i></p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >Internet connection is required for AI conversations.</p>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4982260/5da256e2563cff942d6b98665f2a7946a9ba65d3/header.jpg?t=1789475105",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4982260/10f1dee6c4a2fa6687fcd8801e37234f9bd8988e/ss_10f1dee6c4a2fa6687fcd8801e37234f9bd8988e.1920x1080.jpg?t=1789475105",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4982260/3dbb32bab9a846b854d06f84a7cebd2b63323745/ss_3dbb32bab9a846b854d06f84a7cebd2b63323745.1920x1080.jpg?t=1789475105",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4982260/b0ec02a2e6b7aeea1f598e5d0deaa682c0afe746/ss_b0ec02a2e6b7aeea1f598e5d0deaa682c0afe746.1920x1080.jpg?t=1789475105",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4982260/059809a47777567247bb6b260b53d36b17187c26/ss_059809a47777567247bb6b260b53d36b17187c26.1920x1080.jpg?t=1789475105",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4982260/b07c28aa876fa9575370ca6d3e0e7792d98f1658/ss_b07c28aa876fa9575370ca6d3e0e7792d98f1658.1920x1080.jpg?t=1789475105",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4982260/4e5ad52244c9f6325202d99696b9079d4947ba17/ss_4e5ad52244c9f6325202d99696b9079d4947ba17.1920x1080.jpg?t=1789475105"
+    ],
+    "trailers": [
+      {
+        "name": "Loop 9 Official Trailer",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/4982260/1339445970/0da36f36efbd68dbee0031e167f5a573e174ec54/1789241266/dash_h264.mpd?t=1789241846",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257423582/da8c679eff12c63614c8847e0a8d12707f2db9f8/movie_600x337.jpg?t=1789241846"
+      }
+    ]
+  },
+  "genres": [
+    "Adventure",
+    "Indie"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+  },
+  "controller_support": null,
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [],
+    "notes": null
+  },
+  "required_age": 0,
+  "dlc_count": 0,
+  "reviews": {
+    "total_reviews": 5,
+    "total_positive": 4,
+    "total_negative": 1,
+    "review_score_desc": "5 user reviews",
+    "sample": [
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 26,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "Scubatropin",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561197968861790/",
+        "text": "I'm not a big fan of 'hard to see' venues and having to use a flashlight. I really should have seen this coming. Also when you walk around the first floor trying to memorize things you think, okay, there's no way I'm going to remember EVERYTHING and how different are these floors going to be? Well, the total time listed for me is the time that it took me to get through the game, so if that gives you any idea of how \"easy\" it CAN be. That should be helpful. So, sometimes it's obvious, sometimes it's not and there are apparently several variations, so it's not going to be the same every run through. Oh, and when you talk to the AI on the phone, don't tell him any 'personal' information."
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 28,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "ItsZebraTV",
+        "reviewer_profile_url": "https://steamcommunity.com/id/ItsZebraTV/",
+        "text": "SCORE: ▰▰▰▱▱\nSCARINESS: ▰▰▱▱▱\nSOILED PANTS RISK: ▰▱▱▱▱"
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 57,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "teodorajanic",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561199034204117/",
+        "text": "eerie atmosphere is fantastic. smooth gameplay, its really cool little game. I hope there will be future updates!"
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 30,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "Ultimax Gameplay",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561199469694559/",
+        "text": "It’s a game based not on hunting for anomalies, but on how successfully you can interact with an AI chatbot. It’s perfect for anyone who loves things like ChatGPT!"
+      },
+      {
+        "voted_up": false,
+        "playtime_at_review_minutes": 20,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "Abstract",
+        "reviewer_profile_url": "https://steamcommunity.com/id/abstracteyes/",
+        "text": "Completed in 0.3 of an hour. Give me my money back."
+      }
+    ]
+  }
+}

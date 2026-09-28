@@ -1,0 +1,81 @@
+{
+  "steam_id": 5032680,
+  "title": "WorldCraft",
+  "release_date": "Sep 14, 2026",
+  "developers": [
+    "Sven Kraus"
+  ],
+  "publishers": [
+    "Sven Kraus"
+  ],
+  "contact": {
+    "support_email": "svenkraus13@gmail.com",
+    "support_url": "https://componentsave.com/WorldCraft.html",
+    "website": "https://componentsave.com/WorldCraft.html"
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 122,
+    "final_price_usd_cents": 109,
+    "discount_percent": 11,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "Build, explore, and shape terrain in your own sandbox worlds. WorldCraft V Classic — place blocks, mine, and explore. Windows, macOS &amp; Linux.",
+    "about": "<p class=\"bb_paragraph\" >WorldCraft — V Classic </p><p class=\"bb_paragraph\" >Currently available in this version:</p><p class=\"bb_paragraph\" >• Build and modify a block world (place and break blocks)</p><p class=\"bb_paragraph\" >• Explore terrain and environments</p><p class=\"bb_paragraph\" >• Single-player via the WorldCraft Launcher</p><p class=\"bb_paragraph\" >• Windows, macOS (Intel &amp; Apple Silicon), and Linux</p><p class=\"bb_paragraph\" ></p>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5032680/4163229e370f6f1a3d6364a13ddd0e084d4c40eb/header.jpg?t=1789403186",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5032680/591d7f6d900089fbccdeb80bac61349a4e9e4cb4/ss_591d7f6d900089fbccdeb80bac61349a4e9e4cb4.1920x1080.jpg?t=1789403186",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5032680/c787f1d77af918872910c57056d7777d99240aef/ss_c787f1d77af918872910c57056d7777d99240aef.1920x1080.jpg?t=1789403186",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5032680/0a5cbf8d1f38dbd2e190fca877ee0ad77c4aa03f/ss_0a5cbf8d1f38dbd2e190fca877ee0ad77c4aa03f.1920x1080.jpg?t=1789403186",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5032680/3b2127bd125a1272e5aefc09143f5bbbfb0b06b5/ss_3b2127bd125a1272e5aefc09143f5bbbfb0b06b5.1920x1080.jpg?t=1789403186",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5032680/5cfda24e5f5ff7d126db2aac51cf536771d3cb26/ss_5cfda24e5f5ff7d126db2aac51cf536771d3cb26.1920x1080.jpg?t=1789403186",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5032680/d096421a08989cc4d7fe78924fcbcd34f5e55903/ss_d096421a08989cc4d7fe78924fcbcd34f5e55903.1920x1080.jpg?t=1789403186"
+    ],
+    "trailers": [
+      {
+        "name": "Intro",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/5032680/1623181733/c83f224e1cd05d3332631e8917f114fee1de834e/1787403224/dash_h264.mpd?t=1787992584",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257390410/d323a1e1f04a25086d75553d85a3c28f0b1b0b68/movie_600x337.jpg?t=1787992584"
+      }
+    ]
+  },
+  "genres": [
+    "Adventure",
+    "Massively Multiplayer",
+    "Strategy"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": true,
+    "linux": true
+  },
+  "controller_support": null,
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [],
+    "notes": null
+  },
+  "required_age": 0,
+  "dlc_count": 0,
+  "reviews": {
+    "total_reviews": 1,
+    "total_positive": 1,
+    "total_negative": 0,
+    "review_score_desc": "1 user reviews",
+    "sample": [
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 72,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "SF Sean",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561199483608027/",
+        "text": "I picked this up for €0.98 and honestly, it’s better than I expected for the price. WorldCraft is a simple Minecraft‑style sandbox game that focuses on building, exploring, and relaxing rather than deep survival or complex mechanics.\n\nThe game runs smoothly, the block placing/breaking feels quick, and it’s fun to mess around in creative mode. It’s the kind of game you can play while listening to music and just build whatever comes to mind.\n\nThat said, it’s definitely a budget title. There’s no sound or music, the world generation is basic, and there isn’t much content beyond building and exploring. It’s not trying to compete with Minecraft — it’s more like a lightweight sandbox toy.\n\nIf you’re looking for a cheap, chill building game to mess around with, WorldCraft is worth the €0.98. If you want deep survival, mobs, or polished gameplay, this isn’t it. But for casual fun, it does the job.\n\nRating: 6/10 for a cheap sandbox  \nWorth it: Yes, for under €1  \nBest for: Relaxing building and exploring"
+      }
+    ]
+  }
+}

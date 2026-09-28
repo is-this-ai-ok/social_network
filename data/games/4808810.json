@@ -1,0 +1,73 @@
+{
+  "steam_id": 4808810,
+  "title": "Pousse-Pousse",
+  "release_date": "Sep 21, 2026",
+  "developers": [
+    "Two NPCs"
+  ],
+  "publishers": [
+    "Two NPCs"
+  ],
+  "contact": {
+    "support_email": "ben@ennea.dev",
+    "support_url": null,
+    "website": null
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 399,
+    "final_price_usd_cents": 299,
+    "discount_percent": 25,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "Aim your balls, trigger the chaos, knock your rivals off the arena. An online arena roguelite where every turn adds an absurd power and nothing ever goes to plan.",
+    "about": "<h2 class=\"bb_tag\" >IT'S NOT YOUR FAULT. IT'S THEIRS.</h2><p class=\"bb_paragraph\" >Welcome to Pousse-Pousse, the online arena where you command a crew of completely unhinged balls, and where your only job is to aim them in the right direction and pray for the best.</p><p class=\"bb_paragraph\" >You fire. They roll. Everything explodes. Someone gets knocked out.</p><p class=\"bb_paragraph\" >Usually an opponent. Sometimes you. That's the game.</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4808810/extras/a3ed84a9ea0c529f2768f6cd630e39f2.poster.avif?t=1790024784\" width=1170 height=500 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4808810/extras/a3ed84a9ea0c529f2768f6cd630e39f2.webm?t=1790024784\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4808810/extras/a3ed84a9ea0c529f2768f6cd630e39f2.mp4?t=1790024784\" type=\"video/mp4\"></video></span></p><h2 class=\"bb_tag\" >MEET THE BALLS YOU'RE GOING TO LOVE</h2><p class=\"bb_paragraph\" ><strong>💣 THE KAMIKAZE</strong></p><p class=\"bb_paragraph\" >Has one dream in life: to explode. And it's THRILLED every single time. Sends everything flying around it, itself included. No regrets.</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4808810/extras/33492ef7792ad729c93e6940537147c4.poster.avif?t=1790024784\" width=1170 height=500 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4808810/extras/33492ef7792ad729c93e6940537147c4.webm?t=1790024784\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4808810/extras/33492ef7792ad729c93e6940537147c4.mp4?t=1790024784\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" ><strong>🧨 THE MINE</strong></p><p class=\"bb_paragraph\" >Drops traps everywhere. Everywhere. Even right where it's about to go. Can yank all its mines back at once — genius play or pure suicide, you never know until the boom.</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4808810/extras/baa504cb808137e9f1580ffe6f2400b2.poster.avif?t=1790024784\" width=1170 height=500 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4808810/extras/baa504cb808137e9f1580ffe6f2400b2.webm?t=1790024784\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4808810/extras/baa504cb808137e9f1580ffe6f2400b2.mp4?t=1790024784\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" ><strong>🧼 THE SOAP</strong></p><p class=\"bb_paragraph\" >Turns the arena into an ice rink. Step on it and you'll go wherever YOU want. Which is to say, completely off course. The clown of the group, and it knows it.</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4808810/extras/8870a3b7ad273f8d8ce534e630ece719.poster.avif?t=1790024784\" width=1170 height=500 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4808810/extras/8870a3b7ad273f8d8ce534e630ece719.webm?t=1790024784\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4808810/extras/8870a3b7ad273f8d8ce534e630ece719.mp4?t=1790024784\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" ><strong>🪩 THE DISCO</strong></p><p class=\"bb_paragraph\" >Lights up the dancefloor and forces everyone to dance along. Your enemies lose control of their trajectory and end up making fools of themselves. No mercy.</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4808810/extras/c8428cd61c4dd2113b9063ca6483f084.poster.avif?t=1790024784\" width=1170 height=500 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4808810/extras/c8428cd61c4dd2113b9063ca6483f084.webm?t=1790024784\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4808810/extras/c8428cd61c4dd2113b9063ca6483f084.mp4?t=1790024784\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" >…and a whole crew of other unhinged balls to unlock, each with its own streak of madness.</p><h2 class=\"bb_tag\" >YOU THINK YOU'RE IN CONTROL. YOU CONTROL NOTHING.</h2><p class=\"bb_paragraph\" >Every turn, you give your balls a direction and a power. Then everything launches AT ONCE. Yours, your opponent's, and everything your balls left lying around.</p><p class=\"bb_paragraph\" >The Kamikaze explodes. The blast launches a ball. It slides on soap. It smacks into a forgotten mine. Which sends everything flying in one last unlikely knockout.</p><p class=\"bb_paragraph\" >You planned none of that.</p><p class=\"bb_paragraph\" >You're still going to scream &quot;YEAH I TOTALLY CALLED IT&quot;.</p><p class=\"bb_paragraph\" ></p><h2 class=\"bb_tag\" >EVERY MATCH = A FRENZY THAT SNOWBALLS</h2><p class=\"bb_paragraph\" >Every two turns: a free upgrade. Grab gold to unlock more. In 10 minutes your boring little team becomes an absurd carnage machine.</p><p class=\"bb_paragraph\" >And the next match? Everything resets. A new build, a new mess, never the same twice.</p><p class=\"bb_paragraph\" ></p><h2 class=\"bb_tag\" >FROM HONORABLE DUEL TO SIX-WAY MASSACRE</h2><p class=\"bb_paragraph\" ><strong>1v1</strong> — just you, them, and a whole lot of bad faith.</p><p class=\"bb_paragraph\" ><strong>2v2, 3v3, 1v1v1, 2v2v2</strong> — up to 6 balls in the arena.</p><p class=\"bb_paragraph\" >Spoiler: the more players there are, the fewer survivors there are. And that's exactly why we're here.</p><p class=\"bb_paragraph\" ></p><h2 class=\"bb_tag\" >CHASE THE CASH</h2><p class=\"bb_paragraph\" >Every turn, a zone moves across the board. Staying in it = gold = upgrades.</p><p class=\"bb_paragraph\" >It's also where everyone piles in. Do you play it safe in your corner… or dive into the furnace for the jackpot?</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><strong>🌐 100% online, 100% against real humans.</strong> No AI to go easy on you. Join the community, find opponents, and come prove it was TOTALLY planned.</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><strong>➕ Add Pousse-Pousse to your wishlist. Your balls are waiting.</strong></p>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4808810/fe5850b0c910ffafa004a1a88da42bb38c907d11/header.jpg?t=1790024784",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4808810/906acaf01c721e15e3ab939fe07d799982450fb2/ss_906acaf01c721e15e3ab939fe07d799982450fb2.1920x1080.jpg?t=1790024784",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4808810/bdb943caadd16cdf4bcec7309f059863dedc9965/ss_bdb943caadd16cdf4bcec7309f059863dedc9965.1920x1080.jpg?t=1790024784",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4808810/7a20a655918af996f2456731e1b14bcd7e95f38e/ss_7a20a655918af996f2456731e1b14bcd7e95f38e.1920x1080.jpg?t=1790024784",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4808810/8a583f67875aeb161b1beba5ec689f19984f7465/ss_8a583f67875aeb161b1beba5ec689f19984f7465.1920x1080.jpg?t=1790024784",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4808810/5227b4a2e3bd2470ecd2e92b6fd36912ec46caa6/ss_5227b4a2e3bd2470ecd2e92b6fd36912ec46caa6.1920x1080.jpg?t=1790024784",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4808810/2b78858c8b679e968b8fab1718f57507b6e5a35f/ss_2b78858c8b679e968b8fab1718f57507b6e5a35f.1920x1080.jpg?t=1790024784"
+    ],
+    "trailers": [
+      {
+        "name": "Bande Annonce",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/4808810/987269170/943ca7f93ab9f54b1b9d782cb9ab9edc35c3c832/1788249960/dash_h264.mpd?t=1788780605",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257414568/e4a8f783f4361dede0cc46fbdfdc33da42fe24b5/movie_600x337.jpg?t=1788780605"
+      }
+    ]
+  },
+  "genres": [
+    "Action",
+    "Casual",
+    "Indie",
+    "Strategy",
+    "Early Access"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+  },
+  "controller_support": null,
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [],
+    "notes": null
+  },
+  "required_age": 0,
+  "dlc_count": 0,
+  "reviews": {
+    "total_reviews": 0,
+    "total_positive": 0,
+    "total_negative": 0,
+    "review_score_desc": "No user reviews",
+    "sample": []
+  }
+}

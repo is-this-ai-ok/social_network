@@ -1,0 +1,79 @@
+{
+  "steam_id": 5142780,
+  "title": "Fatal Logic",
+  "release_date": "Sep 17, 2026",
+  "developers": [
+    "ItWorkedOnMyMachine"
+  ],
+  "publishers": [
+    "ItWorkedOnMyMachine"
+  ],
+  "contact": {
+    "support_email": "itworkedonmymachinestudios@gmail.com",
+    "support_url": null,
+    "website": null
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 499,
+    "final_price_usd_cents": 499,
+    "discount_percent": 0,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "Fatal Logic is a deductive logic puzzle game where you investigate crime scenes, cross-reference clues, and use the process of elimination to identify the killer across hours of challenging mysteries and community-created workshop levels.",
+    "about": "<p class=\"bb_paragraph\" >Welcome to <strong>Fatal Logic</strong>, a deductive puzzle game where logic is your only weapon against a mounting body count. If you love unraveling mysteries, piecing together clues, and playing detective, prepare to test your mind to the absolute limit.</p><p class=\"bb_paragraph\" >What started simply as a fan project that got way out of hand has evolved into a full experience. This game is heavily inspired by the brilliant Murdoku books by Manuel Garand (though not officially affiliated with him). We strongly encourage you to check out his books for more incredible puzzles!</p><p class=\"bb_paragraph\" >Every level presents a chilling crime scene and a handful of suspects. Using grid-based deduction, clues, and process of elimination, you must sift through the evidence to uncover the undeniable truth: Who is the killer?</p><h2 class=\"bb_tag\" >Key Features</h2><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" ><strong>Deduction Meets Murder Mystery:</strong> Use pure logic, cross-reference clues, and solve intricate whodunit scenarios where every clue brings you closer to the culprit.</p></li><li><p class=\"bb_paragraph\" ><strong>Growing Puzzle Library:</strong> Tackle a collection of <strong>20+ handcrafted logic puzzles (and growing!)</strong> that offer hours of challenging gameplay and brain-teasing investigations.</p></li><li><p class=\"bb_paragraph\" ><strong>In-Game Puzzle Creator:</strong> Put your own devious mind to the test! Design custom crime scenes, set up clues, and craft unique logic puzzles using the built-in creator.</p></li><li><p class=\"bb_paragraph\" ><strong>Steam Workshop Support:</strong> Share your darkest mysteries with the world! Upload your custom creations to the Steam Workshop and download an endless stream of fresh puzzles built by other players.</p></li></ul><h2 class=\"bb_tag\" >Planned Features</h2><p class=\"bb_paragraph\" >The investigation doesn't stop here! Here is a sneak peek at what is currently planned for the future:</p><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" ><strong>Expanded Campaign Mode:</strong> A deeper narrative-driven journey through even more twisted crime scenes.</p></li><li><p class=\"bb_paragraph\" ><strong>Performance-Based Ranking System:</strong> Test your detective efficiency and earn ranks based on how quickly and cleanly you solve each puzzle.</p></li><li><p class=\"bb_paragraph\" ><strong>Localization:</strong> Adding support for multiple languages so detectives worldwide can join the case.</p></li><li><p class=\"bb_paragraph\" ><strong>Co-Op Mode (In Exploration):</strong> We are looking into ways for two detectives to team up and crack cases together in a future update.</p></li></ul><p class=\"bb_paragraph\" >Can you crack the case, or will the killer walk free? Put your detective skills to the test in Fatal Logic!</p>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5142780/2575b92d0fce911af1ae67ae75d55917478e7e08/header.jpg?t=1789675233",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5142780/33874655780a7a09e04abcf9cc70a941f81624f5/ss_33874655780a7a09e04abcf9cc70a941f81624f5.1920x1080.jpg?t=1789675233",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5142780/baad8d5757b9a46d387397bc6a5c9b26fded96c7/ss_baad8d5757b9a46d387397bc6a5c9b26fded96c7.1920x1080.jpg?t=1789675233",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5142780/87b1ae40cfb9081def111bd9ab148b3c72c872ce/ss_87b1ae40cfb9081def111bd9ab148b3c72c872ce.1920x1080.jpg?t=1789675233",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5142780/da3f7d0f6ed4191b0929d992e666b9336aede2bb/ss_da3f7d0f6ed4191b0929d992e666b9336aede2bb.1920x1080.jpg?t=1789675233",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5142780/037905d60d11ea8e1b662a19c242bdc8fb36268d/ss_037905d60d11ea8e1b662a19c242bdc8fb36268d.1920x1080.jpg?t=1789675233"
+    ],
+    "trailers": [
+      {
+        "name": "Fatal Logic Trailer",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/5142780/58767129/cff30e3f06ab5542717032476410feb99b37bd6f/1787715290/dash_h264.mpd?t=1787852481",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257405387/681992fd9715648f33d3e319eb66811901e4a00c/movie_600x337.jpg?t=1787852481"
+      }
+    ]
+  },
+  "genres": [
+    "Indie",
+    "Strategy"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+  },
+  "controller_support": null,
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [],
+    "notes": null
+  },
+  "required_age": 0,
+  "dlc_count": 0,
+  "reviews": {
+    "total_reviews": 1,
+    "total_positive": 1,
+    "total_negative": 0,
+    "review_score_desc": "1 user reviews",
+    "sample": [
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 143,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "♡Smelly Slug♡",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561198133981787/",
+        "text": "I think this is a great game. the difficulty levels are pretty accurate. for $5 bucks you will get many hours of game play. No game breaking bugs. Only thing I suggest is maybe future Co op option."
+      }
+    ]
+  }
+}

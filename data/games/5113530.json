@@ -1,0 +1,131 @@
+{
+  "steam_id": 5113530,
+  "title": "Megastore Chaos",
+  "release_date": "Sep 18, 2026",
+  "developers": [
+    "Dynamic Dice"
+  ],
+  "publishers": [
+    "Dynamic Dice"
+  ],
+  "contact": {
+    "support_email": "dynamicdicegamestudio@gmail.com",
+    "support_url": null,
+    "website": "https://dynamicdice.games/"
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 499,
+    "final_price_usd_cents": 399,
+    "discount_percent": 20,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "Relaxing organization simulator set in a massive shopping mall. Sort and organize 30.381 items across 6 unique stores: supermarket, bookstore, electronics, games, wine and toys. Unlock new skills and turn chaos into perfect order at your own pace.",
+    "about": "<h2 class=\"bb_tag\" ><strong>A Relaxing Journey from Chaos to Order</strong></h2><p class=\"bb_paragraph\" >Are you ready to restore out-of-control shops in a massive shopping mall to their former glory? <i>Megastore Chaos</i> is a single-player simulation game focused entirely on relaxation without any time pressure, where you organize messy stores.</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5113530/extras/f60d4436c0e9c15f6753b77ecdc81c6a.poster.avif?t=1789736450\" width=800 height=450 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5113530/extras/f60d4436c0e9c15f6753b77ecdc81c6a.webm?t=1789736450\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5113530/extras/f60d4436c0e9c15f6753b77ecdc81c6a.mp4?t=1789736450\" type=\"video/mp4\"></video></span></p><h2 class=\"bb_tag\" ><strong>Manage and Organize Stores</strong></h2><p class=\"bb_paragraph\" >Every shop awaits you with its own unique mess. Place products in their correct categories, organize the shelves, and make the store appealing to customers again. Experience the unique satisfaction of turning a chaotic environment into perfect order step by step in a realistic atmosphere.</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5113530/extras/7b608e71a6a35f629ccdb00d9bcb26e0.poster.avif?t=1789736450\" width=800 height=450 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5113530/extras/7b608e71a6a35f629ccdb00d9bcb26e0.webm?t=1789736450\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5113530/extras/7b608e71a6a35f629ccdb00d9bcb26e0.mp4?t=1789736450\" type=\"video/mp4\"></video></span></p><h2 class=\"bb_tag\" ><strong>6 Different Shops, Tens of Thousands of Items!</strong></h2><p class=\"bb_paragraph\" >In this adventure that you start with a small store, unlock different sections of the giant shopping mall with the money you earn. With over 30,000 items in total across these shops, every detail will be shaped by your hands:</p><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" ><strong>Supermarket:</strong> Clear the biggest mess in the mall and perfect the shelves with 8.044 supermarket products.</p></li><li><p class=\"bb_paragraph\" ><strong>Game Store:</strong> Recreate a gamer's paradise by categorizing and stacking 7.776 game DVDs.</p></li><li><p class=\"bb_paragraph\" ><strong>Book Shop:</strong> Create a literary and peaceful order by sorting 6.084 books and magazines by genre.</p></li><li><p class=\"bb_paragraph\" ><strong>Electronics:</strong> Build a modern and sleek tech store by organizing 3.168 technological items.</p></li><li><p class=\"bb_paragraph\" ><strong>Wine Shop:</strong> Capture the look of an elegant cellar by carefully placing 2.944 wine bottles on the shelves.</p></li><li><p class=\"bb_paragraph\" ><strong>Toy Store:</strong> Bring a colorful toy shop back to life by organizing 2.365 toys and placing them in their proper display areas.</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5113530/extras/0c8d160e417ebc2958ae948c1e0aa0ad.poster.avif?t=1789736450\" width=800 height=450 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5113530/extras/0c8d160e417ebc2958ae948c1e0aa0ad.webm?t=1789736450\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5113530/extras/0c8d160e417ebc2958ae948c1e0aa0ad.mp4?t=1789736450\" type=\"video/mp4\"></video></span></p></li></ul><h2 class=\"bb_tag\" ><strong>Upgrade Your Character</strong></h2><p class=\"bb_paragraph\" >It's not just the shops—you are leveling up too! Strengthen your character through the in-game skill system. Become the most sought-after organization expert in the mall by unlocking new abilities like faster organizing or carrying items more efficiently.</p><p class=\"bb_paragraph\" ><strong>Key Features:</strong></p><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" ><strong>Stress-Free Gameplay:</strong> There is no countdown to rush you; play at your own pace.</p></li><li><p class=\"bb_paragraph\" ><strong>Satisfying Organization:</strong> The relaxing feeling of gathering messy items and arranging them on shelves by category.</p></li><li><p class=\"bb_paragraph\" ><strong>Massive Scale:</strong> The opportunity to organize a total of 30.381 individual items across 6 differently themed shops.</p></li><li><p class=\"bb_paragraph\" ><strong>Skill System:</strong> The chance to increase your character's abilities according to your playstyle with the experience you gain.</p></li></ul>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5113530/5b989a052257a5bf9d6c759c2f0cdc071de40eee/header.jpg?t=1789736450",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5113530/fce5a6f3275eda5fb127708aece1ac5a5d48c729/ss_fce5a6f3275eda5fb127708aece1ac5a5d48c729.1920x1080.jpg?t=1789736450",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5113530/f1199b617a3508682534c3fded0382c5b916ee66/ss_f1199b617a3508682534c3fded0382c5b916ee66.1920x1080.jpg?t=1789736450",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5113530/a265d1bc15fcb9efbf498fc48512a1e571ba1bb1/ss_a265d1bc15fcb9efbf498fc48512a1e571ba1bb1.1920x1080.jpg?t=1789736450",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5113530/128802f1aad5dbf58311eb5e08f464c5e609f5ae/ss_128802f1aad5dbf58311eb5e08f464c5e609f5ae.1920x1080.jpg?t=1789736450",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5113530/a945e85074a5bc43b82f1baf248f13e21c4c2618/ss_a945e85074a5bc43b82f1baf248f13e21c4c2618.1920x1080.jpg?t=1789736450",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5113530/98f3a462d14d5c19fd1f81f348916ae405cf2add/ss_98f3a462d14d5c19fd1f81f348916ae405cf2add.1920x1080.jpg?t=1789736450",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5113530/8da6c582ce4529d77afa7d3d55a6c6e9e19e0bdf/ss_8da6c582ce4529d77afa7d3d55a6c6e9e19e0bdf.1920x1080.jpg?t=1789736450",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5113530/8813383184db64c040f6ee11fee84b7fe4d2e03c/ss_8813383184db64c040f6ee11fee84b7fe4d2e03c.1920x1080.jpg?t=1789736450",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5113530/9333e1cf92d4e9aea39c1848e47c2970f753da83/ss_9333e1cf92d4e9aea39c1848e47c2970f753da83.1920x1080.jpg?t=1789736450",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5113530/85142d575766e307c857a7537e3ec83a1660aaf8/ss_85142d575766e307c857a7537e3ec83a1660aaf8.1920x1080.jpg?t=1789736450",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5113530/2342679cbffd232692ad99f83486f93a3ae0fe38/ss_2342679cbffd232692ad99f83486f93a3ae0fe38.1920x1080.jpg?t=1789736450",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5113530/3cdafcecb1efbba8705a61d1f2a156389a69ec16/ss_3cdafcecb1efbba8705a61d1f2a156389a69ec16.1920x1080.jpg?t=1789736450",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5113530/2c904aa41deaae31577549fda10958fe07e08df1/ss_2c904aa41deaae31577549fda10958fe07e08df1.1920x1080.jpg?t=1789736450",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5113530/aae50d157c7e10167c74e3c560470a4a99860d93/ss_aae50d157c7e10167c74e3c560470a4a99860d93.1920x1080.jpg?t=1789736450",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5113530/38d5c283ee8ea5393bafc2cdb4b3fd9dcfbc74ed/ss_38d5c283ee8ea5393bafc2cdb4b3fd9dcfbc74ed.1920x1080.jpg?t=1789736450",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5113530/d33876df4549fc0e1dd2942093f26d2b1598ad18/ss_d33876df4549fc0e1dd2942093f26d2b1598ad18.1920x1080.jpg?t=1789736450",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5113530/e94a8a7c9d590635d2132815e0923b2e5d881be2/ss_e94a8a7c9d590635d2132815e0923b2e5d881be2.1920x1080.jpg?t=1789736450",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5113530/6472d5c6ca4263a4bb3b520f28c29db1459e9d2e/ss_6472d5c6ca4263a4bb3b520f28c29db1459e9d2e.1920x1080.jpg?t=1789736450",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5113530/6d480b09f36cd57f9a0fb52ba6547d98b585a927/ss_6d480b09f36cd57f9a0fb52ba6547d98b585a927.1920x1080.jpg?t=1789736450"
+    ],
+    "trailers": [
+      {
+        "name": "MegaStore Chaos Gameplay",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/5113530/232351215/cd2be3aecc433c6f61c0df6f75638fc8e5bb2a64/1789412209/dash_h264.mpd?t=1789416290",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257424985/24d9a0260fe544ce007dcd70efd65324a9353c02/movie_600x337.jpg?t=1789416290"
+      }
+    ]
+  },
+  "genres": [
+    "Casual",
+    "Indie",
+    "Simulation",
+    "Early Access"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+  },
+  "controller_support": "full",
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [],
+    "notes": null
+  },
+  "required_age": 0,
+  "dlc_count": 1,
+  "reviews": {
+    "total_reviews": 30,
+    "total_positive": 27,
+    "total_negative": 3,
+    "review_score_desc": "Positive",
+    "sample": [
+      {
+        "voted_up": false,
+        "playtime_at_review_minutes": 294,
+        "written_during_early_access": true,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "Rushin",
+        "reviewer_profile_url": "https://steamcommunity.com/id/realrushinrussian/",
+        "text": "Despite a lot of polish, rich customization features, and 6 separate stores (with more to come) this game is fundamentally not good at its core.\n\nLet's look at the Wine Shop. 1956 bottles there. ALL bottles have the same shape and size (very minor deviation). There are only 15 types of bottles, and they each come in series of 186 or 72 identical items. That is an absurd amount of copy-paste. Worse yet, each shelf holds either 18 or 36 bottles, so 186-series cannot fit nicely - they MUST bleed into other shelves.\n\nLet's look at the Book Store. A whopping total of 6070 slim books in a small space piling together. ALL books have the exact same shape, same size, and feature colorful covers, with fronts and backs often being completely different (e.g. dark green & purple back, white & red front). So you can't sort by size, can't sort by shape, and sorting by color is exceedingly difficult. Especially when they are in piles of rainbow vomit.\n\nI managed to sort 960 / 6070 books and it is not getting any easier nor exciting. Worse yet, each shelf is a 3x7 (so 21 sections, each section then holding 12 books). But many books come in series of 8 or 10. I.e. you have a shelf with 21 sections, you fill it up with two types of books for 10 + 10, and there's a hole left. Oh, and yes, this does mean each book can have 96 to 120 identical copies in the store... Which is insane.\n\nIt just sucks to sort AND even if you do it, the end result is dissatisfying.\n\nIf it wants to be any good, this game needs at least several of its current stores completely thrown out, AT LEAST 5x to 10x more TYPES of items to be introduced, a large variety of sizes and shapes used, and shelves completely redesigned to account for it closely.\n\nDear dev, please pick virtually any random 3 Tidy Up games, play them, and see what makes them good. You've put a lot of effort into polishing and enriching an experience that fundamentally just does not live up to the quality and excitement of the majority of other Tidy Ups."
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 114,
+        "written_during_early_access": true,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "Larenn",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561198300297872/",
+        "text": "there are to many stores, so hard :DS"
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 123,
+        "written_during_early_access": true,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "Puduhepa",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561199229289143/",
+        "text": "Perfect game to hop on for a bit and chill."
+      },
+      {
+        "voted_up": false,
+        "playtime_at_review_minutes": 1390,
+        "written_during_early_access": true,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "kadams122268",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561198401594849/",
+        "text": "with the constant updates your progress is messed up.. so all the work you did is not saved and the shelves are all messed up not something  I like to see or fix every time I log in. the shelves have amounts they will hold  even though there is room on the shelf making it hard to  organize  and it tries to force you to put things where you  don't want them. so killing my joy in organizing it. I am gonna wait and play later down the line see if it gets better. price is fine for now but don't expect to see things  in the same place you left them when you log back on."
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 294,
+        "written_during_early_access": true,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "FairyStar",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561198220098717/",
+        "text": "I got this game yesterday, started playing today and encountered a bug that meant I couldn't continue. I posted about this to their discord server and they patched it literally within about 20 minutes, and then proceeded to assist me to get my save file back.  \nI really enjoy the game, but damn, that's some excellent customer service <3"
+      }
+    ]
+  }
+}

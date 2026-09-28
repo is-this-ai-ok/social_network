@@ -1,0 +1,116 @@
+{
+  "steam_id": 4701030,
+  "title": "Console Kingdom",
+  "release_date": "Sep 16, 2026",
+  "developers": [
+    "Piece Of Voxel",
+    "Gamesforfarm"
+  ],
+  "publishers": [
+    "Gamesforfarm"
+  ],
+  "contact": {
+    "support_email": "ivan.zilagodin@rambler.ru",
+    "support_url": null,
+    "website": "https://gamesforfarm.com"
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 99,
+    "final_price_usd_cents": 79,
+    "discount_percent": 20,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "Console Kingdom is a game in which you solve state problems on behalf of the king.",
+    "about": "<p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4701030/extras/8ef916e6d83dfc4a01daa3cf76dc1522.avif?t=1789673606\" width=570 height=226 /></span></p><p class=\"bb_paragraph\" ><strong>Console Kingdom</strong> is a game in which you solve state problems on behalf of the king.</p><p class=\"bb_paragraph\" >Choose one of three characters and complete quests. Make the right decisions and become beloved by your people. Rule the kingdom for as long as possible and go down in history as a wise and honest ruler.</p><p class=\"bb_paragraph\" ><strong>GAME FEATURES:</strong></p><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" >Three characters to choose from (Alaric the Wise, Magnus the Strong, Elara the Charming)</p></li><li><p class=\"bb_paragraph\" >Decisions with consequences</p></li><li><p class=\"bb_paragraph\" >Diverse outcomes of the king's reign</p></li><li><p class=\"bb_paragraph\" >Various types of tasks to solve</p></li><li><p class=\"bb_paragraph\" >Two languages ​​to choose from (Russian and English)</p></li><li><p class=\"bb_paragraph\" >Original game style</p></li></ul>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4701030/84651cc7d339cda6fac49129525adfe2f48ccd9a/header.jpg?t=1789673606",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4701030/af4a4037a1df926c2897f507d53639f5d35c3dce/ss_af4a4037a1df926c2897f507d53639f5d35c3dce.1920x1080.jpg?t=1789673606",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4701030/f8ec69345a505f27b9a90c8b8dcee88dd1007bde/ss_f8ec69345a505f27b9a90c8b8dcee88dd1007bde.1920x1080.jpg?t=1789673606",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4701030/c8e5d080a64364c55e3f10f76e0c25cd87b82c51/ss_c8e5d080a64364c55e3f10f76e0c25cd87b82c51.1920x1080.jpg?t=1789673606",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4701030/5a0b85ae67b9cfcd9c0934e24e3ac652e8fef12c/ss_5a0b85ae67b9cfcd9c0934e24e3ac652e8fef12c.1920x1080.jpg?t=1789673606",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4701030/1c6631fc4ff584f60b773dacd43214dc364ac6f4/ss_1c6631fc4ff584f60b773dacd43214dc364ac6f4.1920x1080.jpg?t=1789673606"
+    ],
+    "trailers": [
+      {
+        "name": "Console Kingdom eng",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/4701030/598898652/01eaed6855b62f59d83b31e1b2eb49064ada8291/1780853756/dash_h264.mpd?t=1783006399",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257352814/5013d697c8f51e27e6b3a972e17df4cbcd6e465a/movie_600x337.jpg?t=1783006399"
+      }
+    ]
+  },
+  "genres": [
+    "Casual",
+    "Indie"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+  },
+  "controller_support": null,
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [],
+    "notes": null
+  },
+  "required_age": 0,
+  "dlc_count": 0,
+  "reviews": {
+    "total_reviews": 9,
+    "total_positive": 9,
+    "total_negative": 0,
+    "review_score_desc": "9 user reviews",
+    "sample": [
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 27,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "HunterHell",
+        "reviewer_profile_url": "https://steamcommunity.com/id/HunterHell7/",
+        "text": "A casual strategy game with action choices, in which you need to manage a fantasy world. In this text‑based role‑playing game, you manage state affairs, complete tasks, and make sure your subjects are satisfied so that your reign lasts as long as possible. Each of your decisions entails certain consequences, which will either strengthen your reputation as a wise ruler or lead to your downfall."
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 87,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "sunabouzu",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561198052282507/",
+        "text": "Console Kingdom Come!"
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 104,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "FENRIR",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561198187450361/",
+        "text": "That’s what games used to be like. An interactive book with an RPG element, where you choose the outcome yourself. All the graphics are created in your mind, and that’s more powerful than any lumens, nanites, rays, or DLSS."
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 60,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "NS-17/RGBD/R-18 ?",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561198030948257/",
+        "text": "This is a console-style role-playing game. The game world and its characters are depicted using various symbols. You can choose one of the characters and then make decisions; some options will only be available to specific heroes"
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 18,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "Otashi Rina",
+        "reviewer_profile_url": "https://steamcommunity.com/id/Kotikvalya/",
+        "text": "This is a text‑based quest, executed in the style of a console line. You need to read the text and make decisions based on your choices. There is an RPG component: at the beginning, you need to choose a character with certain parameters, and then play as them."
+      }
+    ]
+  }
+}

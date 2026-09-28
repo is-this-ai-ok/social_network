@@ -1,0 +1,121 @@
+{
+  "steam_id": 4895550,
+  "title": "Ride Up Together",
+  "release_date": "Sep 16, 2026",
+  "developers": [
+    "Necha Games",
+    "Mriya Games"
+  ],
+  "publishers": [
+    "Suber Game Studio"
+  ],
+  "contact": {
+    "support_email": "subergamestudio@gmail.com",
+    "support_url": "https://www.subergamestudio.com",
+    "website": null
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 499,
+    "final_price_usd_cents": 424,
+    "discount_percent": 15,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "Ride, climb, kick, and survive! Ride Up Together is a chaotic 1-8 player online co-op motorcycle climbing game where every jump matters. Climb to the top, sabotage your friends with powerful kicks, survive crazy physics obstacles, and try not to fall all the way back down.",
+    "about": "<h2 class=\"bb_tag\" ><strong>CAN YOU REACH THE TOP... TOGETHER?</strong></h2><p class=\"bb_paragraph\" >Jump on your motorcycle and begin the craziest climb of your life.</p><p class=\"bb_paragraph\" ><strong>Ride Up Together</strong> is a <strong>1-8 player online co-op climbing game</strong> where teamwork, betrayal, and hilarious physics collide. Every ramp, every jump, and every mistake can send you flying back down the mountain.</p><p class=\"bb_paragraph\" >Help your friends reach the top... or kick them off the edge and watch them scream all the way down.</p><p class=\"bb_paragraph\" >Because sometimes the biggest obstacle isn't the map—it's your teammates.</p><h2 class=\"bb_tag\" >CLIMB TOGETHER</h2><p class=\"bb_paragraph\" >Face a massive vertical world inspired by classic climbing games. Master jumps, balance your bike, and carefully conquer challenging obstacles one by one.</p><p class=\"bb_paragraph\" >One bad landing...<br>One missed jump...<br>One wrong decision...</p><p class=\"bb_paragraph\" >...and you'll be starting that section all over again.</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4895550/extras/51120e314be5032b56b42c32729b9ac2.poster.avif?t=1789655416\" width=1120 height=400 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4895550/extras/51120e314be5032b56b42c32729b9ac2.webm?t=1789655416\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4895550/extras/51120e314be5032b56b42c32729b9ac2.mp4?t=1789655416\" type=\"video/mp4\"></video></span></p><h2 class=\"bb_tag\" >KICK YOUR FRIENDS</h2><p class=\"bb_paragraph\" >Who said cooperation had to be fair?</p><p class=\"bb_paragraph\" >Use your powerful kick to knock other players off narrow platforms, interrupt difficult jumps, or get revenge for what they did to you.</p><p class=\"bb_paragraph\" >Every climb quickly turns into complete chaos.</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4895550/extras/aaea85b85dc4c18e9f33fc3545efd177.poster.avif?t=1789655416\" width=1120 height=400 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4895550/extras/aaea85b85dc4c18e9f33fc3545efd177.webm?t=1789655416\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4895550/extras/aaea85b85dc4c18e9f33fc3545efd177.mp4?t=1789655416\" type=\"video/mp4\"></video></span></p><h2 class=\"bb_tag\" >PHYSICS THAT CREATE MEMORIES</h2><p class=\"bb_paragraph\" >Unexpected crashes, impossible saves, lucky recoveries, and hilarious fails happen naturally thanks to the game's physics-driven gameplay.</p><p class=\"bb_paragraph\" >No two climbs ever feel the same.</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4895550/extras/ec18dc0acf211aa1a73b1c1220ee2ddc.poster.avif?t=1789655416\" width=1120 height=400 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4895550/extras/ec18dc0acf211aa1a73b1c1220ee2ddc.webm?t=1789655416\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4895550/extras/ec18dc0acf211aa1a73b1c1220ee2ddc.mp4?t=1789655416\" type=\"video/mp4\"></video></span></p><h2 class=\"bb_tag\" >SURVIVE THE OBSTACLES</h2><p class=\"bb_paragraph\" >The mountain isn't the only thing trying to stop you.</p><p class=\"bb_paragraph\" >Dodge dangerous machinery, moving platforms, giant hammers, crushing objects, spinning hazards, jump pads, and countless environmental traps waiting to throw you back down.</p><p class=\"bb_paragraph\" >Stay focused...<br>Or prepare to fall.</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4895550/extras/c97eb6d5473ec31abb439d2c5dc448fa.poster.avif?t=1789655416\" width=1120 height=400 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4895550/extras/c97eb6d5473ec31abb439d2c5dc448fa.webm?t=1789655416\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4895550/extras/c97eb6d5473ec31abb439d2c5dc448fa.mp4?t=1789655416\" type=\"video/mp4\"></video></span></p><h2 class=\"bb_tag\" >PLAY WITH UP TO 8 PLAYERS</h2><p class=\"bb_paragraph\" >Whether you're working together or constantly sabotaging each other, every session creates unforgettable moments.</p><p class=\"bb_paragraph\" >Perfect for friends who love laughing, trolling, and celebrating impossible victories together.</p>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4895550/d1a01a40786680b15870677ba12daeb4bd85f17f/header.jpg?t=1789655416",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4895550/214b0de779a0718377e6bf1935c580eb72237546/ss_214b0de779a0718377e6bf1935c580eb72237546.1920x1080.jpg?t=1789655416",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4895550/2e9d8f6865158a613393754500b4767a65f5eea5/ss_2e9d8f6865158a613393754500b4767a65f5eea5.1920x1080.jpg?t=1789655416",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4895550/03b726db5a6c94f84377bf5da28d3b57ddf37036/ss_03b726db5a6c94f84377bf5da28d3b57ddf37036.1920x1080.jpg?t=1789655416",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4895550/c772bb51b0e88f732e6c91bf8110d4423f3345d4/ss_c772bb51b0e88f732e6c91bf8110d4423f3345d4.1920x1080.jpg?t=1789655416",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4895550/5bcbd01259ddc52273ee34c30e91569aaba97176/ss_5bcbd01259ddc52273ee34c30e91569aaba97176.1920x1080.jpg?t=1789655416",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4895550/d32021822591149285c376c30c782adc23a66f61/ss_d32021822591149285c376c30c782adc23a66f61.1920x1080.jpg?t=1789655416",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4895550/224bb15f81d835a12f639951b4f82789d8597450/ss_224bb15f81d835a12f639951b4f82789d8597450.1920x1080.jpg?t=1789655416",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4895550/d6758af08d8a12805a0c08510310a64b7386160c/ss_d6758af08d8a12805a0c08510310a64b7386160c.1920x1080.jpg?t=1789655416",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4895550/0fff46d062e7d87ef69a79af23d48d8682c8b692/ss_0fff46d062e7d87ef69a79af23d48d8682c8b692.1920x1080.jpg?t=1789655416",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4895550/59016a926d458ebe7241a2dc3ff0c032731f8e99/ss_59016a926d458ebe7241a2dc3ff0c032731f8e99.1920x1080.jpg?t=1789655416"
+    ],
+    "trailers": [
+      {
+        "name": "Ride Up Together Launch Trailer",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/4895550/1928355660/01c7dc7c03a727aaa3856dd14d80229fa83f73df/1789483940/dash_h264.mpd?t=1789484822",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257425762/13881e50871b1d3fe29e71bf90cfd77d97881662/movie_600x337.jpg?t=1789484822"
+      }
+    ]
+  },
+  "genres": [
+    "Action",
+    "Indie"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": true,
+    "linux": false
+  },
+  "controller_support": "full",
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [],
+    "notes": null
+  },
+  "required_age": 0,
+  "dlc_count": 1,
+  "reviews": {
+    "total_reviews": 5,
+    "total_positive": 5,
+    "total_negative": 0,
+    "review_score_desc": "5 user reviews",
+    "sample": [
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 125,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "santidoof",
+        "reviewer_profile_url": "https://steamcommunity.com/id/santidoof_/",
+        "text": "it was fun, i hated it"
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 86,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "cet",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561199081495861/",
+        "text": "This game is pure chaos with friends. Trying to make a difficult jump is already stressful enough, then someone kicks you off the edge and suddenly everyone is yelling. The physics make the fails way funnier than they should be. Definitely one of those games that’s best played with a group"
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 120,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "Wbck",
+        "reviewer_profile_url": "https://steamcommunity.com/id/wbck/",
+        "text": "Gear up.\nClimb.\nFall.\nClimb.\nHit a ball. Fall.\nRage.\nRepeat.\n\n10/10"
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 99,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "taleofluthien",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561199245845352/",
+        "text": "I had a really fun and frustrating time with my friends. It was a lot of fun."
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 39,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "bgynwa2013",
+        "reviewer_profile_url": "https://steamcommunity.com/id/yarenshn946/",
+        "text": "I played the demo before and to be honest I was looking forward to play full version... I loved the way how other levels is designed. I played with other 6 friends and it was so challenging"
+      }
+    ]
+  }
+}

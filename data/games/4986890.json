@@ -1,0 +1,123 @@
+{
+  "steam_id": 4986890,
+  "title": "Old Market Restored",
+  "release_date": "Sep 16, 2026",
+  "developers": [
+    "Alcedo Games"
+  ],
+  "publishers": [
+    "Alcedo Games",
+    "Gamersky Games"
+  ],
+  "contact": {
+    "support_email": "info@alcedogames.com",
+    "support_url": "alcedogames.com",
+    "website": "https://alcedogames.com"
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 499,
+    "final_price_usd_cents": 424,
+    "discount_percent": 15,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "Replace the misplaced products with your friends and step back into the Old Market universe and take control of the mess before the doors open.",
+    "about": "<p class=\"bb_paragraph\" ><strong>From the developers of Old Market Simulator comes a satisfying market-cleanup game where every item belongs somewhere. Search the market for misplaced products, return them to their correct crates, shelves, and stands. Earn reputation by placing products correctly and spend your reputation to unlock helpful skills and upgrades that make restoring your market faster and easier.</strong></p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4986890/extras/7cc4d6fe63078a6c11418cb5502f2ef6.avif?t=1789963346\" width=800 height=450 /></span><strong></strong></p><p class=\"bb_paragraph\" >Your market has been left in complete disarray by an employee whose wages you could not afford to pay. Now it is up to you to bring the market back to its former glory. Look carefully for products hidden beneath stands, behind counters, stuck on the stairs, or scattered anywhere throughout the market. Pick them up, figure out where they belong, and gradually transform the market from a total mess into a clean, organized, ready-to-open business.</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4986890/extras/ac4cf3746c68e3e25ca1505c9b5223e1.avif?t=1789963346\" width=800 height=450 /></span></p><p class=\"bb_paragraph\" >Play alone or work together with friends as you search every corner, organize every shelf, and clean up every last misplaced item. </p><p class=\"bb_paragraph\" >No pressure of running a market, just the pure, deeply satisfying joy of turning an absolute disaster into a flawless market that is ready to welcome customers.</p>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4986890/b4ba3b40e3f4edb238ccc14d14658a38dfbba463/header.jpg?t=1789963346",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4986890/1190834acde909abca95a3f7d51b15135398482c/ss_1190834acde909abca95a3f7d51b15135398482c.1920x1080.jpg?t=1789963346",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4986890/860025ae729885cc798c35c16985dbc03304961c/ss_860025ae729885cc798c35c16985dbc03304961c.1920x1080.jpg?t=1789963346",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4986890/1d528502e4e44e7a0e66c7c565c5d861efa0cea9/ss_1d528502e4e44e7a0e66c7c565c5d861efa0cea9.1920x1080.jpg?t=1789963346",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4986890/4ab617a13c1be9d05e5dde0654f65b294a0516ab/ss_4ab617a13c1be9d05e5dde0654f65b294a0516ab.1920x1080.jpg?t=1789963346",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4986890/8ee2e7f90b39757510cef5395c1566015874cb75/ss_8ee2e7f90b39757510cef5395c1566015874cb75.1920x1080.jpg?t=1789963346",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4986890/4a202a613d4b252e09ab22f4d6c56130ed2cd30a/ss_4a202a613d4b252e09ab22f4d6c56130ed2cd30a.1920x1080.jpg?t=1789963346",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4986890/41402c64798ecce7d400887f53a16689690093a5/ss_41402c64798ecce7d400887f53a16689690093a5.1920x1080.jpg?t=1789963346",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4986890/5ba654cb4210c282ca4088864678188f58203dac/ss_5ba654cb4210c282ca4088864678188f58203dac.1920x1080.jpg?t=1789963346",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4986890/0ad46ec170598f0962974f7fe0aa52989b9ef219/ss_0ad46ec170598f0962974f7fe0aa52989b9ef219.1920x1080.jpg?t=1789963346",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4986890/7e36cf93fb835e833e3112b7f61f4ddcb285bc42/ss_7e36cf93fb835e833e3112b7f61f4ddcb285bc42.1920x1080.jpg?t=1789963346",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4986890/5535e653a24c2a7fb7929e573890f66e359166ad/ss_5535e653a24c2a7fb7929e573890f66e359166ad.1920x1080.jpg?t=1789963346",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4986890/04d5cdccca891d01a2ef397ac1d4629ced33fdeb/ss_04d5cdccca891d01a2ef397ac1d4629ced33fdeb.1920x1080.jpg?t=1789963346"
+    ],
+    "trailers": [
+      {
+        "name": "Teaser",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/4986890/1375760705/cdda63b2a9b5a20167752d7d44d98b07f0e49db3/1784811648/dash_h264.mpd?t=1789557151",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257383192/79658dd4a48048003fe997d3ac993557439aa8e1/movie_600x337.jpg?t=1789557151"
+      }
+    ]
+  },
+  "genres": [
+    "Casual",
+    "Indie"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+  },
+  "controller_support": "full",
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [],
+    "notes": null
+  },
+  "required_age": 0,
+  "dlc_count": 0,
+  "reviews": {
+    "total_reviews": 11,
+    "total_positive": 9,
+    "total_negative": 2,
+    "review_score_desc": "Positive",
+    "sample": [
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 837,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "xxadonisxx",
+        "reviewer_profile_url": "https://steamcommunity.com/id/xxadonisxx/",
+        "text": "Old Market Restored turns the simple act of cleaning up a disastrous marketplace into a relaxed game of observation, organization, and steady progression. Developed by Alcedo Games and published by Alcedo Games and Gamersky Games, it uses the setting of Old Market Simulator but shifts attention away from managing customers and finances. Instead, the entire experience revolves around restoring order to a market where merchandise has been scattered across practically every available space.\n\nThe setup is deliberately lighthearted. After an employee leaves the market in complete disorder, products can be found on floors, around counters, beneath stands, along stairways, and in other unexpected locations. Your job is to explore the building, collect these misplaced goods, and figure out where each item belongs. What sounds like a basic cleanup task quickly becomes a mixture of organization and hidden-object hunting, especially when only a handful of difficult-to-find products remain.\n\nMuch of the satisfaction comes from seeing the environment visibly improve as you work. Every item returned to its proper crate, shelf, or display removes another piece of clutter, gradually transforming an overwhelming mess into an organized marketplace. There is no need to constantly worry about serving customers or maximizing profits, so the experience feels much calmer than a traditional shop-management simulator. Players who enjoy completing checklists or bringing order to chaotic virtual spaces should find the basic gameplay loop particularly appealing.\n\nRestoring products also rewards reputation, providing progression beyond simply finishing the cleanup. Reputation can be invested into skills and upgrades that improve your ability to complete tasks efficiently. This helps prevent the experience from feeling entirely static because your character becomes more capable as the market improves. The progression is intentionally straightforward rather than deeply strategic, but it gives players an additional incentive to continue searching for every misplaced item.\n\nExploration is more important than it initially appears. Products can be concealed in awkward or easily overlooked locations, encouraging players to examine the market carefully rather than simply grabbing everything visible in the main aisles. Finding that final missing object can become its own small puzzle. This approach adds a scavenger-hunt element that works well with the otherwise relaxing pace, although players who dislike repeatedly searching familiar environments may find the later stages more tedious than satisfying.\n\nThe inclusion of online cooperative play gives the concept considerably more flexibility. A solo session can feel almost therapeutic, allowing one player to methodically clean and organize without pressure. With friends, the same environment becomes a cooperative search where everyone can cover different sections and collectively restore the market. Since the mechanics are easy to understand, it also works as an accessible multiplayer game that does not demand competitive skill or complicated coordination.\n\nIts colorful presentation fits the casual nature of the gameplay. Products and market fixtures are visually distinct enough to make sorting understandable, while the gradual transition from cluttered spaces to neatly arranged displays provides an effective sense of accomplishment. The game does not need elaborate visual effects to communicate progress because the changing condition of the market itself becomes the reward. Full controller support is another welcome feature for players who prefer a more relaxed control setup.\n\nThe biggest consideration is that Old Market Restored deliberately concentrates on a narrow gameplay concept. Anyone expecting extensive store management, detailed economics, customer interactions, or a full business simulation may find it much simpler than anticipated. Searching for objects and returning them to their designated locations naturally involves repetition. Its appeal therefore depends heavily on whether organizing, tidying, collecting, and completing environments feels satisfying to you. For the right audience, that simplicity is relaxing rather than restrictive.\n\nSteam Deck compatibility is currently best regarded as unverified unless Valve provides an official compatibility rating. The presence of full controller support is encouraging for handheld controls, but that alone does not guarantee flawless Steam Deck performance, interface readability, or compatibility. Players purchasing specifically for Steam Deck should therefore approach it as an unverified title rather than assuming full support.\n\nOverall, Old Market Restored is a pleasantly focused cleanup game that understands the satisfaction of turning chaos into order. The combination of object hunting, organization, reputation-based upgrades, solo play, and online cooperation gives its uncomplicated premise enough structure to remain engaging. It is unlikely to satisfy players looking for a deep market-management simulation, but those who enjoy cozy cleaning games and methodical completion can find plenty of satisfaction in watching the marketplace slowly return to perfect condition.\n\nRating: 7/10"
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 509,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "buzz1974",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561198224252200/",
+        "text": "Is a very good game very cozy and relaxed. Really enjoyed the time playing would recommend people give it a go. Thank you Devs."
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 518,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "alexx",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561198330344376/",
+        "text": "Finished two runs (one blind and one without skills for the achievement) and I'm loving it so far, I plan to go for the 100%. I hope we get more maps based on the other Old Market Simulator maps and considering there's a map selection screen I hope that will be the case. Even without that I'm really satisfied with the game, I feel like I got my money's worth already and I still plan to play it more."
+      },
+      {
+        "voted_up": false,
+        "playtime_at_review_minutes": 269,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "[Asgard] Thor",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561197978232684/",
+        "text": "I wouldn't recommend this one for people interested in the clean and sorts. The graphic style is ugly, the shop feels slapped together, it's the same upgrades and abilities as other games but there's no real indicator on when the ability is going to be ready or is ready. You look out of the shops windows and it looks like it's in the rooftops of a city so it's like how the hell do people get up there? You also go upstairs to go downstairs to the \"cellar\", in this rooftop shop, makes no sense. Also like 75% of the stock goes down there. Feels lazy."
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 187,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "VortexCombat",
+        "reviewer_profile_url": "https://steamcommunity.com/id/vortexcombat/",
+        "text": "Cleaning my room is easier.\nAbsolute masterpiece if you are looking for a cozy game to relax and spend your free time."
+      }
+    ]
+  }
+}

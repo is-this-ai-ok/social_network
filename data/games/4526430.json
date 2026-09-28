@@ -1,0 +1,81 @@
+{
+  "steam_id": 4526430,
+  "title": "Fault Lines",
+  "release_date": "Sep 13, 2026",
+  "developers": [
+    "Andreas Müller"
+  ],
+  "publishers": [
+    "Andreas Müller"
+  ],
+  "contact": {
+    "support_email": "info@faultlines-game.com",
+    "support_url": null,
+    "website": "https://mein.online-impressum.de/faultlines-game/"
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 399,
+    "final_price_usd_cents": 399,
+    "discount_percent": 0,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "Geopolitics doesn't have to be complex. In this casual strategy game, you take control of one of four great powers and try to expand your influence across the globe. But beware: if you're too reckless, the game ends faster than you think...",
+    "about": "<p class=\"bb_paragraph\" >FAULT LINES is a casual geopolitical strategy game — easy to pick up, yet with real depth. A full game fits comfortably into an evening.</p><p class=\"bb_paragraph\" >No armies march across the map, no cities burn. The battle for influence and prestige is fought through diplomacy, aid packages, backroom deals, and the occasional well-timed coup.</p><p class=\"bb_paragraph\" >You take control of one of four superpowers: the United States, Russia, China, or the European Union. Each starts with its own sphere of influence and its own character. The USA is the assertive defender of the liberal world order. Russia is the nuclear great power that relentlessly pressures its neighbors. China is the patient economic colossus — victorious without having to fight. The EU projects soft power into a rules-based world whose grip it is slowly losing. Choose your side and leave your mark.</p><p class=\"bb_paragraph\" >Alongside the race for prestige, you must keep an eye on global tensions. Every aggressive action you take — military aid, coups, destabilization, or sanctions — drives global tensions higher. Tensions ease slowly between turns and can be reduced through summits, but if tensions reach 100%, the game ends immediately in nuclear catastrophe and everyone loses.</p><p class=\"bb_paragraph\" >On top of that, global crises and events demand your response, while your rivals push their own agendas to gain influence and prestige.</p><p class=\"bb_paragraph\" >Can you lead the world without driving it into the abyss?</p>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4526430/077a5f97f04ccb362d056672276b3c77a8b6a859/header.jpg?t=1789290533",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4526430/7a452369d60886bf766efc22eedc866a0fedf8e8/ss_7a452369d60886bf766efc22eedc866a0fedf8e8.1920x1080.jpg?t=1789290533",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4526430/0abdcc80a760215ee7bc6935cadba8d5e6dc1c9b/ss_0abdcc80a760215ee7bc6935cadba8d5e6dc1c9b.1920x1080.jpg?t=1789290533",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4526430/a2d4be029a9289a77f9177bd940ff91d641a17f7/ss_a2d4be029a9289a77f9177bd940ff91d641a17f7.1920x1080.jpg?t=1789290533",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4526430/36e81d1894551b74fb3ea5f4ed941a96f658b3db/ss_36e81d1894551b74fb3ea5f4ed941a96f658b3db.1920x1080.jpg?t=1789290533",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4526430/e46a0ef98147ae9e150d8893cd6b2108991ee6d1/ss_e46a0ef98147ae9e150d8893cd6b2108991ee6d1.1920x1080.jpg?t=1789290533",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4526430/d4ad8ec902200e0a35e59f7db769f6bd85678c36/ss_d4ad8ec902200e0a35e59f7db769f6bd85678c36.1920x1080.jpg?t=1789290533",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4526430/8f3c5b8b4a2c2ee1a6995da44a6987fe5bbdc697/ss_8f3c5b8b4a2c2ee1a6995da44a6987fe5bbdc697.1920x1080.jpg?t=1789290533",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4526430/a796e965f30d23dcad884735db2eb30dd730a319/ss_a796e965f30d23dcad884735db2eb30dd730a319.1920x1080.jpg?t=1789290533"
+    ],
+    "trailers": [
+      {
+        "name": "FaultLines Trailer",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/4526430/832979641/6f4f5022b72a137f2e20d526c0750377451aef2c/1788190198/dash_h264.mpd?t=1788190522",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257413728/fc913ca4b5a590896c8ebf8c0535f56971e8a041/movie_600x337.jpg?t=1788190522"
+      }
+    ]
+  },
+  "genres": [
+    "Strategy"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": true
+  },
+  "controller_support": null,
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [],
+    "notes": null
+  },
+  "required_age": 0,
+  "dlc_count": 0,
+  "reviews": {
+    "total_reviews": 1,
+    "total_positive": 1,
+    "total_negative": 0,
+    "review_score_desc": "1 user reviews",
+    "sample": [
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 799,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "BALLS of WRATH",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561198159224661/",
+        "text": "I really like this game. You can play as one of 4 powers. You compete with the other 3 powers for influence which gives you prestige. The idea of the game is to influence proxy countries through different means: diplomacy, economic aid, or military aid. Conversely, if there is a country that a rival has a lot of influence on that you want, then you need to subvert their influence through sanctions or even trying to destabilize the country and form a support a cous. Mind you everything you do other than straight up diplomacy will raise the tension meter at the top. Once it goes to 100% its defcon 3 you essentially lose the game because its nuclear war lol\n\nIt is a fun, simple to learn game that takes about 10 minutes to figure it out. I did lose the first two times I played. Once as USA, once as the EU. I'm currently winning as China right now Simply because I have a better strategy. watch the influence map and try to get your target countries  to green for you. Also watch the weight map which can help you identify targets, as influence over some countries is worth more than others. ALSO you can influence the countries effectively  under your control through various options. NOTE summits will lower tension HOWEVER just because you call for a summit does NOT mean other countries will accept, so you may lose 15 action points which sucks for you. \n\nGood little game and at 3.99 it is for me TOTALLY WORTH IT. Its not grand strategy (think Paradox). Its fun, easy to play, quick game, strategy."
+      }
+    ]
+  }
+}

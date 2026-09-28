@@ -1,0 +1,87 @@
+{
+  "steam_id": 4699670,
+  "title": "Of Nooks and Nonsense: A Pirate Hidden Object Game",
+  "release_date": "Sep 14, 2026",
+  "developers": [
+    "Weird Pumpkins Studios"
+  ],
+  "publishers": [
+    "Weird Pumpkins Studios"
+  ],
+  "contact": {
+    "support_email": "patrick@weirdpumpkins.com",
+    "support_url": null,
+    "website": null
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 199,
+    "final_price_usd_cents": 199,
+    "discount_percent": 0,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "Rrrr! The wonderful world Of Nooks and Nonsense is launching with PIRATES! Just past the seven seas is another less popular and more strange sea. Pirate hovels, mermaids, volcanoes and a whole lot of hidden objects in this hand drawn world. Come and prove your finding abilities. See you at sea.",
+    "about": "<h2 class=\"bb_tag\" >Ahoy! The siren calls! The sea winds blow! And at least one pirate is enjoying ice cream. </h2><p class=\"bb_paragraph\" >In<strong> Of Nooks and Nonsense: A Pirate Hidden Object Game</strong>, you explore a moment in chaos and calamity out on the seas. And through the haze of hand drawn art and delightful music you are tasked with finding 100 things. They are out there. Its up to you to find them.</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4699670/extras/74974e428f9690b3a93f2f6aeeed639d.avif?t=1789397705\" data-big-src=https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4699670/extras_big/74974e428f9690b3a93f2f6aeeed639d.webp?t=1789397705 width=1560 height=878 /></span></p><p class=\"bb_paragraph\" >This is the first in a new series of games that mean to offer you <strong>hand drawn hidden object scenes</strong>. Every scene is lovingly drawn by Patrick (Weird Pumpkins Studios) and contains <strong>100 unique objects to find</strong>. There is also <strong>original music</strong> by DJKennethA to make your time searching that much more cozy.</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4699670/extras/35b7da81da825efae7b54d90acece1d6.avif?t=1789397705\" width=1460 height=674 /></span></p><p class=\"bb_paragraph\" ><strong>Shiver your timbers</strong> and come explore the seas!</p>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4699670/f89415547ccd8ace60cacb1ff718633c130d840f/header.jpg?t=1789397705",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4699670/24282b23a17ebbc43e06a6d16c077f0cada970fa/ss_24282b23a17ebbc43e06a6d16c077f0cada970fa.1920x1080.jpg?t=1789397705",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4699670/ca034540a724f7c38e6d53c23eab384e907dc776/ss_ca034540a724f7c38e6d53c23eab384e907dc776.1920x1080.jpg?t=1789397705",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4699670/d29ce6e5d028d7e99230363524827e709e87cf3f/ss_d29ce6e5d028d7e99230363524827e709e87cf3f.1920x1080.jpg?t=1789397705",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4699670/0c739631634b8a47c5a605025f5563a5ab9d83fc/ss_0c739631634b8a47c5a605025f5563a5ab9d83fc.1920x1080.jpg?t=1789397705",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4699670/4263eb15ae71ba5253ae3b6d5eb1df86f9273d89/ss_4263eb15ae71ba5253ae3b6d5eb1df86f9273d89.1920x1080.jpg?t=1789397705"
+    ],
+    "trailers": [
+      {
+        "name": "Announcement Trailer",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/4699670/1756114699/698bf349bec82fc1f1a296c429b4a83a8ccc1b96/1787605878/dash_h264.mpd?t=1787606119",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257407602/c7ec037a3897c4cc53018ffc42d79dbf21adbca1/movie_600x337.jpg?t=1787606119"
+      }
+    ]
+  },
+  "genres": [
+    "Casual"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+  },
+  "controller_support": null,
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [],
+    "notes": null
+  },
+  "required_age": 0,
+  "dlc_count": 0,
+  "reviews": {
+    "total_reviews": 2,
+    "total_positive": 2,
+    "total_negative": 0,
+    "review_score_desc": "2 user reviews",
+    "sample": [
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 30,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "mndlika",
+        "reviewer_profile_url": "https://steamcommunity.com/id/mndlika/",
+        "text": "Pretty interesting game, lots of objects to find and curious things happening in the background. My only complaint is the size of the reference objects, that it is pretty small and hard to figure it out. Overall, really liked the idea of unlocking sets of things to find and it was enjoyable."
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 37,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "Sosich",
+        "reviewer_profile_url": "https://steamcommunity.com/id/sosich24/",
+        "text": "A standard entry in the casual hidden object genre that offers a few minutes of enjoyable fun. There is only one scene, but it is a fairly large one, and the powerful zoom allows you to explore it in considerable detail. This is particularly useful because many of the objects you need to find are quite small, such as a key, bottle, clock, or other items that are nearly impossible to spot when viewing the scene from a distance.\n\nYour goal is to find one hundred unique objects, divided into five sets of twenty. Only the first two sets are unlocked at the beginning, while the remaining sets gradually become available as you find enough objects. An important detail is that a set must be unlocked before its objects can be counted. Even if you correctly identify an object from a locked set and click on it, it will not register until that set becomes available.\n\nThe objects you need to find are displayed on cards at the bottom of the screen. Clicking one enlarges it on the left side, which also gives you access to a hint. Rather than revealing the exact location or highlighting the object with a circle, the hint simply gives you a word or two describing something nearby. For example, selecting the razor blade provides a hint about a wall, while the comb gives you a clue about hairless skulls.\n\nOverall, it is a simple and straightforward hidden object game with a single detailed scene, a useful zoom function, and a somewhat unusual hint system that provides just enough assistance without making the search completely effortless."
+      }
+    ]
+  }
+}

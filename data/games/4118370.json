@@ -1,0 +1,122 @@
+{
+  "steam_id": 4118370,
+  "title": "100 Tavern Cats",
+  "release_date": "Sep 11, 2026",
+  "developers": [
+    "100 Cozy Games",
+    "Cats"
+  ],
+  "publishers": [
+    "100 Cozy Games",
+    "Cats"
+  ],
+  "contact": {
+    "support_email": "100cozygames@gmail.com",
+    "support_url": null,
+    "website": null
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 199,
+    "final_price_usd_cents": 179,
+    "discount_percent": 10,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "🐾 Join the cutest adventure in themed locations full of cats! 😻 Explore the charming hand-drawn artwork of special places and try to find 100 adorable cats hidden throughout the game. 🐈🕵️‍♂️ Can you find them all? 🕵️‍♂️🐈",
+    "about": "<table><tr><th><h2 class=\"bb_tag\" >🐾 WELCOME TO ANOTHER ONE OF 100 CATS SERIES GAME 🐈</h2>Join the cutest adventure in the world full of cats! Explore the charming hand-drawn artwork of special themed locations as you embark on a quest to find 100 adorable cats hidden throughout the game.<br>Test your attention and observation skills in this cozy and delightful hidden object game. <br>Each cat is more charming than the last, and every discovery brings a smile to your face.<h2 class=\"bb_tag\" >🐈🕵️‍♂️ Can you find them all? 🕵️‍♂️🐈</h2><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4118370/extras/600x200.png?t=1789140741\" /></span><h2 class=\"bb_tag\" >Key Features</h2></th></tr></table><ul class=\"bb_ul\"><li>🎮 1 Level<br></li><li>🐈 100 Hidden Cats<br></li><li>🎵 Awesome Soundtrack<br></li><li>🎨 High Quality Resolution Artworks<br></li><li>🌗 Brightness Settings<br></li><li>💾 Progress Saves<br></li><li>🔍 Zoom<br></li><li>😺 Real Meow Sounds!<br></li><li>💥 Combo Counter!<br></li><li>💡 Tips<br></li><li>🌐 No Text</li></ul>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4118370/2efeef680aab2caa4a5b489597e27570cd147b19/header.jpg?t=1789140741",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4118370/a81b692376aa7a448adede3bec3fe531a0df7e21/ss_a81b692376aa7a448adede3bec3fe531a0df7e21.1920x1080.jpg?t=1789140741",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4118370/6c1d3236b0bb4cde297c9bba516c6dc7199564c9/ss_6c1d3236b0bb4cde297c9bba516c6dc7199564c9.1920x1080.jpg?t=1789140741",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4118370/7262869223b56b20f8b5c5d4d501adbe1febee8e/ss_7262869223b56b20f8b5c5d4d501adbe1febee8e.1920x1080.jpg?t=1789140741",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4118370/0682a5b1ba89dbadbc26cf208f8496420863a964/ss_0682a5b1ba89dbadbc26cf208f8496420863a964.1920x1080.jpg?t=1789140741",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4118370/9daf29c1acabae027e3466f3a6d9a79354cfa45c/ss_9daf29c1acabae027e3466f3a6d9a79354cfa45c.1920x1080.jpg?t=1789140741",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4118370/c8e9856cf4becfeea7d45b089408b85294088fa9/ss_c8e9856cf4becfeea7d45b089408b85294088fa9.1920x1080.jpg?t=1789140741",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4118370/570785466fade963576fa0ce433ddca564935129/ss_570785466fade963576fa0ce433ddca564935129.1920x1080.jpg?t=1789140741",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4118370/4cd20f97dadc531d54b1b1bdf5bc3dce4b9d4309/ss_4cd20f97dadc531d54b1b1bdf5bc3dce4b9d4309.1920x1080.jpg?t=1789140741",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4118370/ff27274980605bffe80e945b0534a3c355546b07/ss_ff27274980605bffe80e945b0534a3c355546b07.1920x1080.jpg?t=1789140741",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4118370/80b197a945b165cf3e80c73af0560dc4f6e4d3e0/ss_80b197a945b165cf3e80c73af0560dc4f6e4d3e0.1920x1080.jpg?t=1789140741"
+    ],
+    "trailers": [
+      {
+        "name": "Gameplay",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/4118370/996216012/c6589173ac4b24224a1ac043a4574f45b746381d/1769841543/dash_h264.mpd?t=1769841933",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257226549/7df15fde18e251e42f987989e88bf6a89e338839/movie_600x337.jpg?t=1769841933"
+      }
+    ]
+  },
+  "genres": [
+    "Casual",
+    "Indie"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+  },
+  "controller_support": null,
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [],
+    "notes": null
+  },
+  "required_age": 0,
+  "dlc_count": 2,
+  "reviews": {
+    "total_reviews": 5,
+    "total_positive": 5,
+    "total_negative": 0,
+    "review_score_desc": "5 user reviews",
+    "sample": [
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 93,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "The Grumpy Monkey",
+        "reviewer_profile_url": "https://steamcommunity.com/id/thegrumpymonkey/",
+        "text": "My first “find 100 things” game, and apparently all it took to lure me in was a medieval tavern full of cats. It was a fun, relaxing little hour of hunting through some charming artwork, although a few of these cats are hidden with what I can only assume was genuine malice. Being able to switch between monochrome and color was surprisingly helpful, and yes, I finally surrendered my dignity and used the hint feature for the last four. Even WITH the hints, I was staring directly at a couple of them wondering how a small area could be both outlined and still apparently invisible. For about an hour of entertainment, it was easily worth the buck I paid. Cute. Simple. Surprisingly fun and devious, and now I’m slightly concerned I may have discovered a new genre to lose money to. 😸"
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 33,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "its[A]ceFace",
+        "reviewer_profile_url": "https://steamcommunity.com/id/itsAceFace/",
+        "text": "Another cute 100 Cats game! \nOnly complaint was that the game made my mouse act a little weird; mouse would wiggle and move around a little while the game was open and stopped as soon as the game was closed. Not sure if that was intentional (what with the tavern theme) or what caused it, but it just made moving around the screen and clicking on the cats slightly tedious, but you better bet I still found them all!"
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 41,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "Matik",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561198018705831/",
+        "text": "Good cats game!"
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 20,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "Clarice07",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561199575047072/",
+        "text": "An enjoyable hidden picture game. The picture is a bit dark making it a bit harder to find some of the cats but that made it more fun. The music was fun and upbeat. It really fit the theme of the game."
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 15,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "tomibb",
+        "reviewer_profile_url": "https://steamcommunity.com/id/thommasbb/",
+        "text": "[h3] [b] 100 TAVERN CATS [/b] [/h3]\n\n100 Tavern Cats is a relaxing hidden object game that offers a very positive experience. It is not a game where you need to overthink or solve complicated challenges; instead, you can simply enjoy searching for the hidden cats and decompress after a long day. Some cats are cleverly hidden, making the discovery process enjoyable, while the hint system is there to help whenever you cannot find one. The artwork and music fits together nicely and create a cozy atmosphere. Overall, it is a charming and calming game that offers a pleasant way to relax.\n\nPS In case you are still missing some cats, just take a look at my guide. :)\n\nGL & HF :)"
+      }
+    ]
+  }
+}

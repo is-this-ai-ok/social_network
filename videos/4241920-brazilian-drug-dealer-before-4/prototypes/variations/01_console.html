@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>01 Dev Console — 4241920</title>
+<link rel="stylesheet" href="deck.css">
+<style>
+  /* Quake-style drop-down console over a frozen game frame. One font, two colours, no effects. */
+  #stage {
+    --tan: #e6dcc0;
+    --dim: #9a8f76;
+    --amber: #d9a441;
+    --mono: Menlo, Monaco, "Courier New", monospace;
+    font-family: var(--mono);
+  }
+
+  .freeze { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; filter: brightness(.5) saturate(.7); }
+
+  .console {
+    position: absolute; left: 0; right: 0; top: 0; height: 60%;
+    padding: 6cqw 5cqw 7cqw; box-sizing: border-box;
+    display: flex; flex-direction: column; justify-content: flex-end;
+    background:
+      repeating-linear-gradient(to bottom, rgba(255, 255, 255, .018) 0 2px, transparent 2px 4px),
+      linear-gradient(#281c12, #150f0a);
+    border-bottom: .5cqw solid var(--amber);
+    box-shadow: 0 1.5cqw 5cqw rgba(0, 0, 0, .65);
+    color: var(--tan); font-size: 4.4cqw; line-height: 1.5;
+  }
+  .console .ver { position: absolute; right: 4cqw; bottom: 1.8cqw; font-size: 2.8cqw; color: var(--amber); letter-spacing: .05em; }
+  .console .step:not(.on) { display: none; }
+  .scene.play .console { animation: drop .22s linear both; }
+
+  .cmd::before { content: "] "; color: var(--amber); }
+  .out { color: var(--dim); }
+  .hl { color: #fff; }
+  .money { color: var(--amber); }
+  .prompt::before { content: "] "; color: var(--amber); }
+  .cursor { display: inline-block; width: .6em; height: 1.05em; vertical-align: -.15em; background: var(--tan); animation: blink 1s steps(1) infinite; }
+
+  /* Typing: each character of a .cmd appears 38ms after the last; its output lines wait for --d. */
+  .step.on .cmd .ch { animation: appear 1ms calc(var(--i) * 38ms) both; }
+  .step.on .out { animation: appear 1ms var(--d, .5s) both; }
+
+  /* Trailer: console snaps shut, captions print like in-game pickup messages in the top letterbox. */
+  .scene.clip.play .console { animation: rise .22s linear both; }
+  .clip .console > * { display: none; }
+  .notify {
+    position: absolute; left: 6cqw; right: 6cqw; top: 9cqh;
+    font-size: 5.2cqw; line-height: 1.45; color: #fff; text-shadow: .35cqw .35cqw 0 #000;
+  }
+  .notify .on .ch { animation: appear 1ms calc(var(--i) * 18ms) both; }
+
+  @keyframes drop { from { transform: translateY(-100%); } }
+  @keyframes rise { to { transform: translateY(-100%); } }
+  @keyframes appear { from { visibility: hidden; } to { visibility: visible; } }
+  @keyframes blink { 50% { visibility: hidden; } }
+</style>
+</head>
+<body>
+<div id="stage">
+
+  <!-- INTRO — "You've got $5 a month for games." / "And this fiver just dropped." -->
+  <section class="scene" id="intro">
+    <video class="freeze" src="../../trailer.mp4#t=45" muted preload="auto"></video>
+    <div class="console">
+      <div class="out">Fiver Engine v5.00 — Sep 2026</div>
+      <div class="out">&nbsp;</div>
+      <div class="step">
+        <div class="cmd" data-split>budget</div>
+        <div class="out" style="--d: .45s">"budget" is "<span class="money">5.00</span>" per month</div>
+      </div>
+      <div class="step">
+        <div class="cmd" data-split>new_releases --under 5</div>
+        <div class="out" style="--d: 1s">1 match. just dropped.</div>
+        <div class="out hl" style="--d: 1.25s">&gt; Brazilian Drug Dealer Before 4</div>
+      </div>
+      <div class="prompt"><span class="cursor"></span></div>
+      <div class="ver">fiver v5.00</div>
+    </div>
+  </section>
+
+  <!-- TRAILER — PLACEHOLDER captions: swap in your own lines + timings (seconds from clip start). -->
+  <section class="scene clip" id="trailer">
+    <video id="video" src="../../trailer.mp4" preload="auto" playsinline></video>
+    <div class="console"></div>
+    <div class="notify">
+      <div data-at="0.3" data-split>Quake-engine boomer shooter.</div>
+      <div data-at="3.3" data-split>Movement: "really well balanced."</div>
+      <div data-at="6.6" data-split>24 hrs logged on launch day.</div>
+    </div>
+  </section>
+
+  <!-- OUTRO — "Go to Steam. Search '…'. Wishlist it, cart it, and for $4.49 buy it." -->
+  <section class="scene" id="outro">
+    <video class="freeze" src="../../trailer.mp4#t=19.9" muted preload="auto"></video>
+    <div class="console">
+      <div class="step">
+        <div class="cmd" data-split>open steam</div>
+        <div class="out" style="--d: .5s">store.steampowered.com ... ok</div>
+      </div>
+      <div class="step">
+        <div class="cmd" data-split>search "Brazilian Drug Dealer Before 4"</div>
+        <div class="out" style="--d: 1.6s">1 result.</div>
+      </div>
+      <div class="step">
+        <div class="cmd" data-split>wishlist</div>
+        <div class="out" style="--d: .4s">added to wishlist.</div>
+      </div>
+      <div class="step">
+        <div class="cmd" data-split>cart</div>
+        <div class="out" style="--d: .3s">added to cart.</div>
+      </div>
+      <div class="step">
+        <div class="cmd" data-split>buy</div>
+        <div class="out" style="--d: .3s">charged <span class="money">$4.49</span>. budget remaining: <span class="money">$0.51</span></div>
+      </div>
+      <div class="prompt"><span class="cursor"></span></div>
+      <div class="ver">fiver v5.00</div>
+    </div>
+  </section>
+
+</div>
+<script src="deck.js"></script>
+</body>
+</html>

@@ -1,0 +1,91 @@
+{
+  "steam_id": 5131340,
+  "title": "Crack Smoking Simulator",
+  "release_date": "Sep 10, 2026",
+  "developers": [
+    "ArgentCombine Games"
+  ],
+  "publishers": [
+    "ArgentCombine Games"
+  ],
+  "contact": {
+    "support_email": null,
+    "support_url": "https://www.reddit.com/r/ArgentCmbnGames/",
+    "website": null
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 499,
+    "final_price_usd_cents": 499,
+    "discount_percent": 0,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "Crack Smoking Simulator is a game where you can simulate smoking crack. A silly retro-styled point-and-click game with one goal - smoke as much crack as you want.",
+    "about": "<p class=\"bb_paragraph\" ><strong>Crack Smoking Simulator</strong> is a retro-style point-and-click game where you don't just simulate smoking crack, you discover weird and wonderful ways to fund your debilitating drug habit.</p><p class=\"bb_paragraph\" >Your 6 locations each offer new and unique ways to earn money or restore health after relentless days of tooting on your crack pipe, robbing the local community, and making questionable choices at the casino. Don't be fooled, the law is still enforced, push your luck and you will face the consequences!</p><p class=\"bb_paragraph\" >But consequences mean nothing when you're addicted to crack! You will do anything for that sweet sweet nectar. Are you the kind of person who spends every penny on regular crack, or can you resist instant gratification and save your hard earned cash for potentially the most sublime substance known to man?</p><p class=\"bb_paragraph\" >The choice is yours. Risk it all in this first-of-its-kind crack smoking adventure.</p><p class=\"bb_paragraph\" ></p>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5131340/a1a5f9b76e0950a235b385a5d6851eaeb587b7bb/header.jpg?t=1789048078",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5131340/4ac3bae42f777fb7dcd1c17db2b801ab6e8c5cd6/ss_4ac3bae42f777fb7dcd1c17db2b801ab6e8c5cd6.1920x1080.jpg?t=1789048078",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5131340/85e280a260075da81f28ec807b8dbf8a4f7a3f0e/ss_85e280a260075da81f28ec807b8dbf8a4f7a3f0e.1920x1080.jpg?t=1789048078",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5131340/f0bdde65989b13fa31acb099c1b0e7d1c25a4cc8/ss_f0bdde65989b13fa31acb099c1b0e7d1c25a4cc8.1920x1080.jpg?t=1789048078",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5131340/b8e5d6f84fea709938508a08e7ee0fef1672fb2b/ss_b8e5d6f84fea709938508a08e7ee0fef1672fb2b.1920x1080.jpg?t=1789048078",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5131340/93d391d32f43be87ddbb37c5344f0a5c4c0746ed/ss_93d391d32f43be87ddbb37c5344f0a5c4c0746ed.1920x1080.jpg?t=1789048078"
+    ],
+    "trailers": [
+      {
+        "name": "Crack Smoking Simulator Main Trailer",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/5131340/1606902676/8dbb78eb52ce08bbb222ca759eeda4b9c54a314a/1787059503/dash_h264.mpd?t=1787831965",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257402264/f94ffd0cf5cc7d2e55e35050b2f37e2bb8b65613/movie_600x337.jpg?t=1787831965"
+      }
+    ]
+  },
+  "genres": [
+    "Casual",
+    "Indie",
+    "Simulation"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": true
+  },
+  "controller_support": null,
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [
+      5
+    ],
+    "notes": "Contains scenes of drug use\r\nContains implied violence"
+  },
+  "required_age": 0,
+  "dlc_count": 0,
+  "reviews": {
+    "total_reviews": 2,
+    "total_positive": 1,
+    "total_negative": 1,
+    "review_score_desc": "2 user reviews",
+    "sample": [
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 27,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "ÆtherJake",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561199114500299/",
+        "text": "i made 20 new friends through this game (they arrested me)"
+      },
+      {
+        "voted_up": false,
+        "playtime_at_review_minutes": 12,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "Spud",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561198003477959/",
+        "text": "there's just nothing here. not even a chuckle other than pals seeing this as your activity."
+      }
+    ]
+  }
+}

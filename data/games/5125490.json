@@ -1,0 +1,92 @@
+{
+  "steam_id": 5125490,
+  "title": "Sicarios",
+  "release_date": "Sep 14, 2026",
+  "developers": [
+    "Bonuman Game Studio"
+  ],
+  "publishers": [
+    "Bonuman Game Studio"
+  ],
+  "contact": {
+    "support_email": "info@bonumangame.com",
+    "support_url": "https://bonumangame.com/",
+    "website": "https://bonumangame.com/"
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 199,
+    "final_price_usd_cents": 199,
+    "discount_percent": 0,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "Enter a ruthless criminal underworld in this gritty point-and-click adventure. Solve intricate puzzles, carry out dangerous hit jobs, and survive a brutal gang war where trust is scarce and one wrong move could be your last.",
+    "about": "<h2 class=\"bb_tag\" ><strong>A Tale of Hitmen </strong></h2><p class=\"bb_paragraph\" >Dive into the gritty underworld of gangs and narcotics in <strong>Sicarios</strong>, a gripping <strong>point-and-click adventure</strong>. Experience the dark, intertwining stories of two professional hitmen in a world ruled by vice, cartel wars, and violence.</p><p class=\"bb_paragraph\" ></p><h2 class=\"bb_tag\" ><strong>Chapter I: Breno's Descent</strong> </h2><p class=\"bb_paragraph\" >Step into the shoes of Breno, a resident of a crime-ridden slum where survival is a daily struggle. Controlled by a ruthless <strong>drug cartel</strong>, Breno is forced into a high-stakes job that transforms him overnight into a cold-blooded assassin. Tasked with eliminating a rival gang, his path is paved with peril and gut-wrenching moral choices.</p><p class=\"bb_paragraph\" ></p><h2 class=\"bb_tag\" ><strong>Chapter II: Davi's Dilemma </strong></h2><p class=\"bb_paragraph\" >Meet Davi, a seasoned veteran of the underworld. What starts as a routine contract in a luxury apartment quickly turns into a deadly trap set by the notorious Carlos gang. To escape, you must solve <strong>intricate puzzles</strong> and use your wits in a realistically harsh and unforgiving environment.</p><p class=\"bb_paragraph\" ></p><h2 class=\"bb_tag\" >Game Features</h2><p class=\"bb_paragraph\" >• Dual Perspectives: Two captivating, unique narratives that explore the dark side of humanity. </p><p class=\"bb_paragraph\" >• Handcrafted Noir Art: Stunning, atmospheric visuals and immersive environments. </p><p class=\"bb_paragraph\" >• Challenging Puzzles: Classic point-and-click mechanics with a modern, gritty twist. </p><p class=\"bb_paragraph\" >• Realistic Crime Drama: Authentic scenarios inspired by the brutal world of organized crime. </p><p class=\"bb_paragraph\" >• Uncensored Experience: A raw, mature story told without filters. </p><p class=\"bb_paragraph\" >• Global Support: Available in multiple languages.</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >Explore the Dark Side of the City &quot;Sicarios&quot; is more than just a game; it is an <strong>interactive thriller</strong> where every choice has a price. Perfect for fans of noir films, crime dramas, and deep adventure games.</p><p class=\"bb_paragraph\" >Download <strong>Sicarios</strong> now on Steam and immerse yourself in the gripping tales of Breno and Davi. Can you survive the gang wars, or will the underworld swallow you whole?</p>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5125490/5b4431f62f03c7ec0efddf591d74a39d03ce39b2/header.jpg?t=1789889861",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5125490/faf47899f073f59af7f5879ce6087d091d12acfc/ss_faf47899f073f59af7f5879ce6087d091d12acfc.1920x1080.jpg?t=1789889861",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5125490/653b2f431be71faf39adc44ce0993d9012fe319a/ss_653b2f431be71faf39adc44ce0993d9012fe319a.1920x1080.jpg?t=1789889861",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5125490/e56895ebb66df1102a888546682abd61790b6029/ss_e56895ebb66df1102a888546682abd61790b6029.1920x1080.jpg?t=1789889861",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5125490/6369e68f34738997a4715947b5f538df659b6b0b/ss_6369e68f34738997a4715947b5f538df659b6b0b.1920x1080.jpg?t=1789889861",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5125490/8d603583437b12841870cac6e7c26a966e24837d/ss_8d603583437b12841870cac6e7c26a966e24837d.1920x1080.jpg?t=1789889861",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5125490/eb965318a651f08aed956a92127e1acad406dbc3/ss_eb965318a651f08aed956a92127e1acad406dbc3.1920x1080.jpg?t=1789889861"
+    ],
+    "trailers": [
+      {
+        "name": "Trailer",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/5125490/1261482031/af45e70f2b9389f484b5a2701348ee9e2085c730/1787050384/dash_h264.mpd?t=1788244429",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257402177/653b2f431be71faf39adc44ce0993d9012fe319a/movie_600x337.jpg?t=1788244429"
+      }
+    ]
+  },
+  "genres": [
+    "Adventure",
+    "Indie"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+  },
+  "controller_support": null,
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [
+      2,
+      5
+    ],
+    "notes": "> This game contains stylized 2D depictions of violence. Characters use firearms and knives, and some scenes include shootings, stabbing, blood effects, death, and visible dead bodies. The story focuses on organized crime and includes references to contract killings, drug dealing and drug use, alcohol consumption, strong language, threats, and the kidnapping of a child. The violence is not photorealistic and does not include graphic gore or dismemberment. The game contains no sexual content, sexual violence, or depictions of self-harm."
+  },
+  "required_age": 0,
+  "dlc_count": 0,
+  "reviews": {
+    "total_reviews": 2,
+    "total_positive": 2,
+    "total_negative": 0,
+    "review_score_desc": "2 user reviews",
+    "sample": [
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 118,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "Hallak65",
+        "reviewer_profile_url": "https://steamcommunity.com/id/Hallak65/",
+        "text": "What an interesting game. For its price, it is a worthy 2-hour-long experience with a truly unique art style. \nBut the UI is clunky. You have to click the hand icon before you can interact with things, and moving around is sometimes troublesome in Chapter 2, which would be annoying if the game were longer. \nThe story itself is an interesting one. It starts great! Then chapter 2 happens. Davi's chapter has its problems. The first part of chapter 2 is quite boring; it is basically a series of fetch quests without puzzles. Later, it got some interesting puzzles at least. But my main problem is that Davi's motivation is way off. The game never explains why the kid gets kidnapped or why Davi wants to save him. Or I just missed something...\n\n\n[quote]Follow us for more [url=https://store.steampowered.com/curator/45113328-Awesome-Adventure-Friends/] Awesome Adventures![/url] [/quote]"
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 234,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "lancelot",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561198188443251/",
+        "text": "Sicarios is a short puzzle narrative adventure game. Despite some visual and technical quirks, such as characters occasionally starting to walk backwards, it's an interesting and immersive experience in the style of an animated movie for adults.\n\nThere are quite a few environmental details, small animations and characters' reactions which are not directly related to the game events but which feel right, add depth to the world and the story, and make the gameplay more engaging. The puzzles are very simple, but they're nicely integrated into the narrative. \n\nThe game could have been more polished technically; It doesn't even have a fullscreen mode, and finding a spot to click on to walk can be fiddly. But the incessant crashing has been fixed, and I haven't encountered any crashes or game-breaking bugs on my second playthrough."
+      }
+    ]
+  }
+}

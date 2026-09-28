@@ -1,0 +1,84 @@
+{
+  "steam_id": 5015610,
+  "title": "Query Noir",
+  "release_date": "Sep 15, 2026",
+  "developers": [
+    "Alfish Games"
+  ],
+  "publishers": [
+    "Alfish Games"
+  ],
+  "contact": {
+    "support_email": "studio@alfgames.com",
+    "support_url": null,
+    "website": null
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 499,
+    "final_price_usd_cents": 499,
+    "discount_percent": 0,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "A noir detective game where every clue is hidden in data. Play a night-shift technician who cracks murder cases by asking the city's databases the right questions. No typing, no syntax: build every query from readable blocks, and watch the real SQL write itself.",
+    "about": "<h2 class=\"bb_tag\" >The city keeps records. Somebody in them is lying.</h2><br>You are Sam Halloran, night-shift technician at Bay City Municipal Data Services. You do not carry a gun. You do not kick down doors. You read the city's databases like witness statements - guest lists, parking logs, phone records, ledgers - and you find the one row that does not fit.<br><br><strong>Query Noir</strong> is a detective game built around a single idea: the interrogation is a query. Every case is a real dataset. Every lead narrows it. The last row standing is your killer.<h2 class=\"bb_tag\" >Ask questions, not syntax</h2><br>There is no text field and nothing to memorise. You assemble every question from readable blocks and dropdowns:<br><br><ul class=\"bb_ul\"><li><strong>SHOW ME</strong> the guest list <strong>WHERE</strong> Outfit is 'white suit'<br></li><li><strong>AND</strong> Last Seen is after 23:30<br></li><li><strong>CONNECT TO</strong> Vehicles - whose car used the alley gate?</li></ul><br>As you build, the game writes the matching <strong>SQL</strong> next to your blocks and a plain English sentence underneath it. You solve the case first; the language arrives on its own. By the last chapter you are reading JOINs, GROUP BY and IS NULL without ever having been made to study them.<h2 class=\"bb_tag\" >Sixteen cases, one conspiracy</h2><br><ul class=\"bb_ul\"><li><strong>Prologue</strong> - a missing receipt, and a guided first night on the job.<br></li><li><strong>The Basics</strong> - six optional cases, each built around one new idea, where the new idea is always the step that breaks the case open.<br></li><li><strong>The Syndicate</strong> - a murder outside a club pulls a thread through the whole city.<br></li><li><strong>Checkmate</strong> - follow the money to the man who thought the records would never be read.</li></ul><br>Every case opens with a hand-illustrated noir comic, hands you a client memo and a chain of leads, and ends at the accusation board: five faces, one name to say out loud. Say the wrong one and the file stays open.<h2 class=\"bb_tag\" >Features</h2><br><ul class=\"bb_ul\"><li><strong>No typing, ever.</strong> Dropdown-only input. Nothing to install, nothing to configure, no syntax errors.<br></li><li><strong>Real datasets.</strong> Every case is a small, hand-authored database you can actually explore, including the rows that lead nowhere.<br></li><li><strong>Learn by solving.</strong> Filters, comparisons, ranges, sorting, limits, joins, grouping and empty values, introduced one at a time and always at the moment they crack the case.<br></li><li><strong>Reputation and ranks.</strong> Close cases on truth, efficiency and independence to climb from Night-Shift IT Temp to The Query Detective.<br></li><li><strong>Hand-drawn noir.</strong> Ink-and-wash comics and character portraits over a pixel-art night office, a CRT scanline filter, rain on the window.<br></li><li><strong>A score that never repeats itself.</strong> Procedurally synthesised noir jazz, rain ambience and dry interface sounds.<br></li><li><strong>Eight languages.</strong> Full English, German, French, Italian, Spanish (Spain), Spanish (Latin America), Portuguese (Portugal) and Turkish, including every case, comic caption and hint.<br></li><li><strong>Three save slots, no timers, no fail states.</strong> Take the whole night.</li></ul><h2 class=\"bb_tag\" >Who it is for</h2><br>If you like deduction games where the answer is genuinely in front of you, and if you have ever wanted to understand what a database query actually says, this is a case file with your name on it."
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5015610/6d0c0a16422fc297ec70dd4548a97320567c3fc5/header.jpg?t=1789537038",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5015610/0cf6c278450fcaf2ee554bec29573e1055a6b9f8/ss_0cf6c278450fcaf2ee554bec29573e1055a6b9f8.1920x1080.jpg?t=1789537038",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5015610/6c0e844bab8e3f4353f1a6b9e11b68d79bc1ff00/ss_6c0e844bab8e3f4353f1a6b9e11b68d79bc1ff00.1920x1080.jpg?t=1789537038",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5015610/84b5ca3b7a668d934000ff58a0470bd5513d6e4b/ss_84b5ca3b7a668d934000ff58a0470bd5513d6e4b.1920x1080.jpg?t=1789537038",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5015610/24f18c218af809e9e8349017a4aded1305983889/ss_24f18c218af809e9e8349017a4aded1305983889.1920x1080.jpg?t=1789537038",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5015610/533574ee3fae1d47907ba073d3c01a033a423d3d/ss_533574ee3fae1d47907ba073d3c01a033a423d3d.1920x1080.jpg?t=1789537038",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5015610/8213787b5b63e286aa6009eec89b7274fc907bae/ss_8213787b5b63e286aa6009eec89b7274fc907bae.1920x1080.jpg?t=1789537038",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5015610/4cd2762952134c1bf312532d134cbe973fc8b79a/ss_4cd2762952134c1bf312532d134cbe973fc8b79a.1920x1080.jpg?t=1789537038",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5015610/f536cec2ce7e7edb55a8c3873f932cb137071ef4/ss_f536cec2ce7e7edb55a8c3873f932cb137071ef4.1920x1080.jpg?t=1789537038",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5015610/514df2208099f6c49b82661cdeb961c3f663be52/ss_514df2208099f6c49b82661cdeb961c3f663be52.1920x1080.jpg?t=1789537038"
+    ],
+    "trailers": [
+      {
+        "name": "QueryNoir-Gameplay",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/5015610/779586715/18330c5fbe655bae42b30a11b277f035b24909d6/1788944650/dash_h264.mpd?t=1789537037",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257420670/5eff98c7188c66f5ef6f3138d10c57fe2b3e784e/movie_600x337.jpg?t=1789537037"
+      }
+    ]
+  },
+  "genres": [
+    "Adventure",
+    "Casual",
+    "Indie"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": true,
+    "linux": true
+  },
+  "controller_support": null,
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [],
+    "notes": null
+  },
+  "required_age": 0,
+  "dlc_count": 1,
+  "reviews": {
+    "total_reviews": 1,
+    "total_positive": 0,
+    "total_negative": 1,
+    "review_score_desc": "1 user reviews",
+    "sample": [
+      {
+        "voted_up": false,
+        "playtime_at_review_minutes": 62,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "Miles",
+        "reviewer_profile_url": "https://steamcommunity.com/id/ViciousCorndog/",
+        "text": "Appreciate any addition to the SQL detective genre. It doesn't scratch the itch for me because the databases are small there's not enough challenge. Don't love not being able to write the SQL myself either.\n\n[spoiler] I realized at some point that the answer is always the first option. That really has to be fixed. [/spoiler]"
+      }
+    ]
+  }
+}

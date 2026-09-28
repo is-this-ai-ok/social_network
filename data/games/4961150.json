@@ -1,0 +1,71 @@
+{
+  "steam_id": 4961150,
+  "title": "Station 5:21",
+  "release_date": "Sep 13, 2026",
+  "developers": [
+    "5AM Forge"
+  ],
+  "publishers": [
+    "5AM Forge"
+  ],
+  "contact": {
+    "support_email": "5amforgegamestudio@gmail.com",
+    "support_url": null,
+    "website": null
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 199,
+    "final_price_usd_cents": 199,
+    "discount_percent": 0,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "Wake up inside a frozen mid-day dream. Explore desolate squares, long shadows, and abstract architecture inspired by Giorgio de Chirico. Unravel the mysteries of distorted 1970s television broadcasts in a melancholic 2.5D puzzle platformer.",
+    "about": "<p class=\"bb_paragraph\" ><strong>Station 5:21</strong> is a melancholic 2.5D puzzle platformer that merges the metaphysical art of Giorgio de Chirico with the unsettling nostalgia of 1970s analog television and dreamcore aesthetics.</p><p class=\"bb_paragraph\" >Step into a world where time has lost its meaning, and empty architectural landscapes echo with eerie broadcasts. Navigate through atmospheric levels, manipulate environmental mechanisms, and decipher the cryptic logic of a world trapped within an old CRT screen.</p><p class=\"bb_paragraph\" ><strong>KEY FEATURES:</strong></p><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" ><strong>A Surreal Dreamscape:</strong> Explore desolate plazas and surreal spaces defined by stark geometry and endless shadows.</p></li><li><p class=\"bb_paragraph\" ><strong>Analog Television Mysteries:</strong> Interact with vintage 1970s machinery, tune into distorted signals, and solve logic-based puzzles.</p></li><li><p class=\"bb_paragraph\" ><strong>Atmospheric Exploration:</strong> A slow-paced, deeply immersive intellectual journey tailored for those who appreciate mystery and pure nostalgia.</p></li></ul>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4961150/71642238cd282b6150ccd01ffacf09c3c8e8e110/header.jpg?t=1789369022",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4961150/813c8a04466f33d3450cb7cf32642e731bad8c36/ss_813c8a04466f33d3450cb7cf32642e731bad8c36.1920x1080.jpg?t=1789369022",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4961150/503d829d4d7f79b1b613b9ba31c8e62854cae301/ss_503d829d4d7f79b1b613b9ba31c8e62854cae301.1920x1080.jpg?t=1789369022",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4961150/ce1b3234db365591b46355a5d163a82ff63b1cff/ss_ce1b3234db365591b46355a5d163a82ff63b1cff.1920x1080.jpg?t=1789369022",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4961150/d5719fc4bea2c3eec2fe76414548fff553e0e9b4/ss_d5719fc4bea2c3eec2fe76414548fff553e0e9b4.1920x1080.jpg?t=1789369022",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4961150/6f5e842a5a4e3ea79666369de8ab399263181af2/ss_6f5e842a5a4e3ea79666369de8ab399263181af2.1920x1080.jpg?t=1789369022",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4961150/2616da29f6e84896dd6320f46a29c4793e49e5b7/ss_2616da29f6e84896dd6320f46a29c4793e49e5b7.1920x1080.jpg?t=1789369022"
+    ],
+    "trailers": [
+      {
+        "name": "Official Trailer",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/4961150/840686644/62dd039061b3bebd534947697c8586f0a1348c73/1787653129/dash_h264.mpd?t=1787653869",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257407999/a0e4ff73b584d78350d7ba0106579a5f3158bb90/movie_600x337.jpg?t=1787653869"
+      }
+    ]
+  },
+  "genres": [
+    "Adventure",
+    "Casual",
+    "Indie"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+  },
+  "controller_support": null,
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [],
+    "notes": null
+  },
+  "required_age": 0,
+  "dlc_count": 0,
+  "reviews": {
+    "total_reviews": 0,
+    "total_positive": 0,
+    "total_negative": 0,
+    "review_score_desc": "No user reviews",
+    "sample": []
+  }
+}

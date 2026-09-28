@@ -1,0 +1,142 @@
+{
+  "steam_id": 4813130,
+  "title": "NECHTO: Infection Protocol",
+  "release_date": "Sep 10, 2026",
+  "developers": [
+    "bigmeco",
+    "BigMeco Games"
+  ],
+  "publishers": [
+    "bigmeco",
+    "BigMeco Games"
+  ],
+  "contact": {
+    "support_email": "bigmecoprog@gmail.com",
+    "support_url": null,
+    "website": null
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 299,
+    "final_price_usd_cents": 209,
+    "discount_percent": 30,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "A social-deduction card game for 4–12 players. Share one screen, keep roles and cards secret on phones, and play locally or connect remote groups through Steam.",
+    "about": "<p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4813130/extras/38cdc672bf6105419408397be2830417.poster.avif?t=1789051333\" width=1170 height=520 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4813130/extras/38cdc672bf6105419408397be2830417.webm?t=1789051333\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4813130/extras/38cdc672bf6105419408397be2830417.mp4?t=1789051333\" type=\"video/mp4\"></video></span></p><h2 class=\"bb_tag\" ><strong>Nobody at the table is safe.</strong></h2><p class=\"bb_paragraph\" >One of you is The Thing. Others may already be infected. Read the room, lie convincingly and watch every card that changes hands — a mandatory exchange can spread the infection without anyone seeing what changed.</p><p class=\"bb_paragraph\" ><strong>NECHTO</strong> is a social-deduction card game for 4–12 players that turns one shared screen and private phones into a tense table of accusations. The game handles the roles, hands, turns and rules. Your group handles the bluffing.</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4813130/extras/c517ba102fa628ba90eee8b0bd46f766.poster.avif?t=1789051333\" width=1170 height=520 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4813130/extras/c517ba102fa628ba90eee8b0bd46f766.webm?t=1789051333\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4813130/extras/c517ba102fa628ba90eee8b0bd46f766.mp4?t=1789051333\" type=\"video/mp4\"></video></span></p><h2 class=\"bb_tag\" ><strong>One shared screen. Every hand stays secret.</strong></h2><p class=\"bb_paragraph\" >Run NECHTO on a PC or laptop and put it on the biggest screen in the room. Players scan the QR code and use their phones as private controllers: only you can see your role, cards and decisions. No phone app, account or registration is required.</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><picture><source srcset=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4813130/extras/bf83e081c44da60c0a2852f552fc1183.gif?t=1789051333\"><img src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4813130/extras/bf83e081c44da60c0a2852f552fc1183.poster.avif?t=1789051333\" class=\"bb_img\" /></picture></span></p><h2 class=\"bb_tag\" ><strong>Play together — in one room or across several</strong></h2><p class=\"bb_paragraph\" ><strong>Same room:</strong> one Steam copy and one PC are enough. Every phone connects to that PC through the same Wi-Fi network.</p><p class=\"bb_paragraph\" ><strong>Remote groups:</strong> each location needs its own Steam copy running on a PC. Join the same room with the 4-character code or a Steam invitation, then connect the phones at each location to their local PC.</p><p class=\"bb_paragraph\" ><strong>Connection note:</strong> the QR/IP address is local to the host PC. A phone must be on the same Wi-Fi; a remote browser or 4G/5G connection cannot open that local address directly.</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4813130/extras/dae0ba16875faa33329ebeef5c2f3403.poster.avif?t=1789051333\" width=1170 height=520 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4813130/extras/dae0ba16875faa33329ebeef5c2f3403.webm?t=1789051333\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4813130/extras/dae0ba16875faa33329ebeef5c2f3403.mp4?t=1789051333\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" >  Every turn has three phases:                                                                                         </p><p class=\"bb_paragraph\" >                                                               </p><p class=\"bb_paragraph\" >  • DRAWS A CARD — take the top card from the deck. Drew a PANIC card? It plays immediately.                           </p><p class=\"bb_paragraph\" >  • PLAYS — play an action card or discard.</p><p class=\"bb_paragraph\" >  • EXCHANGES — mandatory. Pass a card to your neighbour. This is exactly how The Thing spreads infection.</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4813130/extras/4c202d8d7b33ba41e3e9fa89c2508fc0.poster.avif?t=1789051333\" width=1170 height=520 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4813130/extras/4c202d8d7b33ba41e3e9fa89c2508fc0.webm?t=1789051333\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4813130/extras/4c202d8d7b33ba41e3e9fa89c2508fc0.mp4?t=1789051333\" type=\"video/mp4\"></video></span></p><h2 class=\"bb_tag\" >  Three types of cards                                                                                                 </h2><p class=\"bb_paragraph\" >                                                               </p><p class=\"bb_paragraph\" >  Actions — FLAMETHROWER, QUARANTINE, ANALYSIS, TEMPTATION, SHIP'S LOG and 9 more. Each one shifts the balance.</p><p class=\"bb_paragraph\" >                                                                                                                       </p><p class=\"bb_paragraph\" >  Defense — reaction to someone else's turn. NO THANKS, MISSED ME, FEAR, NO BARBECUE — play it before it's too late.   </p><p class=\"bb_paragraph\" >                                                                                                                       </p><p class=\"bb_paragraph\" >  Panic — drawn instead of a regular card and plays immediately. Can't discard. Can't defend. CHAIN REACTION, OLD      </p><p class=\"bb_paragraph\" >  ROPES, FORGETFULNESS — 12 cards of pure chaos.</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><picture><source srcset=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4813130/extras/bf83e081c44da60c0a2852f552fc1183.gif?t=1789051333\"><img src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4813130/extras/bf83e081c44da60c0a2852f552fc1183.poster.avif?t=1789051333\" class=\"bb_img\" /></picture></span></p><h2 class=\"bb_tag\" ><strong>Built for suspicion, not setup</strong></h2><p class=\"bb_paragraph\" >• 4–12 players in one room or across multiple remote groups</p><p class=\"bb_paragraph\" >• Private roles, hands and choices on each player's phone</p><p class=\"bb_paragraph\" >• One shared screen for the table, events and accusations</p><p class=\"bb_paragraph\" >• No moderator and no phone app or player registration required</p><p class=\"bb_paragraph\" >• 28 unique action, defense and panic cards</p><p class=\"bb_paragraph\" >• 4-character Steam rooms, friend invitations and achievements</p><p class=\"bb_paragraph\" >• 17 interface languages</p><p class=\"bb_paragraph\" >• Windows, macOS, Linux and Steam Deck</p><p class=\"bb_paragraph\" ><i>“Just don't pass me anything green.”</i></p>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4813130/62d3118a38b0677e375595f76555c01c61f23e2a/header.jpg?t=1789051333",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4813130/84b643ed91771e29e37de6bdc7c91793b990fbb2/ss_84b643ed91771e29e37de6bdc7c91793b990fbb2.1920x1080.jpg?t=1789051333",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4813130/d6a6aab172a41e10aab6420255b453a570569de1/ss_d6a6aab172a41e10aab6420255b453a570569de1.1920x1080.jpg?t=1789051333",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4813130/89d0587381b44914ba5347c27646056465531487/ss_89d0587381b44914ba5347c27646056465531487.1920x1080.jpg?t=1789051333",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4813130/6fa4c36bf638a9e261897e45200f0fad9d17a256/ss_6fa4c36bf638a9e261897e45200f0fad9d17a256.1920x1080.jpg?t=1789051333",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4813130/1211c7ac71ddd2766d7942991b1b4fca52529b7a/ss_1211c7ac71ddd2766d7942991b1b4fca52529b7a.1920x1080.jpg?t=1789051333",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4813130/8248e2181036ecca2ce1c75de21678badc9a5bce/ss_8248e2181036ecca2ce1c75de21678badc9a5bce.1920x1080.jpg?t=1789051333",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4813130/e7467440c87d320b26679e7a17c119370a24be74/ss_e7467440c87d320b26679e7a17c119370a24be74.1920x1080.jpg?t=1789051333",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4813130/54bff57add4e1f2c757d3999d903ecb00c0a0ca7/ss_54bff57add4e1f2c757d3999d903ecb00c0a0ca7.1920x1080.jpg?t=1789051333",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4813130/369f0ae4be6e3063684bb30550d88c8c52cd4b0c/ss_369f0ae4be6e3063684bb30550d88c8c52cd4b0c.1920x1080.jpg?t=1789051333",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4813130/b2716d540a60d08c6f5da104e6faeeb96a353d80/ss_b2716d540a60d08c6f5da104e6faeeb96a353d80.1920x1080.jpg?t=1789051333",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4813130/76d6d8890b058c9b574fbe1647737b08371c84d0/ss_76d6d8890b058c9b574fbe1647737b08371c84d0.1920x1080.jpg?t=1789051333",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4813130/76a0fcb96db05327f5173964574b730b50162dfb/ss_76a0fcb96db05327f5173964574b730b50162dfb.1920x1080.jpg?t=1789051333",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4813130/660e18f40d41fd9f39f87891d4c26d0ebda1edfe/ss_660e18f40d41fd9f39f87891d4c26d0ebda1edfe.1920x1080.jpg?t=1789051333"
+    ],
+    "trailers": [
+      {
+        "name": "NECHTO Infection Protocol tutorial 4 base",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/4813130/1812418632/88925b6de74f562e704ec8485fdd423d63a2f899/1785780401/dash_h264.mpd?t=1785780744",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257391148/bfd906fc40610028ccf8c1ec26eb45e13ce8c951/movie_600x337.jpg?t=1785780744"
+      },
+      {
+        "name": "NECHTO Infection Protocol tutorial 3 base",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/4813130/419658297/e3b4c2c3789cf736fc61b5b0939813664752fe38/1785067913/dash_h264.mpd?t=1785068409",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257385288/0433fbeb8da278ce59b06f5f32cabc27b7b6eb84/movie_600x337.jpg?t=1785068409"
+      },
+      {
+        "name": "NECHTO Infection Protocol tutorial 2 base",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/4813130/1035962200/107cb6045963573b81e754bd18559b3aa4a2e036/1784453355/dash_h264.mpd?t=1784454743",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257380174/655bb22d54c26953174ed4c9c89732cc51403c20/movie_600x337.jpg?t=1784454743"
+      },
+      {
+        "name": "NECHTO Infection Protocol tutorial",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/4813130/1135029642/090db4e7a5f6e8f8762209be3ba5e4104dfba148/1783438023/dash_h264.mpd?t=1783438443",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257372460/632b811fef73c9554e258dd80514391f8f3434c4/movie_600x337.jpg?t=1783438443"
+      }
+    ]
+  },
+  "genres": [
+    "Casual",
+    "Indie",
+    "Massively Multiplayer",
+    "Strategy"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": true,
+    "linux": true
+  },
+  "controller_support": null,
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [],
+    "notes": null
+  },
+  "required_age": 0,
+  "dlc_count": 1,
+  "reviews": {
+    "total_reviews": 5,
+    "total_positive": 4,
+    "total_negative": 1,
+    "review_score_desc": "5 user reviews",
+    "sample": [
+      {
+        "voted_up": false,
+        "playtime_at_review_minutes": 31,
+        "written_during_early_access": true,
+        "primarily_steam_deck": true,
+        "reviewer_personaname": "susu",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561198849072441/",
+        "text": "Terrible game design, the whole game is vibe-coded, the sound is the peak of the AI sound design (hiss and fart), shameless AI art, the mechanics are incomprehensible, the game froze when one player died and his turn came\n\nThe developer did not put a tag of the use of AI content, although the whole game is one pure vibecode slop\n\nAnd on top of that, author stole the idea of tabletop game “Stay away” without even a smallest notice - I’ll make sure to write to game publisher to notice them, because rules AND theme are stolen 1:1, it’s like a desktop adoption of tabletop game but without author’s consent\n\nNot even a slop with a novel idea, but a worst effortless slop you can even imagen based on a stolen idea"
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 92,
+        "written_during_early_access": true,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "TheNikratos",
+        "reviewer_profile_url": "https://steamcommunity.com/id/TheNikratos/",
+        "text": "The game is simply 10 out of 10! After 5 minutes, you don't trust anyone, not even your cat or wife.\r\n\r\nIf you've been wondering how to while away an evening with friends, this is what you've been looking for."
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 25,
+        "written_during_early_access": true,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "ПивоХуиво",
+        "reviewer_profile_url": "https://steamcommunity.com/id/IBAction/",
+        "text": "A really fun party card game with a clever corporate theme. The rules are easy to understand, but the different roles, unique decks, and interactions between players add plenty of strategy and chaos.\n\nDefinitely worth trying if you enjoy competitive party games, card games, and office humor. Looking forward to seeing how the game develops!"
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 68,
+        "written_during_early_access": true,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "Thunder1Bolt",
+        "reviewer_profile_url": "https://steamcommunity.com/id/Thunder1Bolt/",
+        "text": "Really liked this game. It is fun to play with friends, especially when everyone starts blaming each other.\n\nThe game is easy to understand, but every match feels different. There are some tense and funny moments, and the atmosphere is pretty good.\n\nDefinitely worth trying with a group.\n"
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 16,
+        "written_during_early_access": true,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "serejekemironi",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561198764800982/",
+        "text": "NECHTO is a fantastic party game that perfectly captures the paranoia and tension of classics like Mafia and Among Us while adding its own unique twist inspired by The Thing.\n\nThe setup is incredibly simple: one player hosts the game on a laptop or TV, while everyone else joins instantly from their phones through a browser. No downloads, accounts, or complicated instructions — just scan a QR code and start playing.\n\nThe mandatory card exchange mechanic is what really makes the game shine. Every card you receive could carry the infection, which creates constant suspicion and memorable moments of betrayal. Trust disappears quickly, and even your closest friends become suspects.\n\nThe variety of cards keeps matches fresh and unpredictable. Action cards allow for clever plays, Defense cards provide exciting counterplay, and Panic cards inject pure chaos into the game at exactly the right moments. With 28 unique cards, every session feels different.\n\nSupporting up to 12 players is a huge advantage for parties, and the browser-based phone controls work surprisingly well. The interface is clean, responsive, and accessible thanks to support for multiple languages.\n\nIf you enjoy social deduction games filled with deception, tension, and laughter, NECHTO is an easy recommendation. It's easy to learn, fast to set up, and creates exactly the kind of unforgettable stories that great party games are known for.\n\nJust remember one rule: never accept anything green.\n"
+      }
+    ]
+  }
+}

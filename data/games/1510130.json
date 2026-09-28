@@ -1,0 +1,83 @@
+{
+  "steam_id": 1510130,
+  "title": "Dead Escape",
+  "release_date": "Sep 16, 2026",
+  "developers": [
+    "Iced Choccy"
+  ],
+  "publishers": [
+    "Iced Choccy"
+  ],
+  "contact": {
+    "support_email": "support.icedchoccy@proton.me",
+    "support_url": null,
+    "website": null
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 299,
+    "final_price_usd_cents": 299,
+    "discount_percent": 0,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "Fight through a sprawling maze in this top-down survival shooter. Scavenge weapons and upgrades, unlock your path, and survive the final rush to escape before the dead overwhelm you.",
+    "about": "<p class=\"bb_paragraph\" ><strong>DEAD ESCAPE</strong> is a top-down survival shooter about finding a way out of a deadly maze filled with enemies.</p><p class=\"bb_paragraph\" >Explore room by room through darkness and fog,  and fight your way toward the exit. Every run offers a different route through the complex, forcing you to balance exploration, preparation, and survival.</p><p class=\"bb_paragraph\" ><strong>Fight your way out</strong></p><p class=\"bb_paragraph\" >Arm yourself with multiple weapons of varying capabilities, grenades, and the devastating minigun. Manage your ammunition carefully, and master the perfect reload for when every moment counts.</p><p class=\"bb_paragraph\" ><strong>Grow stronger as you explore</strong></p><p class=\"bb_paragraph\" >Find upgrades that improve your health, movement speed, firing speed, reload speed, weapon damage, and life steal. Better weapons and rarer loot can turn a desperate escape into a fighting chance.</p><p class=\"bb_paragraph\" ><strong>Escape isn't so easy</strong></p><p class=\"bb_paragraph\" >Reaching the final door triggers a desperate last stand. Hold your ground, survive the incoming horde, and make it out alive.</p><p class=\"bb_paragraph\" ><strong>Features</strong></p><p class=\"bb_paragraph\" >- Top-down survival shooter combat</p><p class=\"bb_paragraph\" >- A sprawling maze of rooms to explore</p><p class=\"bb_paragraph\" >- Randomized escape routes between runs</p><p class=\"bb_paragraph\" >- Weapons, usable items, and upgrades</p><p class=\"bb_paragraph\" >- Distinct enemy types of different levels of threat</p>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1510130/6e619835f595d911d3ce691991e51106e68149fe/header.jpg?t=1789554997",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1510130/9b90a43967a5a4adc91d2fc4d9a07c8f945f0e0e/ss_9b90a43967a5a4adc91d2fc4d9a07c8f945f0e0e.1920x1080.jpg?t=1789554997",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1510130/d66b9953fccecd3fc50dc757d01a6f0119dc3df8/ss_d66b9953fccecd3fc50dc757d01a6f0119dc3df8.1920x1080.jpg?t=1789554997",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1510130/857d9e39180bcd2fcf04b4980e11a92170f8641a/ss_857d9e39180bcd2fcf04b4980e11a92170f8641a.1920x1080.jpg?t=1789554997",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1510130/e8c067591644bbd4fccf3749b3fee49efcf1f0f6/ss_e8c067591644bbd4fccf3749b3fee49efcf1f0f6.1920x1080.jpg?t=1789554997",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1510130/844bddd9c4c3ee456bad1a8a3d2ae068957c0c3e/ss_844bddd9c4c3ee456bad1a8a3d2ae068957c0c3e.1920x1080.jpg?t=1789554997",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1510130/0a4373360a6a8c8a5759fd35052ca64b4c3796a3/ss_0a4373360a6a8c8a5759fd35052ca64b4c3796a3.1920x1080.jpg?t=1789554997",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1510130/e4481f0ab97ba2d556db9a2185d928e8211a4592/ss_e4481f0ab97ba2d556db9a2185d928e8211a4592.1920x1080.jpg?t=1789554997",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1510130/0c4a8b0c492a515568ecf72cf4340e311520d373/ss_0c4a8b0c492a515568ecf72cf4340e311520d373.1920x1080.jpg?t=1789554997",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1510130/49b5741be9982c33b7d46f69255e5e3719d097e3/ss_49b5741be9982c33b7d46f69255e5e3719d097e3.1920x1080.jpg?t=1789554997"
+    ],
+    "trailers": [
+      {
+        "name": "Trailer",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/1510130/116525367/37a1d7636f20c70f878704bbc55cbd64b8f1713b/1787959974/dash_h264.mpd?t=1788392056",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257411741/39d758eec13a32772685a70c01abcfd7c3205493/movie_600x337.jpg?t=1788392056"
+      }
+    ]
+  },
+  "genres": [
+    "Action",
+    "Indie"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": true
+  },
+  "controller_support": null,
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [],
+    "notes": null
+  },
+  "required_age": 0,
+  "dlc_count": 0,
+  "reviews": {
+    "total_reviews": 1,
+    "total_positive": 1,
+    "total_negative": 0,
+    "review_score_desc": "1 user reviews",
+    "sample": [
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 81,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "Humors",
+        "reviewer_profile_url": "https://steamcommunity.com/id/balance-humors/",
+        "text": "I'm biased because I know the developer of Dead Escape personally, but with that out of the way, I really liked it! \n\nDead Escape feels like you're back on sites like Newgrounds, Kongregate, or Armor Games playing zombie survival shooters. The straightforward art style, sound effects, and just overall presentation harken back to that era of gaming where Flash was king!\n\nI've played a few runs already and completed one. The difficulty curve is reasonable and by the end I was scouring every room for ammo and grenades. It's well worth the price for a couple hours of fun and the nostalgia trip! I can see this as a great base to work from where updates in the future could add lots of fun variety to the core loop. \n\nDefinitely pick this up if you want that sense of nostalgia or to experience what games were like on the early flash days of the internet! \n"
+      }
+    ]
+  }
+}

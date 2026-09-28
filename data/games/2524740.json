@@ -1,0 +1,74 @@
+{
+  "steam_id": 2524740,
+  "title": "Day Off Simulator",
+  "release_date": "Sep 19, 2026",
+  "developers": [
+    "Redstation9"
+  ],
+  "publishers": [
+    "Redstation9"
+  ],
+  "contact": {
+    "support_email": "artemsabirovwork@gmail.com",
+    "support_url": null,
+    "website": "https://vk.com/public219801832"
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 99,
+    "final_price_usd_cents": 84,
+    "discount_percent": 15,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "Unwind and have a blast in the &quot;Day Off Simulator&quot;! Give your boss a slap, relax with interactive musical instruments, and enjoy various leisure activities. A unique blend of excitement, relaxation, and creativity awaits you!",
+    "about": "<strong><i><u>Welcome to the thrilling world of &quot;Day Off Simulator&quot;!</u></i></strong><br><br>In this unique game, you have the opportunity to experience incredible satisfaction by slapping your unfortunate boss!<br><br><strong><i>Forget all your work worries and become the hero who dares to defy the endless flow of stress.</i></strong><br><br>When your nemesis disappears from your sight, you can immerse yourself in a captivating world of melodies and sounds with fully interactive musical instruments. But that's not all! &quot;Weekend Day Simulator&quot; offers other leisure activities: drink, eat, sleep, and indulge yourself without any restrictions.<br><br><i>Weekend Day Simulator is a unique blend of excitement, relaxation, and creativity! Relax, play, and enjoy the atmosphere of freedom and fun that this captivating game provides.</i><h2 class=\"bb_tag\" ><i>Game Features:</i></h2><ul class=\"bb_ul\"><li> Take a break at a record pace!<br></li><li> Multiple types of weapons to exact revenge on your annoying boss.<br></li><li> Fully interactive musical instruments with the ability to record your own compositions.<br></li><li> Simple mini-game within the game.<br></li><li> Free level where you can just unwind and not worry about anything.<br></li><li> Secret location and a true game ending.</li></ul><br><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2524740/extras/0d8b3ceb4700663f632fd942767a6616.poster.avif?t=1789835876\" width=600 height=338 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2524740/extras/0d8b3ceb4700663f632fd942767a6616.webm?t=1789835876\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2524740/extras/0d8b3ceb4700663f632fd942767a6616.mp4?t=1789835876\" type=\"video/mp4\"></video></span><br><br>Ready to dive into this captivating atmosphere? Join &quot;Day Off Simulator&quot; and prove that you have the courage to slap stress away and have a fun-filled weekend!"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2524740/header.jpg?t=1789835876",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2524740/ss_25ed6fc4cc7a7fa9ec68d340b36a5f6a1d110c5e.1920x1080.jpg?t=1789835876",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2524740/ss_5e95730b0be166c99bd02d004aed298bc5dd579f.1920x1080.jpg?t=1789835876",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2524740/ss_e89aabfde73f521d9a26933722a4713acac9f483.1920x1080.jpg?t=1789835876",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2524740/ss_16248d7e3df2aff1d11b33ecf5ba9de9ca33c706.1920x1080.jpg?t=1789835876",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2524740/ss_9ce7ff8bd4de42257a5b12ae77b8294663944bf3.1920x1080.jpg?t=1789835876",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2524740/ss_24d38b9fa5ec17b2a86dd4afd16d20f581b94ec3.1920x1080.jpg?t=1789835876",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2524740/ss_97d102c07869902ea6e00ac9c996213476ffec52.1920x1080.jpg?t=1789835876"
+    ],
+    "trailers": [
+      {
+        "name": "Release Trailer",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/2524740/1119428770/17c11fb4ae47e7651a8031037da3ed8acaa3dc7b/1786915741/dash_h264.mpd?t=1786918519",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257400989/3d1ef51fbe815828f5ce96922270af43c7de6403/movie_600x337.jpg?t=1786918519"
+      }
+    ]
+  },
+  "genres": [
+    "Indie",
+    "Simulation"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+  },
+  "controller_support": null,
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [
+      2,
+      5
+    ],
+    "notes": "Fighting"
+  },
+  "required_age": 0,
+  "dlc_count": 0,
+  "reviews": {
+    "total_reviews": 0,
+    "total_positive": 0,
+    "total_negative": 0,
+    "review_score_desc": "No user reviews",
+    "sample": []
+  }
+}

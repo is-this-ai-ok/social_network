@@ -1,0 +1,69 @@
+{
+  "steam_id": 4808010,
+  "title": "Sudoku Solace",
+  "release_date": "Sep 10, 2026",
+  "developers": [
+    "Bonzeux"
+  ],
+  "publishers": [
+    "Bonzeux"
+  ],
+  "contact": {
+    "support_email": "bonzeux@gmail.com",
+    "support_url": "https://www.bonzeux.com",
+    "website": null
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 299,
+    "final_price_usd_cents": 299,
+    "discount_percent": 0,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "When your mind feels tired, anxious, or hard to calm down, you need a place where your thoughts can settle. 《Sudoku Solace》is this place for you. Every puzzle is a fresh challenge, every moment is your own quiet retreat.",
+    "about": "<p class=\"bb_paragraph\" >This is a cute, relaxed, and healing Sudoku game.</p><p class=\"bb_paragraph\" >In a warm and comfortable interface, an adorable little panda companion puzzles alongside you, paired with professional-grade Sudoku features that help you stay focused and unwind.</p><p class=\"bb_paragraph\" >The game offers infinite randomly generated puzzles and multiple difficulty levels, catering to both casual newcomers and hardcore Sudoku fans—making it a rare Sudoku title on Steam that balances a healing atmosphere with serious gameplay.</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >Key Features:</p><p class=\"bb_paragraph\" >🐼 Adorable Panda Companion</p><p class=\"bb_paragraph\" >A cute little panda stays by your side as you solve puzzles, creating a warm and healing atmosphere so you never feel alone while playing.</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4808010/extras/5b488204391776ccefd0d162f0332b6c.avif?t=1789080728\" width=278 height=256 /></span></p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >🎨 Warm, Healing Visuals &amp; Atmosphere</p><p class=\"bb_paragraph\" >Clean and charming UI, comfortable color palettes, and soft animation effects create a calm, relaxed, and pressure-free experience.</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4808010/extras/fcd87b14a101636a0fba5c6b65390d23.avif?t=1789080728\" data-big-src=https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4808010/extras_big/fcd87b14a101636a0fba5c6b65390d23.webp?t=1789080728 width=1560 height=878 /></span></p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >🧩 Professional Sudoku Experience</p><p class=\"bb_paragraph\" >Full support for auto-check, auto-note, same-row/same-column/same-box highlighting, and same-number highlighting—making solving smoother and letting you focus on the thinking itself.</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4808010/extras/0c06d2bdefe3b2cdfafb52cbc5575b25.avif?t=1789080728\" data-big-src=https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4808010/extras_big/0c06d2bdefe3b2cdfafb52cbc5575b25.webp?t=1789080728 width=1560 height=878 /></span></p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >Join now and enjoy a focused, relaxing Sudoku experience with your little panda companion.<br><br>A special thank you to Li Huiyun for the endless support and encouragement.</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ></p>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4808010/486a80911054521e306cdcdd710971608be16a69/header.jpg?t=1789080728",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4808010/4937dc59b1b530065f6714ff262b50653d94cf71/ss_4937dc59b1b530065f6714ff262b50653d94cf71.1920x1080.jpg?t=1789080728",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4808010/632f084de3ee42c0955281a255c667a692ffa2be/ss_632f084de3ee42c0955281a255c667a692ffa2be.1920x1080.jpg?t=1789080728",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4808010/7837aeeda911ba593a3fb48d053703e93451d881/ss_7837aeeda911ba593a3fb48d053703e93451d881.1920x1080.jpg?t=1789080728",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4808010/24ee3b7e80afb72b172ca9797717c6966b032c8a/ss_24ee3b7e80afb72b172ca9797717c6966b032c8a.1920x1080.jpg?t=1789080728",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4808010/a35dd4eea9fe7dea4e1bb75caa872116c5cf9299/ss_a35dd4eea9fe7dea4e1bb75caa872116c5cf9299.1920x1080.jpg?t=1789080728",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4808010/b7928f609fec8ad04c7640a890670b5defebd9c4/ss_b7928f609fec8ad04c7640a890670b5defebd9c4.1920x1080.jpg?t=1789080728"
+    ],
+    "trailers": [
+      {
+        "name": "Sudoku Solace Official Trailer",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/4808010/1123222605/4f8f0a14331ce93c4c6505aa00303bd5d06e55c2/1786774769/dash_h264.mpd?t=1786794159",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257399895/9612ab39c50cee28a210adfb2b2d4127e039705b/movie_600x337.jpg?t=1786794159"
+      }
+    ]
+  },
+  "genres": [
+    "Casual"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+  },
+  "controller_support": null,
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [],
+    "notes": null
+  },
+  "required_age": 0,
+  "dlc_count": 0,
+  "reviews": {
+    "total_reviews": 0,
+    "total_positive": 0,
+    "total_negative": 0,
+    "review_score_desc": "No user reviews",
+    "sample": []
+  }
+}

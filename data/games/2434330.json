@@ -1,0 +1,124 @@
+{
+  "steam_id": 2434330,
+  "title": "Welcome To Mars 9",
+  "release_date": "Sep 16, 2026",
+  "developers": [
+    "Sonomio Games"
+  ],
+  "publishers": [
+    "Sonomio Games"
+  ],
+  "contact": {
+    "support_email": "sonomiogames@gmail.com",
+    "support_url": "https://www.sonomiogames.com/",
+    "website": null
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 499,
+    "final_price_usd_cents": 424,
+    "discount_percent": 15,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "You wake up in a luxurious space station orbiting Mars with no memory of your past. Explore, solve puzzles, and make ethical choices in this narrative adventure with multiple endings.",
+    "about": "<p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" style=\"text-align: center\"><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2434330/extras/1ffd3099ace73ded137d1b4f71f828ab.avif?t=1789654401\" width=125 height=125 /></span></p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >Hi, I’m BrAId, the artificial intelligence of Mars 9.<br>I am here to ensure your stay is comfortable.</p><p class=\"bb_paragraph\" >You have been rescued and brought to our luxurious space station orbiting Mars. As River, you will explore our leisure facilities, solve puzzles, and enjoy a life of comfort and pleasure.</p><p class=\"bb_paragraph\" >Everything on Mars 9 works exactly as it should.<br>There is nothing to fear.</p><p class=\"bb_paragraph\" >... right?</p><p class=\"bb_paragraph\" >As you explore the station, you may begin to notice things that don’t quite add up. Small details. Subtle inconsistencies. Questions without clear answers.</p><p class=\"bb_paragraph\" >How you act defines your experience.<br>Will you accept what you’re given... or begin to question everything?</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2434330/extras/65a64e707f05a69c01b39fca84df5442.webp?t=1789654401\" width=500 height=41 /></span></p><p class=\"bb_paragraph\" ></p><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" >Explore a luxurious space station orbiting Mars</p></li><li><p class=\"bb_paragraph\" >Solve environmental puzzles</p></li><li><p class=\"bb_paragraph\" >Interact with characters and uncover the station’s hidden secret</p></li><li><p class=\"bb_paragraph\" >Observe, question, and interpret what you experience</p></li></ul><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2434330/extras/0e1e213ac65b5f54466a64617a83ef4d.webp?t=1789654401\" width=287 height=41 /></span></p><p class=\"bb_paragraph\" ></p><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" >Narrative-driven adventure with direct character control</p></li><li><p class=\"bb_paragraph\" >A world designed to be observed… and questioned</p></li><li><p class=\"bb_paragraph\" >Handcrafted pixel art environments full of detail</p></li><li><p class=\"bb_paragraph\" >Multiple endings based on your final choice</p></li></ul><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2434330/extras/56365a18f14eee2febcbf1019f99553d.webp?t=1789654401\" width=492 height=41 /></span></p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >Mars 9 is a place of comfort, safety, and order.<br>There is no reason to feel uneasy.</p><p class=\"bb_paragraph\" >... is there?</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2434330/extras/de78efbcd036f7ff4b68e763248c3394.avif?t=1789654401\" width=1560 height=878 /></span></p>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2434330/2fcacf44e081e694ee858fb035cdde0dd1f516b9/header.jpg?t=1789654401",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2434330/8022dc9dba595705027b02abcf62b72066aff970/ss_8022dc9dba595705027b02abcf62b72066aff970.1920x1080.jpg?t=1789654401",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2434330/d8ef80fca489a3309478ff93360435f943a48402/ss_d8ef80fca489a3309478ff93360435f943a48402.1920x1080.jpg?t=1789654401",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2434330/83ccde8a116bf4888aff72d99079bebd48eeafcf/ss_83ccde8a116bf4888aff72d99079bebd48eeafcf.1920x1080.jpg?t=1789654401",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2434330/9eacee158df6e52a85c58d63a1722f549899718f/ss_9eacee158df6e52a85c58d63a1722f549899718f.1920x1080.jpg?t=1789654401",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2434330/e602c021fa19f2b809d982546cb97747a93afe26/ss_e602c021fa19f2b809d982546cb97747a93afe26.1920x1080.jpg?t=1789654401",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2434330/d2a0b0e5f8d368c4fe90a0cbbc8c8bf27174110a/ss_d2a0b0e5f8d368c4fe90a0cbbc8c8bf27174110a.1920x1080.jpg?t=1789654401",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2434330/41d9e49ca6639c46d65dda540fe2268675bb2b7f/ss_41d9e49ca6639c46d65dda540fe2268675bb2b7f.1920x1080.jpg?t=1789654401",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2434330/ddb32522951540ea6d368e9e84aa0b51a3bb4f7c/ss_ddb32522951540ea6d368e9e84aa0b51a3bb4f7c.1920x1080.jpg?t=1789654401",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2434330/ffb95106d972feb7a0026687f376c0bbc8a11384/ss_ffb95106d972feb7a0026687f376c0bbc8a11384.1920x1080.jpg?t=1789654401",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2434330/156e3e60bb613ad81e3293a193ebf5602570f8b4/ss_156e3e60bb613ad81e3293a193ebf5602570f8b4.1920x1080.jpg?t=1789654401",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2434330/1a18e757d0475dfdfb5c77b4d00f9d8aac5ab723/ss_1a18e757d0475dfdfb5c77b4d00f9d8aac5ab723.1920x1080.jpg?t=1789654401"
+    ],
+    "trailers": [
+      {
+        "name": "Welcome To Mars 9",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/2434330/1438797670/25522f0471bea272706bd15383ba94ef7e0e5377/1780388448/dash_h264.mpd?t=1780388893",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/256982390/91ac38875b9dfa06c6fe04d00ff85a21a37bbef2/movie_600x337.jpg?t=1780388893"
+      }
+    ]
+  },
+  "genres": [
+    "Adventure",
+    "Indie"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+  },
+  "controller_support": "full",
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [
+      1,
+      5
+    ],
+    "notes": "There's a bar with alcoholic drinks.\r\nThe game's gameplay forces the player to take some ethical decisions and shows some kind of non explicit violence.\r\nOne character is naked but no explicit parts of the character are shown (the character is covered)."
+  },
+  "required_age": 0,
+  "dlc_count": 0,
+  "reviews": {
+    "total_reviews": 6,
+    "total_positive": 4,
+    "total_negative": 2,
+    "review_score_desc": "6 user reviews",
+    "sample": [
+      {
+        "voted_up": false,
+        "playtime_at_review_minutes": 36,
+        "written_during_early_access": false,
+        "primarily_steam_deck": true,
+        "reviewer_personaname": "Comrade",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561198002813200/",
+        "text": "This is a 30 minute game. Only $5 but not even worth that. i mean good for them trying to get their bag but i can’t say they did the work to con me into being happy i paid for this. \n\nsupposedly this is fixed \n [strike]It’s also broken, a major decision triggers even if you didn’t make it.[/strike]"
+      },
+      {
+        "voted_up": false,
+        "playtime_at_review_minutes": 126,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "sursurrus",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561198060010977/",
+        "text": "This is basically a demo or student built game with nothing fleshed out.  Yeah for <$5 it seems attractive but there's basically nothing here.\n\nIt's not a point and click adventure.  There's no mouse support and there's little freedom.  You go to an area, every interactable object highlights, you interact, you pick something up, use it, move on.  There are two or three puzzles that are there in name only.\n\n*spoilers*\nIt's a form of token-ism.  The hardest token challenge is realizing the name of the model ship refers to a particular book.  The rest involve clicking switches in a pattern thats given to you.\n\nThis isn't a good story either.  Mystery guy with amnesia has to either trust the AI or not while never getting any details to inform the choice.  I decided not to kill the captain but the achievement still triggered.  The mechanism of transferring sickness to the teddy bear thing in the tank is immersion breaking illogic.  It's unclear if the healing stations actually do anything.  There are only 2 choices: killing the captain and the final choice about what to do about teddy bear.  It's not much of a choice, if I believe the AI then changing the status quo risks what's left of humanity, with the glaring plot hole that there are like 4 people on the ship so the genetic diversity to restart the human race isn't there.  If I don't believe the AI then killing Teddy and trusting that the health bar is meaningless makes the most sense.  Why would anyone believe that an advanced space station would have inadequate radiation shielding to begin with?\n\nNot worth the time, certainly, and a semi-scam with just barely enough content to hit the 2 hour steam refund window."
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 66,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "KristinaButKev",
+        "reviewer_profile_url": "https://steamcommunity.com/id/KristinaButKev/",
+        "text": "It's like reading a short sci-fi story. I played the demo and that left me hanging so I couldn't wait to get my hands on the rest. The music perfectly matches what's happening in the story leaving that edgy feeling with your decisions, I thought I heard my own heart beating. It left me thinking about the other options. <3 The puzzles were easy to figure out but they weren't meant to be difficult. Thank you for this!"
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 106,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "lup1n3",
+        "reviewer_profile_url": "https://steamcommunity.com/id/lup1n3/",
+        "text": "I love the game.\nIt's a short narrative adventure that leaves you thinking about your final decision.\nThe puzzles are not difficult and drive your through the story."
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 106,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "klarice",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561198032173137/",
+        "text": "As a fan of point-and-click adventures, I have to say I really loved the story. It’s a short game, but the story is very well crafted and keeps you on edge until the end, when you finally understand everything that was really going on inside the station.\r\n\r\nI still have to find out what happens in the other endings, but I had a great time playing it."
+      }
+    ]
+  }
+}

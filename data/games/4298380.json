@@ -1,0 +1,72 @@
+{
+  "steam_id": 4298380,
+  "title": "Idle Monkey Theorem",
+  "release_date": "Sep 23, 2026",
+  "developers": [
+    "Ozymandias"
+  ],
+  "publishers": [
+    "Ozymandias"
+  ],
+  "contact": {
+    "support_email": "contact@ozymandias.games",
+    "support_url": "https://ozymandias.games/",
+    "website": "https://ozymandias.games/"
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 499,
+    "final_price_usd_cents": 424,
+    "discount_percent": 15,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "Hire adorable typing monkeys and watch them randomly recreate the complete works of Shakespeare, one word at a time. Upgrade your monkey army, unlock powerful skills, and prove the Infinite Monkey Theorem right in this charming idle clicker.",
+    "about": "<p class=\"bb_paragraph\" ><strong>Idle Monkey Theorem</strong> is a charming idle/clicker game that brings the famous <i>*Infinite Monkey Theorem*</i> to life. Watch as your adorable team of monkeys frantically type away on their typewriters, randomly producing words that-against all odds-slowly but surely recreate the complete works<strong>of William Shakespeare.</strong></p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4298380/extras/6b8bfa6323c679c87c8908dbc8bea41c.poster.avif?t=1790156528\" width=1170 height=658 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4298380/extras/6b8bfa6323c679c87c8908dbc8bea41c.webm?t=1790156528\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4298380/extras/6b8bfa6323c679c87c8908dbc8bea41c.mp4?t=1790156528\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><strong>###  The Premise</strong></p><p class=\"bb_paragraph\" >What if monkeys really could write Shakespeare? In <strong>&quot;IDLE MONKEY THEOREM&quot;</strong>, you'll find out! Hire a team of typing monkeys, upgrade their skills, and collect the words they generate to piece together history's greatest literary works, one word at a time.</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >------------------------------------------------------------------------------------------------------</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><strong>##  Key Features</strong></p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><strong>###  Build Your Monkey Army</strong></p><p class=\"bb_paragraph\" >- Start with a single monkey and grow your <strong>full typing army</strong></p><p class=\"bb_paragraph\" >- Watch their adorable sprite animations as they frantically tap away at their typewriters</p><p class=\"bb_paragraph\" >- Each monkey independently generates words, meaning more monkeys = more words = faster progress!</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><strong>###  Recreate Shakespeare's Works</strong></p><p class=\"bb_paragraph\" >- Progress through authentic Shakespeare texts including plays, sonnets, and poems</p><p class=\"bb_paragraph\" >- Watch your monkeys randomly type the exact words you need—sometimes against astronomical odds</p><p class=\"bb_paragraph\" >- You'll always make progress, even when luck isn't on your side</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><strong>###  Multiple Game Modes</strong></p><p class=\"bb_paragraph\" >- <strong>**Classic**</strong>: The standard experience with round timers, upgrade trees, and guaranteed word progression.</p><p class=\"bb_paragraph\" >- <strong>**Hardcore**</strong>: High-stakes typing with pure RNG. No pity timer and no safety nets.</p><p class=\"bb_paragraph\" >- <strong>**You Type**</strong>: Dismiss the monkeys, take the keyboard, and manually type the target words yourself.</p><p class=\"bb_paragraph\" >- <strong>**Idler**</strong>: A completely passive mode with no round timers and automatic word harvesting.</p><p class=\"bb_paragraph\" >- <strong>**Roguelite**</strong>: Draft 1 of 3 random upgrade cards at the end of each round to create unique builds.</p><p class=\"bb_paragraph\" >- <strong>**Zen**</strong>: A calm, timer-free mode with soothing ambient sounds.</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><strong>###  Collect &amp; Upgrade</strong></p><p class=\"bb_paragraph\" >Harvest <strong>**Inspiration Points**</strong> from your monkeys' work and invest in powerful upgrades:</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >| Upgrade | Effect |</p><p class=\"bb_paragraph\" >|----------|---------|</p><p class=\"bb_paragraph\" >|  <strong>**Buy Monkey**</strong> | Add more typing monkeys to increase word production |</p><p class=\"bb_paragraph\" >|  <strong>**Typewriter**</strong> | Speed up word generation and display |</p><p class=\"bb_paragraph\" >|  <strong>**Focus Training**</strong> | Make your monkeys type letters faster |</p><p class=\"bb_paragraph\" >|  <strong>**Quill**</strong> | Increase your collection radius for easier harvesting |</p><p class=\"bb_paragraph\" >|  <strong>**Library**</strong> | Boost the value of every word collected |</p><p class=\"bb_paragraph\" >|  <strong>**Lucky Ink**</strong> | Increase the chance of spawning the exact word you need |</p><p class=\"bb_paragraph\" >| <strong>**Pen Rhythm**</strong> | Decrease the pulse interval of the quill for faster reaction |</p><p class=\"bb_paragraph\" >| <strong>**Play Duration**</strong> | Extend the round duration by adding more time |</p><p class=\"bb_paragraph\" >| <strong>**Time Frequency**</strong> | Increase how often time collectibles spawn |</p><p class=\"bb_paragraph\" >| <strong>**Time Value**</strong> | Increase the extra seconds granted by each time collectible |</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4298380/extras/f663fbd73ec776644adcace84ff1274f.poster.avif?t=1790156528\" width=720 height=540 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4298380/extras/f663fbd73ec776644adcace84ff1274f.webm?t=1790156528\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4298380/extras/f663fbd73ec776644adcace84ff1274f.mp4?t=1790156528\" type=\"video/mp4\"></video></span></p>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4298380/b46fd41d687be1881b6550466403d14a2f957585/header.jpg?t=1790156528",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4298380/07f83be5354e44961a53f802c7661867717591a3/ss_07f83be5354e44961a53f802c7661867717591a3.1920x1080.jpg?t=1790156528",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4298380/46ee7cf936481c7c2beb51ad873fcebc9ed5198a/ss_46ee7cf936481c7c2beb51ad873fcebc9ed5198a.1920x1080.jpg?t=1790156528",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4298380/5ca840a083d57c616181adc7cfe0591b5e84926c/ss_5ca840a083d57c616181adc7cfe0591b5e84926c.1920x1080.jpg?t=1790156528",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4298380/d3478a58676057e3a9430e3ce7c274437bed2d36/ss_d3478a58676057e3a9430e3ce7c274437bed2d36.1920x1080.jpg?t=1790156528",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4298380/527486af35b897e91b8c66e99d7d9bacad003431/ss_527486af35b897e91b8c66e99d7d9bacad003431.1920x1080.jpg?t=1790156528",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4298380/e3f57f6b08cf9e4738b84e7bca43cb3212f8cf8a/ss_e3f57f6b08cf9e4738b84e7bca43cb3212f8cf8a.1920x1080.jpg?t=1790156528",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4298380/547205f11f5738ef0b7e8319fa80abf7066a5063/ss_547205f11f5738ef0b7e8319fa80abf7066a5063.1920x1080.jpg?t=1790156528",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4298380/ebeba7e655653bf215ff546a33bd3dbce5475dae/ss_ebeba7e655653bf215ff546a33bd3dbce5475dae.1920x1080.jpg?t=1790156528"
+    ],
+    "trailers": [
+      {
+        "name": "Launch Trailer",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/4298380/301008482/1e4a35b818d7f8ad79290da8cfa0137aa4a45235/1790155982/dash_h264.mpd?t=1790156494",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257257797/234db9be79ae653db4e6322b98997c7e38fe31ce/movie_600x337.jpg?t=1790156494"
+      }
+    ]
+  },
+  "genres": [
+    "Casual",
+    "Indie"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+  },
+  "controller_support": null,
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [],
+    "notes": null
+  },
+  "required_age": 0,
+  "dlc_count": 0,
+  "reviews": {
+    "total_reviews": 0,
+    "total_positive": 0,
+    "total_negative": 0,
+    "review_score_desc": "No user reviews",
+    "sample": []
+  }
+}

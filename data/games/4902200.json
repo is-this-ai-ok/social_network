@@ -1,0 +1,121 @@
+{
+  "steam_id": 4902200,
+  "title": "Le Fishe",
+  "release_date": "Sep 18, 2026",
+  "developers": [
+    "Non_Fish"
+  ],
+  "publishers": [
+    "Non_Fish"
+  ],
+  "contact": {
+    "support_email": "pecheledieu@gmail.com",
+    "support_url": null,
+    "website": null
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 99,
+    "final_price_usd_cents": 79,
+    "discount_percent": 20,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "Le Fishe is a cozy fishing adventure where every cast of your line leads to something new. Catch a wide variety of fish, upgrade your fishing gear, and unlock new locations as you progress. Talk to an interesting cast of characters and try your best to catch the biggest fish of them all!",
+    "about": "<p class=\"bb_paragraph\" >Le Fishe is a short cozy fishing game! Where players can explore different islands and talk to an interesting cast of characters and try your best to catch the biggest fish of them all! Le Fishe offers a laid-back adventure packed with charm, exploration, and rewarding discoveries.</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4902200/extras/f834bca7971bcfbe9dc1ee43eddd2d62.poster.avif?t=1789715104\" width=1170 height=560 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4902200/extras/f834bca7971bcfbe9dc1ee43eddd2d62.webm?t=1789715104\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4902200/extras/f834bca7971bcfbe9dc1ee43eddd2d62.mp4?t=1789715104\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" ><u>Features</u></p><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" >3 different islands!</p></li><li><p class=\"bb_paragraph\" >6 different rods!</p></li><li><p class=\"bb_paragraph\" >30+ different fishes!</p></li><li><p class=\"bb_paragraph\" >at least 1 cool fella :D</p></li><li><p class=\"bb_paragraph\" >fish!</p></li></ul>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4902200/58e654b66d04b897b054dd1f2e25619a7c5e04db/header.jpg?t=1789715104",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4902200/68f2d81e09d17d791d4c9d4a9bde78326daf1a75/ss_68f2d81e09d17d791d4c9d4a9bde78326daf1a75.1920x1080.jpg?t=1789715104",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4902200/f8530221749482cd198cb2b38cf7b45dfe363176/ss_f8530221749482cd198cb2b38cf7b45dfe363176.1920x1080.jpg?t=1789715104",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4902200/7852a06da960c693736f409a178b5a4e306b903c/ss_7852a06da960c693736f409a178b5a4e306b903c.1920x1080.jpg?t=1789715104",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4902200/e42457ca6e486cb4d48f103f8f19e2c141a4bb27/ss_e42457ca6e486cb4d48f103f8f19e2c141a4bb27.1920x1080.jpg?t=1789715104",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4902200/0ecfa96a414d6f3d87134ac6e6f56e94bfa925d1/ss_0ecfa96a414d6f3d87134ac6e6f56e94bfa925d1.1920x1080.jpg?t=1789715104",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4902200/de87f344c2fdabb331813a299b9b822280ca3a5e/ss_de87f344c2fdabb331813a299b9b822280ca3a5e.1920x1080.jpg?t=1789715104",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4902200/7ee48c005fa87b7fad32362faaea9a97331b419c/ss_7ee48c005fa87b7fad32362faaea9a97331b419c.1920x1080.jpg?t=1789715104"
+    ],
+    "trailers": [
+      {
+        "name": "GameplayTrailer",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/4902200/1041381602/558325c4c7a10082c63b545e5076598868fa99e4/1783161148/dash_h264.mpd?t=1783564164",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257370879/fdf0184a8df74b69518083b5c964f2b7d3eee4fd/movie_600x337.jpg?t=1783564164"
+      },
+      {
+        "name": "IntroTrailer",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/4902200/973767904/ec38036e7527d649eefee6945dc4f026c1c5b758/1782724729/dash_h264.mpd?t=1783564165",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257367516/2f8ded326e3b11344d3ad0d9ecc9bcd8e1c1a913/movie_600x337.jpg?t=1783564165"
+      }
+    ]
+  },
+  "genres": [
+    "Casual"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+  },
+  "controller_support": null,
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [],
+    "notes": null
+  },
+  "required_age": 0,
+  "dlc_count": 0,
+  "reviews": {
+    "total_reviews": 7,
+    "total_positive": 7,
+    "total_negative": 0,
+    "review_score_desc": "7 user reviews",
+    "sample": [
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 183,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "MachinoDude",
+        "reviewer_profile_url": "https://steamcommunity.com/id/machinodabreadie/",
+        "text": "Great game with an amazing ambience.  It's genuinely a steal at this price.\n\nMy only complaint is I changed the language to Simplified Chinese and I couldn't understand anything."
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 70,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "TwiningLion1357",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561198383476486/",
+        "text": "me fish. me le fishe"
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 164,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "Infinite",
+        "reviewer_profile_url": "https://steamcommunity.com/id/Infinitedecay/",
+        "text": "Good ambiance, passionate dev, and some cheesy dialogue that put a smirk on my face. Need to get lucky, but eventually I fished God and every other fish in the water."
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 562,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "Riylee",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561198092437212/",
+        "text": "love it, really cool work, you definitely should keep making stuff, you seem to have a lot of passion. very cute!"
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 353,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "ChillHoneydew",
+        "reviewer_profile_url": "https://steamcommunity.com/id/TheWVKid/",
+        "text": "A masterpiece with intricate story telling, and a definite GOTY nominee for me.  From riveting character development, to pivotal plot progression. Le Fishe has it all, and it isn't afraid to deliver under such a low price point. If your cheeks chap easily, I'd advise caution when playing or take precautionary steps, you will cry at least twice. A beautifully narrated story of starting from nothing, to having it all."
+      }
+    ]
+  }
+}

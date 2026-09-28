@@ -1,0 +1,104 @@
+{
+  "steam_id": 4655810,
+  "title": "Decide Your Fate",
+  "release_date": "Sep 16, 2026",
+  "developers": [
+    "Karagoz Studios"
+  ],
+  "publishers": [
+    "Karagoz Studios"
+  ],
+  "contact": {
+    "support_email": "karagozalper86@gmail.com",
+    "support_url": null,
+    "website": null
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 499,
+    "final_price_usd_cents": 499,
+    "discount_percent": 0,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "Decide Your Fate is a tense psychological horror game about escaping a nightmarish house. You must navigate silently and secure your escape by evading a blind killer.",
+    "about": "<p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4655810/extras/5436dcc2ed03a3bed9cd5047cd3c73cf.poster.avif?t=1789578026\" width=616 height=346 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4655810/extras/5436dcc2ed03a3bed9cd5047cd3c73cf.webm?t=1789578026\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4655810/extras/5436dcc2ed03a3bed9cd5047cd3c73cf.mp4?t=1789578026\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" ><strong>A Deadly Game of Hide and Seek</strong> Decide Your Fate is a first-person psychological horror game that plunges you into a claustrophobic nightmare. You are locked inside a house with a lethal hunter who cannot see, but possesses supernatural hearing. One wrong step, one knocked-over vase, and the hunter will be upon you.</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4655810/extras/14b5efc7ff2ab4bdcc3e00c5dc1d87d9.poster.avif?t=1789578026\" width=616 height=346 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4655810/extras/14b5efc7ff2ab4bdcc3e00c5dc1d87d9.webm?t=1789578026\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4655810/extras/14b5efc7ff2ab4bdcc3e00c5dc1d87d9.mp4?t=1789578026\" type=\"video/mp4\"></video></span></p><h2 class=\"bb_tag\" ><strong>Key Features:</strong></h2><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" ><strong>Sound-Based Survival:</strong> The killer reacts to every noise. Walking on creaky floorboards or breathing too loudly near her is a death sentence.</p></li><li><p class=\"bb_paragraph\" ><strong>Intense Stealth Mechanics:</strong> Hide under beds or use distractions to lure the killer away from your objective.</p></li><li><p class=\"bb_paragraph\" ><strong>Immersive Atmosphere:</strong> High-tension sound design and dark environmental storytelling that keeps you on the edge of your seat.</p></li><li><p class=\"bb_paragraph\" ><strong>Environmental Puzzles:</strong> Search for keys and solve straightforward puzzles to unlock your path to freedom while being hunted.</p></li></ul><p class=\"bb_paragraph\" ><strong>How quiet can you stay when your life depends on it? Move carefully, act fast, and Decide Your Fate.</strong></p>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4655810/6f309e1f8c18e0b80f3b3fe42cffe03cbb17e801/header.jpg?t=1789578026",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4655810/0c7c47c16200ab9902baea1f0998507fcff79af0/ss_0c7c47c16200ab9902baea1f0998507fcff79af0.1920x1080.jpg?t=1789578026",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4655810/08110355594126ed404dae3a4a4a3c2b3c8945e3/ss_08110355594126ed404dae3a4a4a3c2b3c8945e3.1920x1080.jpg?t=1789578026",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4655810/10413738f7e052de7d1801639721a39cfe052cc8/ss_10413738f7e052de7d1801639721a39cfe052cc8.1920x1080.jpg?t=1789578026",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4655810/b3a7a794afeb0df0a18ecfad3c9ef8b0fe7fbb28/ss_b3a7a794afeb0df0a18ecfad3c9ef8b0fe7fbb28.1920x1080.jpg?t=1789578026",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4655810/4c904ae0b07c6f94925e1343349b52d73fd3ecd2/ss_4c904ae0b07c6f94925e1343349b52d73fd3ecd2.1920x1080.jpg?t=1789578026",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4655810/1978da105aac2e6296f8720f5041ad4cf8937728/ss_1978da105aac2e6296f8720f5041ad4cf8937728.1920x1080.jpg?t=1789578026",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4655810/316ff84d3faa6abefeb287472386901392762a2a/ss_316ff84d3faa6abefeb287472386901392762a2a.1920x1080.jpg?t=1789578026",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4655810/8c784eb86c23aedb4db9a1de3e940bed30cc7eb7/ss_8c784eb86c23aedb4db9a1de3e940bed30cc7eb7.1920x1080.jpg?t=1789578026",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4655810/06a9457b634451e59321daa7fa7ab18036161168/ss_06a9457b634451e59321daa7fa7ab18036161168.1920x1080.jpg?t=1789578026"
+    ],
+    "trailers": [
+      {
+        "name": "Decide Your Fate",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/4655810/2124335621/86ce123277c60622e8922d997fee2e5bfa85bb84/1779895389/dash_h264.mpd?t=1779895781",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257344215/3ac8ad2b9fa044ddd7f6a1bc09a89762f54516c0/movie_600x337.jpg?t=1779895781"
+      }
+    ]
+  },
+  "genres": [
+    "Action",
+    "Adventure",
+    "Indie"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+  },
+  "controller_support": null,
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [
+      5
+    ],
+    "notes": "This game contains intense psychological horror, jump scares, and references to death and violence. Players may experience tense situations and atmospheric dread. There is no extreme gore or sexual content."
+  },
+  "required_age": 0,
+  "dlc_count": 0,
+  "reviews": {
+    "total_reviews": 3,
+    "total_positive": 3,
+    "total_negative": 0,
+    "review_score_desc": "3 user reviews",
+    "sample": [
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 51,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "SoAp9035",
+        "reviewer_profile_url": "https://steamcommunity.com/id/soap9035/",
+        "text": "I ♥♥♥♥ my pants. Nice game, thanks for the horror game. Indie guy. I recommend buying it when it goes on sale."
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 20,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "Ziggy The Adventurer",
+        "reviewer_profile_url": "https://steamcommunity.com/id/ziggytheadventurer/",
+        "text": "It's a GRANNY game, probably not the best one, probably a little to pricy but still fun\nhttps://youtu.be/c2eGUyAaCfE"
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 73,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "AlperK2Far",
+        "reviewer_profile_url": "https://steamcommunity.com/id/LegendisTaken0001/",
+        "text": "An affordable and solid indie game. It delivers a tense, creepy atmosphere, and having choice-driven multiple endings is a welcome touch—rare to see in indie titles of this scale. At this price point, it is definitely worth giving a shot."
+      }
+    ]
+  }
+}

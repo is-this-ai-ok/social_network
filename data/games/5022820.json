@@ -1,0 +1,84 @@
+{
+  "steam_id": 5022820,
+  "title": "Uncles",
+  "release_date": "Sep 22, 2026",
+  "developers": [
+    "bittabutt"
+  ],
+  "publishers": [
+    "bittabutt"
+  ],
+  "contact": {
+    "support_email": "unclesupport.steam@gmail.com",
+    "support_url": null,
+    "website": null
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 250,
+    "final_price_usd_cents": 250,
+    "discount_percent": 0,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "Survivors Extractor / Co-op Nephew Liberator. The Terrorist Abu Zayebe just netted your Nephew and his classmates and now he's dragging them through 15 square miles of National Park",
+    "about": "<p class=\"bb_paragraph\" ><strong>ATTENTION ALL UNCLES</strong> (this game is in ongoing development)</p><p class=\"bb_paragraph\" >        Terrorists have kidnapped your nephew!</p><p class=\"bb_paragraph\" >                  This is a survivors extractor / nephew liberator. 2D sprite 3d world co-op beat-em-up. </p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><strong>This game is best played with other humans</strong></p><p class=\"bb_paragraph\" >     <strong>5</strong> <strong>Player lobby</strong></p><p class=\"bb_paragraph\" >      (<i>remote play</i> also supported! must have controller &amp; also kb + mouse at the moment)</p><p class=\"bb_paragraph\" >       5 players each with their own client can team up together for ultimate Uncle excellence.</p><p class=\"bb_paragraph\" >       </p><p class=\"bb_paragraph\" >*Attack chickens in a working state!</p><p class=\"bb_paragraph\" ><strong>Huge map</strong>!</p><p class=\"bb_paragraph\" >     Find the Terrorist Fort!</p><p class=\"bb_paragraph\" >    Fight waves of enemies until you beat the boss!</p><p class=\"bb_paragraph\" >     Enemy types will diversify as level progresses!</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><strong>Aura farming</strong>:</p><p class=\"bb_paragraph\" >     Every uncle's aura has random stat buffs and static unique perks achieved with level progression.    <br>          Each buff scales with level and stacks in shells with other players within a certain range.  <br>     Friendly players with Aura will all combine into huge displays of Uncle Status ! </p><p class=\"bb_paragraph\" ><strong>Meditative sound design</strong></p><p class=\"bb_paragraph\" >     Sound is generated via algorithm using built-in Godot systems</p><p class=\"bb_paragraph\" >     Uncles have unique Aura frequency which may or may not harmonize with other Uncles!</p><p class=\"bb_paragraph\" >    Aura frequencies modeled after Mongolian and Tibetan overtone harmonics</p><p class=\"bb_paragraph\" >     Forests have a chance to make nature sounds</p><p class=\"bb_paragraph\" >  </p><p class=\"bb_paragraph\" ><strong>Item Shops</strong>:</p><p class=\"bb_paragraph\" >     Buy items from shops! Use them to buff your Uncles base stats and help defeat the onslaught of  Terrorists!</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><strong>Steam Achievements</strong></p><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" >25+   achievements </p></li></ul><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >TLDR;</p><p class=\"bb_paragraph\" >*Defend from waves of enemies until you find the rest of your scattered team and enter the fortress for the final battle! </p><p class=\"bb_paragraph\" >*Keyboard and mouse players should click on enemies to attack them. </p><p class=\"bb_paragraph\" >*Controller users can aim their attack with the directional sticks</p><p class=\"bb_paragraph\" >*Level up, get stronger and make the long trek to the randomly spawned Terrorist compound.</p><p class=\"bb_paragraph\" >*Rescue the nephews and beat the game! </p><p class=\"bb_paragraph\" >*Find shops along the way! </p><p class=\"bb_paragraph\" >*Uncles with unique perks for the fight! (21 available as of 9/9/26)</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><strong>The developer uses AI to generate graphic sprite sheets, menu themes, sound and in addition Godot Engine MCP plugin for 'agentic' type use. AI use is prompted on a function-to-function or Uncle to Uncle basis - this game is not a one and done vibe code. I am a terrible coder but I have tinkered on every script in this game!</strong> </p>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5022820/600d062d804435aed32e00661790ba75b2519c65/header.jpg?t=1790118415",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5022820/916369419d459e940b3f7be46fec3e2c87d762ed/ss_916369419d459e940b3f7be46fec3e2c87d762ed.1920x1080.jpg?t=1790118415",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5022820/e9337d7f01c30a1023c7ed4ff59dc840b8c7d02f/ss_e9337d7f01c30a1023c7ed4ff59dc840b8c7d02f.1920x1080.jpg?t=1790118415",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5022820/4373176ac5470d4fcfd0728bd7b137fa4be47ee6/ss_4373176ac5470d4fcfd0728bd7b137fa4be47ee6.1920x1080.jpg?t=1790118415",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5022820/5ca43770158dec19bac113434f06ed22c2440d8b/ss_5ca43770158dec19bac113434f06ed22c2440d8b.1920x1080.jpg?t=1790118415",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5022820/4b28300d1f467bd4c5cff013e77bac92f8e1c3eb/ss_4b28300d1f467bd4c5cff013e77bac92f8e1c3eb.1920x1080.jpg?t=1790118415"
+    ],
+    "trailers": [
+      {
+        "name": "Roguelike Nephew Liberator!  ",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/5022820/1710617659/79b9ee1320cb17cf1e5c3b57eee532195c7bceba/1786799609/dash_h264.mpd?t=1786800037",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257390568/d5b3deefd636f6d32426a025ad00f35e1727ceba/movie_600x337.jpg?t=1786800037"
+      }
+    ]
+  },
+  "genres": [
+    "Action",
+    "Indie",
+    "RPG",
+    "Strategy"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": true
+  },
+  "controller_support": null,
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [
+      2,
+      5
+    ],
+    "notes": "The terrorists explode when they die (gibbed)"
+  },
+  "required_age": 0,
+  "dlc_count": 1,
+  "reviews": {
+    "total_reviews": 1,
+    "total_positive": 1,
+    "total_negative": 0,
+    "review_score_desc": "1 user reviews",
+    "sample": [
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 15,
+        "written_during_early_access": true,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "lstockye",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561199013467374/",
+        "text": "Bro all the uncles have hella aura, 10/10"
+      }
+    ]
+  }
+}

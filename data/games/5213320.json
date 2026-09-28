@@ -1,0 +1,86 @@
+{
+  "steam_id": 5213320,
+  "title": "The Göktürk: Caravan",
+  "release_date": "Sep 22, 2026",
+  "developers": [
+    "VATEC Games"
+  ],
+  "publishers": [
+    "VATEC Games"
+  ],
+  "contact": {
+    "support_email": "support@vatec-it.com",
+    "support_url": "https://games.vatec-it.com/",
+    "website": "https://vatec-it.com/games/gokturk-caravan/"
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 499,
+    "final_price_usd_cents": 299,
+    "discount_percent": 40,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "A Silk Road caravan roguelite set in the seventh-century Göktürk khaganate. Weigh what you can carry against what it is worth, choose your road, and answer to whoever is standing on it. Buy off raiders and it works — until the road learns that you pay.",
+    "about": "<h2 class=\"bb_tag\" >The road west is a decision you make forty times</h2><br>You lead a merchant House out of Ötüken, seat of the Göktürk khaganate, in the<br>seventh century. Iron and felt go west. Silk, turquoise and Khotan jade come<br>back — if the caravan does.<br><br>Every kilo you load is a kilo of something else you left behind. Gold dust is<br>worth nine hundred a kilo and tallow is worth twelve, and the animals do not<br>care which one they are carrying. That single trade-off is the whole game, and<br>it never stops being interesting, because the market at the far end has an<br>opinion of its own.<h2 class=\"bb_tag\" >Two ways on, and you take one</h2><br>At every stage the road forks. A short leg through bandit country, or two days<br>more along the river. Water you can carry, or water you have to find. What is<br>on the button is what you get: the distance, the days, whose ground it is, and<br>whether you have walked it before.<br><br>Two hundred encounters wait on those roads, and they are not riddles with right<br>answers. A flooded ford, a Tang commissioner with a book, a shaman who wants<br>iron for his coat, a blind singer who knows four hundred lines of the Kagan's<br>ancestry and will trade all of them for a place at the fire. Each answer costs<br>something different — days, silver, goods, or what the men think of you.<h2 class=\"bb_tag\" >Paying is quickest. The road remembers that you pay.</h2><br>When riders come over the ridge you can buy your way out, and it works. It<br>works the second time too. By the third, word has gone round that this House<br>pays, and the men who come for you are not asking for a toll any more.<br><br>That is the shape of the whole game: the cheap answer now is the expensive one<br>later, and you can see it coming if you are paying attention.<h2 class=\"bb_tag\" >The House outlives the master</h2><br>Your caravan master has a name, a clan and a childhood — a smith's son packs a<br>load better, a boy raised on the border can talk his way past a spear. He earns<br>what he learns on the road, and he loses every bit of it the day he dies.<br><br>The House does not. It keeps its name, its banner, its treasury, its people and<br>its plots, and it keeps the roll of every master who ever went out for it and<br>what became of him. A journey can end badly without the run ending with it.<h2 class=\"bb_tag\" >Nineteen rival Houses, and they are not waiting</h2><br>Every city has Houses in it already, holding most of what is worth holding.<br>They earn while you are away, take the free plots, buy each other out, and send<br>word offering to buy you out. Come home from a long road and the map has<br>changed without you.<h2 class=\"bb_tag\" >An evening in the caravanserai yard</h2><br>Three games, played the way they were actually played. <strong>Aşık oyunu</strong> —<br>knock the knucklebones out of the scratched circle with a lead-weighted throw.<br><strong>Üç Taş</strong> and <strong>Dokuz Taş</strong> — three stones and nine, on lines drawn in<br>the dust, against somebody who is genuinely trying to beat you.<br><br>Play for silver or for a share of the load. The yard shuts for days afterwards,<br>and a master known at every circle on the road gets back in sooner.<h2 class=\"bb_tag\" >What is in it</h2><br><ul class=\"bb_ul\"><li><strong>200 encounters</strong>, every one written for this road and this century<br></li><li><strong>50 trade goods</strong>, from Zandanījī brocade to bow sinew, priced by what<br>each city makes and lacks<br></li><li><strong>12 cities</strong> with living markets — glut one and the price stays down for<br>weeks<br></li><li><strong>Three historical minigames</strong> with an opponent that searches rather than<br>bluffs<br></li><li><strong>A House that persists</strong>: base, staff, plots, banner, and a roll of the<br>dead<br></li><li><strong>Twelve languages, complete</strong>: interface and all two hundred<br>encounters in English, German, Turkish, Azerbaijani, Kazakh, Kyrgyz, Turkmen,<br>Uzbek, Hungarian, French, Japanese and Simplified Chinese</li></ul><h2 class=\"bb_tag\" >Made to be played on the couch</h2><br>Native 1280×800, full controller navigation, remappable keys, text scaling from<br>85% to 150%, and a colour-blind-safe palette — because telling a profit from a<br>loss should not depend on telling green from red.<h2 class=\"bb_tag\" >Nothing here is invented</h2><br>The goods moved on this road. The cities are where they were. The games are the<br>games. The wolf on the banner, the stone men beside the track, the ovoo you<br>leave silver on — all of it is the seventh century, and none of it is decoration.<br>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5213320/b2b155754c667b0f7ffb3ab0e97701a618fd1f57/header.jpg?t=1790168905",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5213320/3407eecb5ec69d51d7151a35ec1a158fc339d3c0/ss_3407eecb5ec69d51d7151a35ec1a158fc339d3c0.1920x1080.jpg?t=1790168905",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5213320/7ce20f810ce96997277afdaa915bc1d66636ee33/ss_7ce20f810ce96997277afdaa915bc1d66636ee33.1920x1080.jpg?t=1790168905",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5213320/8af6a15fc0fae7bfcd6f859662de60d3b25e8d89/ss_8af6a15fc0fae7bfcd6f859662de60d3b25e8d89.1920x1080.jpg?t=1790168905",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5213320/3fe8cc616b42890b34e5ec1872d68352166c10bf/ss_3fe8cc616b42890b34e5ec1872d68352166c10bf.1920x1080.jpg?t=1790168905",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5213320/276a9874e64c176979cc9bc27e9c3a3b14b0457d/ss_276a9874e64c176979cc9bc27e9c3a3b14b0457d.1920x1080.jpg?t=1790168905",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5213320/2e61d677db7851ecc3a495ea944f21284e66c32e/ss_2e61d677db7851ecc3a495ea944f21284e66c32e.1920x1080.jpg?t=1790168905",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5213320/964aa3f4f25b05336a542289331787cb7ef6706c/ss_964aa3f4f25b05336a542289331787cb7ef6706c.1920x1080.jpg?t=1790168905",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5213320/e0efcff96a132ea48dadae69b2b21ead5e33889a/ss_e0efcff96a132ea48dadae69b2b21ead5e33889a.1920x1080.jpg?t=1790168905",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5213320/3235d5854ba9a4985df136e7c7bdf19abec6549a/ss_3235d5854ba9a4985df136e7c7bdf19abec6549a.1920x1080.jpg?t=1790168905",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5213320/3b62856f8b49dc81dc967ec4fda74f929d34fe1c/ss_3b62856f8b49dc81dc967ec4fda74f929d34fe1c.1920x1080.jpg?t=1790168905",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5213320/2b771564ab8370f184eb6f1fce80d46b2340997b/ss_2b771564ab8370f184eb6f1fce80d46b2340997b.1920x1080.jpg?t=1790168905"
+    ],
+    "trailers": [
+      {
+        "name": "The Göktürk: Caravan Trailer",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/5213320/1747917397/b09cb98823724d321756715740d9f5e87a9546d1/1790086711/dash_h264.mpd?t=1790087975",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257415528/3e06078d2428fd574a3fe37f79b341b39d28e52c/movie_600x337.jpg?t=1790087975"
+      }
+    ]
+  },
+  "genres": [
+    "Indie",
+    "Simulation",
+    "Strategy"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+  },
+  "controller_support": "full",
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [],
+    "notes": null
+  },
+  "required_age": 0,
+  "dlc_count": 0,
+  "reviews": {
+    "total_reviews": 1,
+    "total_positive": 1,
+    "total_negative": 0,
+    "review_score_desc": "1 user reviews",
+    "sample": [
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 75,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "Prinzessin Serdar",
+        "reviewer_profile_url": "https://steamcommunity.com/id/mightyciko/",
+        "text": "If you enjoy roguelike games and have even a little interest in history, you’ll probably have a lot of fun with this one.\n\nI’m usually not a big fan of roguelikes, and at first glance the game looks pretty simple. But once I started playing, time flew by surprisingly fast. It’s simple, fun, and definitely kept me entertained longer than I expected.\n\nProps to the devs! 👍"
+      }
+    ]
+  }
+}

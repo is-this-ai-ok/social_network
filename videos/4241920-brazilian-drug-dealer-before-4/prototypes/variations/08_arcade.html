@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>08 Arcade — 4241920</title>
+<link rel="stylesheet" href="deck.css">
+<style>
+  /* Upright cabinet with a vertical (3:4) monitor: printed marquee, black bezel glass with cream pinstripes,
+     red laminate control panel. Screen text is flat primaries, no glow. Outro is the printed instruction card. */
+  #stage {
+    --cream: #efe4c8;
+    --red: #c2362b;
+    --yellow: #f4cc2a;
+    --blue: #6db4d8;
+    --orange: #e8893a;
+    --lam: #8e241d;
+    --pix: Menlo, Monaco, "Courier New", monospace;
+    --print: "Helvetica Neue", Helvetica, Arial, sans-serif;
+    font-family: var(--pix);
+    background: #0b0b0b;
+  }
+  .scene.active { display: block; }
+
+  /* ---------- Cabinet ---------- */
+  .marquee {
+    position: absolute; left: 0; right: 0; top: 0; height: 22cqw; box-sizing: border-box;
+    display: flex; flex-direction: column; align-items: center; justify-content: center;
+    background:
+      radial-gradient(ellipse 60% 90% at 46% 55%, rgba(255, 250, 230, .55), transparent 70%),
+      linear-gradient(#e2d5b3, #d6c79f);
+    border-bottom: 1.6cqw solid #9c9c98;
+    box-shadow: inset 0 -.4cqw 0 #6d6d69;
+  }
+  .marquee .logo {
+    font: italic 700 13cqw/1 Futura, "Avenir Next", sans-serif; letter-spacing: -.01em; color: var(--red);
+    text-shadow: .7cqw .7cqw 0 #1a1a1a;
+  }
+  .marquee .sub {
+    margin-top: 1.2cqw; padding: .6cqw 3cqw; background: #1a1a1a; color: var(--cream);
+    font: 700 2.9cqw/1 var(--print); letter-spacing: .32em; text-transform: uppercase;
+  }
+  .bezel {
+    position: absolute; left: 0; right: 0; top: 23.6cqw; height: 128cqw; background: #0e0e0e;
+  }
+  .bezel::before {  /* printed double pinstripe around the screen opening */
+    content: ""; position: absolute; left: 3.2cqw; right: 3.2cqw; top: 4cqw; bottom: 8cqw;
+    border: .5cqw solid var(--cream); border-radius: 2.4cqw;
+    box-shadow: 0 0 0 1cqw #0e0e0e, 0 0 0 1.5cqw var(--red);
+  }
+  .bezel .print { position: absolute; left: 0; right: 0; font: 700 2.8cqw/1 var(--print); letter-spacing: .28em; color: var(--cream); text-align: center; opacity: .9; }
+  .bezel .print.top { top: .7cqw; }
+  .bezel .print.bot { bottom: 3.2cqw; }
+  .screen {
+    position: absolute; left: 7cqw; top: 30cqw; width: 86cqw; height: 114cqw; overflow: hidden;
+    background: #050505; border-radius: 2cqw;
+    box-shadow: inset 0 0 4cqw rgba(0, 0, 0, .9);
+  }
+  .panel {
+    position: absolute; left: 0; right: 0; top: 151.6cqw; bottom: 0;
+    background:
+      linear-gradient(rgba(0, 0, 0, .35), transparent 30%),
+      repeating-linear-gradient(115deg, rgba(0, 0, 0, .07) 0 .5cqw, transparent .5cqw 1.6cqw),
+      var(--lam);
+    border-top: 1cqw solid #262626;
+  }
+  .stick { position: absolute; left: 14cqw; top: 6cqw; width: 12cqw; height: 12cqw; border-radius: 50%; background: radial-gradient(circle at 38% 35%, #e65448, #9e1f17 70%); box-shadow: .8cqw 1.2cqw 0 rgba(0, 0, 0, .45); }
+  .stick::before { content: ""; position: absolute; left: -3cqw; top: -1.6cqw; width: 18cqw; height: 18cqw; border-radius: 50%; background: #111; z-index: -1; opacity: .75; }
+  .btn { position: absolute; top: 9cqw; width: 8.4cqw; height: 8.4cqw; border-radius: 50%; background: #e9e1c9; box-shadow: inset 0 -.8cqw 0 #b9ae8f, .5cqw .8cqw 0 rgba(0, 0, 0, .45); }
+  .card-peek { position: absolute; right: 5cqw; top: 3.6cqw; width: 22cqw; height: 16cqw; background: var(--cream); transform: rotate(-1.5deg); padding: 1.4cqw; box-sizing: border-box; }
+  .card-peek b { display: block; font: 700 1.9cqw/1 var(--print); letter-spacing: .08em; color: #1a1a1a; border-bottom: .3cqw solid var(--red); padding-bottom: .6cqw; }
+  .card-peek i { display: block; height: .5cqw; margin-top: 1.1cqw; background: rgba(26, 26, 26, .55); width: 90%; }
+  .card-peek i:nth-of-type(2) { width: 70%; } .card-peek i:nth-of-type(3) { width: 80%; }
+
+  /* ---------- Screen type ---------- */
+  .scr { position: absolute; left: 0; right: 0; text-align: center; font-weight: 700; color: #fff; letter-spacing: .08em; line-height: 1; }
+  .hud { top: 3.6cqw; display: flex; justify-content: space-around; font-size: 3.6cqw; }
+  .hud div span { display: block; margin-top: 1.4cqw; color: #fff; }
+  .hud .k { color: var(--red); }
+  .copy { bottom: 4cqw; font-size: 3cqw; color: #bbb; }
+  .credit { bottom: 4cqw; left: auto; right: 4cqw; text-align: right; font-size: 3cqw; color: #fff; }
+  .credit.c1 { visibility: hidden; }
+
+  .insert { top: 38cqw; font-size: 8cqw; color: var(--yellow); animation: blink 1s steps(1) infinite; }
+  .insert-sub { top: 50cqw; font-size: 3.4cqw; color: #9d9d9d; letter-spacing: .14em; }
+  .coin { position: absolute; left: 36.5cqw; top: 64cqw; width: 13cqw; height: 13cqw; z-index: 1; }
+  .slot { position: absolute; left: 30cqw; top: 90cqw; width: 26cqw; height: 5cqw; z-index: 2; box-sizing: border-box; background: #050505; border: .9cqw solid #9d9d9d; }
+  .slot::after { content: ""; position: absolute; left: 3cqw; right: 3cqw; top: 1cqw; height: 1.4cqw; background: #2a2a2a; }
+  .slot-mask { position: absolute; left: 28cqw; top: 95cqw; width: 30cqw; height: 11cqw; background: #050505; z-index: 3; }
+  .credit-big { top: 40cqw; font-size: 8cqw; visibility: hidden; }
+  .start { top: 54cqw; font-size: 4cqw; color: var(--blue); visibility: hidden; letter-spacing: .12em; }
+
+  .challenger { top: 20cqw; font-size: 6.6cqw; line-height: 1.2; color: var(--red); visibility: hidden; }
+  .title { top: 41cqw; font-size: 8.6cqw; line-height: 1.22; color: #fff; letter-spacing: .04em; }
+  .title .ch { visibility: hidden; }
+  .facts { top: 77cqw; font-size: 4cqw; line-height: 1.7; color: #cfcfcf; visibility: hidden; letter-spacing: .1em; }
+  .facts b { color: var(--yellow); font-size: 6.4cqw; display: block; margin-bottom: 1cqw; }
+
+  #intro .step { display: none; }
+  #intro:has(.s1.on) .insert, #intro:has(.s1.on) .insert-sub { animation: hide 1ms .55s both; }
+  #intro:has(.s1.on) .coin { animation: coindrop .5s steps(6, end) both; }
+  #intro:has(.s1.on) .credit.c0 { animation: hide 1ms .55s both; }
+  #intro:has(.s1.on) .credit.c1 { animation: appear 1ms .55s both; }
+  #intro:has(.s1.on) .credit-big { animation: appear 1ms .65s both; }
+  #intro:has(.s1.on) .start { animation: appear 1ms .9s both, blink .8s .9s steps(1) infinite; }
+  #intro:has(.s2.on) .credit-big, #intro:has(.s2.on) .start, #intro:has(.s2.on) .slot, #intro:has(.s2.on) .slot-mask, #intro:has(.s2.on) .coin { animation: hide 1ms both; }
+  #intro:has(.s2.on) .challenger { animation: appear 1ms both, flash .16s steps(1) 4 both; }
+  #intro:has(.s2.on) .title .ch { animation: appear 1ms calc(.7s + var(--i) * 22ms) both; }
+  #intro:has(.s2.on) .facts { animation: appear 1ms 1.45s both; }
+  @keyframes coindrop { from { transform: translateY(0); } to { transform: translateY(28cqw); } }
+  @keyframes flash { 0% { color: #fff; } 50% { color: var(--red); } }
+  @keyframes blink { 50% { visibility: hidden; } }
+  @keyframes appear { from { visibility: hidden; } to { visibility: visible; } }
+  @keyframes hide { from { visibility: visible; } to { visibility: hidden; } }
+
+  /* ---------- Trailer: footage on the cabinet monitor, high-score table in its letterbox ---------- */
+  .clip #video { inset: auto; left: 7cqw; top: 30cqw; width: 86cqw; height: 114cqw; border-radius: 2cqw; }
+  .scores { position: absolute; left: 11cqw; right: 11cqw; font-size: 4.2cqw; font-weight: 700; line-height: 1.3; color: #fff; letter-spacing: .04em; z-index: 2; }
+  .scores.top { top: 34cqw; }
+  .scores.bot { top: 117cqw; }
+  .scores .head { text-align: center; color: var(--red); letter-spacing: .14em; margin-bottom: 1.6cqw; }
+  .scores .cols { display: flex; color: #8a8a8a; font-size: 3.2cqw; letter-spacing: .12em; margin-bottom: 1.4cqw; }
+  .scores .cols span:first-child, .score .rk { width: 13cqw; flex: none; }
+  .score { display: flex; margin-bottom: 2cqw; }
+  .score .rk { color: var(--c); }
+  .score.on .txt .ch { animation: appear 1ms calc(var(--i) * 20ms) both; }
+
+  /* ---------- Outro: printed HOW TO PLAY card under plexi on the control panel ---------- */
+  #outro {
+    background:
+      linear-gradient(180deg, rgba(0, 0, 0, .25), transparent 25%, transparent 75%, rgba(0, 0, 0, .35)),
+      repeating-linear-gradient(115deg, rgba(0, 0, 0, .07) 0 .5cqw, transparent .5cqw 1.6cqw),
+      var(--lam);
+  }
+  .plexi {
+    position: absolute; left: 5cqw; right: 5cqw; top: 14cqw; height: 150cqw;
+    border-radius: 1.4cqw; background: rgba(255, 255, 255, .05);
+    box-shadow: inset 0 0 0 .35cqw rgba(255, 255, 255, .12), 0 1.4cqw 2.4cqw rgba(0, 0, 0, .35);
+  }
+  .screw { position: absolute; width: 4.2cqw; height: 4.2cqw; border-radius: 50%; background: radial-gradient(circle at 40% 35%, #d9d9d4, #7d7d78 70%); box-shadow: .3cqw .5cqw 0 rgba(0, 0, 0, .4); }
+  .screw::after { content: ""; position: absolute; left: .6cqw; right: .6cqw; top: 1.8cqw; height: .6cqw; background: #4d4d49; transform: rotate(var(--r, 30deg)); }
+  .card {
+    position: absolute; left: 10cqw; right: 10cqw; top: 22cqw; height: 134cqw; box-sizing: border-box;
+    padding: 6cqw 6cqw 5cqw; transform: rotate(-.8deg);
+    color: #1d1b18; font-family: var(--print);
+    background:
+      radial-gradient(ellipse 30% 18% at 88% 92%, rgba(120, 95, 50, .16), transparent 70%),
+      radial-gradient(ellipse 40% 12% at 12% 6%, rgba(255, 255, 255, .35), transparent 70%),
+      linear-gradient(170deg, #f1e7cc, #e6d8b4);
+    clip-path: polygon(0 .4%, 50% 0, 100% .2%, 99.7% 60%, 100% 99.6%, 60% 100%, 1.4% 99.8%, 0 99%, .3% 40%);
+  }
+  .card h1 {
+    margin: 0; font: 700 8.4cqw/1 var(--print); letter-spacing: .05em; white-space: nowrap; text-transform: uppercase;
+  }
+  .card .rule { height: 1.4cqw; background: var(--red); margin: 3cqw 0 1.2cqw; opacity: .92; }
+  .card .rule.thin { height: .5cqw; margin: 0 0 5cqw; background: #1d1b18; }
+  .card ol { list-style: none; margin: 0; padding: 0; }
+  .card li { display: flex; gap: 3.4cqw; margin-bottom: 7cqw; font: 700 6.6cqw/1.12 var(--print); text-transform: uppercase; letter-spacing: .01em; }
+  .card li .n { flex: none; width: 7.4cqw; height: 7.4cqw; border-radius: 50%; background: #1d1b18; color: #efe4c8; font-size: 4.4cqw; line-height: 7.4cqw; text-align: center; margin-top: -.4cqw; }
+  .card li small { display: block; font-size: 4.2cqw; font-weight: 700; letter-spacing: 0; margin-top: 1.2cqw; }
+  .card li .price { color: var(--red); }
+  .card .fine { position: absolute; left: 6cqw; right: 26cqw; bottom: 5cqw; font: 700 2.9cqw/1.5 var(--print); letter-spacing: .14em; text-transform: uppercase; color: rgba(29, 27, 24, .62); border-top: .4cqw solid rgba(29, 27, 24, .5); padding-top: 2cqw; }
+  .tape {
+    position: absolute; left: 50cqw; top: 136cqw; width: 46cqw; box-sizing: border-box; padding: 2.4cqw 4cqw 2.8cqw;
+    background: rgba(233, 222, 186, .94); transform: rotate(-4deg); z-index: 3;
+    clip-path: polygon(1% 4%, 12% 0, 30% 5%, 55% 1%, 80% 4%, 99% 0, 100% 50%, 98% 96%, 70% 100%, 40% 95%, 15% 100%, 0 96%, 1.5% 50%);
+    font: 400 7cqw/1.1 "Marker Felt", "Chalkboard SE", sans-serif; color: #2a2a8a;
+    visibility: hidden;
+  }
+  .tape small { display: block; font-size: 4.2cqw; margin-top: 1cqw; color: #2a2a8a; }
+  #outro:has(.o5.on) .tape { animation: appear 1ms .7s both; }
+</style>
+</head>
+<body>
+<div id="stage">
+
+  <!-- INTRO — "You've got $5 a month for games." / "And this fiver just dropped." -->
+  <section class="scene" id="intro">
+    <div class="marquee"><div class="logo">FIVER</div><div class="sub">just dropped</div></div>
+    <div class="bezel"><div class="print top">1 PLAYER · 1 GAME · 1 MONTH</div><div class="print bot">INSTRUCTIONS ON CONTROL PANEL</div></div>
+    <div class="screen">
+      <div class="scr hud"><div><span class="k">1UP</span><span>00</span></div><div><span class="k">BUDGET</span><span>5.00</span></div><div><span class="k">2UP</span><span>00</span></div></div>
+      <div class="scr insert">INSERT $5</div>
+      <div class="scr insert-sub">ONCE PER MONTH</div>
+      <div class="scr credit-big">CREDIT 1</div>
+      <div class="scr start">PUSH 1P START</div>
+      <svg class="coin" viewBox="0 0 12 12" shape-rendering="crispEdges">
+        <path fill="#e3ad22" d="M4 0h4v1h2v1h1v2h1v4h-1v2h-1v1h-2v1h-4v-1h-2v-1h-1v-2h-1v-4h1v-2h1v-1h2z"/>
+        <path fill="#f7dc6a" d="M3 2h2v1h-2zM2 3h1v2h-1z"/>
+        <path fill="#9a6d0c" d="M4 3h3v1h-2v1h2v3h-3v-1h2v-1h-2z"/>
+      </svg>
+      <div class="slot"></div>
+      <div class="slot-mask"></div>
+      <div class="scr challenger">HERE COMES A<br>NEW CHALLENGER</div>
+      <div class="scr title" data-split>BRAZILIAN<br>DRUG DEALER<br>BEFORE 4</div>
+      <div class="scr facts"><b>$4.49</b>RELEASED SEP 16 2026<br>QUAKE ENGINE · 1 PLAYER</div>
+      <div class="scr copy" style="left: 4cqw; right: auto;">© 2026 JOEVENO</div>
+      <div class="scr credit c0">CREDIT 0</div>
+      <div class="scr credit c1">CREDIT 1</div>
+    </div>
+    <div class="panel"><i class="stick"></i><i class="btn" style="left: 36cqw"></i><i class="btn" style="left: 48cqw; top: 7cqw"></i><div class="card-peek"><b>HOW TO PLAY</b><i></i><i></i><i></i></div></div>
+    <i class="step s1"></i><i class="step s2"></i>
+  </section>
+
+  <!-- TRAILER — PLACEHOLDER captions: swap in your own lines + timings (seconds from clip start). -->
+  <section class="scene clip" id="trailer">
+    <div class="marquee"><div class="logo">FIVER</div><div class="sub">just dropped</div></div>
+    <div class="bezel"><div class="print top">1 PLAYER · 1 GAME · 1 MONTH</div><div class="print bot">INSTRUCTIONS ON CONTROL PANEL</div></div>
+    <div class="screen"></div>
+    <video id="video" src="../../trailer.mp4" preload="auto" playsinline></video>
+    <div class="scores top">
+      <div class="head">BEST REASONS</div>
+      <div class="cols"><span>RANK</span><span>NOTE</span></div>
+      <div class="score" data-at="0.3" style="--c: var(--yellow)"><span class="rk">1ST</span><span class="txt" data-split>QUAKE ENGINE. BOOMER SHOOTER.</span></div>
+    </div>
+    <div class="scores bot">
+      <div class="score" data-at="3.3" style="--c: var(--blue)"><span class="rk">2ND</span><span class="txt" data-split>MOVEMENT: "REALLY WELL BALANCED"</span></div>
+      <div class="score" data-at="6.6" style="--c: var(--orange)"><span class="rk">3RD</span><span class="txt" data-split>24 HRS LOGGED ON LAUNCH DAY</span></div>
+    </div>
+    <div class="panel"><i class="stick"></i><i class="btn" style="left: 36cqw"></i><i class="btn" style="left: 48cqw; top: 7cqw"></i><div class="card-peek"><b>HOW TO PLAY</b><i></i><i></i><i></i></div></div>
+  </section>
+
+  <!-- OUTRO — "Go to Steam. Search '…'. Wishlist it, cart it, and for $4.49 buy it." -->
+  <section class="scene" id="outro">
+    <div class="plexi">
+      <i class="screw" style="left: 2.4cqw; top: 2.4cqw;"></i>
+      <i class="screw" style="right: 2.4cqw; top: 2.4cqw; --r: -20deg;"></i>
+      <i class="screw" style="left: 2.4cqw; bottom: 2.4cqw; --r: 75deg;"></i>
+      <i class="screw" style="right: 2.4cqw; bottom: 2.4cqw; --r: 10deg;"></i>
+    </div>
+    <div class="card">
+      <h1>How to play</h1>
+      <div class="rule"></div><div class="rule thin"></div>
+      <ol>
+        <li class="step o1"><span class="n">1</span><span>Go to Steam</span></li>
+        <li class="step o2"><span class="n">2</span><span>Search<small>"Brazilian Drug Dealer Before 4"</small></span></li>
+        <li class="step o3"><span class="n">3</span><span>Wishlist it</span></li>
+        <li class="step o4"><span class="n">4</span><span>Cart it</span></li>
+        <li class="step o5"><span class="n">5</span><span>Buy it — <span class="price">$4.49</span></span></li>
+      </ol>
+      <div class="fine">For amusement only · 1 credit per month · no change given</div>
+    </div>
+    <div class="tape">$0.51 left.<small>see you next month</small></div>
+  </section>
+
+</div>
+<script src="deck.js"></script>
+</body>
+</html>

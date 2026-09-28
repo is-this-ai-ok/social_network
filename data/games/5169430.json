@@ -1,0 +1,69 @@
+{
+  "steam_id": 5169430,
+  "title": "You Will Get Rich!",
+  "release_date": "Sep 12, 2026",
+  "developers": [
+    "fortunate bull"
+  ],
+  "publishers": [
+    "fortunate bull"
+  ],
+  "contact": {
+    "support_email": "1173722659@qq.com",
+    "support_url": null,
+    "website": null
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 99,
+    "final_price_usd_cents": 99,
+    "discount_percent": 0,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "The first cyber-begging game on Steam! Ultra-cruddy graphics! No music, no sound effects at all! Earn coins by idling and tapping your piggy bank, then spend them on blessings crafted by the developer!",
+    "about": "<h2 class=\"bb_tag\" ><strong>The first cyber-begging game on Steam!</strong></h2><p class=\"bb_paragraph\" >Ultra-cruddy graphics! No music, no sound effects at all!</p><p class=\"bb_paragraph\" >Earn coins by idling and tapping your piggy bank, then spend them on blessings crafted by the developer!</p><p class=\"bb_paragraph\" ></p><h2 class=\"bb_tag\" ><strong>Sincerity above all!</strong></h2><p class=\"bb_paragraph\" >You'll get exactly 100 heartfelt blessings brainstormed by the author's own brain!</p><p class=\"bb_paragraph\" >(Definitely no AI-generated content)</p><p class=\"bb_paragraph\" ></p><h2 class=\"bb_tag\" ><strong>The perfect gift for any holiday!</strong></h2><p class=\"bb_paragraph\" >Gift your friends &quot;You Will Get Rich!&quot; and strengthen your friendship together!</p><p class=\"bb_paragraph\" ></p><h2 class=\"bb_tag\" >Here's to all of us getting rich together!!</h2><p class=\"bb_paragraph\" >Buying this game is an instant social experiment: what if everyone gave me 1 dollar!</p>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5169430/810c9697d3bc546b13fe94ca4de0580a5b9261e5/header.jpg?t=1789231019",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5169430/79e2ca0d19829da60cdd0ce5224bb55e2edec4c6/ss_79e2ca0d19829da60cdd0ce5224bb55e2edec4c6.1920x1080.jpg?t=1789231019",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5169430/857b8248877ef93637d157c7a9bca711b9cfb704/ss_857b8248877ef93637d157c7a9bca711b9cfb704.1920x1080.jpg?t=1789231019",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5169430/dd2d588780e3d8c1866b92341cad945d6466ca5a/ss_dd2d588780e3d8c1866b92341cad945d6466ca5a.1920x1080.jpg?t=1789231019",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5169430/11db9be01cd1b5d6d31e2b95b495407a56597a07/ss_11db9be01cd1b5d6d31e2b95b495407a56597a07.1920x1080.jpg?t=1789231019",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5169430/2d93685365ad8caf3548cbae0d178745d18bf95b/ss_2d93685365ad8caf3548cbae0d178745d18bf95b.1920x1080.jpg?t=1789231019"
+    ],
+    "trailers": [
+      {
+        "name": "GamePlay",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/5169430/612034024/192e6ed4cb53e72b9d7b2c899e250d6092c9b04d/1787673499/dash_h264.mpd?t=1787985417",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257408047/0ab08b2ec7eecc752d71b6a8f78e369cac5cc4f5/movie_600x337.jpg?t=1787985417"
+      }
+    ]
+  },
+  "genres": [
+    "Casual",
+    "Indie"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+  },
+  "controller_support": null,
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [],
+    "notes": null
+  },
+  "required_age": 0,
+  "dlc_count": 0,
+  "reviews": {
+    "total_reviews": 0,
+    "total_positive": 0,
+    "total_negative": 0,
+    "review_score_desc": "No user reviews",
+    "sample": []
+  }
+}

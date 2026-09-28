@@ -1,0 +1,127 @@
+{
+  "steam_id": 5007280,
+  "title": "DETSTVO",
+  "release_date": "Sep 15, 2026",
+  "developers": [
+    "VD Games",
+    "PropilGames"
+  ],
+  "publishers": [
+    "VD Games"
+  ],
+  "contact": {
+    "support_email": "vdgamesstudio@gmail.com",
+    "support_url": null,
+    "website": null
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 199,
+    "final_price_usd_cents": 119,
+    "discount_percent": 40,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "Are YOU ready to plunge into your serene childhood with a full head?",
+    "about": "<p class=\"bb_paragraph\" >The last day of the school year. Tomorrow is summer. There are three months ahead, which seem like an eternity.</p><p class=\"bb_paragraph\" >And this whole day, the longest day of the year, belongs only to you.</p><p class=\"bb_paragraph\" ><strong>DETSTVO</strong> is a game about that day that everyone remembers, but no one can bring back.</p><h2 class=\"bb_tag\" >The world of the game</h2><p class=\"bb_paragraph\" >Paneled five-story buildings, faded carpets on the walls, shell garages, poplar fluff in the entryway. A dusty playground with a rickety swing and a rusty spider-web climbing wall. Grocery store with an iron door and bell. The construction site behind the houses, where it is forbidden to go, means you have to go.</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5007280/extras/8a53c4c85606dc7b66f5c548f83d3993.poster.avif?t=1789987927\" width=1170 height=658 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5007280/extras/8a53c4c85606dc7b66f5c548f83d3993.webm?t=1789987927\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5007280/extras/8a53c4c85606dc7b66f5c548f83d3993.mp4?t=1789987927\" type=\"video/mp4\"></video></span></p><h2 class=\"bb_tag\" >What can I do?</h2><p class=\"bb_paragraph\" ><strong>School</strong></p><p class=\"bb_paragraph\" >Wake up at the last lesson</p><p class=\"bb_paragraph\" >Raise the chairs one last time</p><p class=\"bb_paragraph\" >Write your wishes on the blackboard or draw a picture.</p><p class=\"bb_paragraph\" >Run from school to race with your best friend</p><p class=\"bb_paragraph\" ><strong>Yard</strong></p><p class=\"bb_paragraph\" >Play Hide-and-Seek, Hopscotch</p><p class=\"bb_paragraph\" >Score a goal</p><p class=\"bb_paragraph\" >Poke around the garages</p><p class=\"bb_paragraph\" ><strong>House</strong></p><p class=\"bb_paragraph\" >Have a delicious soup, just like in your childhood</p><p class=\"bb_paragraph\" >Watch cartoons</p><p class=\"bb_paragraph\" >Burn on the board</p><p class=\"bb_paragraph\" >Play snake on that indestructible phone</p><p class=\"bb_paragraph\" >Remember about Tetris</p><p class=\"bb_paragraph\" >Disassemble the matryoshka doll and much more.</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5007280/extras/301c3acd4a2f622fb261042356a2d28e.poster.avif?t=1789987927\" width=800 height=450 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5007280/extras/301c3acd4a2f622fb261042356a2d28e.webm?t=1789987927\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5007280/extras/301c3acd4a2f622fb261042356a2d28e.mp4?t=1789987927\" type=\"video/mp4\"></video></span></p><h2 class=\"bb_tag\" >Features</h2><p class=\"bb_paragraph\" >A lively atmosphere. Dynamic full-day lighting, the soundscape of the courtyard, interior details recreated from photographs and memories.</p><p class=\"bb_paragraph\" >The soundtrack. Original music, stylized for the era: a guitar from the next window, a tape recorder on the windowsill, the sound of the radio in the kitchen.</p><p class=\"bb_paragraph\" >A quiet story. There are no monsters and weapons here, but only your imagination and the impression of your happy DETSTVO.</p><h2 class=\"bb_tag\" >The final</h2><p class=\"bb_paragraph\" >Meet your parents and hug them tightly.</p>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5007280/5553e08b284f239695f736acfc298d5f95d35e1c/header.jpg?t=1789987927",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5007280/d395bf07e6c753d0779c1d4a717e926457e46c80/ss_d395bf07e6c753d0779c1d4a717e926457e46c80.1920x1080.jpg?t=1789987927",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5007280/ed02936c5d42caa71159d8628042c45f05b14ee2/ss_ed02936c5d42caa71159d8628042c45f05b14ee2.1920x1080.jpg?t=1789987927",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5007280/e27c9eaaf0215fc496f77b248995428ea14a4f55/ss_e27c9eaaf0215fc496f77b248995428ea14a4f55.1920x1080.jpg?t=1789987927",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5007280/de7829cc3e6f741b39c376ccb97044d65abc8d0b/ss_de7829cc3e6f741b39c376ccb97044d65abc8d0b.1920x1080.jpg?t=1789987927",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5007280/ba025a50e9f0779d508111aa27ef3a4b7c0313a1/ss_ba025a50e9f0779d508111aa27ef3a4b7c0313a1.1920x1080.jpg?t=1789987927",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5007280/2c17e66387cb62ca8d436b36b706e63be75dd5d4/ss_2c17e66387cb62ca8d436b36b706e63be75dd5d4.1920x1080.jpg?t=1789987927",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5007280/de1d4ba7f465b6f84ff4029ee05cfbb6b1ca2408/ss_de1d4ba7f465b6f84ff4029ee05cfbb6b1ca2408.1920x1080.jpg?t=1789987927",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5007280/6ab85f8f57f3db62e5f2580d838354c4673a5e4b/ss_6ab85f8f57f3db62e5f2580d838354c4673a5e4b.1920x1080.jpg?t=1789987927",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5007280/605c4cf891d8e35f2256324a7b7099e5222a12bc/ss_605c4cf891d8e35f2256324a7b7099e5222a12bc.1920x1080.jpg?t=1789987927",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5007280/1ce97f549ff3114a769050e222e414eedc2e48fc/ss_1ce97f549ff3114a769050e222e414eedc2e48fc.1920x1080.jpg?t=1789987927",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5007280/370a689792c539aa2b8d042e92267b42c5f8e559/ss_370a689792c539aa2b8d042e92267b42c5f8e559.1920x1080.jpg?t=1789987927",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5007280/ff1d0be8ad0ed7a24970f646a71a7baa4069f3a1/ss_ff1d0be8ad0ed7a24970f646a71a7baa4069f3a1.1920x1080.jpg?t=1789987927",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5007280/1a0763a3c670380f2a325146322fab2c321a7abe/ss_1a0763a3c670380f2a325146322fab2c321a7abe.1920x1080.jpg?t=1789987927"
+    ],
+    "trailers": [
+      {
+        "name": "Trailer RU",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/5007280/1269327039/a3d7978c3a1436ecb78e224e344549af13115b4b/1786975832/dash_h264.mpd?t=1786976852",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257401451/b283f0935d68c76e02cb78408abea79cb88fcd64/movie_600x337.jpg?t=1786976852"
+      }
+    ]
+  },
+  "genres": [
+    "Action",
+    "Adventure",
+    "Casual",
+    "Indie",
+    "Simulation"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+  },
+  "controller_support": null,
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [],
+    "notes": null
+  },
+  "required_age": 0,
+  "dlc_count": 0,
+  "reviews": {
+    "total_reviews": 5,
+    "total_positive": 4,
+    "total_negative": 1,
+    "review_score_desc": "5 user reviews",
+    "sample": [
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 80,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "Resident Evil",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561198023116710/",
+        "text": "nice game"
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 50,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "Dred",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561199808977603/",
+        "text": "This game hits you right in the nostalgia—I swear, I spent ages just gazing at the pixel art and reminiscing about the days when low resolution meant \"cool,\" not \"broken.\""
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 172,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "Spasm",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561199810093832/",
+        "text": "Is my life.....Pure bliss"
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 25,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "MaxiDuck",
+        "reviewer_profile_url": "https://steamcommunity.com/id/MaxiDuck/",
+        "text": "The setting and surroundings look a bit too meager, but the essence—childhood—is captured perfectly."
+      },
+      {
+        "voted_up": false,
+        "playtime_at_review_minutes": 51,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "SoN",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561198052016307/",
+        "text": "A little too janky. I played hide and seek and tic tac toe like 45x and didnt get the achievement. Nor could I use the computer."
+      }
+    ]
+  }
+}

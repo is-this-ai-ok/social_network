@@ -1,0 +1,80 @@
+{
+  "steam_id": 5156430,
+  "title": "Packet Plague",
+  "release_date": "Sep 21, 2026",
+  "developers": [
+    "FR Studio"
+  ],
+  "publishers": [
+    "FR Studio"
+  ],
+  "contact": {
+    "support_email": "packetplague@gmail.com",
+    "support_url": null,
+    "website": null
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 499,
+    "final_price_usd_cents": 424,
+    "discount_percent": 15,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "You are the virus. Survive a hostile network in this neon bullet-heaven roguelite. Dodge security swarms, evolve 22 automatic payload weapons, and build a screen-clearing outbreak solo or in online co-op. Fifteen minutes is only the beginning.",
+    "about": "<p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5156430/extras/08e8ce25b49f5dd089248e0227fc794e.avif?t=1790017275\" data-big-src=https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5156430/extras_big/08e8ce25b49f5dd089248e0227fc794e.avif?t=1790017275 width=1560 height=662 /></span></p><h2 class=\"bb_tag\" ><strong>You are the virus. Turn a fragile malware process into a screen-clearing outbreak—solo or in online co-op.</strong></h2><p class=\"bb_paragraph\" >Packet Plague is a neon bullet-heaven roguelite inside a hostile computer network.</p><p class=\"bb_paragraph\" >Move, dodge, and collect XP while your payloads attack automatically. Draft</p><p class=\"bb_paragraph\" >upgrades, combine weapons, and evolve your build as the security response escalates.</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5156430/extras/21b2a97da296db2208e778cc2adbd58a.avif?t=1790017275\" data-big-src=https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5156430/extras_big/21b2a97da296db2208e778cc2adbd58a.avif?t=1790017275 width=1560 height=526 /></span></p><h2 class=\"bb_tag\" ><strong>Build your outbreak</strong></h2><p class=\"bb_paragraph\" >Experiment with 22 payload weapons: beams, orbitals, missiles, mines, summons, and</p><p class=\"bb_paragraph\" >more. Pair weapons with passive upgrades to unlock evolutions and discover the</p><p class=\"bb_paragraph\" >combinations that fit the way you move.</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5156430/extras/54c2755100ba8ac096fdb8493d0e41f9.avif?t=1790017275\" data-big-src=https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5156430/extras_big/54c2755100ba8ac096fdb8493d0e41f9.avif?t=1790017275 width=1560 height=526 /></span></p><h2 class=\"bb_tag\" ><strong>Survive the security response</strong></h2><p class=\"bb_paragraph\" >Fight across six network sectors with different layouts and hazards. Face phased</p><p class=\"bb_paragraph\" >bosses while keeping an escape route through the swarm. Fifteen minutes is a</p><p class=\"bb_paragraph\" >milestone, not a finish line. Keep the run alive for as long as you can.</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5156430/extras/b9da182e8a7aa38528954fd84131fc3f.avif?t=1790017275\" data-big-src=https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5156430/extras_big/b9da182e8a7aa38528954fd84131fc3f.avif?t=1790017275 width=1560 height=526 /></span></p><h2 class=\"bb_tag\" ><strong>Breach together</strong></h2><p class=\"bb_paragraph\" >Play solo or team up through Steam online co-op. Share XP and the run, but choose</p><p class=\"bb_paragraph\" >your own upgrades and build your own arsenal. Coordinate before the breach;</p><p class=\"bb_paragraph\" >players join in the lobby, not halfway through a run.</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5156430/extras/6b7a90f215f7d74116cc686370df174d.avif?t=1790017275\" data-big-src=https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5156430/extras_big/6b7a90f215f7d74116cc686370df174d.avif?t=1790017275 width=1560 height=526 /></span></p><h2 class=\"bb_tag\" ><strong>Come back stronger</strong></h2><p class=\"bb_paragraph\" >Turn completed runs into permanent progression. Unlock eight malware characters,</p><p class=\"bb_paragraph\" >invest in the Evolution Grid, and take on new loadouts and challenge protocols.</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5156430/extras/7274724a78c699c47348ce7adc56f637.avif?t=1790017275\" data-big-src=https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5156430/extras_big/7274724a78c699c47348ce7adc56f637.avif?t=1790017275 width=1560 height=526 /></span></p>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5156430/659c3381d18febcf84d8a280d44eb46f32339d17/header.jpg?t=1790017275",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5156430/55c9d26178fce269d445458f682605a8d8aab079/ss_55c9d26178fce269d445458f682605a8d8aab079.1920x1080.jpg?t=1790017275",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5156430/150e98cd1030020b07dfefb3407483fd4c9a82c5/ss_150e98cd1030020b07dfefb3407483fd4c9a82c5.1920x1080.jpg?t=1790017275",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5156430/b507251232b7e8dc347152fbf16505f62931234b/ss_b507251232b7e8dc347152fbf16505f62931234b.1920x1080.jpg?t=1790017275",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5156430/39b27b7824d74b01ae6ccdbde7ff09684b070298/ss_39b27b7824d74b01ae6ccdbde7ff09684b070298.1920x1080.jpg?t=1790017275",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5156430/4169aafda52a873ed6eedfb07ea1b435a5b8ff12/ss_4169aafda52a873ed6eedfb07ea1b435a5b8ff12.1920x1080.jpg?t=1790017275",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5156430/5fe904016fb6ddfd99a3df3ed49a3d066bab2cd8/ss_5fe904016fb6ddfd99a3df3ed49a3d066bab2cd8.1920x1080.jpg?t=1790017275"
+    ],
+    "trailers": [
+      {
+        "name": "Packet Plague Trailer",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/5156430/1765706316/2ae70f877aac4b3b6a49e1852402b949180ad5cf/1789926388/dash_h264.mpd?t=1789926917",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257406742/ecde17dd37d0e478dc8003a0814762ce2a8f3a23/movie_600x337.jpg?t=1789926917"
+      }
+    ]
+  },
+  "genres": [
+    "Action",
+    "Indie"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+  },
+  "controller_support": null,
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [],
+    "notes": null
+  },
+  "required_age": 0,
+  "dlc_count": 0,
+  "reviews": {
+    "total_reviews": 1,
+    "total_positive": 1,
+    "total_negative": 0,
+    "review_score_desc": "1 user reviews",
+    "sample": [
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 189,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "who_lio",
+        "reviewer_profile_url": "https://steamcommunity.com/id/wholiomarana/",
+        "text": "Packet Plague is a surprisingly addictive take on the survivor-like genre.\r\n\r\nThe concept alone is awesome: instead of fighting monsters, you’re playing as a virus trying to steal cache from a company. It gives the whole game a really fun tech-themed twist that I haven’t seen done quite like this.\r\n\r\nWhat I really loved is how difficult it feels at first. The game can absolutely punish you, but once you start paying attention to what’s happening and understanding how the mechanics work, everything starts to click. That feeling of going from “How am I supposed to survive this?” to “Wait… I think I’ve got it” is incredibly satisfying.\r\n\r\nThere’s a lot going on beneath the surface, and figuring out how everything works is a big part of the fun. It rewards paying attention and learning rather than just mindlessly throwing upgrades at everything.\r\n\r\nIf you enjoy survivor-like games and want something with a different theme and a bit more depth to figure out, I’d definitely recommend giving Packet Plague a shot.\r\n\r\nReally enjoyed this one."
+      }
+    ]
+  }
+}

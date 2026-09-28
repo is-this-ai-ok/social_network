@@ -1,0 +1,82 @@
+{
+  "steam_id": 3245060,
+  "title": "Flutter Plane",
+  "release_date": "Sep 22, 2026",
+  "developers": [
+    "Neon Dream Games"
+  ],
+  "publishers": [
+    "Neon Dream Games"
+  ],
+  "contact": {
+    "support_email": "info@neondreamgames.com",
+    "support_url": null,
+    "website": null
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 299,
+    "final_price_usd_cents": 200,
+    "discount_percent": 33,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "Take flight in Flutter Plane! Guide your paper plane through tricky handcrafted levels and infinite, randomly generated challenges. Master the timing with simple single button controls, avoid the trees, and stick the landing. A charmingly tough arcade flyer awaits!",
+    "about": "<p class=\"bb_paragraph\" ><strong>Flutter Plane is a one-button arcade game. Tap to catch the wind and flutter up, let go to glide (fall) down. That's the whole control scheme.</strong></p><p class=\"bb_paragraph\" >You fly a paper plane through a pixel art sky, threading between clouds and pine trees where a few pixels of clearance is all you get. Runs don't take long, but you may have to try over and over again, ending when you reach the landing pad. Two ways to play:</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><strong>Handcrafted Levels</strong></p><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" >A set of hand-built courses that grow more difficult as you go, each one a tight, deliberate test of timing.</p></li></ul><p class=\"bb_paragraph\" ><strong>Infinitely Random Levels</strong></p><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" >Procedurally generated runs across four difficulty settings, so there's always a fresh layout to fly through.</p></li></ul><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >Landing matters as much as flying. Every level ends at a pad, not just a crash, so sticking it clean is the actual goal.</p><p class=\"bb_paragraph\" ><strong>Features:</strong></p><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" >One-button controls, nothing to learn</p></li><li><p class=\"bb_paragraph\" >Pixel art visuals</p></li><li><p class=\"bb_paragraph\" >Handcrafted levels with increasing difficulty</p></li><li><p class=\"bb_paragraph\" >Infinitely random levels across 4 difficulty settings</p></li><li><p class=\"bb_paragraph\" >Landing-based level completion</p></li><li><p class=\"bb_paragraph\" >Beautiful calming soundtrack to help take the edge off those difficult levels</p></li></ul>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3245060/8d6d8cd8581b313a61e9c27c29e1e7750739cfa6/header.jpg?t=1790062476",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3245060/ba0b0a170ab44abfbb61a9e2cfb7ba7286428b39/ss_ba0b0a170ab44abfbb61a9e2cfb7ba7286428b39.1920x1080.jpg?t=1790062476",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3245060/61a8f21cc05e53b0fa4e34d4d73bd01a652bde5f/ss_61a8f21cc05e53b0fa4e34d4d73bd01a652bde5f.1920x1080.jpg?t=1790062476",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3245060/9542a184b6862e37452b66bf09818456fb053784/ss_9542a184b6862e37452b66bf09818456fb053784.1920x1080.jpg?t=1790062476",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3245060/101801a116e7e8e7f1c120d938b235b36bd914d5/ss_101801a116e7e8e7f1c120d938b235b36bd914d5.1920x1080.jpg?t=1790062476",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3245060/c8d7d2763b55017c91c84e5bcc6a870c8f578fc1/ss_c8d7d2763b55017c91c84e5bcc6a870c8f578fc1.1920x1080.jpg?t=1790062476",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3245060/83e43306dc2b8aa10584c8b60375b108af605879/ss_83e43306dc2b8aa10584c8b60375b108af605879.1920x1080.jpg?t=1790062476"
+    ],
+    "trailers": [
+      {
+        "name": "Gameplay Trailer",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/3245060/1077607423/f96fcfa45ddb47fb317cb67c92c529ae2d86e6f3/1758141190/dash_h264.mpd?t=1758838443",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257200435/3dc437399583316f2672f1c93458e95729e85628/movie_600x337.jpg?t=1758838443"
+      }
+    ]
+  },
+  "genres": [
+    "Action",
+    "Casual",
+    "Indie",
+    "Racing"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+  },
+  "controller_support": null,
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [],
+    "notes": null
+  },
+  "required_age": 0,
+  "dlc_count": 1,
+  "reviews": {
+    "total_reviews": 1,
+    "total_positive": 1,
+    "total_negative": 0,
+    "review_score_desc": "1 user reviews",
+    "sample": [
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 48,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "The Whole F'n Show",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561198044416927/",
+        "text": "This is a relaxing game. The music is calm and fits the atmosphere really well, so it's easy to just sit back and play for a while. It's harder than it looks though, and honestly, I die a lot. But that keeps me coming back. I'd recommend it if you want something peaceful that still has some challenge to it."
+      }
+    ]
+  }
+}

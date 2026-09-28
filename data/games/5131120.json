@@ -1,0 +1,71 @@
+{
+  "steam_id": 5131120,
+  "title": "Fear & Greed: Trading Empire",
+  "release_date": "Sep 12, 2026",
+  "developers": [
+    "AL Interactive"
+  ],
+  "publishers": [
+    "AL Interactive"
+  ],
+  "contact": {
+    "support_email": "alinteractiive@gmail.com",
+    "support_url": null,
+    "website": null
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 399,
+    "final_price_usd_cents": 399,
+    "discount_percent": 0,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "You start with $1,000 and a candlestick chart. 1,000 coins, whales who plan pump-and-dumps, and a retail crowd that always buys the top. Every order you place moves the price. Trade, take leverage, run PR campaigns, launch your own token — and decide what your reputation is worth.",
+    "about": "<h2 class=\"bb_tag\" >The market has authors</h2>Most trading games move prices with a random number generator. Here every tick has someone behind it.<br><br><strong>60 whales</strong> run their own agendas. Accumulators buy your panic and sell your greed. Swingers ride the cycle. <strong>Pumpers</strong> execute the full playbook: quietly build a position in an illiquid coin over hours, spike the price, then dump the entire bag on everyone who came running — and move on to the next victim.<br><br>Underneath them, a <strong>retail crowd</strong> does what retail always does: buys what already went up, sells what already fell. After roughly a day and a half of nonstop green, the crowd overheats and starts taking profit — and the pump collapses on its own, without any script telling it to.<h2 class=\"bb_tag\" >Every order leaves a mark</h2>Order impact is not a penalty. It is the core mechanic.<br><br><strong>$3,000 into BTC moves the price by 0.016%. The same $3,000 into a coin with $100k liquidity moves it 6%.</strong><br><br>Impact decays with a half-life of about two game hours, and only 40% of it is permanent. So yes — you can move the market. Not for free, and not forever.<h2 class=\"bb_tag\" >A terminal, not a menu</h2><ul class=\"bb_ul\"><li><strong>1,000 coins</strong> across 15 sections — blue chips, memes, DeFi, GameFi, AI, Layer 2, new listings, and coins flagged as high risk<br></li><li><strong>Custom chart engine</strong>: candlesticks, Heikin Ashi, line and area · 1m to 1D with up to 2.5 years of history · MA, EMA, Bollinger Bands, VWAP, RSI, MACD, volume<br></li><li><strong>Your positions drawn on the chart</strong> — entry price, live PnL, the red liquidation line, limit orders, take-profits and stops<br></li><li><strong>Drawing tools</strong>: trend lines, horizontal levels, rectangles, Fibonacci retracements<br></li><li><strong>Live order book and trade feed</strong>, maker/taker fees, VIP volume discounts</li></ul><h2 class=\"bb_tag\" >Leverage that bites</h2>Longs and shorts up to <strong>x125</strong> — but the ceiling is the lower of two limits: your capital tier and the coin itself. BTC allows x125. Micro caps allow x2. Scam-tier coins have no futures at all.<br><br>Liquidation is computed honestly: you are closed when losses eat 90% of margin. At x10 that is a 9% move against you. At x50 it is under two percent.<br><br>Funding settles three times a game day, per coin, derived from actual crowd skew — and it runs both ways. In a downtrend, shorts pay you.<h2 class=\"bb_tag\" >From one trader to an empire</h2><strong>Reputation</strong> (0–100) is the spine of the whole game. At spotless standing everything costs you 60%. At toxic, 140% — and the regulator starts paying attention.<br><br><ul class=\"bb_ul\"><li><strong>Trading bots</strong> — Grid, DCA, Sniper, Arbitrage. The Grid bot feeds you in chop and loses badly in a strong trend, selling the rally far too early<br></li><li><strong>Insiders</strong> — every news event is decided hours before it becomes news. An insider contact shows you that queue, so you can be in position before the candle moves. Each one carries a daily chance of being exposed<br></li><li><strong>PR campaigns</strong> from small bloggers to a top influencer — and the crowd gets tired. Each campaign on the same coin lands weaker than the last<br></li><li><strong>A media holding</strong> — buy a crypto outlet and you write the news. Honest analysis nudges the price and builds trust. A fabricated scoop pumps tens of percent, then gets fact-checked and drops the coin below where it started<br></li><li><strong>Your own token</strong> — name, ticker, supply, liquidity. The decision that defines your run is made at launch: lock the liquidity and earn the market's trust, or leave it open so you can pull it whenever you like<br></li><li><strong>Copy trading</strong> — a live leaderboard of 40 traders who genuinely trade the simulation. Some are frauds with a painted equity curve, and you can spot them by the zero drawdown. Real trading never looks like that. Late in the run, subscribers start copying <i>you</i>, amplifying your own orders</li></ul><h2 class=\"bb_tag\" >And consequences</h2>Tax declarations every 90 days on realized profit. You can underreport. Do it twice and your accounts freeze for a week — bots included. Four offshore jurisdictions will shelter money you are not allowed to trade with.<br><br>Loans at 25% over 180 days. Miss the deadline and the run is over.<br><br>Dump a large position right after your own PR campaign and the market notices, names it, and takes 14 points of reputation. Pull the liquidity on your own token and you gain a fortune — and every coin you ever launch again starts with the stigma.<h2 class=\"bb_tag\" >Every run is a different market</h2>A generation seed defines the entire universe: procedural coin names and parameters, liquidity, volatility, scam risk, cycle length (70–115 game days), whale objectives, and which phase you start in. Restarting to replay a pump you already know does not work.<h2 class=\"bb_tag\" >Also in the box</h2><ul class=\"bb_ul\"><li><strong>2,241 unique headlines</strong> built from 72 templates, sized to the coin — micro caps catch bridge hacks and delistings, majors get ETFs and halvings<br></li><li><strong>A 7-phase market cycle</strong> — Accumulation, Bull, Euphoria, Distribution, Bear, Capitulation, Depression<br></li><li><strong>Scam coins</strong> that rug pull for −99.9% instantly, honeypots that will not let you sell, and slow bleeds<br></li><li><strong>Hardcore mode, on by default</strong> — bankruptcy wipes every save of the run<br></li><li><strong>24 global achievements</strong> that survive bankruptcy and accumulate across all runs<br></li><li><strong>A world wealth ranking</strong> built on a power law, topping out near $1.5 trillion. Your starting $1,000 puts you around ten-millionth place<br></li><li><strong>Five fully localized languages</strong> — English, Ukrainian, Russian, Korean, Simplified Chinese. Even the news feed retranslates retroactively<br></li><li><strong>Fully offline.</strong> No account, no server, no connection required</li></ul><br><i>Fear &amp; Greed: Trading Empire is a work of fiction. All coins, companies, funds, exchanges and people in the game are invented. Nothing here is financial advice.</i>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5131120/8391f92ed0eee9ce6309c8405551af51e716b007/header.jpg?t=1789215566",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5131120/647188e40fb2ec6772723b6a470392d141c6cd9b/ss_647188e40fb2ec6772723b6a470392d141c6cd9b.1920x1080.jpg?t=1789215566",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5131120/86d5e2ba9059951735a4f22c24209437f6428f8e/ss_86d5e2ba9059951735a4f22c24209437f6428f8e.1920x1080.jpg?t=1789215566",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5131120/8af7f8fc02805ef0e20017a497bec708cb3a67c5/ss_8af7f8fc02805ef0e20017a497bec708cb3a67c5.1920x1080.jpg?t=1789215566",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5131120/0e701e2d2ac1425208ed743453d95f79067032ee/ss_0e701e2d2ac1425208ed743453d95f79067032ee.1920x1080.jpg?t=1789215566",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5131120/b422d1034b07f7e20a2c59a6f89180ea75c8c9d0/ss_b422d1034b07f7e20a2c59a6f89180ea75c8c9d0.1920x1080.jpg?t=1789215566"
+    ],
+    "trailers": [
+      {
+        "name": "Trailer",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/5131120/1381048397/fc3985d8eb80bfd0800d453e16ee0fa1eca6a1e3/1787689279/dash_h264.mpd?t=1788070114",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257408457/1c8f5fff70f976f77205455dc78147ab1eccefbd/movie_600x337.jpg?t=1788070114"
+      }
+    ]
+  },
+  "genres": [
+    "Indie",
+    "Simulation",
+    "Strategy",
+    "Early Access"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+  },
+  "controller_support": null,
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [],
+    "notes": null
+  },
+  "required_age": 0,
+  "dlc_count": 0,
+  "reviews": {
+    "total_reviews": 0,
+    "total_positive": 0,
+    "total_negative": 0,
+    "review_score_desc": "No user reviews",
+    "sample": []
+  }
+}

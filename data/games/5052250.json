@@ -1,0 +1,72 @@
+{
+  "steam_id": 5052250,
+  "title": "Suba Pogo",
+  "release_date": "Sep 13, 2026",
+  "developers": [
+    "DanggeunOi"
+  ],
+  "publishers": [
+    " holo Indie"
+  ],
+  "contact": {
+    "support_email": null,
+    "support_url": "https://x.com/DanggeunOi",
+    "website": null
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 299,
+    "final_price_usd_cents": 299,
+    "discount_percent": 0,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "An emergency call echoed through the peaceful Hololive!! Subaru from the Oozora Police Department picks up the phone and rushes out on an urgent dispatch...!!!",
+    "about": "<p class=\"bb_paragraph\" ><strong>Angle adjustments, a jump gauge, and precise control! A 2D precision platformer game where you rely on a single pogo stick to climb higher and higher. Set your angle, charge your power, and jump. A single small mistake could send you falling all the way back to the starting point. </strong><br><strong>Will Subaru from the Oozora Police Department, who rushed out on an urgent dispatch after receiving Kanade's call, be able to arrive safely? </strong><br><strong> </strong><br><strong>Features 3 different themes and includes all active JP members + Dev_IS + @!</strong></p><p class=\"bb_paragraph\" ><strong>You can interact with every member, and certain members will try to obstruct Subaru!<br><br><br><br>■at the top of about this</strong></p><p class=\"bb_paragraph\" ><strong>This game is published under CCMC Corp.'s (※1) indie game brand &quot;holo Indie&quot; (※2).</strong></p><p class=\"bb_paragraph\" ><strong>This game is permitted to be monetized in accordance with the screening process and terms of &quot;holo Indie.&quot;</strong></p><p class=\"bb_paragraph\" ><strong>Please note that any monetized derivative work games using content owned by COVER Corp.'s outside of holo Indie is not covered by these terms and is not permitted.</strong></p><p class=\"bb_paragraph\" ><strong>■At the end of about this</strong></p><p class=\"bb_paragraph\" ><strong>※1. About CCMC Corp.</strong></p><p class=\"bb_paragraph\" ><strong>CCMC Corp. is entrusted by COVER Corp. with website management (e.g., Steam) including, examination, publishing, and other necessary tasks.</strong></p><p class=\"bb_paragraph\" ><strong>※2. About &quot;holo Indie&quot;</strong></p><p class=\"bb_paragraph\" ><strong>The objective of holo Indie is to cooperate with hololive production fans and creators.</strong></p><p class=\"bb_paragraph\" ><strong>It is a game brand that offers &quot;Game Creator Support Program&quot; for derivative work games.</strong></p><p class=\"bb_paragraph\" ><strong>For more details about &quot;holo Indie,&quot; please refer to COVER Corp.'s &quot;Derivative Work Guidelines.&quot;</strong></p>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5052250/309367f9b07663706268179d1c366dbc040b82e6/header.jpg?t=1789354461",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5052250/370349e5f39e1d61775800dfa4a35dc4cdf0f080/ss_370349e5f39e1d61775800dfa4a35dc4cdf0f080.1920x1080.jpg?t=1789354461",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5052250/579098e875eb5cf95ea46666d4107c4b1942947f/ss_579098e875eb5cf95ea46666d4107c4b1942947f.1920x1080.jpg?t=1789354461",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5052250/d30766f944ffe2797b879ab19aded73ab48a5822/ss_d30766f944ffe2797b879ab19aded73ab48a5822.1920x1080.jpg?t=1789354461",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5052250/c83d9e1316aa67592646ae69472eb951accf68c4/ss_c83d9e1316aa67592646ae69472eb951accf68c4.1920x1080.jpg?t=1789354461",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5052250/51b26ba0c97daa9f85a677666be292e07492ef32/ss_51b26ba0c97daa9f85a677666be292e07492ef32.1920x1080.jpg?t=1789354461",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5052250/a7f03a4e77cd57c1da946a37f1269864ec1b7052/ss_a7f03a4e77cd57c1da946a37f1269864ec1b7052.1920x1080.jpg?t=1789354461",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5052250/11e9e7e456c4a42215699dc159e3a5f6c5d47462/ss_11e9e7e456c4a42215699dc159e3a5f6c5d47462.1920x1080.jpg?t=1789354461"
+    ],
+    "trailers": [
+      {
+        "name": "Trailer",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/5052250/1449952119/5bb4b5f0d057455c90f11f4972334cec7cd55e8e/1786519974/dash_h264.mpd?t=1787280307",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257393437/4199c5f32d8c407c371f176f634072cea30165ac/movie_600x337.jpg?t=1787280307"
+      }
+    ]
+  },
+  "genres": [
+    "Action",
+    "Casual",
+    "Indie"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": true,
+    "linux": false
+  },
+  "controller_support": null,
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [],
+    "notes": null
+  },
+  "required_age": 0,
+  "dlc_count": 0,
+  "reviews": {
+    "total_reviews": 0,
+    "total_positive": 0,
+    "total_negative": 0,
+    "review_score_desc": "No user reviews",
+    "sample": []
+  }
+}

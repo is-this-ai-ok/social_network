@@ -1,0 +1,82 @@
+{
+  "steam_id": 5009600,
+  "title": "SIX SECOND SHADOW",
+  "release_date": "Sep 10, 2026",
+  "developers": [
+    "Tilewise"
+  ],
+  "publishers": [
+    "Tilewise"
+  ],
+  "contact": {
+    "support_email": "muses.sliver_55@icloud.com",
+    "support_url": null,
+    "website": null
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 490,
+    "final_price_usd_cents": 294,
+    "discount_percent": 40,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "A neon precision platformer where every room lasts six seconds — and your own shadow chases you, repeating your moves one second behind. 90 verified rooms plus ESCAPE: ten long maps with no clock and no way back. Outrun yourself.",
+    "about": "Six seconds. One room. And a shadow that repeats your every move — one second behind you. Touch it and you die.<br><br>SIX SECOND SHADOW is a lightning-fast precision platformer set in a neon-soaked night city. Every room gives you just six seconds on the clock. Grab time crystals to stretch the timer, dodge saws, lasers and spikes, ride wind columns, bounce off springs — and never stop moving, because your own shadow is hunting you down.<h2 class=\"bb_tag\" >FEATURES</h2><ul class=\"bb_ul\"><li><strong>90 handcrafted rooms</strong> — every single one hand-checked end to end, so there are no impossible jumps. Ever.<br></li><li><strong>The Shadow</strong>: a dark copy of yourself replaying your moves with a one-second delay. Standing still is death. Outrun yourself.<br></li><li><strong>A six-second timer</strong>, stretched by time crystals scattered along the route.<br></li><li><strong>ESCAPE mode</strong> — unlocked after the campaign. Ten maps up to 158 screens wide, no timer at all: just you, the exit, and a shadow half a second behind. No collectibles, no detours, no way back — every step backwards is a step into yourself.<br></li><li><strong>Dash, springs, wind columns</strong>, moving platforms, crumbling blocks, teleporters, keys and locked doors, saws, presses and timed lasers.<br></li><li><strong>A difficulty curve tuned by data</strong>: rooms are ordered by measured completion times — from a gentle warm-up to finger-twisting finales.<br></li><li><strong>Infinite lives.</strong> Death is instant, retry is even faster.<br></li><li><strong>Arcade mode</strong>: endless procedurally generated rooms and a score chase.<br></li><li><strong>8 unlockable character skins.</strong><br></li><li><strong>A story</strong> told in two pieces: why the city sells time, and what waits behind the last door.<br></li><li><strong>Full localization</strong>: English, French, German, Spanish, Russian and Simplified Chinese.</li></ul><br>Every room is a door-to-door sprint: get in, grab what you can, get out — before the clock runs dry or your shadow catches up."
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5009600/a99162ed9c556266b4151a0b4294b8bb2efcaec6/header.jpg?t=1789060757",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5009600/ae8bbc23296e61e08f76f406569617497ca1c045/ss_ae8bbc23296e61e08f76f406569617497ca1c045.1920x1080.jpg?t=1789060757",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5009600/42bb585f3c163d149e3ccf977dd58184daa04489/ss_42bb585f3c163d149e3ccf977dd58184daa04489.1920x1080.jpg?t=1789060757",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5009600/d4a5477487bb99f4fc509a943e48966f798ecb45/ss_d4a5477487bb99f4fc509a943e48966f798ecb45.1920x1080.jpg?t=1789060757",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5009600/1f8757ffe47a8cce3b36d7ba06762a13caf352a1/ss_1f8757ffe47a8cce3b36d7ba06762a13caf352a1.1920x1080.jpg?t=1789060757",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5009600/71ac935c00535868155cd5f2326d2dd92714affd/ss_71ac935c00535868155cd5f2326d2dd92714affd.1920x1080.jpg?t=1789060757",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5009600/2941330323bd0a5f95be9cd9862cbd63a3b38390/ss_2941330323bd0a5f95be9cd9862cbd63a3b38390.1920x1080.jpg?t=1789060757",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5009600/7f6948ee0455b7ab97c50ee10bb45c2f266bd3d8/ss_7f6948ee0455b7ab97c50ee10bb45c2f266bd3d8.1920x1080.jpg?t=1789060757",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5009600/68977d9f9297dad6c2d976c5f1ba4d69ed0967bc/ss_68977d9f9297dad6c2d976c5f1ba4d69ed0967bc.1920x1080.jpg?t=1789060757"
+    ],
+    "trailers": [
+      {
+        "name": "traler",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/5009600/1593557202/9fc6a12cb2465036d5eacbd83624ea76983b0543/1786226958/dash_h264.mpd?t=1786881303",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257394660/b5985b9cdf22cf38bd448057c8f8f7dadc9a02f8/movie_600x337.jpg?t=1786881303"
+      }
+    ]
+  },
+  "genres": [
+    "Action",
+    "Indie"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+  },
+  "controller_support": "full",
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [],
+    "notes": null
+  },
+  "required_age": 0,
+  "dlc_count": 0,
+  "reviews": {
+    "total_reviews": 1,
+    "total_positive": 1,
+    "total_negative": 0,
+    "review_score_desc": "1 user reviews",
+    "sample": [
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 45,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "nana",
+        "reviewer_profile_url": "https://steamcommunity.com/id/bhnanaz/",
+        "text": "pure platforming\ndon't hesitate"
+      }
+    ]
+  }
+}

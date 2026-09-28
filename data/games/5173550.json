@@ -1,0 +1,72 @@
+{
+  "steam_id": 5173550,
+  "title": "Construction Company Tycoon",
+  "release_date": "Sep 18, 2026",
+  "developers": [
+    "KokoGames"
+  ],
+  "publishers": [
+    "Tycoon Managers"
+  ],
+  "contact": {
+    "support_email": "constructiontyccon@gmail.com",
+    "support_url": null,
+    "website": null
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 299,
+    "final_price_usd_cents": 179,
+    "discount_percent": 40,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "Build your own construction company from the ground up! Take on contracts, hire workers, buy powerful equipment, manage your finances, and grow from a small contractor into a construction empire.",
+    "about": "<h2 class=\"bb_tag\" >Construction Company Tycoon</h2><p class=\"bb_paragraph\" >Start with a small construction company and build your way to the top!</p><p class=\"bb_paragraph\" ><strong>Construction Company Tycoon</strong> is a management and tycoon game where you take control of your own construction business. Find profitable contracts, manage your workers and equipment, invest your earnings, and expand your company one project at a time.</p><p class=\"bb_paragraph\" >Every decision matters. Spend too much and you may struggle to stay profitable. Expand too quickly and your company can become difficult to manage. Build carefully, take on the right contracts, and turn your small business into a construction powerhouse.</p><h2 class=\"bb_tag\" >Build Your Construction Company</h2><p class=\"bb_paragraph\" >Begin with limited resources and gradually expand your business. Complete contracts, earn money, unlock new opportunities, and grow your company from a small operation into a major construction business.</p><h2 class=\"bb_tag\" >Take on Construction Contracts</h2><p class=\"bb_paragraph\" >Choose the contracts that fit your current capabilities.</p><p class=\"bb_paragraph\" >Different projects can require different levels of equipment, workers, and investment. Plan ahead and make sure your company is ready before taking on bigger and more demanding jobs.</p><h2 class=\"bb_tag\" >Hire and Manage Workers</h2><p class=\"bb_paragraph\" >Your employees are an essential part of your company.</p><p class=\"bb_paragraph\" >Hire workers, build your workforce, and make sure you have the right people available for your projects. As your company grows, managing your workforce becomes increasingly important.</p><h2 class=\"bb_tag\" >Buy and Upgrade Equipment</h2><p class=\"bb_paragraph\" >Construction requires the right machines.</p><p class=\"bb_paragraph\" >Invest in equipment to increase your company's capabilities and gain access to more demanding projects. Build your fleet as your business grows and make strategic decisions about where to invest your money.</p><h2 class=\"bb_tag\" >Manage Your Finances</h2><p class=\"bb_paragraph\" >Making money is only part of running a successful construction company.</p><p class=\"bb_paragraph\" >Balance your income and expenses, decide when to invest, and avoid spending more than your business can handle. Smart financial management will help you grow faster and survive difficult periods.</p><h2 class=\"bb_tag\" >Grow From Small Contractor to Construction Empire</h2><p class=\"bb_paragraph\" >Progress through the game by expanding your capabilities and taking on increasingly valuable contracts.</p><p class=\"bb_paragraph\" >Unlock new possibilities, strengthen your company, improve your equipment and workforce, and work toward becoming one of the biggest construction companies in the game.</p><h2 class=\"bb_tag\" >Features</h2><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" >Build and expand your own construction company</p></li><li><p class=\"bb_paragraph\" >Take on and complete construction contracts</p></li><li><p class=\"bb_paragraph\" >Hire and manage workers</p></li><li><p class=\"bb_paragraph\" >Purchase and develop your equipment fleet</p></li><li><p class=\"bb_paragraph\" >Manage company finances</p></li><li><p class=\"bb_paragraph\" >Progress and unlock new opportunities</p></li><li><p class=\"bb_paragraph\" >Grow from a small contractor into a construction empire</p></li><li><p class=\"bb_paragraph\" >Make strategic decisions about contracts, workers, equipment, and investments</p></li></ul><p class=\"bb_paragraph\" ><strong>Your company starts small. How big can you build it?</strong></p>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5173550/015ec9810a1d538abc9dccc9ff0dc6b968c1d68b/header.jpg?t=1789816232",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5173550/430ee55f07c7105f913f280c65e7903c6a934937/ss_430ee55f07c7105f913f280c65e7903c6a934937.1920x1080.jpg?t=1789816232",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5173550/b6b96943c415afb79f8f9e9a2fe7df9048e8a4f0/ss_b6b96943c415afb79f8f9e9a2fe7df9048e8a4f0.1920x1080.jpg?t=1789816232",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5173550/6f163b60bb0a6662e04bc48a95de916eb4fa72a8/ss_6f163b60bb0a6662e04bc48a95de916eb4fa72a8.1920x1080.jpg?t=1789816232",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5173550/af9af33098f4f7276b633479f5c95ff12554bcf3/ss_af9af33098f4f7276b633479f5c95ff12554bcf3.1920x1080.jpg?t=1789816232",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5173550/7cfb011e3cb90fe67deb0c59f4e92c4b7659775f/ss_7cfb011e3cb90fe67deb0c59f4e92c4b7659775f.1920x1080.jpg?t=1789816232",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5173550/8d379f16c54c78740d647d4c13d3d185ece044d4/ss_8d379f16c54c78740d647d4c13d3d185ece044d4.1920x1080.jpg?t=1789816232",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5173550/783408d95af91a1bf8ae176de0f6211ea28f00b7/ss_783408d95af91a1bf8ae176de0f6211ea28f00b7.1920x1080.jpg?t=1789816232",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5173550/a21066c00029712340cc608308b25f49f73ef386/ss_a21066c00029712340cc608308b25f49f73ef386.1920x1080.jpg?t=1789816232"
+    ],
+    "trailers": [
+      {
+        "name": "First Trailer",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/5173550/1706642334/65c76681196f64757a806c0450b53787235c8d93/1788366541/dash_h264.mpd?t=1788937711",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257415848/1b26fe100909cc5c33f219a2cf25f3b271f5cc76/movie_600x337.jpg?t=1788937711"
+      }
+    ]
+  },
+  "genres": [
+    "Simulation",
+    "Strategy"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+  },
+  "controller_support": null,
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [],
+    "notes": null
+  },
+  "required_age": 0,
+  "dlc_count": 0,
+  "reviews": {
+    "total_reviews": 0,
+    "total_positive": 0,
+    "total_negative": 0,
+    "review_score_desc": "No user reviews",
+    "sample": []
+  }
+}

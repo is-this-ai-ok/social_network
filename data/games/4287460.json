@@ -1,0 +1,111 @@
+{
+  "steam_id": 4287460,
+  "title": "POOL LOOP",
+  "release_date": "Sep 22, 2026",
+  "developers": [
+    "Oneul Bros"
+  ],
+  "publishers": [
+    "Oneul Bros"
+  ],
+  "contact": {
+    "support_email": "oneulbros@gmail.com",
+    "support_url": null,
+    "website": null
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 299,
+    "final_price_usd_cents": 299,
+    "discount_percent": 0,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "You are trapped in a looping indoor swimming pool. Inspect the pool carefully and decide whether it is safe or not. If anything feels strange, get out. Now!",
+    "about": "<p class=\"bb_paragraph\" >You are trapped in an endlessly looping indoor swimming pool.</p><p class=\"bb_paragraph\" >Watch carefully. Find a way out.</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4287460/extras/fb69b8901c87c83a1a5311a2cbe9f4d4.poster.avif?t=1790187708\" width=1170 height=658 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4287460/extras/fb69b8901c87c83a1a5311a2cbe9f4d4.webm?t=1790187708\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4287460/extras/fb69b8901c87c83a1a5311a2cbe9f4d4.mp4?t=1790187708\" type=\"video/mp4\"></video></span></p><h2 class=\"bb_tag\" ><strong>WHAT YOU DO</strong></h2><p class=\"bb_paragraph\" >Look for anomalies in the repeating pool.</p><p class=\"bb_paragraph\" >If anything feels wrong, press <strong>RED.</strong><br>If everything seems normal, press <strong>GREEN.</strong></p><p class=\"bb_paragraph\" >Make the wrong judgment, and the loop continues.</p><h2 class=\"bb_tag\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4287460/extras/050ed4e2f67816cf8411d3143d6137a7.poster.avif?t=1790187708\" width=1170 height=658 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4287460/extras/050ed4e2f67816cf8411d3143d6137a7.webm?t=1790187708\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4287460/extras/050ed4e2f67816cf8411d3143d6137a7.mp4?t=1790187708\" type=\"video/mp4\"></video></span></h2><h2 class=\"bb_tag\" >GO DEEPER</h2><p class=\"bb_paragraph\" >The loop doesn't end at the poolside.</p><p class=\"bb_paragraph\" >Dive beneath the surface and discover what lies below.</p><h2 class=\"bb_tag\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4287460/extras/cf8331c2bb83d31c3f41a0bb85ed5fc9.poster.avif?t=1790187708\" width=800 height=450 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4287460/extras/cf8331c2bb83d31c3f41a0bb85ed5fc9.webm?t=1790187708\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4287460/extras/cf8331c2bb83d31c3f41a0bb85ed5fc9.mp4?t=1790187708\" type=\"video/mp4\"></video></span><br><br>FIND A WAY OUT</h2><p class=\"bb_paragraph\" >Stay alert. Trust your judgment.</p><p class=\"bb_paragraph\" >Find a way out of the endless pool.</p><h2 class=\"bb_tag\" >Developer’s Note</h2><p class=\"bb_paragraph\" >POOL LOOP was inspired by games such as <strong>INSIDE</strong>, <strong>The Cabin Factory</strong>, and <strong>The Exit 8</strong>, along with the unsettling atmosphere of liminal spaces and observation-based horror.</p>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4287460/96d8706cc9cae4ab449c57f0d46d3bfff14cd775/header.jpg?t=1790187708",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4287460/364daaf4d11f19484a268406f6fb559929614d3f/ss_364daaf4d11f19484a268406f6fb559929614d3f.1920x1080.jpg?t=1790187708",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4287460/a3823e64fb1d0476e27e5398a57451c20ca764d6/ss_a3823e64fb1d0476e27e5398a57451c20ca764d6.1920x1080.jpg?t=1790187708",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4287460/3e08cad42b59c4fc4a2e47c2d4f36a1d3da0b115/ss_3e08cad42b59c4fc4a2e47c2d4f36a1d3da0b115.1920x1080.jpg?t=1790187708",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4287460/22d3edf0d7b0ed3d4123826ff50bca8bce5e848f/ss_22d3edf0d7b0ed3d4123826ff50bca8bce5e848f.1920x1080.jpg?t=1790187708",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4287460/f963881f70bdab9fd4e70e44a9916efbec5bae3f/ss_f963881f70bdab9fd4e70e44a9916efbec5bae3f.1920x1080.jpg?t=1790187708",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4287460/2c750a7d18b5a637965d89aa78a06116c38ffbbc/ss_2c750a7d18b5a637965d89aa78a06116c38ffbbc.1920x1080.jpg?t=1790187708",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4287460/26b5aca6c1b7bbce79e759668b3aabac143b6442/ss_26b5aca6c1b7bbce79e759668b3aabac143b6442.1920x1080.jpg?t=1790187708",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4287460/a994021d71c2affe3d9935a5ca33948f5fbb1c84/ss_a994021d71c2affe3d9935a5ca33948f5fbb1c84.1920x1080.jpg?t=1790187708",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4287460/734a4e93bb3b8a13e486c9c8c8409bfe1924a2ff/ss_734a4e93bb3b8a13e486c9c8c8409bfe1924a2ff.1920x1080.jpg?t=1790187708"
+    ],
+    "trailers": [
+      {
+        "name": "POOL LOOP - EN",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/4287460/237312261/f8903c530f5db24fec6060196cc89e0fe844699c/1789086703/dash_h264.mpd?t=1790075677",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257293054/3fbf6d54f10ae3cfe3961c697f4b0d686cce3989/movie_600x337.jpg?t=1790075677"
+      }
+    ]
+  },
+  "genres": [
+    "Adventure",
+    "Indie",
+    "Simulation"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+  },
+  "controller_support": "full",
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [],
+    "notes": null
+  },
+  "required_age": 0,
+  "dlc_count": 0,
+  "reviews": {
+    "total_reviews": 4,
+    "total_positive": 4,
+    "total_negative": 0,
+    "review_score_desc": "4 user reviews",
+    "sample": [
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 50,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "robbZa Top Gun",
+        "reviewer_profile_url": "https://steamcommunity.com/id/robbzatopgun/",
+        "text": "Its nice"
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 203,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "Ultimax Gameplay",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561199469694559/",
+        "text": "A fun anomaly-hunting horror game with a creepy liminal swimming-pool setting. The RED/GREEN judgment mechanic is simple but keeps you focused on every small detail, and the underwater sections add some nice variety and mystery. Short, atmospheric, and enjoyable for fans of Exit 8-style observation games.\nhttps://youtu.be/CkszQjG4BUo"
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 24,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "Johnny GhostWiz YT",
+        "reviewer_profile_url": "https://steamcommunity.com/id/johnnyghostwiz/",
+        "text": "I beat the game with 25% achievements, a cool little anomaly game where you swim across a indoor swimming pool and look for anomalies. Has some interesting anomalies where you enter different rooms and anomalies were funny like upside down head guy and hanging man"
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 155,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "VVolf",
+        "reviewer_profile_url": "https://steamcommunity.com/id/UltimaximWolf/",
+        "text": "Game messed me up in the best of ways I highly recommend playing it if you're a fan of anomaly styled horror."
+      }
+    ]
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "steam_id": 4943620,
+  "title": "Kamenkik and Friends",
+  "release_date": "Sep 12, 2026",
+  "developers": [
+    "Kamencic Games"
+  ],
+  "publishers": [
+    "Kamencic Games"
+  ],
+  "contact": {
+    "support_email": "contact@kamencicgames.com",
+    "support_url": "https://kamencicgames.com",
+    "website": null
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 499,
+    "final_price_usd_cents": 499,
+    "discount_percent": 0,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "Escape the rising lava in this challenging online co-op platformer! Team up with up to 14 players, overcome deadly traps, solve puzzles, and race to the exit before the lava catches everyone.",
+    "about": "<h2 class=\"bb_tag\" >Escape the Lava. Together.</h2><p class=\"bb_paragraph\" ><strong>Kamenkik and Friends</strong> is a challenging online co-op platformer where teamwork is the only way to survive. Race against the relentless rising lava, overcome deadly traps, and help each other reach the exit before time runs out.</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4943620/extras/5727bfdc48b454cb98bbeb1212f9a20d.poster.avif?t=1789218580\" width=426 height=240 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4943620/extras/5727bfdc48b454cb98bbeb1212f9a20d.webm?t=1789218580\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4943620/extras/5727bfdc48b454cb98bbeb1212f9a20d.mp4?t=1789218580\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" ></p><h2 class=\"bb_tag\" >Work Together</h2><p class=\"bb_paragraph\" >Whether you're activating pressure plates, opening doors, or timing dangerous jumps, cooperation is essential. Every level is designed to encourage communication and teamwork.</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4943620/extras/c004d7897f9c3fa5f10eab2a1ea68014.poster.avif?t=1789218580\" width=426 height=240 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4943620/extras/c004d7897f9c3fa5f10eab2a1ea68014.webm?t=1789218580\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4943620/extras/c004d7897f9c3fa5f10eab2a1ea68014.mp4?t=1789218580\" type=\"video/mp4\"></video></span></p><h2 class=\"bb_tag\" >Features</h2><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" >Online co-op for up to <strong>14 players</strong></p></li><li><p class=\"bb_paragraph\" >Challenging platforming</p></li><li><p class=\"bb_paragraph\" >Cooperative puzzles</p></li><li><p class=\"bb_paragraph\" >Deadly traps</p></li><li><p class=\"bb_paragraph\" >Rising lava that never stops</p></li><li><p class=\"bb_paragraph\" >Quick restarts and fast-paced gameplay</p></li></ul><p class=\"bb_paragraph\" ></p><h2 class=\"bb_tag\" >Survive Deadly Traps</h2><p class=\"bb_paragraph\" >Every biome introduces new dangers that will test your reflexes and teamwork.</p><p class=\"bb_paragraph\" >Face hazards such as:</p><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" >Rotating lasers</p></li><li><p class=\"bb_paragraph\" >Fireball launchers</p></li><li><p class=\"bb_paragraph\" >Rising lava</p></li><li><p class=\"bb_paragraph\" >Wind traps</p></li><li><p class=\"bb_paragraph\" >Conveyor belts</p></li><li><p class=\"bb_paragraph\" >Pendulum spikes</p></li><li><p class=\"bb_paragraph\" >Trapdoors</p></li><li><p class=\"bb_paragraph\" >Moving platforms</p></li><li><p class=\"bb_paragraph\" >Pressure plates and switches</p></li></ul><p class=\"bb_paragraph\" ></p><h2 class=\"bb_tag\" >Explore Diverse Worlds</h2><p class=\"bb_paragraph\" >Escape through handcrafted levels across unique environments, each introducing new mechanics and increasing challenges.</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4943620/extras/be55626d55bc3137422e2fde10f19c32.avif?t=1789218580\" data-big-src=https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4943620/extras_big/be55626d55bc3137422e2fde10f19c32.avif?t=1789218580 width=1560 height=878 /></span></p><p class=\"bb_paragraph\" >Current worlds include:</p><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" >Grasslands</p></li><li><p class=\"bb_paragraph\" >Frozen Caves</p></li><li><p class=\"bb_paragraph\" >Desert Ruins</p></li><li><p class=\"bb_paragraph\" >Volcanic Depths</p></li></ul><p class=\"bb_paragraph\" >Each world offers its own visual style, obstacles, and puzzles.</p><p class=\"bb_paragraph\" ></p><h2 class=\"bb_tag\" >Can You Escape?</h2><p class=\"bb_paragraph\" >Only the fastest—and most coordinated—teams will survive.</p><p class=\"bb_paragraph\" >Will you outrun the lava, or become another victim of the mountain?</p>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4943620/0f87ae70bd6eb49384708a73457cc0aa431bfd03/header.jpg?t=1789218580",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4943620/da672bc7b4b2f39725d44bbe999d03dcb45f726a/ss_da672bc7b4b2f39725d44bbe999d03dcb45f726a.1920x1080.jpg?t=1789218580",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4943620/675c7c43ddd8e3d66cfeb2649648978add3e2379/ss_675c7c43ddd8e3d66cfeb2649648978add3e2379.1920x1080.jpg?t=1789218580",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4943620/6022e75d11b317d9cddbcf07b7684c116e7657d8/ss_6022e75d11b317d9cddbcf07b7684c116e7657d8.1920x1080.jpg?t=1789218580",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4943620/64265a320991de5b3e3abb2c5fb43d054406ed9e/ss_64265a320991de5b3e3abb2c5fb43d054406ed9e.1920x1080.jpg?t=1789218580",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4943620/66dcfaef9fdf660b58b6a7f9bf80895f3573c3fa/ss_66dcfaef9fdf660b58b6a7f9bf80895f3573c3fa.1920x1080.jpg?t=1789218580",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4943620/ffb9cc276a3d5dcb08efe74a1e80c9f365581975/ss_ffb9cc276a3d5dcb08efe74a1e80c9f365581975.1920x1080.jpg?t=1789218580",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4943620/f0d0204f2d485a1d3b4b4247c3ce9cfe4378c01e/ss_f0d0204f2d485a1d3b4b4247c3ce9cfe4378c01e.1920x1080.jpg?t=1789218580",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4943620/ffe775cd43ebb1ac8dd4113fcd431a30923aaf84/ss_ffe775cd43ebb1ac8dd4113fcd431a30923aaf84.1920x1080.jpg?t=1789218580"
+    ],
+    "trailers": [
+      {
+        "name": "Official Gameplay Trailer",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/4943620/782814700/3825d83be30ae2f7d34def828fd2b4f54073e749/1786695508/dash_h264.mpd?t=1786696547",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257399033/480fc1ef68194a532e478d123984c7184fcfc532/movie_600x337.jpg?t=1786696547"
+      }
+    ]
+  },
+  "genres": [
+    "Action",
+    "Adventure",
+    "Casual",
+    "Indie"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+  },
+  "controller_support": null,
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [],
+    "notes": null
+  },
+  "required_age": 0,
+  "dlc_count": 0,
+  "reviews": {
+    "total_reviews": 2,
+    "total_positive": 2,
+    "total_negative": 0,
+    "review_score_desc": "2 user reviews",
+    "sample": [
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 147,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "ScarFace",
+        "reviewer_profile_url": "https://steamcommunity.com/id/picklerick123/",
+        "text": "Very addictive game to play with friends. If your friends are non-competitive you will have more fun. We had tons of laugh!!"
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 277,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "ProPuh",
+        "reviewer_profile_url": "https://steamcommunity.com/id/TM98/",
+        "text": "Amazing game to play with friends, bonus fun if you have friends who do not know how to jump"
+      }
+    ]
+  }
+}

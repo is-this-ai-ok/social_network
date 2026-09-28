@@ -1,0 +1,72 @@
+{
+  "steam_id": 5060460,
+  "title": "Jack's Achievements Simulator: Dog & Lava",
+  "release_date": "Sep 14, 2026",
+  "developers": [
+    "Fortcomp",
+    "Eyes-Studio"
+  ],
+  "publishers": [
+    "Fortcomp"
+  ],
+  "contact": {
+    "support_email": "fortcompsupport@gmail.com",
+    "support_url": null,
+    "website": null
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 399,
+    "final_price_usd_cents": 399,
+    "discount_percent": 0,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "A crazy 3D platformer with 100 achievements! Escape from hot lava, peel plaster off walls, fly on a bungee near a nut, and blow on the acid dog Jack so that he doesn't throw you off the roof of the kennel!",
+    "about": "<p class=\"bb_paragraph\" ></p><h2 class=\"bb_tag\" ><strong>🐶 Jack's Achievements Simulator: DOG, LAVA &amp; TARZAN!</strong></h2><p class=\"bb_paragraph\" >Ready for the craziest 3D adventure of your life? Forget boring clickers — this is a real, epic 3D platformer where every single step, jump, and hilarious mistake rewards you with an <strong>ACHIEVEMENT</strong>!</p><p class=\"bb_paragraph\" >At launch, <strong>100 ACHIEVEMENTS</strong> await you (and that’s just the beginning — 1,000 more are on the way!).</p><p class=\"bb_paragraph\" ><strong>🎮 WHAT'S IN THE GAME FOR YOU?</strong></p><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" ><strong>🐕 The Legendary Dog Jack:</strong> He looks cute, but he’s pure chaos! On Level 1, try to hold onto the roof and hold <i>W</i> so Jackie doesn't push you off. Fell down? <strong>TAKE YOUR ACHIEVEMENT!</strong></p></li><li><p class=\"bb_paragraph\" ><strong>🌋 Lava Chaos:</strong> On Level 2, the lava rises fast! Jump on cubes, dodge the flames, and don't let Jack throw you into the boiling magma. Got burned? <strong>Boom! Another ACHIEVEMENT for your collection!</strong></p></li><li><p class=\"bb_paragraph\" ><strong>🧪 ACID DOG:</strong> On Level 3, Jackie mutates into a dangerous toxic pup! Blow him away so he can't even touch you!</p></li></ul><p class=\"bb_paragraph\" ><strong>🏚️ 3 EPIC STAGES &amp; 9 UNIQUE LEVELS:</strong></p><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" ><strong>Stage 1:</strong> A cozy new house and your very first hard-mode trials.</p></li><li><p class=\"bb_paragraph\" ><strong>Stage 2:</strong> An old abandoned house where you can peel plaster off the walls and uncover hidden secrets!</p></li><li><p class=\"bb_paragraph\" ><strong>Stage 3:</strong> Forget the house, now it's a giant nut... and a <strong>REAL BUBBLE BOUNCE</strong> that lets you fly all over the map!</p></li></ul><p class=\"bb_paragraph\" ><strong>🔥 WHY YOU NEED TO GET IT RIGHT NOW:</strong></p><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" ><strong>🏆 Achievement Marathon:</strong> 100 achievements for absolutely everything! Jumped? Achievement! Died? Achievement! Just stood there? <strong>ACHIEVEMENT!</strong></p></li><li><p class=\"bb_paragraph\" ><strong>🤣 Non-Stop Memes &amp; Humor:</strong> Hilarious ragdoll physics, a trolling dog, and unexpected pranks waiting for you in every level.</p></li><li><p class=\"bb_paragraph\" ><strong>🏃‍♂️ Real 3D Parkour:</strong> No lazy text-based buttons here. Just pure, honest gameplay, lightning-fast reflexes, and total drive!</p></li></ul><p class=\"bb_paragraph\" >Can you survive the rooftop, outsmart the Acid Dog, and hunt down <strong>ALL 100 ACHIEVEMENTS</strong>? Hit <strong>&quot;Buy Now&quot;</strong> and test your skills! 🚀</p>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5060460/48531e3e2908c669c871a6bdc0ea37d183029c62/header.jpg?t=1790004392",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5060460/8f1193d78b2ea25d279f211272f65773a078ed42/ss_8f1193d78b2ea25d279f211272f65773a078ed42.1920x1080.jpg?t=1790004392",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5060460/367afad8bda5d48ae540b4bbdc773f574b25c73c/ss_367afad8bda5d48ae540b4bbdc773f574b25c73c.1920x1080.jpg?t=1790004392",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5060460/f6b8d591c2504484fc4fde17c4b3eaa3c15ade64/ss_f6b8d591c2504484fc4fde17c4b3eaa3c15ade64.1920x1080.jpg?t=1790004392",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5060460/f741d68b7d1be587534cf6bdb0f9f753f6edfbf6/ss_f741d68b7d1be587534cf6bdb0f9f753f6edfbf6.1920x1080.jpg?t=1790004392",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5060460/d0f6ea987e722a1b28b7c4ba989592a0fed05e0f/ss_d0f6ea987e722a1b28b7c4ba989592a0fed05e0f.1920x1080.jpg?t=1790004392"
+    ],
+    "trailers": [
+      {
+        "name": "Jack Achievements simulator gameplay trailer ",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/5060460/1919432582/5ea212c09247f80bd2c75bcc904432fcdeee904b/1789621343/dash_h264.mpd?t=1789625491",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257427126/f4870253fcee5435540d20d0624bc8e4671c6fac/movie_600x337.jpg?t=1789625491"
+      }
+    ]
+  },
+  "genres": [
+    "Adventure",
+    "Casual",
+    "Indie",
+    "Simulation"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+  },
+  "controller_support": null,
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [],
+    "notes": null
+  },
+  "required_age": 0,
+  "dlc_count": 1,
+  "reviews": {
+    "total_reviews": 0,
+    "total_positive": 0,
+    "total_negative": 0,
+    "review_score_desc": "No user reviews",
+    "sample": []
+  }
+}

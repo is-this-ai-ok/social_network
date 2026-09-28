@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>05 Notebook — 4241920</title>
+<link rel="stylesheet" href="deck.css">
+<style>
+  /* A page from a dev's graph-paper notebook. Words are written on left-to-right; every mark
+     (circles, arrows, underlines, ticks, highlighter) is a real SVG stroke drawn with dashoffset.
+     Blue ballpoint for writing, red pen for judgement, one yellow highlighter, pencil for asides.
+     Mark geometry is generated once at load (seeded, so it's the same wobble every time). */
+  #stage {
+    --paper: #f5f2e8;
+    --blue: #1f3a8a;
+    --red: #c23b2c;
+    --pencil: #6c6a64;
+    --hi: #ffe14d;
+    --hand: Noteworthy, "Chalkboard SE", "Bradley Hand", cursive;
+    --scrawl: "Bradley Hand", Noteworthy, cursive;
+    --grain: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='260' height='260'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .35  0 0 0 0 .3  0 0 0 0 .2  0 0 0 .35 -.12'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  }
+  .scene {
+    background:
+      radial-gradient(circle at 50% 2.4cqw, #26231f 0 1.15cqw, rgba(0, 0, 0, .25) 1.3cqw, transparent 1.6cqw) 0 0 / 7.5cqw 6cqw repeat-x,
+      var(--grain),
+      linear-gradient(90deg, rgba(120, 160, 195, .38) 0 .22cqw, transparent 0) 2cqw 0 / 25cqw 25cqw,
+      linear-gradient(rgba(120, 160, 195, .38) 0 .22cqw, transparent 0) 0 2cqw / 25cqw 25cqw,
+      linear-gradient(90deg, rgba(140, 180, 210, .3) 0 .12cqw, transparent 0) 2cqw 0 / 5cqw 5cqw,
+      linear-gradient(rgba(140, 180, 210, .3) 0 .12cqw, transparent 0) 0 2cqw / 5cqw 5cqw,
+      radial-gradient(ellipse 120% 80% at 40% 35%, transparent 55%, rgba(80, 60, 30, .14)),
+      var(--paper);
+  }
+  svg.page { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; z-index: 2; }
+  .clip video { z-index: 1; }
+
+  text { font-family: var(--hand); fill: var(--blue); }
+  text.b { font-weight: 700; }
+  text.red { fill: var(--red); }
+  text.pencil { fill: var(--pencil); font-family: var(--scrawl); }
+  .ink { fill: none; stroke: var(--blue); stroke-width: 5; stroke-linecap: round; stroke-linejoin: round; }
+  .ink.red { stroke: var(--red); stroke-width: 6; }
+  .ink.pencil { stroke: var(--pencil); stroke-width: 3.5; }
+  .ink.hi { stroke: var(--hi); stroke-width: 70; stroke-linecap: butt; opacity: .72; mix-blend-mode: multiply; }
+
+  /* Writing: text is uncovered left to right. Marks: stroke-dashoffset from full length to 0. */
+  .w { clip-path: inset(-40% 101% -40% -4%); }
+  .ink { stroke-dasharray: var(--len) 99999; stroke-dashoffset: var(--len); }
+  .scene.play .auto, .step.on .w, .step.on .ink, [data-at].on .w, [data-at].on .ink {
+    animation: var(--anim, draw) var(--dur, .5s) var(--d, 0s) var(--ease, cubic-bezier(.45, .05, .55, .95)) both;
+  }
+  .w { --anim: write; --ease: linear; }
+  @keyframes write { to { clip-path: inset(-40% -4% -40% -4%); } }
+  @keyframes draw { to { stroke-dashoffset: 0; } }
+</style>
+</head>
+<body>
+<div id="stage">
+
+  <!-- INTRO — "You've got $5 a month for games." / "And this fiver just dropped." -->
+  <section class="scene" id="intro">
+    <svg class="page" viewBox="0 0 900 1600">
+      <text class="pencil w auto" x="70" y="160" font-size="40" style="--dur: .4s">devlog · thu sep 25</text>
+      <text class="pencil w auto" x="830" y="160" font-size="40" text-anchor="end" style="--dur: .2s; --d: .3s">p. 47</text>
+      <path class="ink pencil auto" data-g="line 70 180 830 184 2 1" style="--dur: .35s; --d: .45s"/>
+
+      <g class="step">
+        <text class="w" x="80" y="370" font-size="66" style="--dur: .35s">budget:</text>
+        <text class="w b" x="175" y="590" font-size="180" style="--dur: .5s; --d: .35s">$5/mo</text>
+        <path class="ink red" data-g="loop 455 528 335 140 1.08 -2.5 -.05" style="--dur: .45s; --d: .9s"/>
+        <path class="ink red" data-g="loop 460 530 356 152 1.05 -2.2 -.09" style="--dur: .4s; --d: 1.3s"/>
+        <text class="w" x="480" y="770" font-size="50" style="--dur: .35s; --d: 1.4s">for games. total.</text>
+      </g>
+
+      <g class="step">
+        <text class="w" x="80" y="940" font-size="56" style="--dur: .55s">this fiver just dropped:</text>
+        <path class="ink" data-g="line 80 964 660 960 -3 1.5" style="--dur: .2s; --d: .55s"/>
+        <path class="ink hi" data-g="line 66 1086 540 1078 3 3" style="--dur: .14s; --d: 1.2s"/>
+        <path class="ink hi" data-g="line 62 1196 600 1190 -2 3" style="--dur: .15s; --d: 1.32s"/>
+        <path class="ink hi" data-g="line 66 1302 462 1308 2 3" style="--dur: .12s; --d: 1.46s"/>
+        <text class="w b" x="80" y="1110" font-size="92" style="--dur: .22s; --d: .6s">Brazilian</text>
+        <text class="w b" x="80" y="1220" font-size="92" style="--dur: .25s; --d: .8s">Drug Dealer</text>
+        <text class="w b" x="80" y="1330" font-size="92" style="--dur: .2s; --d: 1s">Before 4</text>
+        <path class="ink red" data-g="arrow 660 1300 490 1290 -20 30" style="--dur: .3s; --d: 1.15s"/>
+        <text class="w red" x="680" y="1315" font-size="54" style="--dur: .3s; --d: 1.3s">this one</text>
+        <text class="pencil w" x="80" y="1460" font-size="44" style="--dur: .35s; --d: 1.45s">$4.49 · quake engine · out sep 16</text>
+      </g>
+    </svg>
+  </section>
+
+  <!-- TRAILER — PLACEHOLDER captions: swap in your own lines + timings (seconds from clip start). -->
+  <section class="scene clip" id="trailer">
+    <video id="video" src="../../trailer.mp4" preload="auto" playsinline></video>
+    <svg class="page" viewBox="0 0 900 1600">
+      <text class="pencil w auto" x="70" y="160" font-size="40" style="--dur: .01s">devlog · thu sep 25</text>
+      <text class="pencil w auto" x="830" y="160" font-size="40" text-anchor="end" style="--dur: .01s">p. 48</text>
+      <path class="ink pencil auto" data-g="line 70 180 830 184 2 1" style="--dur: .01s"/>
+      <path class="ink pencil auto" data-g="line 20 500 20 536 0 .5" style="--dur: .1s; --d: .1s"/>
+      <path class="ink pencil auto" data-g="line 20 536 64 536 0 .5" style="--dur: .1s; --d: .2s"/>
+      <path class="ink pencil auto" data-g="line 836 536 880 536 0 .5" style="--dur: .1s; --d: .1s"/>
+      <path class="ink pencil auto" data-g="line 880 536 880 500 0 .5" style="--dur: .1s; --d: .2s"/>
+      <path class="ink pencil auto" data-g="line 20 1100 20 1064 0 .5" style="--dur: .1s; --d: .1s"/>
+      <path class="ink pencil auto" data-g="line 20 1064 64 1064 0 .5" style="--dur: .1s; --d: .2s"/>
+      <path class="ink pencil auto" data-g="line 836 1064 880 1064 0 .5" style="--dur: .1s; --d: .1s"/>
+      <path class="ink pencil auto" data-g="line 880 1064 880 1100 0 .5" style="--dur: .1s; --d: .2s"/>
+      <text class="pencil w auto" x="40" y="1106" font-size="34" style="--dur: .3s; --d: .3s">fig. 1 — trailer, 0:10–0:20</text>
+
+      <g data-at="0.3">
+        <text class="w b" x="70" y="310" font-size="64" style="--dur: .35s">quake engine.</text>
+        <text class="w" x="110" y="395" font-size="60" style="--dur: .35s; --d: .4s">the real one.</text>
+        <path class="ink" data-g="line 106 414 450 412 -2 1.2" style="--dur: .15s; --d: .8s"/>
+        <path class="ink" data-g="arrow 520 360 700 530 -40 28" style="--dur: .35s; --d: .9s"/>
+      </g>
+      <g data-at="3.3">
+        <path class="ink" data-g="arrow 690 1250 770 1070 30 28" style="--dur: .3s; --d: .9s"/>
+        <text class="w" x="70" y="1200" font-size="54" style="--dur: .35s">movement:</text>
+        <text class="w b" x="70" y="1275" font-size="58" style="--dur: .5s; --d: .35s">"really well balanced"</text>
+        <text class="pencil w" x="110" y="1330" font-size="38" style="--dur: .25s; --d: .85s">— a steam review</text>
+      </g>
+      <g data-at="6.6">
+        <text class="w red" x="70" y="1470" font-size="56" style="--dur: .5s">24 hrs logged on launch day</text>
+        <path class="ink red" data-g="line 66 1494 700 1490 -3 1.5" style="--dur: .2s; --d: .5s"/>
+        <path class="ink red" data-g="line 90 1512 680 1510 2 1.5" style="--dur: .18s; --d: .72s"/>
+        <text class="w red" x="716" y="1470" font-size="56" style="--dur: .12s; --d: .9s">!!</text>
+      </g>
+    </svg>
+  </section>
+
+  <!-- OUTRO — "Go to Steam. Search '…'. Wishlist it, cart it, and for $4.49 buy it." -->
+  <section class="scene" id="outro">
+    <svg class="page" viewBox="0 0 900 1600">
+      <text class="pencil w auto" x="70" y="160" font-size="40" style="--dur: .01s">devlog · thu sep 25</text>
+      <text class="pencil w auto" x="830" y="160" font-size="40" text-anchor="end" style="--dur: .01s">p. 49</text>
+      <path class="ink pencil auto" data-g="line 70 180 830 184 2 1" style="--dur: .01s"/>
+
+      <text class="w b auto" x="70" y="310" font-size="64" style="--dur: .4s">to do (fiver edition)</text>
+      <path class="ink auto" data-g="line 66 332 640 326 -2 1.5" style="--dur: .15s; --d: .4s"/>
+
+      <path class="ink auto" data-g="box 84 380 60 60" style="--dur: .2s; --d: .5s"/>
+      <text class="w auto" x="180" y="430" font-size="64" style="--dur: .25s; --d: .55s">go to Steam</text>
+      <path class="ink auto" data-g="box 84 550 60 60" style="--dur: .2s; --d: .7s"/>
+      <text class="w auto" x="180" y="600" font-size="64" style="--dur: .15s; --d: .75s">search</text>
+      <text class="w auto" x="180" y="664" font-size="44" style="--dur: .4s; --d: .85s">"Brazilian Drug Dealer Before 4"</text>
+      <path class="ink auto" data-g="box 84 760 60 60" style="--dur: .2s; --d: 1s"/>
+      <text class="w auto" x="180" y="810" font-size="64" style="--dur: .2s; --d: 1.05s">wishlist it</text>
+      <path class="ink auto" data-g="box 84 930 60 60" style="--dur: .2s; --d: 1.15s"/>
+      <text class="w auto" x="180" y="980" font-size="64" style="--dur: .15s; --d: 1.2s">cart it</text>
+      <path class="ink auto" data-g="box 84 1100 60 60" style="--dur: .2s; --d: 1.3s"/>
+      <text class="w auto" x="180" y="1150" font-size="64" style="--dur: .3s; --d: 1.35s">buy it — $4.49</text>
+
+      <g class="step"><path class="ink red" data-g="tick 108 430 1" style="--dur: .22s"/></g>
+      <g class="step"><path class="ink red" data-g="tick 108 600 1" style="--dur: .22s"/></g>
+      <g class="step"><path class="ink red" data-g="tick 108 810 1" style="--dur: .22s"/></g>
+      <g class="step"><path class="ink red" data-g="tick 108 980 1" style="--dur: .22s"/></g>
+      <g class="step">
+        <path class="ink red" data-g="tick 108 1150 1" style="--dur: .22s"/>
+        <text class="w b" x="70" y="1340" font-size="70" style="--dur: .6s; --d: .4s">$5.00 − $4.49 = 51¢</text>
+        <path class="ink" data-g="line 60 1368 800 1362 -3 2" style="--dur: .2s; --d: 1.05s"/>
+        <path class="ink" data-g="line 80 1388 780 1386 2 2" style="--dur: .18s; --d: 1.25s"/>
+        <text class="pencil w" x="80" y="1480" font-size="46" style="--dur: .3s; --d: 1.45s">the 51¢ rolls over. probably.</text>
+      </g>
+    </svg>
+  </section>
+
+</div>
+<script>
+  // Setup only: turn each data-g="shape args…" into a hand-wobbly path and record its length
+  // (--len) for the dashoffset draw. Seeded RNG, so every load draws the same marks.
+  (() => {
+    let seed = 11;
+    const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
+    const j = (a) => (rnd() - 0.5) * 2 * a;
+    const f = (n) => n.toFixed(1);
+    const smooth = (p) => {
+      let d = `M${f(p[0][0])},${f(p[0][1])}`;
+      for (let i = 0; i < p.length - 1; i++) {
+        const a = p[i - 1] || p[i], b = p[i], c = p[i + 1], e = p[i + 2] || c;
+        d += ` C${f(b[0] + (c[0] - a[0]) / 6)},${f(b[1] + (c[1] - a[1]) / 6)} ${f(c[0] - (e[0] - b[0]) / 6)},${f(c[1] - (e[1] - b[1]) / 6)} ${f(c[0])},${f(c[1])}`;
+      }
+      return d;
+    };
+    const bowed = (x1, y1, x2, y2, bow, wob, n = 6) => {
+      const dx = x2 - x1, dy = y2 - y1, L = Math.hypot(dx, dy), nx = -dy / L, ny = dx / L, p = [];
+      for (let i = 0; i <= n; i++) {
+        const t = i / n, b = Math.sin(t * Math.PI) * bow, w = i && i < n ? wob : wob * 0.4;
+        p.push([x1 + dx * t + nx * b + j(w), y1 + dy * t + ny * b + j(w)]);
+      }
+      return p;
+    };
+    const G = {
+      // A loose ellipse in one pen stroke that overshoots where it started.
+      loop(cx, cy, rx, ry, turns, a0, tilt) {
+        const p = [], n = Math.round(26 * turns);
+        for (let i = 0; i <= n; i++) {
+          const a = a0 + (i / n) * turns * 2 * Math.PI, k = 1 + j(0.02) + (i / n) * 0.05;
+          const x = Math.cos(a) * rx * k, y = Math.sin(a) * ry * k;
+          p.push([cx + x * Math.cos(tilt) - y * Math.sin(tilt), cy + x * Math.sin(tilt) + y * Math.cos(tilt)]);
+        }
+        return smooth(p);
+      },
+      line: (x1, y1, x2, y2, bow = 0, wob = 2) => smooth(bowed(x1, y1, x2, y2, bow, wob)),
+      // Shaft, then the head as one wing-tip-wing stroke (same path, so it draws after the shaft).
+      arrow(x1, y1, x2, y2, bow = 0, head = 26) {
+        const dx = x2 - x1, dy = y2 - y1, L = Math.hypot(dx, dy);
+        const tx = dx / L - (-dy / L) * bow * Math.PI / L, ty = dy / L - (dx / L) * bow * Math.PI / L;
+        const ang = Math.atan2(ty, tx), w1 = ang + Math.PI - 0.5, w2 = ang + Math.PI + 0.42;
+        return smooth(bowed(x1, y1, x2, y2, bow, 1.5)) +
+          ` M${f(x2 + Math.cos(w1) * head)},${f(y2 + Math.sin(w1) * head)} L${f(x2)},${f(y2)} L${f(x2 + Math.cos(w2) * head * 1.1)},${f(y2 + Math.sin(w2) * head * 1.1)}`;
+      },
+      // (x, y) = the bottom of the tick. Short down-stroke, sharp turn, long flick up past the box.
+      tick(x, y, s = 1) {
+        return `M${f(x - 28 * s)},${f(y - 38 * s)} Q${f(x - 12 * s)},${f(y - 14 * s)} ${f(x)},${f(y + 2 * s)} Q${f(x + 22 * s)},${f(y - 52 * s)} ${f(x + 66 * s)},${f(y - 104 * s)}`;
+      },
+      // Four quick strokes with overshooting corners.
+      box(x, y, w, h) {
+        const o = 5;
+        return [
+          bowed(x - o, y + j(2), x + w + o * 0.4, y + j(2), j(2), 1, 3),
+          bowed(x + w + j(1.5), y - o * 0.6, x + w + j(2), y + h + o, j(2), 1, 3),
+          bowed(x + w + o * 0.6, y + h + j(2), x - o * 0.2, y + h + j(2), j(2), 1, 3),
+          bowed(x + j(1.5), y + h + o * 0.8, x + j(2), y - o, j(2), 1, 3),
+        ].map(smooth).join(" ");
+      },
+    };
+    for (const el of document.querySelectorAll("[data-g]")) {
+      const [name, ...args] = el.dataset.g.trim().split(/\s+/);
+      el.setAttribute("d", G[name](...args.map(Number)));
+      el.style.setProperty("--len", Math.ceil(el.getTotalLength()) + 4);
+    }
+  })();
+</script>
+<script src="deck.js"></script>
+</body>
+</html>

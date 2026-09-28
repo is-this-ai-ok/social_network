@@ -1,0 +1,116 @@
+{
+  "steam_id": 5181540,
+  "title": "Super Clown Spookyland",
+  "release_date": "Sep 16, 2026",
+  "developers": [
+    "Valkeala Software"
+  ],
+  "publishers": [
+    "Valkeala Software"
+  ],
+  "contact": {
+    "support_email": "tero.lunkka@gmail.com",
+    "support_url": null,
+    "website": null
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 299,
+    "final_price_usd_cents": 179,
+    "discount_percent": 40,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "New part of Super Clown Series. Now Super Clown need find Rock boss and defeat him to unlock gate and collect stars in this 3rd person platformer",
+    "about": "<h2 class=\"bb_tag\" >STORY:</h2><p class=\"bb_paragraph\" >Super Clown is back in this dark themed third person platformer. Now game contains 9 different dark/horror themed maps and also horror theme and horror style music. Super Clown now need find rocky enemy boss and defeat him and then gate disappear and Super clown can save  the stars that hold the world together. Collecting Stars will finish level and also give player steam achievements</p><p class=\"bb_paragraph\" >There  normal enemies like following green enemies, walking immortal skeletons and shooting cannons.  Enemies can killed by jumping in their head</p><p class=\"bb_paragraph\" >There is also traps like spikes and lava which kill player immediately. Also some levels super clown need use trampolines to avoid lava and other traps. Player can collect hearths to get more health. </p><p class=\"bb_paragraph\" >End of every level Super Clown meet Rock boss which not move but made still jump attacks if super clown is enough close. Boss can be defeated by jumping tree times on the red button on the back of boss, but that can be done after Boss make his attack and Super clown have few seconds time to make his jump against boss red button. After boss defeated gate disappears and Super clown can save star and finish level</p><p class=\"bb_paragraph\" ></p><h2 class=\"bb_tag\" >FEATURES:</h2><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" >9 levels with dark theme</p></li><li><p class=\"bb_paragraph\" >Different enemies:</p><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" >Shooting cannons</p></li><li><p class=\"bb_paragraph\" >Following green enemies</p></li><li><p class=\"bb_paragraph\" >Immortal Skeletons</p></li><li><p class=\"bb_paragraph\" >Spikes that kill player</p></li><li><p class=\"bb_paragraph\" >Lava kill player</p></li></ul></li><li><p class=\"bb_paragraph\" >Not Movable rock boss end of every level. Jump three times on the red button on the back</p></li><li><p class=\"bb_paragraph\" >Beat boss unlock gate, collect star and collect steam achievements</p></li><li><p class=\"bb_paragraph\" >Jumping platforms</p></li><li><p class=\"bb_paragraph\" >Collect hearth to get more lifes</p></li></ul>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5181540/195b7268563bd03c3f56c9b2646f217e682c5c42/header.jpg?t=1789543219",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5181540/dc51ce468ad107e7dcf2fad56b703a795a518213/ss_dc51ce468ad107e7dcf2fad56b703a795a518213.1920x1080.jpg?t=1789543219",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5181540/b903f50f2c687a07650637dd3fb76ff4691f0d73/ss_b903f50f2c687a07650637dd3fb76ff4691f0d73.1920x1080.jpg?t=1789543219",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5181540/41c626044798a53696e68613eb2674ef84207e0b/ss_41c626044798a53696e68613eb2674ef84207e0b.1920x1080.jpg?t=1789543219",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5181540/e7d8cf29e4e664c326f8c73ea3b84bbce5b18130/ss_e7d8cf29e4e664c326f8c73ea3b84bbce5b18130.1920x1080.jpg?t=1789543219",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5181540/baa77cbed94eb7e92a4a3b64bdb6815a9b543974/ss_baa77cbed94eb7e92a4a3b64bdb6815a9b543974.1920x1080.jpg?t=1789543219",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5181540/a94024df2e3fc81f82a4b2d521fce00672762bc0/ss_a94024df2e3fc81f82a4b2d521fce00672762bc0.1920x1080.jpg?t=1789543219"
+    ],
+    "trailers": [
+      {
+        "name": "gameplay",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/5181540/988852277/48f5fd67cdb18271c4b4cbcc0e73bfe7bb887eab/1787760081/dash_h264.mpd?t=1788358256",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257409286/8c1962c4dde699acc2d81dd2b9f5b4c5acdf47c2/movie_600x337.jpg?t=1788358256"
+      }
+    ]
+  },
+  "genres": [
+    "Adventure",
+    "Indie"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+  },
+  "controller_support": null,
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [],
+    "notes": null
+  },
+  "required_age": 0,
+  "dlc_count": 0,
+  "reviews": {
+    "total_reviews": 11,
+    "total_positive": 9,
+    "total_negative": 2,
+    "review_score_desc": "Positive",
+    "sample": [
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 21,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "twitch.tv/ampliee",
+        "reviewer_profile_url": "https://steamcommunity.com/id/ampliecs/",
+        "text": "OK game but opponent very STUPUDDD!!!!"
+      },
+      {
+        "voted_up": false,
+        "playtime_at_review_minutes": 222,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "mg",
+        "reviewer_profile_url": "https://steamcommunity.com/id/68mg/",
+        "text": "no. no... NO! NOOOOO! PLEASE NOOOOOOOOO! NOOOOOOOOO!"
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 11,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "borka",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561198895081416/",
+        "text": "add a shotgun"
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 11,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "Sodaz",
+        "reviewer_profile_url": "https://steamcommunity.com/id/Schmal_seller/",
+        "text": "haha it's simple EASY & CHEAP time-killer"
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 10,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "qwerty123",
+        "reviewer_profile_url": "https://steamcommunity.com/id/--og/",
+        "text": "It’s not difficult, more of a relaxing experience\n\nAlthough the game tries to pass itself off as having ‘horror elements’, it’s hard to say…\n\nMost of the details aren’t attractive – they’re even rather ugly. It’s playable, but not particularly enjoyable at the moment.\n\nIf this is the developer’s first game, that’s fine, I get it. If not – even though it’s cheap and a bit of a fan project… but do think about it!"
+      }
+    ]
+  }
+}

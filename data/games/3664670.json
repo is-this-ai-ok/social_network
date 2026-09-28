@@ -1,0 +1,114 @@
+{
+  "steam_id": 3664670,
+  "title": "Kick Bot DX",
+  "release_date": "Sep 21, 2026",
+  "developers": [
+    "fufroom"
+  ],
+  "publishers": [
+    "fufroom"
+  ],
+  "contact": {
+    "support_email": null,
+    "support_url": "https://fufroom.art/support.html",
+    "website": "https://kickbotgame.com"
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 299,
+    "final_price_usd_cents": 299,
+    "discount_percent": 0,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "Hop into DELUXE Infinite wall jumping action now! The classic Kick Bot is back with all new visuals, new hazards and terrain to jump through, character customization, online leaderboard, minigames, and more!",
+    "about": "<p class=\"bb_paragraph\" > Hop into DELUXE Infinite wall jumping action now! The classic Kick Bot is back with all new visuals, new hazards and terrain to jump through, character customization, online leaderboard, minigames, and more! <br><br>An overhaul of the Kick Bot  with all new graphics and new features! Maneuver through a procedurally-generated terrain of obstacles like spikes and laser beams. One wrong move and you're a heap of metal. This time with character customization - earn parts and upgrades to make your bot truly unique and compete with friends via the leaderboard. (Also contains the original game for some old school rage!)<br><br>50% of the proceeds from this game will go to Gilda's Club of Kentuckiana, the amazing cancer support group that benefited my best friend Eric Lathrop immensely in his final years with us. Eric made this game with me and wrote the majority of the code. Eric was an amazingly funny, kind, unique, opinionated, and talented person and my mentor in programming and I will miss him until the end of time - Alex (AKA fufroom)</p>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3664670/963a6a634dd79a319852aa2286eef1ac48a4c66e/header.jpg?t=1790020982",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3664670/7673b9f8fbe5211ba30557a4d330a859bb512794/ss_7673b9f8fbe5211ba30557a4d330a859bb512794.1920x1080.jpg?t=1790020982",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3664670/1b2336208783a1bc89bed3a17645e875bc00fc72/ss_1b2336208783a1bc89bed3a17645e875bc00fc72.1920x1080.jpg?t=1790020982",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3664670/c9fc46387437bb71b16363712ea4373d957d5d7a/ss_c9fc46387437bb71b16363712ea4373d957d5d7a.1920x1080.jpg?t=1790020982",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3664670/3b71f3dd818dab0a360818ef32cd5c30f70e1bb7/ss_3b71f3dd818dab0a360818ef32cd5c30f70e1bb7.1920x1080.jpg?t=1790020982",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3664670/77115bfe89f3ce9ead005d612fdc352e34d5328e/ss_77115bfe89f3ce9ead005d612fdc352e34d5328e.1920x1080.jpg?t=1790020982"
+    ],
+    "trailers": [
+      {
+        "name": "Kick Bot Classic DX Flow Trailer",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/3664670/2119331141/f60e4be6a4f8d15d64dd68f301e240ccc137f991/1750133927/dash_h264.mpd?t=1750158499",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257157632/5480fba5c5b09efe33f3361cd25da93e1c95fe86/movie_600x337.jpg?t=1750158499"
+      }
+    ]
+  },
+  "genres": [
+    "Action"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": true,
+    "linux": true
+  },
+  "controller_support": null,
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [],
+    "notes": null
+  },
+  "required_age": 0,
+  "dlc_count": 0,
+  "reviews": {
+    "total_reviews": 9,
+    "total_positive": 9,
+    "total_negative": 0,
+    "review_score_desc": "9 user reviews",
+    "sample": [
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 16,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "eTea.Xanthus",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561197962536089/",
+        "text": "This is a fun endless climbing game! I like the style and little minigames that give it some extra flavor, along with the unlockables. \n\nWORLD RECORD OF 332 BABY!!! (Soon to be dethroned I'm sure)"
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 73,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "pikpik78",
+        "reviewer_profile_url": "https://steamcommunity.com/id/pikpik78/",
+        "text": "11/10, would Slam RAM again."
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 209,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "courtney",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561198003513323/",
+        "text": "good flow state game"
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 17,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "ac3raven",
+        "reviewer_profile_url": "https://steamcommunity.com/id/ac3raven/",
+        "text": "Every frame is oozing with style, and a loud sense of humor.  And yet the game is no joke: it requires thoughtful precision to progress.  It's fun.  Get this game."
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 13,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "Barryrowe",
+        "reviewer_profile_url": "https://steamcommunity.com/id/Barryrowe/",
+        "text": "Great leaderboard game. Perfect for in-between game sessions, or just zoning out and looping to get up the leaderboard. The fast loop has you going back for \"just one more run\"."
+      }
+    ]
+  }
+}

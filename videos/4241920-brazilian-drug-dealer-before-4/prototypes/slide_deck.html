@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>4241920 — Brazilian Drug Dealer Before 4</title>
+<style>
+  html, body { margin: 0; height: 100%; background: #111; overflow: hidden; cursor: pointer; }
+  body { display: flex; align-items: center; justify-content: center; }
+
+  /* 9:16 YouTube Shorts frame, as large as the window allows. cqw units below are % of this frame's width. */
+  #stage {
+    position: relative; overflow: hidden; background: #000;
+    height: min(100vh, calc(100vw * 16 / 9)); aspect-ratio: 9 / 16;
+    container-type: size;
+    --bone: #e8e2d0;
+    --dim: #8f8a7a;
+    --money: #b6ff1a;   /* acid green */
+    --blood: #d7261e;
+    --impact: Impact, Haettenschweiler, "Arial Narrow Bold", sans-serif;
+    --mono: "Courier New", Courier, monospace;
+  }
+  .slide { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; }
+  .hidden { display: none; }
+
+  .card {
+    flex-direction: column; text-align: center; padding: 8cqw; box-sizing: border-box;
+    background: radial-gradient(ellipse at 50% 45%, #1e1d18 0%, #0b0b09 70%);
+    color: var(--bone); font-family: var(--impact); text-transform: uppercase;
+  }
+  /* Wobbly "line boil" edges + red/cyan channel split on all card text. */
+  .card > * { filter: url(#rough); }
+  .card, .card * { text-shadow: .7cqw 0 rgba(255, 0, 60, .55), -.7cqw 0 rgba(0, 220, 255, .45); }
+
+  #title h1 { margin: 0; font-size: 15cqw; font-weight: 400; line-height: .95; }
+  #title h2 { margin: 5cqh 0 0; font: 700 4cqw/1.4 var(--mono); color: var(--dim); }
+  #title .hint { position: absolute; bottom: 5cqh; font: 700 3cqw var(--mono); color: #55524a; }
+
+  video { width: 100%; height: 100%; object-fit: contain; }
+  video.crop { object-fit: cover; }
+
+  /* ---------- Film damage overlays (hidden while the trailer plays) ---------- */
+  .fx { position: absolute; pointer-events: none; }
+  #stage.on-clip .fx { display: none; }
+  .grain {
+    inset: -50%; opacity: .22; mix-blend-mode: overlay;
+    background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+    animation: grain .4s steps(1) infinite;
+  }
+  .scanlines { inset: 0; background: repeating-linear-gradient(to bottom, rgba(0, 0, 0, .28) 0 1px, transparent 1px 3px); }
+  .vignette { inset: 0; background: radial-gradient(ellipse at center, transparent 45%, rgba(0, 0, 0, .8) 100%); }
+  .flicker { inset: 0; background: #000; animation: flicker 3s steps(1) infinite; }
+
+  /* ---------- Intro beats ----------
+     Each animated element waits for its slide to get .play (added on show, so replays restart cleanly).
+     --d is the per-element delay. steps() timing keeps motion choppy, like a low-framerate edit. */
+  .intro .a { opacity: 0; }
+  .intro.play .a { animation-duration: .5s; animation-delay: var(--d, 0s); animation-fill-mode: both; }
+
+  .line { font-size: 12cqw; line-height: 1; }
+  .mono { font: 700 6cqw/1.2 var(--mono); color: var(--dim); letter-spacing: .05em; }
+  .money { color: var(--money); }
+
+  /* Beat 1: "You've got $5 a month for games." */
+  #intro1 .five { font-size: 62cqw; line-height: 1.1; }
+  .intro.play .pop {
+    animation-name: pop, glitch; animation-duration: .5s, .3s;
+    animation-delay: var(--d), calc(var(--d) + .5s); animation-timing-function: steps(5), steps(1);
+    animation-fill-mode: both, none;
+  }
+  .intro.play .rise { animation-name: rise; animation-duration: .35s; animation-timing-function: steps(3); }
+
+  /* Beat 2: "That's it." */
+  #intro2 .slam { font-size: 34cqw; line-height: .9; }
+  #intro2 .tiny { font-size: 14cqw; margin-top: 4cqh; }
+  .intro.play .slam {
+    animation-name: slam, glitch; animation-duration: .2s, .25s;
+    animation-delay: var(--d), calc(var(--d) + .2s); animation-timing-function: steps(2), steps(1);
+    animation-fill-mode: both, none;
+  }
+  .intro.play .wobble { animation-name: wobble; animation-duration: .8s; animation-timing-function: steps(8); }
+  #intro2.play { animation: shake .4s .45s steps(1) both; }
+
+  /* Beat 3: "So it better be worth it." */
+  #intro3 .words { display: flex; flex-wrap: wrap; justify-content: center; gap: 0 3cqw; }
+  #intro3 .stamp {
+    margin-top: 6cqh; padding: 1cqw 5cqw; font-size: 21cqw; line-height: 1;
+    color: var(--blood); border: 1.8cqw solid var(--blood); transform: rotate(-7deg);
+    text-shadow: none;
+    /* Speckled ink holes so it reads as a rubber stamp, not a vector box. */
+    -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cfilter id='m'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.7' numOctaves='2'/%3E%3CfeColorMatrix values='0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  9 0 0 0 -3'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23m)'/%3E%3C/svg%3E");
+            mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cfilter id='m'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.7' numOctaves='2'/%3E%3CfeColorMatrix values='0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  9 0 0 0 -3'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23m)'/%3E%3C/svg%3E");
+  }
+  .intro.play .stamp {
+    animation-name: stamp, glitch; animation-duration: .2s, .3s;
+    animation-delay: var(--d), calc(var(--d) + .2s); animation-timing-function: steps(2), steps(1);
+    animation-fill-mode: both, none;
+  }
+  #intro3.play { animation: shake .3s .9s steps(1) both; }
+
+  /* Beat 4: "This fiver just dropped." — a grimy, crumpled-looking bill. */
+  .bill {
+    position: relative; width: 80cqw; aspect-ratio: 2.35; margin: 6cqh 0; box-sizing: border-box;
+    display: flex; align-items: center; justify-content: center;
+    background:
+      radial-gradient(ellipse at 20% 30%, rgba(40, 30, 10, .45), transparent 40%),
+      radial-gradient(ellipse at 85% 75%, rgba(40, 30, 10, .5), transparent 35%),
+      linear-gradient(100deg, #3f5a2e 0%, #6f8c4f 35%, #56733d 55%, #7a9458 75%, #405c2f 100%);
+    border: 1.4cqw solid #2c4020; box-shadow: inset 0 0 0 1cqw #8ea468, 0 3cqw 6cqw rgba(0, 0, 0, .7);
+    color: #d8e2c0; text-shadow: none;
+  }
+  .bill .corner { position: absolute; font-size: 9cqw; line-height: 1; }
+  .bill .tl { top: 2.5cqw; left: 3.5cqw; }  .bill .tr { top: 2.5cqw; right: 3.5cqw; }
+  .bill .bl { bottom: 2.5cqw; left: 3.5cqw; } .bill .br { bottom: 2.5cqw; right: 3.5cqw; }
+  .bill .seal {
+    width: 22cqw; aspect-ratio: 1; border-radius: 50%; border: .9cqw solid #d8e2c0;
+    display: flex; align-items: center; justify-content: center; font-size: 16cqw; background: rgba(44, 64, 32, .6);
+  }
+  #intro4 .dropped { font-size: 19cqw; line-height: .9; }
+  .intro.play .drop { animation-name: drop; animation-duration: .8s; }
+  .intro.play .flash {
+    animation-name: flash, glitch; animation-duration: .3s, .35s;
+    animation-delay: var(--d), calc(var(--d) + .3s); animation-timing-function: steps(3), steps(1);
+    animation-fill-mode: both, none;
+  }
+
+  @keyframes pop {
+    0%   { opacity: 0; transform: scale(0) rotate(-14deg); }
+    70%  { opacity: 1; transform: scale(1.12) rotate(3deg); }
+    100% { opacity: 1; transform: scale(1) rotate(0); }
+  }
+  @keyframes rise {
+    0%   { opacity: 0; transform: translateY(6cqh); }
+    100% { opacity: 1; transform: translateY(0); }
+  }
+  @keyframes slam {
+    0%   { opacity: 0; transform: scale(3) rotate(4deg); }
+    100% { opacity: 1; transform: scale(1); }
+  }
+  @keyframes wobble {
+    0%   { opacity: 0; transform: scale(.4); }
+    40%  { opacity: 1; transform: scale(1.15) rotate(-10deg); }
+    60%  { transform: scale(.95) rotate(7deg); }
+    80%  { transform: scale(1) rotate(-3deg); }
+    100% { opacity: 1; transform: scale(1) rotate(0); }
+  }
+  @keyframes stamp {
+    0%   { opacity: 0; transform: scale(3.5) rotate(-20deg); }
+    100% { opacity: 1; transform: scale(1) rotate(-7deg); }
+  }
+  /* Falls in from above, squashes on landing, settles. */
+  @keyframes drop {
+    0%   { opacity: 1; transform: translateY(-120cqh) rotate(-12deg); animation-timing-function: steps(4); }
+    50%  { transform: translateY(0) rotate(4deg) scale(1.1, .88); animation-timing-function: steps(2); }
+    70%  { transform: translateY(-4cqh) rotate(-3deg) scale(.96, 1.04); animation-timing-function: steps(2); }
+    85%  { transform: translateY(0) rotate(1deg) scale(1.02, .98); animation-timing-function: steps(1); }
+    100% { opacity: 1; transform: translateY(0) rotate(-2deg) scale(1); }
+  }
+  @keyframes flash {
+    0%   { opacity: 0; transform: scale(.6); filter: url(#rough) brightness(3); }
+    60%  { opacity: 1; transform: scale(1.1); filter: url(#rough) brightness(1.8); }
+    100% { opacity: 1; transform: scale(1); filter: url(#rough) brightness(1); }
+  }
+  /* Uses the standalone `translate` property so it stacks on top of each element's own transform. */
+  @keyframes glitch {
+    0%   { clip-path: inset(35% 0 45% 0); translate: -4cqw 0; }
+    20%  { clip-path: inset(5% 0 70% 0);  translate: 3cqw 0; }
+    40%  { clip-path: inset(60% 0 8% 0);  translate: -2cqw 0; }
+    60%  { clip-path: inset(0 0 0 0);     translate: 1.5cqw 0; }
+    80%  { clip-path: inset(20% 0 30% 0); translate: -1cqw 0; }
+    100% { clip-path: inset(0 0 0 0);     translate: 0 0; }
+  }
+  @keyframes shake {
+    0%, 100% { transform: translate(0, 0); }
+    20% { transform: translate(-3cqw, 2cqw) rotate(-1deg); }
+    40% { transform: translate(3cqw, -2cqw) rotate(1deg); }
+    60% { transform: translate(-2cqw, -1cqw); }
+    80% { transform: translate(2cqw, 1cqw); }
+  }
+  @keyframes grain {
+    0%   { transform: translate(0, 0); }
+    20%  { transform: translate(-8%, 5%); }
+    40%  { transform: translate(6%, -9%); }
+    60%  { transform: translate(-4%, -3%); }
+    80%  { transform: translate(9%, 7%); }
+  }
+  @keyframes flicker {
+    0%   { opacity: 0; }
+    31%  { opacity: .12; }
+    33%  { opacity: 0; }
+    62%  { opacity: .06; }
+    64%  { opacity: 0; }
+    88%  { opacity: .18; }
+    89%  { opacity: 0; }
+  }
+</style>
+</head>
+<body>
+  <!-- Displacement filter for rough, hand-cut edges. The seed flips a few times a second so edges "boil". -->
+  <svg width="0" height="0" style="position: absolute">
+    <filter id="rough" x="-10%" y="-10%" width="120%" height="120%">
+      <feTurbulence type="fractalNoise" baseFrequency=".045" numOctaves="2" seed="1">
+        <animate attributeName="seed" values="1;4;7;2" dur=".4s" calcMode="discrete" repeatCount="indefinite" />
+      </feTurbulence>
+      <feDisplacementMap in="SourceGraphic" scale="5" />
+    </filter>
+  </svg>
+
+  <div id="stage">
+    <!-- "You've got $5 a month for games." -->
+    <div id="intro1" class="slide card intro">
+      <div class="mono a rise" style="--d: 0s">You've got</div>
+      <div class="five money a pop" style="--d: .25s">$5</div>
+      <div class="line a rise" style="--d: .85s">a month</div>
+      <div class="mono a rise" style="--d: 1.05s">for games.</div>
+    </div>
+
+    <!-- "That's it." -->
+    <div id="intro2" class="slide card intro hidden">
+      <div class="slam a" style="--d: 0s">THAT'S</div>
+      <div class="slam a" style="--d: .25s">IT.</div>
+      <div class="tiny money a wobble" style="--d: .8s">$5</div>
+    </div>
+
+    <!-- "So it better be worth it." -->
+    <div id="intro3" class="slide card intro hidden">
+      <div class="words line">
+        <span class="a rise" style="--d: 0s">So</span>
+        <span class="a rise" style="--d: .12s">it</span>
+        <span class="a rise" style="--d: .24s">better</span>
+        <span class="a rise" style="--d: .36s">be</span>
+      </div>
+      <div class="stamp a" style="--d: .7s">WORTH IT.</div>
+    </div>
+
+    <!-- "This fiver just dropped." -->
+    <div id="intro4" class="slide card intro hidden">
+      <div class="mono a rise" style="--d: 0s">This fiver</div>
+      <div class="bill a drop" style="--d: .3s">
+        <span class="corner tl">5</span><span class="corner tr">5</span>
+        <span class="corner bl">5</span><span class="corner br">5</span>
+        <div class="seal">5</div>
+      </div>
+      <div class="dropped money a flash" style="--d: .85s">JUST<br>DROPPED</div>
+    </div>
+
+    <div id="title" class="slide card hidden">
+      <h1>BRAZILIAN DRUG DEALER BEFORE 4</h1>
+      <h2>DEMONS FROM THE PORTAL TO HELL I OPENED ARE STILL IN THE FAVELA AND NOW I HAVE TO SAVE MAMADAS FROM RONALDO</h2>
+      <div class="hint">click to play</div>
+    </div>
+
+    <div id="clip" class="slide hidden">
+      <video id="video" src="../trailer.mp4" preload="auto" playsinline></video>
+    </div>
+
+    <div class="fx grain"></div>
+    <div class="fx scanlines"></div>
+    <div class="fx vignette"></div>
+    <div class="fx flicker"></div>
+  </div>
+
+<script>
+  const CLIP_START = 10;  // seconds
+  const CLIP_END = 20;
+  const VOLUME = 0.3;     // 0.0–1.0
+  // Seconds each non-video slide holds when rendered to a file (src/render.js); the clip runs CLIP_START→CLIP_END.
+  const RENDER_TIMELINE = [2.0, 2.0, 2.0, 2.5, 3.0];
+
+  const slides = ["intro1", "intro2", "intro3", "intro4", "title", "clip"].map((id) => document.getElementById(id));
+  const stage = document.getElementById("stage");
+  const clip = document.getElementById("clip");
+  const video = document.getElementById("video");
+  video.volume = VOLUME;
+  let slide = 0;
+
+  // timeupdate only fires ~4x/sec, so poll per frame to stop right at CLIP_END.
+  function watchEnd() {
+    if (video.currentTime >= CLIP_END) {
+      video.pause();
+      video.currentTime = CLIP_END;
+      return;
+    }
+    if (!video.paused) requestAnimationFrame(watchEnd);
+  }
+
+  function show(i) {
+    slide = i;
+    const el = slides[i];
+    slides.forEach((s) => s.classList.toggle("hidden", s !== el));
+    stage.classList.toggle("on-clip", el === clip);
+    video.pause();
+
+    if (el === clip) {
+      video.currentTime = CLIP_START;
+      video.play().then(() => requestAnimationFrame(watchEnd));
+    } else if (el.classList.contains("intro")) {
+      el.classList.remove("play");
+      void el.offsetWidth;  // force reflow so the animations restart
+      el.classList.add("play");
+    }
+  }
+
+  // After the clip, wrap back to the first intro beat.
+  function advance() { show((slide + 1) % slides.length); }
+  function back() { show(Math.max(0, slide - 1)); }
+
+  document.addEventListener("click", advance);
+  document.addEventListener("keydown", (e) => {
+    if (e.key === " " || e.key === "ArrowRight" || e.key === "Enter") { e.preventDefault(); advance(); }
+    if (e.key === "ArrowLeft") back();
+    if (e.key === "Escape") show(0);
+    if (e.key === "f") document.documentElement.requestFullscreen?.();
+    if (e.key === "c") video.classList.toggle("crop");  // letterbox vs. crop-to-fill the 16:9 trailer
+    if (e.key === "ArrowUp") { e.preventDefault(); video.volume = Math.min(1, video.volume + 0.1); }
+    if (e.key === "ArrowDown") { e.preventDefault(); video.volume = Math.max(0, video.volume - 0.1); }
+  });
+
+  show(0);
+</script>
+</body>
+</html>

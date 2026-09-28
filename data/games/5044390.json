@@ -1,0 +1,117 @@
+{
+  "steam_id": 5044390,
+  "title": "BLOODMONEY: Requiem",
+  "release_date": "Sep 15, 2026",
+  "developers": [
+    "SHROOMYCHRIST Studios"
+  ],
+  "publishers": [
+    "SHROOMYCHRIST Studios"
+  ],
+  "contact": {
+    "support_email": "vocaloshroomy@gmail.com",
+    "support_url": "https://x.com/shroomychrist",
+    "website": null
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 499,
+    "final_price_usd_cents": 499,
+    "discount_percent": 0,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "Harvey's 1-dollar-a-click clicking store is open! Click him for all the money you want! But how far will you go to have money in your hands?",
+    "about": "<h2 class=\"bb_tag\" >HOW FAR WOULD YOU GO FOR MONEY?</h2><p class=\"bb_paragraph\" >You're struck with a serious condition and the only treatment available is an expensive operation. $25,000, to be exact. How are you going to get that money in time? It seems hopeless. Dire, even. </p><p class=\"bb_paragraph\" >But then, BOOM! THERE HE IS! THERE IS HARVEY HARVINGTON!  IN A STALL ON THE SIDE OF THE ROAD! $1 IN EXCHANGE FOR JUST ONE CLICK! THAT'S THE DEAL OF A LIFETIME!</p><p class=\"bb_paragraph\" >Sure, $1 per click is good, but how about $2? $4? $8? All you need to do is.... wait, haven't we been here before?</p><p class=\"bb_paragraph\" >BLOODMONEY: Requiem is a full remake of the smash hit indie horror visual novel BLOODMONEY!, released in 2025. But wait, it's not JUST that! You want more money, do you? Lots more. Lots lots more! Why not go for round two with the ALL-NEW Requiem campaign?</p><h2 class=\"bb_tag\" ><strong>COMES WITH:</strong></h2><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" >MORE THAN 3 ENDINGS!</p></li><li><p class=\"bb_paragraph\" >Cute pastel art, ALL redone!</p></li><li><p class=\"bb_paragraph\" >MORE minutes of clicking fun!</p></li><li><p class=\"bb_paragraph\" >EVEN MORE MONEY!</p></li><li><p class=\"bb_paragraph\" >Harvey Harvington looking the hottest he's ever looked for a couple minutes before you rip him up!</p></li><li><p class=\"bb_paragraph\" >Even more knowledge you ruined the life of an innocent man who only wanted to bring some of his good and generosity into the world!!!</p></li></ul><p class=\"bb_paragraph\" >WHAT ARE YOU WAITING FOR??? GET HARVEY'S 1-DOLLAR-PER-CLICK PACKAGE TODAY!!</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><strong>[FLASHING LIGHTS WARNING: DO NOT PLAY IF YOU ARE PHOTOSENSITIVE]</strong></p>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5044390/4e8159ec5099fcbcf8c49b365fd8ceccc0e3f623/header.jpg?t=1789509551",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5044390/d6f5c7755eb8a0435b5cfe82f6327404427c7cb5/ss_d6f5c7755eb8a0435b5cfe82f6327404427c7cb5.1920x1080.jpg?t=1789509551",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5044390/7599afb2a2ca716f26d1c7abab15b6a1ce59216d/ss_7599afb2a2ca716f26d1c7abab15b6a1ce59216d.1920x1080.jpg?t=1789509551",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5044390/d542add1930d78b18e589b74add64ea7db8d8d1d/ss_d542add1930d78b18e589b74add64ea7db8d8d1d.1920x1080.jpg?t=1789509551",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5044390/10581bf866a7c21931428235d5f622d35e6014bb/ss_10581bf866a7c21931428235d5f622d35e6014bb.1920x1080.jpg?t=1789509551",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5044390/cf7d798d8ec8247787d982ac0d6fb50c239a593f/ss_cf7d798d8ec8247787d982ac0d6fb50c239a593f.1920x1080.jpg?t=1789509551"
+    ],
+    "trailers": [
+      {
+        "name": "BLOODMONEY: Requiem Trailer",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/5044390/609087459/f6585921967f79882ec2278122a9c00b56249904/1785548886/dash_h264.mpd?t=1786642949",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257389696/393b8b6ae5ec3b5f32c598b816a78634481781aa/movie_600x337.jpg?t=1786642949"
+      }
+    ]
+  },
+  "genres": [
+    "Simulation"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+  },
+  "controller_support": null,
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [
+      2,
+      5
+    ],
+    "notes": "Harvey really does not have a fun time in this game. Expect everything from the original."
+  },
+  "required_age": 0,
+  "dlc_count": 0,
+  "reviews": {
+    "total_reviews": 48,
+    "total_positive": 41,
+    "total_negative": 7,
+    "review_score_desc": "Positive",
+    "sample": [
+      {
+        "voted_up": false,
+        "playtime_at_review_minutes": 73,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "Kaneki™",
+        "reviewer_profile_url": "https://steamcommunity.com/id/stygianprince/",
+        "text": "fun until it turns into a choices matter visual novel. i personally don't find it worth the money"
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 37,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "cl0udpurpl3",
+        "reviewer_profile_url": "https://steamcommunity.com/id/cl0udpurpl3/",
+        "text": "This game changed my perspective of Harvey. I used to joke about how much I loved to torture him in the previous two games, but now I feel like I should check on him, like I made some sort of connection to him.\r\n(i am joking)\r\n\r\nIn all seriousness, this game is absolutely amazing. There's a lot more lore than the other two games, it's much more realistic and animated... I'm very happy I bought this game. It makes a good connection to Human Expenditure Program in multiple different ways, and even has extra parts [i] not even mentioned in the other two games [/i] that you wouldn't expect. I would say you don't even have to play the other two games, but it would help a lot with understanding this one. \r\n\r\nThere's a few bugs here and there, but they're not game breaking. Just expect delayed dialogue and some of the shop items not being pointed out once you have enough money. Also, sometimes the clicking doesn't work if your device is an absolute potato like mine (which also makes the bad ending unobtainable). \r\n\r\nSomething I really wanna point out is some of the dialogue reveals more of the lore and what Harvey's really thinking, and also the voice acting sounds much more emotional. \r\n\r\nSome of the negative reviews are misleading, probably because they're exaggerating or they didn't play most of the game yet. I'm not saying all of them, though.\r\n\r\nI highly recommend you try and get all the endings in every way possible to get the new dialogue lines."
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 233,
+        "written_during_early_access": false,
+        "primarily_steam_deck": true,
+        "reviewer_personaname": "R0sse_Marry",
+        "reviewer_profile_url": "https://steamcommunity.com/id/R0sse_Marry/",
+        "text": "A Fine Video Game."
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 75,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "Nikod8m🐳",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561199832007914/",
+        "text": "BLOODMONEY: Requiem is really great third entry in the series, and I really enjoyed it a lot. \nWhat I liked the most was getting a much deeper look into the story and Harvey’s personal life. Seeing his relationship with his wife and son made the story feel more personal.\nI also really liked the fourth-wall breaking moments.\nThe atmosphere was great, especially thanks to voice acting. The graphics are definitely the best out of three games. \nCompared to the previous two games, I think Requiem holds up well. I honestly can’t say I prefer one over the others because I enjoyed all three games. \nBut this one is definitely a great addition to the series. \nMy only complaint is that I wish the game had achievements. It would be nice to have them so you could know if you’re experienced all of the content.\nBut overall I’m happy with this third entry!!"
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 66,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "armadillodraws3",
+        "reviewer_profile_url": "https://steamcommunity.com/id/armadillodraws3/",
+        "text": "I want to keep the Blood Money fandom alive >:D\n"
+      }
+    ]
+  }
+}

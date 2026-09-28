@@ -1,0 +1,78 @@
+{
+  "steam_id": 4786960,
+  "title": "Pizza Revolution",
+  "release_date": "Sep 22, 2026",
+  "developers": [
+    "Apache Gunner Games"
+  ],
+  "publishers": [
+    "Apache Gunner Games"
+  ],
+  "contact": {
+    "support_email": "ApacheGunnerGames@hotmail.com",
+    "support_url": null,
+    "website": null
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 399,
+    "final_price_usd_cents": 319,
+    "discount_percent": 20,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "Run your own pizzeria! Take customer orders, prepare delicious pizzas, add fresh toppings, bake them to perfection, serve your customers, and become the ultimate Pizza Master!",
+    "about": "<p class=\"bb_paragraph\" >In this 3D pizzeria simulator, take customer orders, spread sauce over the dough, add delicious toppings, bake pizzas to perfection, and serve them to keep your customers happy! Become the ultimate Pizza Master! 🏆</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4786960/extras/78479300a74499077600053c98ac965b.avif?t=1790143264\" width=1070 height=217 /></span></p><p class=\"bb_paragraph\" style=\"text-align: center\"><strong>⭐ Enjoy a relaxing pizzeria experience where customers never rush you! ⭐</strong></p><h2 class=\"bb_tag\" style=\"text-align: center\"><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4786960/extras/d91ef08199280f4f81c4ce7ac994bd11.avif?t=1790143264\" width=1000 height=80 /></span><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4786960/extras/4ef1944f4a824c96a12ea578b25fa138.poster.avif?t=1790143264\" width=780 height=340 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4786960/extras/4ef1944f4a824c96a12ea578b25fa138.webm?t=1790143264\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4786960/extras/4ef1944f4a824c96a12ea578b25fa138.mp4?t=1790143264\" type=\"video/mp4\"></video></span></h2><p class=\"bb_paragraph\" style=\"text-align: center\"><strong>🧀 Add a variety of toppings 🧀</strong></p><h2 class=\"bb_tag\" style=\"text-align: center\"><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4786960/extras/dacc8684e570653bd6b080c51541ceab.avif?t=1790143264\" width=1000 height=80 /></span><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4786960/extras/212a510e77b5dfb1a2d76b6d7c76824a.poster.avif?t=1790143264\" width=780 height=340 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4786960/extras/212a510e77b5dfb1a2d76b6d7c76824a.webm?t=1790143264\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4786960/extras/212a510e77b5dfb1a2d76b6d7c76824a.mp4?t=1790143264\" type=\"video/mp4\"></video></span></h2><h2 class=\"bb_tag\" style=\"text-align: center\"><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4786960/extras/c7bc77545840248d2686ef70a6e72797.avif?t=1790143264\" width=1000 height=80 /></span><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4786960/extras/bed543882619fc11e385328c1b829b21.poster.avif?t=1790143264\" width=780 height=340 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4786960/extras/bed543882619fc11e385328c1b829b21.webm?t=1790143264\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4786960/extras/bed543882619fc11e385328c1b829b21.mp4?t=1790143264\" type=\"video/mp4\"></video></span></h2><h2 class=\"bb_tag\" ><strong>Others features :</strong></h2><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" >Unlock new pizza recipes 🔓</p></li></ul><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ></p>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4786960/f34ee71bbfebee4cafb498904497c69ae88efb6c/header.jpg?t=1790143264",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4786960/64bbc044ca2aa4d622c1bd44f9d58e79a525266f/ss_64bbc044ca2aa4d622c1bd44f9d58e79a525266f.1920x1080.jpg?t=1790143264",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4786960/8fca186860061019e00be823c40a1899c5aa446e/ss_8fca186860061019e00be823c40a1899c5aa446e.1920x1080.jpg?t=1790143264",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4786960/4577c31aff0116fbd553940c1defedf5cd49f49d/ss_4577c31aff0116fbd553940c1defedf5cd49f49d.1920x1080.jpg?t=1790143264",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4786960/27292e77daa1637f43c1e7d6154aa74281828cff/ss_27292e77daa1637f43c1e7d6154aa74281828cff.1920x1080.jpg?t=1790143264",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4786960/80ba06ba822d729058b53930a7a077391a1a024f/ss_80ba06ba822d729058b53930a7a077391a1a024f.1920x1080.jpg?t=1790143264"
+    ],
+    "trailers": [
+      {
+        "name": "Gameplay Trailer",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/4786960/1796817689/fcda558956a293a9d984bc2786a27c7363ac736c/1789992780/dash_h264.mpd?t=1789994316",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257398004/270973260e0f1b1071bc2f24c31a6a38d8e98c22/movie_600x337.jpg?t=1789994316"
+      }
+    ]
+  },
+  "genres": [
+    "Simulation"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+  },
+  "controller_support": null,
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [],
+    "notes": null
+  },
+  "required_age": 0,
+  "dlc_count": 0,
+  "reviews": {
+    "total_reviews": 1,
+    "total_positive": 1,
+    "total_negative": 0,
+    "review_score_desc": "1 user reviews",
+    "sample": [
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 140,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "LEAKY TOILET",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561199800743044/",
+        "text": "Very fun!"
+      }
+    ]
+  }
+}

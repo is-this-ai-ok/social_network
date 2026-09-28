@@ -1,0 +1,80 @@
+{
+  "steam_id": 4995090,
+  "title": "Revolver 21",
+  "release_date": "Sep 21, 2026",
+  "developers": [
+    "Akyra Haiato"
+  ],
+  "publishers": [
+    "Akyra Haiato"
+  ],
+  "contact": {
+    "support_email": "akyrahaiato@gmail.com",
+    "support_url": null,
+    "website": null
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 399,
+    "final_price_usd_cents": 319,
+    "discount_percent": 20,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "A narrative card game where you play a mix of blackjack and russian roulette against a young Soviet soldier held by your Commissariat for mysterious reasons.",
+    "about": "<h2 class=\"bb_tag\" ><strong>Description</strong></h2><p class=\"bb_paragraph\" ><i>Revolver 21</i> is a narrative card game set in the context of the Soviet Union during World War II.</p><p class=\"bb_paragraph\" >You play as an employee of <strong>АКИМ</strong>, most commonly known as <i>“the Commissariat”</i>. Your current task is in regards to a young soldier named Mikhail, whose behavior suggests profound attachment to a... <i>game of Blackjack?</i></p><h2 class=\"bb_tag\" ><strong>Gameplay</strong></h2><p class=\"bb_paragraph\" >- Play rounds of <strong>Blackjack</strong> using a fully <i>custom-designed</i> deck;</p><p class=\"bb_paragraph\" >- At the end of every round, partake in a little game of <strong>Russian Roulette</strong> where the loser pulls the trigger;</p><p class=\"bb_paragraph\" >- Use <strong>items</strong> granted by the Commissariat to tilt the odds! Corruption's always been the government's favorite game, after all; </p><p class=\"bb_paragraph\" >- Learn <strong>why</strong> Mikhail’s here, and what he <strong>lost</strong> in the way.</p><p class=\"bb_paragraph\" ></p>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4995090/46c1e36c4db7dc49c965df21247a7d0dac10744a/header.jpg?t=1789984313",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4995090/ba70aa68f2c8a89b3a0d648c9a1e9a525bb5e26e/ss_ba70aa68f2c8a89b3a0d648c9a1e9a525bb5e26e.1920x1080.jpg?t=1789984313",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4995090/82d575dc371fe59ea4e8ae78bb558f6b2e17499f/ss_82d575dc371fe59ea4e8ae78bb558f6b2e17499f.1920x1080.jpg?t=1789984313",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4995090/67fdb4f450e396fbab4059b99d39515a5b7abc88/ss_67fdb4f450e396fbab4059b99d39515a5b7abc88.1920x1080.jpg?t=1789984313",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4995090/d3292c8fd22586455c2363ac2df76bdae35ac1aa/ss_d3292c8fd22586455c2363ac2df76bdae35ac1aa.1920x1080.jpg?t=1789984313",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4995090/5b255032db7d1fd460e34da608246626cfc25229/ss_5b255032db7d1fd460e34da608246626cfc25229.1920x1080.jpg?t=1789984313"
+    ],
+    "trailers": [
+      {
+        "name": "R21",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/4995090/156163752/d0f4c89cfecd508e17590c7b8f4e03dd162ba8a5/1784592587/dash_h264.mpd?t=1784976880",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257381383/cc223f4a1f86fff8ff7e6bf7436a619bd127ce19/movie_600x337.jpg?t=1784976880"
+      }
+    ]
+  },
+  "genres": [
+    "Indie"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": true,
+    "linux": false
+  },
+  "controller_support": null,
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [
+      5
+    ],
+    "notes": "The game portrays a game of Russian Roulette, with it involving repeated acts of suicide/shooting oneself in the head. "
+  },
+  "required_age": 0,
+  "dlc_count": 0,
+  "reviews": {
+    "total_reviews": 1,
+    "total_positive": 1,
+    "total_negative": 0,
+    "review_score_desc": "1 user reviews",
+    "sample": [
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 225,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "Kalia",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561199242740100/",
+        "text": "Great game in a one bite size :3\r\nLoved the story told, and has a very enjoyable gamelay loop that keeps it replayable after story is finished, either with strategy and calculations for high scores or chill \"what happens, happens\" to plop back and play a bit to relax ^^"
+      }
+    ]
+  }
+}

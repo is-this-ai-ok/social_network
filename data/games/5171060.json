@@ -1,0 +1,89 @@
+{
+  "steam_id": 5171060,
+  "title": "Pirouette & Smile",
+  "release_date": "Sep 19, 2026",
+  "developers": [
+    "Hands of Song"
+  ],
+  "publishers": [
+    "Hands of Song"
+  ],
+  "contact": {
+    "support_email": "michael@organicstrategy.net",
+    "support_url": null,
+    "website": null
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 499,
+    "final_price_usd_cents": 499,
+    "discount_percent": 0,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "A jigsurfing puzzle game combining platformer and jigsaw gameplay with video challenges.",
+    "about": "<p class=\"bb_paragraph\" >Welcome to the world of Jigsurfing.</p><p class=\"bb_paragraph\" >Your mission is to liberate a myriad of dancers as they pirouette and smile within beautiful watercolour video puzzles through the four seasons. </p><p class=\"bb_paragraph\" >Solve each dynamic puzzle by jumping on the pieces, navigating wandering power-ups and releasing fragrance to clear the air. </p><p class=\"bb_paragraph\" >Enjoy single player campaigns, compete against a computer rival or engage in two player games to rescue over two hundred fair maidens from tumbling time loops.</p><p class=\"bb_paragraph\" >Completion time is ~4 hours for 215 puzzles in single player casual campaign mode. </p><p class=\"bb_paragraph\" >⭐ <strong>Recommended by Game Oracle (Steam Curator)</strong></p><p class=\"bb_paragraph\" ><i>“...gives traditional puzzle solving a playful platforming twist.”</i></p><p class=\"bb_paragraph\" >⭐ <strong>Recommended by Ofen (Steam Curator)</strong></p><p class=\"bb_paragraph\" >“The most poetic arcade this year ✅”</p><p class=\"bb_paragraph\" >⭐ <strong>Recommended by Awesome Games Review Group</strong> <strong>(Steam Curator)</strong></p><p class=\"bb_paragraph\" >&quot;Brain melts from platforming but the picture fits perfectly 🧩&quot;</p>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5171060/f8a94ded8643ed01ab0411d9288f47a93fd23c37/header.jpg?t=1790096773",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5171060/25aee84c3ee99e6553efc2b95cbd1a4979302b26/ss_25aee84c3ee99e6553efc2b95cbd1a4979302b26.1920x1080.jpg?t=1790096773",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5171060/df07a7056137bee732c55ebfb7ac483209d191fe/ss_df07a7056137bee732c55ebfb7ac483209d191fe.1920x1080.jpg?t=1790096773",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5171060/2e851ad81da861b25cf8053266ba2319d603ed2d/ss_2e851ad81da861b25cf8053266ba2319d603ed2d.1920x1080.jpg?t=1790096773",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5171060/0db4d67a062b7efdc0e03c60068ec4b71634915f/ss_0db4d67a062b7efdc0e03c60068ec4b71634915f.1920x1080.jpg?t=1790096773",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5171060/8a1ea6711f9126231b6826a9577ad05eaafb2a0c/ss_8a1ea6711f9126231b6826a9577ad05eaafb2a0c.1920x1080.jpg?t=1790096773"
+    ],
+    "trailers": [
+      {
+        "name": "Pirouette & Smile: Single Player Game",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/5171060/265958413/976c4b2cfc7df9174f5e75e145ec3fcfb7e10db2/1788014995/dash_h264.mpd?t=1788539857",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257412157/1f633392caf31e5f02356ef70ad3c7ceea6a4599/movie_600x337.jpg?t=1788539857"
+      },
+      {
+        "name": "Pirouette & Smile: Casual Puzzle ",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/5171060/1784086852/bbb4f0ca463aa7c7ea50a9294747f54e96a44223/1788141358/dash_h264.mpd?t=1788539858",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257413211/cf52fe3909650ee83d6afd1a55362c56120159e3/movie_600x337.jpg?t=1788539858"
+      },
+      {
+        "name": "Pirouette & Smile: Duel & Campaign Mode Intro",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/5171060/349274498/8bfe621a02c701af9fedb47a10a785742cf6248f/1788080786/dash_h264.mpd?t=1788539860",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257412634/197c341a24e2a0739eb6dbebc8568b669ad5fd84/movie_600x337.jpg?t=1788539860"
+      }
+    ]
+  },
+  "genres": [
+    "Casual",
+    "Indie"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+  },
+  "controller_support": "full",
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [],
+    "notes": null
+  },
+  "required_age": 0,
+  "dlc_count": 0,
+  "reviews": {
+    "total_reviews": 1,
+    "total_positive": 1,
+    "total_negative": 0,
+    "review_score_desc": "1 user reviews",
+    "sample": [
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 20,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "Hotdog***",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561199208061460/",
+        "text": "If you like jigsaws you will love this game! Recommended."
+      }
+    ]
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "steam_id": 4727140,
+  "title": "Backrooms: The Entity",
+  "release_date": "Sep 12, 2026",
+  "developers": [
+    "SUDT Games"
+  ],
+  "publishers": [
+    "SUDT Games"
+  ],
+  "contact": {
+    "support_email": "sudtgamesup@gmail.com",
+    "support_url": null,
+    "website": null
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 199,
+    "final_price_usd_cents": 119,
+    "discount_percent": 40,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "Backrooms: The Entity is a cooperative psychological horror game for 1–4 players. Deep within a distorted and decaying reality, something intelligent is hunting you. It watches, adapts, learns your behavior, and grows more aggressive the longer you survive.",
+    "about": "<p class=\"bb_paragraph\" ><strong>Backrooms: The Entity</strong> is a cooperative psychological horror game for 1–4 players. Deep within a distorted and decaying reality, something intelligent is hunting you. It watches, adapts, learns your behavior, and grows more aggressive the longer you survive.</p><p class=\"bb_paragraph\" >Play alone or with friends as you explore abandoned environments, avoid deadly encounters, and uncover the truth behind the presence lurking within the endless maze.</p><h2 class=\"bb_tag\" >Features</h2><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" >Oppressive and immersive horror atmosphere</p></li><li><p class=\"bb_paragraph\" >Online co-op</p></li><li><p class=\"bb_paragraph\" >Proximity voice communication</p></li><li><p class=\"bb_paragraph\" >Intelligent and reactive enemy AI</p></li><li><p class=\"bb_paragraph\" >Multiple difficulty settings</p></li><li><p class=\"bb_paragraph\" >Stealth-oriented survival gameplay</p></li><li><p class=\"bb_paragraph\" >Large interconnected levels filled with secrets and danger</p></li><li><p class=\"bb_paragraph\" >Persistent tension with unpredictable encounters</p></li><li><p class=\"bb_paragraph\" >Dynamic visibility system influenced by movement, posture, shadows, and flashlight usage</p></li></ul><h2 class=\"bb_tag\" >Important Notes</h2><p class=\"bb_paragraph\" >This game is an original interpretation inspired by the Backrooms concept and does not strictly follow established community lore. It focuses on psychological horror, environmental storytelling, and adaptive enemy behavior to create a tense and unpredictable experience.</p><p class=\"bb_paragraph\" >The game contains flickering lights, disturbing imagery, loud sounds, darkness effects, and intense audiovisual sequences that may affect sensitive players.</p>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4727140/5fb13c3af6722d9e53876e1f77a72309bf6e8c89/header.jpg?t=1789203244",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4727140/95a37fa37834230d525bf0c31a053a6f6e4156b4/ss_95a37fa37834230d525bf0c31a053a6f6e4156b4.1920x1080.jpg?t=1789203244",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4727140/dd9cb2af4c2633d796c838ad9bc594814c157959/ss_dd9cb2af4c2633d796c838ad9bc594814c157959.1920x1080.jpg?t=1789203244",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4727140/f03b85864ad7841f72a1fcbb28231ba305cb1d82/ss_f03b85864ad7841f72a1fcbb28231ba305cb1d82.1920x1080.jpg?t=1789203244",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4727140/512e9cb36d8b98c5baec6b16dc160f0353ad2835/ss_512e9cb36d8b98c5baec6b16dc160f0353ad2835.1920x1080.jpg?t=1789203244",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4727140/2240643ba1f2e764211311660606f68cba08d901/ss_2240643ba1f2e764211311660606f68cba08d901.1920x1080.jpg?t=1789203244",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4727140/07e6a550b76e33cfe23ac626eb1013ad03e4206b/ss_07e6a550b76e33cfe23ac626eb1013ad03e4206b.1920x1080.jpg?t=1789203244",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4727140/0a1252ab51a43a6878fb7023ece1b1f2c38c2868/ss_0a1252ab51a43a6878fb7023ece1b1f2c38c2868.1920x1080.jpg?t=1789203244"
+    ],
+    "trailers": []
+  },
+  "genres": [
+    "Adventure",
+    "Casual",
+    "Indie",
+    "Simulation",
+    "Early Access"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+  },
+  "controller_support": null,
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [],
+    "notes": null
+  },
+  "required_age": 0,
+  "dlc_count": 0,
+  "reviews": {
+    "total_reviews": 2,
+    "total_positive": 1,
+    "total_negative": 1,
+    "review_score_desc": "2 user reviews",
+    "sample": [
+      {
+        "voted_up": false,
+        "playtime_at_review_minutes": 25,
+        "written_during_early_access": true,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "Terra",
+        "reviewer_profile_url": "https://steamcommunity.com/id/TerraUlf/",
+        "text": "This game is super cool and epic and I would play again if I ate sand"
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 25,
+        "written_during_early_access": true,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "[Reece]",
+        "reviewer_profile_url": "https://steamcommunity.com/id/reecekun/",
+        "text": "best game on steam, trust\ni think i will eat some sand next time i play"
+      }
+    ]
+  }
+}

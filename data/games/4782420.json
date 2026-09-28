@@ -1,0 +1,82 @@
+{
+  "steam_id": 4782420,
+  "title": "Nullbreak Protocol",
+  "release_date": "Sep 21, 2026",
+  "developers": [
+    "Bitareon Studio"
+  ],
+  "publishers": [
+    "Bitareon Studio"
+  ],
+  "contact": {
+    "support_email": "bitareon.dev@gmail.com",
+    "support_url": "https://bitareon.github.io/",
+    "website": "https://bitareon.github.io/"
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 499,
+    "final_price_usd_cents": 299,
+    "discount_percent": 40,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "A sci-fi arcade roguelite of fast, escalating runs. Launch your core, shatter every block, survive what the room fires back. Draw stacking protocols to build your run, push deeper into the system, and beat your record — the descent never ends.",
+    "about": "<p class=\"bb_paragraph\" >Break into the system. Clear every room. Go deeper.</p><br><p class=\"bb_paragraph\" >Nullbreak Protocol is a sci-fi arcade roguelite built on one escalating loop: launch your core, shatter every block in the room, survive what the room fires back. Every run drives you deeper into the system - and the system never stays the same.</p><h2 class=\"bb_tag\" ><strong>Run the protocol</strong></h2><p class=\"bb_paragraph\" >Every run is a descent. Rooms tighten in density, hazard, and pressure the further you push. There's no victory screen down here - only how deep you got, and whether the next run goes deeper.</p><h2 class=\"bb_tag\" ><strong>Build your run</strong></h2><p class=\"bb_paragraph\" >Between rooms you draw protocols - modular upgrades that rewrite how your run plays. Stack them, chain them, specialize. With 20+ protocols and stacking effects, no two runs ever resolve the same. Side cannons, pulse lasers, shockwave radius, overclocked speed - the build is yours to assemble.</p><h2 class=\"bb_tag\" ><strong>Read the room</strong></h2><p class=\"bb_paragraph\" >The system fights back. Turrets track and fire. Laser nodes sweep the arena. Explosive blocks chain. Shields refuse to break. Regenerators heal their neighbors, phase blocks flicker out of reach, mirrors and accelerators bend your core's path. Fourteen block types - each one a different problem to solve under pressure.</p><h2 class=\"bb_tag\" ><strong>Push the depth</strong></h2><p class=\"bb_paragraph\" >Clear rooms, bank fragments, unlock new protocols and run-start bonuses. Persistent meta-progression means every run feeds the next. Your record is depth - beat it.</p><h2 class=\"bb_tag\" ><strong>Make it yours</strong></h2><p class=\"bb_paragraph\" >Done with the built-in challenges? Build your own rooms with the in-game editor and drop straight into them. Your layouts, your rules.</p><h2 class=\"bb_tag\" ><strong>Features</strong></h2><ul class=\"bb_ul\"><li>Fast-paced sci-fi arcade roguelite - easy to start, hard to master<br></li><li>20+ stackable protocols for deep, run-defining builds<br></li><li>14 distinct block types, from turrets and laser nodes to phase and mirror blocks<br></li><li>Endless descent with escalating difficulty and depth-based scoring<br></li><li>Persistent meta-progression - unlock protocols and bonuses across runs<br></li><li>Build and play your own custom rooms with the in-game editor<br></li><li>Full English and German language support</li></ul>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4782420/1b1b986424432b75e43004d90a547333f8c83273/header.jpg?t=1789978537",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4782420/7dc06e442c54e7df27b1ea3ab3b94e9dbc669013/ss_7dc06e442c54e7df27b1ea3ab3b94e9dbc669013.1920x1080.jpg?t=1789978537",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4782420/208afb4b704c2a3f66a13ced10ae77bace1f3ae9/ss_208afb4b704c2a3f66a13ced10ae77bace1f3ae9.1920x1080.jpg?t=1789978537",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4782420/8b54c9e65d219b3994f30e4f0c59529f4c6f5e13/ss_8b54c9e65d219b3994f30e4f0c59529f4c6f5e13.1920x1080.jpg?t=1789978537",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4782420/96424f4ef1b2b498ed1c6321a3cf137ccc454368/ss_96424f4ef1b2b498ed1c6321a3cf137ccc454368.1920x1080.jpg?t=1789978537",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4782420/6b1d04ef10770c90786a796fe3e29c6ab9d3b6ea/ss_6b1d04ef10770c90786a796fe3e29c6ab9d3b6ea.1920x1080.jpg?t=1789978537",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4782420/614fb33de25aa19955fb24d2f3d5c1dbed5910d2/ss_614fb33de25aa19955fb24d2f3d5c1dbed5910d2.1920x1080.jpg?t=1789978537",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4782420/89cb7282786c9eb1808014c9cdf5b5567750881b/ss_89cb7282786c9eb1808014c9cdf5b5567750881b.1920x1080.jpg?t=1789978537"
+    ],
+    "trailers": [
+      {
+        "name": "Nullbreak Protocol Trailer",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/4782420/1715838167/55fc500f9ed61d9722c0ad4576fb965b891a6be2/1779802567/dash_h264.mpd?t=1780080304",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257343407/f7b46e4ecd0f6552f3247cfb254823a529e91196/movie_600x337.jpg?t=1780080304"
+      }
+    ]
+  },
+  "genres": [
+    "Action",
+    "Casual",
+    "Indie"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+  },
+  "controller_support": "full",
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [],
+    "notes": null
+  },
+  "required_age": 0,
+  "dlc_count": 2,
+  "reviews": {
+    "total_reviews": 1,
+    "total_positive": 1,
+    "total_negative": 0,
+    "review_score_desc": "1 user reviews",
+    "sample": [
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 142,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "Honeybadger",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561198033107016/",
+        "text": "https://www.youtube.com/watch?v=GSStNOkc9Go"
+      }
+    ]
+  }
+}

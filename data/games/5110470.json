@@ -1,0 +1,92 @@
+{
+  "steam_id": 5110470,
+  "title": "Cultivation",
+  "release_date": "Sep 20, 2026",
+  "developers": [
+    "huabo huang"
+  ],
+  "publishers": [
+    "huabo huang"
+  ],
+  "contact": {
+    "support_email": "bo1984@126.com",
+    "support_url": null,
+    "website": null
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 299,
+    "final_price_usd_cents": 299,
+    "discount_percent": 0,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "Cultivation blends sect management, character growth and top-down room combat. Recruit disciples, hatch spirit beasts, craft pills and artifacts, explore randomized trials, and plan every breakthrough within a finite lifespan as your sect rises from Qi Refining to Spirit Transformation.",
+    "about": "<h2 class=\"bb_tag\" >About This Game</h2><p class=\"bb_paragraph\" ><i>Cultivation</i> blends sect management, character progression, and top-down room-based combat. Begin your journey in the Qi Refining realm, recruit disciples with unique aptitudes, hatch and contract spirit beasts, study cultivation techniques, and craft pills and artifacts. Gather resources through expeditions, secret realms, and the Trial Tower as you lead your sect step by step toward Spirit Transformation.</p><h2 class=\"bb_tag\" >Core Features</h2><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" >Click to move and manually cast skills as you battle common monsters, elite enemies, and powerful bosses across randomly connected rooms.</p></li><li><p class=\"bb_paragraph\" >Combine frontline, ranged, and support disciples to form a sect team of up to six members.</p></li><li><p class=\"bb_paragraph\" >Collect equipment, pills, technique fragments, and spirit beast eggs across five quality tiers to create your own progression path.</p></li><li><p class=\"bb_paragraph\" >Manage alchemy, forging, and the marketplace while planning cultivation, production, and breakthroughs within a limited lifespan.</p></li><li><p class=\"bb_paragraph\" >Develop your protagonist, disciples, and spirit beasts through Qi Refining, Foundation Establishment, Golden Core, Nascent Soul, and Spirit Transformation.</p></li><li><p class=\"bb_paragraph\" >Challenge the increasingly difficult Trial Tower, earn account-wide achievement points, and unlock new starting skills and growth traits.</p></li></ul><p class=\"bb_paragraph\" >The game is still in active development. Its current content and presentation do not represent the final quality. Gameplay, balance, content, visuals, and audio will continue to be improved.</p>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5110470/f33b52481be2df929d01aab1dfa6738c87abc18c/header.jpg?t=1789907739",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5110470/8a8130ff348d3dc93d9efec9c6074285146c67b4/ss_8a8130ff348d3dc93d9efec9c6074285146c67b4.1920x1080.jpg?t=1789907739",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5110470/4b915f95c3a5df9741c5caa052a08ac671b73d91/ss_4b915f95c3a5df9741c5caa052a08ac671b73d91.1920x1080.jpg?t=1789907739",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5110470/d785c0c849c45c5dfeb47245c3f8dd6185745d7c/ss_d785c0c849c45c5dfeb47245c3f8dd6185745d7c.1920x1080.jpg?t=1789907739",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5110470/921d7895b7c5f72659e4963f828e4bc55cc10c0c/ss_921d7895b7c5f72659e4963f828e4bc55cc10c0c.1920x1080.jpg?t=1789907739",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5110470/25be62143265f72a102adfab4b5fc8b4b8f9496a/ss_25be62143265f72a102adfab4b5fc8b4b8f9496a.1920x1080.jpg?t=1789907739",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5110470/16f4db1113478a2b6ce6d4ed1d78b3b8e3d9b0b7/ss_16f4db1113478a2b6ce6d4ed1d78b3b8e3d9b0b7.1920x1080.jpg?t=1789907739",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5110470/7d0e79218d342c94894addbd18f3380ea9e86265/ss_7d0e79218d342c94894addbd18f3380ea9e86265.1920x1080.jpg?t=1789907739",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5110470/5f689ee82e1f3043df217d75698afe947c8e6f56/ss_5f689ee82e1f3043df217d75698afe947c8e6f56.1920x1080.jpg?t=1789907739",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5110470/e4b50ff841f59c4d6fd38c6e57d94f0963159dc1/ss_e4b50ff841f59c4d6fd38c6e57d94f0963159dc1.1920x1080.jpg?t=1789907739",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5110470/e888cb5221faf1b4d78cc5c3054dd26d45fb4813/ss_e888cb5221faf1b4d78cc5c3054dd26d45fb4813.1920x1080.jpg?t=1789907739",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5110470/954cf6a3028a9bfb44ca934d208f8ddf64317212/ss_954cf6a3028a9bfb44ca934d208f8ddf64317212.1920x1080.jpg?t=1789907739"
+    ],
+    "trailers": [
+      {
+        "name": "gameplay recording",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/5110470/1456735301/e2dc4812bcb821a5467421400a1a498c30e6cffb/1789903438/dash_h264.mpd?t=1789903998",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257429849/b482951c210de33e156c27bd408913e1001f02af/movie_600x337.jpg?t=1789903998"
+      },
+      {
+        "name": "修仙之凡界",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/5110470/1290855864/e07189f5eb68a367637687bf7b6d2c9a9395d6ea/1786676967/dash_h264.mpd?t=1788653628",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257398850/93d160ac55c92398032b26984afc5c26d8e5f1df/movie_600x337.jpg?t=1788653628"
+      }
+    ]
+  },
+  "genres": [
+    "Adventure",
+    "Casual",
+    "Simulation",
+    "Strategy"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+  },
+  "controller_support": null,
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [],
+    "notes": null
+  },
+  "required_age": 0,
+  "dlc_count": 0,
+  "reviews": {
+    "total_reviews": 0,
+    "total_positive": 0,
+    "total_negative": 0,
+    "review_score_desc": "No user reviews",
+    "sample": [
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 259,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "TheHand",
+        "reviewer_profile_url": "https://steamcommunity.com/id/pageoftheHand/",
+        "text": "So far, the developer is adding solid quality of life features requested by the community. As this is how I also operate, I am a huge fan! Keep up the good work:D  / 到目前为止，开发者一直在根据社区玩家的建议，加入一些很实用的游戏体验优化。因为我自己也是这样做游戏的，所以我特别喜欢这种开发方式！继续加油 :D"
+      }
+    ]
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "steam_id": 4118420,
+  "title": "100 Goldmine Cats",
+  "release_date": "Sep 18, 2026",
+  "developers": [
+    "100 Cozy Games",
+    "Cats"
+  ],
+  "publishers": [
+    "100 Cozy Games",
+    "Cats"
+  ],
+  "contact": {
+    "support_email": "100cozygames@gmail.com",
+    "support_url": null,
+    "website": null
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 199,
+    "final_price_usd_cents": 179,
+    "discount_percent": 10,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "🐾 Join the cutest adventure in themed locations full of cats! 😻 Explore the charming hand-drawn artwork of special places and try to find 100 adorable cats hidden throughout the game. 🐈🕵️‍♂️ Can you find them all? 🕵️‍♂️🐈",
+    "about": "<table><tr><th><h2 class=\"bb_tag\" >🐾 WELCOME TO ANOTHER ONE OF 100 CATS SERIES GAME 🐈</h2>Join the cutest adventure in the world full of cats! Explore the charming hand-drawn artwork of special themed locations as you embark on a quest to find 100 adorable cats hidden throughout the game.<br>Test your attention and observation skills in this cozy and delightful hidden object game. <br>Each cat is more charming than the last, and every discovery brings a smile to your face.<h2 class=\"bb_tag\" >🐈🕵️‍♂️ Can you find them all? 🕵️‍♂️🐈</h2><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4118420/extras/600x200.png?t=1789745178\" /></span><h2 class=\"bb_tag\" >Key Features</h2></th></tr></table><ul class=\"bb_ul\"><li>🎮 1 Level<br></li><li>🐈 100 Hidden Cats<br></li><li>🎵 Awesome Soundtrack<br></li><li>🎨 High Quality Resolution Artworks<br></li><li>🌗 Brightness Settings<br></li><li>💾 Progress Saves<br></li><li>🔍 Zoom<br></li><li>😺 Real Meow Sounds!<br></li><li>💥 Combo Counter!<br></li><li>💡 Tips<br></li><li>🌐 No Text</li></ul>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4118420/2ca7d62d2644fedfb10d8949bcb7f8a722f69413/header.jpg?t=1789745178",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4118420/1a9bc0a8c404935e4288fc63ad02e4b89e1382a1/ss_1a9bc0a8c404935e4288fc63ad02e4b89e1382a1.1920x1080.jpg?t=1789745178",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4118420/9793a9800c0026d24b6f66a2d1ff09b563f22515/ss_9793a9800c0026d24b6f66a2d1ff09b563f22515.1920x1080.jpg?t=1789745178",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4118420/d3f3996e9e90d1dd2936abb6aa22eeb2157d0e0f/ss_d3f3996e9e90d1dd2936abb6aa22eeb2157d0e0f.1920x1080.jpg?t=1789745178",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4118420/073a31713c1af54ab92a7e35e271366efb7178f7/ss_073a31713c1af54ab92a7e35e271366efb7178f7.1920x1080.jpg?t=1789745178",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4118420/1f5dc8f3f40c3a640357981b402280cebb100125/ss_1f5dc8f3f40c3a640357981b402280cebb100125.1920x1080.jpg?t=1789745178",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4118420/a2e03b0cda142c0d40211166713839b2f19920b1/ss_a2e03b0cda142c0d40211166713839b2f19920b1.1920x1080.jpg?t=1789745178",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4118420/24718e06d99897c76211c8b1b5dd8e7a2c974047/ss_24718e06d99897c76211c8b1b5dd8e7a2c974047.1920x1080.jpg?t=1789745178",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4118420/cc0bf2cfb58c3ff1dcdf5edda40b9d04654f3e51/ss_cc0bf2cfb58c3ff1dcdf5edda40b9d04654f3e51.1920x1080.jpg?t=1789745178",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4118420/f97f7d55bc49d811a46f1141918ed8a934f79c3c/ss_f97f7d55bc49d811a46f1141918ed8a934f79c3c.1920x1080.jpg?t=1789745178",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4118420/0ed17d530b518af869c0d7549b5be9b5565ab40f/ss_0ed17d530b518af869c0d7549b5be9b5565ab40f.1920x1080.jpg?t=1789745178"
+    ],
+    "trailers": [
+      {
+        "name": "Gameplay",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/4118420/1853630825/f6c9b12c5cc574bbb52ff33968f933371b2a0300/1769844425/dash_h264.mpd?t=1769844857",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257230060/c7f08c791ff96dd52289fabd146b27536e6a672e/movie_600x337.jpg?t=1769844857"
+      }
+    ]
+  },
+  "genres": [
+    "Casual",
+    "Indie"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+  },
+  "controller_support": null,
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [],
+    "notes": null
+  },
+  "required_age": 0,
+  "dlc_count": 2,
+  "reviews": {
+    "total_reviews": 3,
+    "total_positive": 3,
+    "total_negative": 0,
+    "review_score_desc": "3 user reviews",
+    "sample": [
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 11,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "Clarice07",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561199575047072/",
+        "text": "Beautiful hidden picture game. You can change the picture to black and white to make it easier to find the cats if you wish. It is a short game and enjoyable."
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 11,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "its[A]ceFace",
+        "reviewer_profile_url": "https://steamcommunity.com/id/itsAceFace/",
+        "text": "Good game and great artwork as always but there's one cat that seems to be unclickable so I'm stuck at 99%..."
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 19,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "tomibb",
+        "reviewer_profile_url": "https://steamcommunity.com/id/thommasbb/",
+        "text": "[h3] [b] 100 GOLDMINE CATS [/b] [/h3]\n\n100 Goldmine Cats is a relaxing hidden object game that offers a very positive experience. It is not a game where you need to overthink or solve complicated challenges; instead, you can simply enjoy searching for the hidden cats and decompress after a long day. Some cats are cleverly hidden, making the discovery process enjoyable, while the hint system is there to help whenever you cannot find one. The artwork and music fits together nicely and create a cozy atmosphere. Overall, it is a charming and calming game that offers a pleasant way to relax.\n\nPS In case you are still missing some cats, just take a look at my guide. :)\n\nGL & HF :)"
+      }
+    ]
+  }
+}

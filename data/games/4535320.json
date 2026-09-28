@@ -1,0 +1,92 @@
+{
+  "steam_id": 4535320,
+  "title": "Rotfang: The House",
+  "release_date": "Sep 11, 2026",
+  "developers": [
+    "Horrid Vision LLC"
+  ],
+  "publishers": [
+    "Horrid Vision LLC"
+  ],
+  "contact": {
+    "support_email": "HorridVisionSupport@horridvision.com",
+    "support_url": null,
+    "website": null
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 300,
+    "final_price_usd_cents": 300,
+    "discount_percent": 0,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "A short horror game where you play as the family dog. Everyone is gone from the house and the town. Set in a suburban house and small town, explore each room, complete tasks, and find the dark secrets hidden under the house.",
+    "about": "<p class=\"bb_paragraph\" >Play as the family dog in this horror game, waking up in an empty house. Explore the house, the empty town, and find the dark secret buried below. A film aesthetic and an ultra realistic environment creates a very unique sense of immersion while playing. Tense chases and the threat of being caught lurks behind every corner. Bark, hold a flashlight, and find where everyone went.</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >A unique camera system is used in the game, similar to the classic fixed camera systems of older games and first person segments.</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >Tank controls make each encounter more difficult, and exciting.</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >This is a short experimental horror game.</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >Created by a solo developer.</p><p class=\"bb_paragraph\" ></p>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4535320/8153a3c0276bf8642870ffcc3ea808a7695b6f75/header.jpg?t=1789161797",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4535320/33ccb3406cb80ac544a2ca2cc94d5858e0bdea35/ss_33ccb3406cb80ac544a2ca2cc94d5858e0bdea35.1920x1080.jpg?t=1789161797",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4535320/fd420349f70c69f052d03936d28a373c542f5cab/ss_fd420349f70c69f052d03936d28a373c542f5cab.1920x1080.jpg?t=1789161797",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4535320/4bb45bf250f776e67bb314fda810b8f2fccc2cbf/ss_4bb45bf250f776e67bb314fda810b8f2fccc2cbf.1920x1080.jpg?t=1789161797",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4535320/2167effdb38dd02daadd50896761efd3d46b7f6b/ss_2167effdb38dd02daadd50896761efd3d46b7f6b.1920x1080.jpg?t=1789161797",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4535320/557e304c9f699027e9de5c81d2e7b189476d6e41/ss_557e304c9f699027e9de5c81d2e7b189476d6e41.1920x1080.jpg?t=1789161797"
+    ],
+    "trailers": [
+      {
+        "name": "Rotfang The House Trailer",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/4535320/2055673209/2f657ae9f85a15b0578cacbfcaebe7d40a7c2201/1788303331/dash_h264.mpd?t=1788304883",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257415246/ea7ef79be2048e193cc3f74350afee39aa23852c/movie_600x337.jpg?t=1788304883"
+      }
+    ]
+  },
+  "genres": [
+    "Action",
+    "Adventure",
+    "Indie"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+  },
+  "controller_support": null,
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [
+      2,
+      5
+    ],
+    "notes": "Blood, gore, and violence is depicted frequently during the game. "
+  },
+  "required_age": 0,
+  "dlc_count": 0,
+  "reviews": {
+    "total_reviews": 2,
+    "total_positive": 0,
+    "total_negative": 2,
+    "review_score_desc": "2 user reviews",
+    "sample": [
+      {
+        "voted_up": false,
+        "playtime_at_review_minutes": 25,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "teddy",
+        "reviewer_profile_url": "https://steamcommunity.com/id/teddyras/",
+        "text": "they forgot to put the game in this game. you just run around for 15 minutes then it ends. also you can go outside for some reason and the game doesnt tell you to get an item in the house for like 10 minutes, so half of the play time is me going the wrong way to a fully modelled town and doing nothing looking for the game."
+      },
+      {
+        "voted_up": false,
+        "playtime_at_review_minutes": 20,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "FreshWaterFern",
+        "reviewer_profile_url": "https://steamcommunity.com/id/FernMakesGames/",
+        "text": "It ran bad, but felt worse! I was super intrigued by the premise and the atmosphere is really solid! However the horror entity is not scary and it is entirely unclear how you are meant to progress in this game. Additionally, you can just run off into the city and get lost which is unusual."
+      }
+    ]
+  }
+}

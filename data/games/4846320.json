@@ -1,0 +1,93 @@
+{
+  "steam_id": 4846320,
+  "title": "The Night That Reaches a God",
+  "release_date": "Sep 11, 2026",
+  "developers": [
+    "DiveCat"
+  ],
+  "publishers": [
+    "DiveCat"
+  ],
+  "contact": {
+    "support_email": "divecatmaster@gmail.com",
+    "support_url": null,
+    "website": null
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 299,
+    "final_price_usd_cents": 269,
+    "discount_percent": 10,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "In a forest bathed in moonlight, I encountered a mysterious god. Your choices will change how that night ends.",
+    "about": "<p class=\"bb_paragraph\" style=\"text-align: center\"><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4846320/extras/b7eb7464526c5cea61871bdadc85794e.avif?t=1789124417\" width=1170 height=140 /></span></p><p class=\"bb_paragraph\" style=\"text-align: center\">A girl wandering through the forest encounters a man.</p><p class=\"bb_paragraph\" style=\"text-align: center\">He stands beneath a tree with a quiet smile—<br>but he is not human.</p><p class=\"bb_paragraph\" style=\"text-align: center\">A god who watches over the river,<br>and a human who has wandered into his forest after a long journey.</p><p class=\"bb_paragraph\" style=\"text-align: center\">Two beings who were never meant to be together<br>slowly find their way into each other’s hearts over the course of a single night.</p><p class=\"bb_paragraph\" style=\"text-align: center\">With fate drawing near,<br>what ending will your choices bring to that night?</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" style=\"text-align: center\"><strong>The Night That Reaches a God</strong> is an East Asian fantasy romance visual novel </p><p class=\"bb_paragraph\" style=\"text-align: center\">about a human and a god spending a single night together.<br>Through quiet conversations and meaningful choices, </p><p class=\"bb_paragraph\" style=\"text-align: center\">you will decide where their bond ultimately leads.</p><p class=\"bb_paragraph\" style=\"text-align: center\"></p><p class=\"bb_paragraph\" style=\"text-align: center\">The estimated playtime is approximately <strong>1–2 hours</strong>.<br>Rather than rushing through the story, </p><p class=\"bb_paragraph\" style=\"text-align: center\">we recommend taking your time to enjoy the presentation, music,</p><p class=\"bb_paragraph\" style=\"text-align: center\"> and the emotions shared between the two characters.</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" style=\"text-align: center\"><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4846320/extras/819c33f1a95782dd5a5ce90edd337d30.avif?t=1789124417\" width=1170 height=140 /></span></p><p class=\"bb_paragraph\" style=\"text-align: center\">• An emotional otome visual novel set in an East Asian fantasy world</p><p class=\"bb_paragraph\" style=\"text-align: center\">• A slow-blooming romance between a god and a human</p><p class=\"bb_paragraph\" style=\"text-align: center\">• A short, complete story lasting approximately 1–2 hours</p><p class=\"bb_paragraph\" style=\"text-align: center\">• Multiple endings shaped by your choices</p><p class=\"bb_paragraph\" style=\"text-align: center\">• Epilogue stories following each ending</p><p class=\"bb_paragraph\" style=\"text-align: center\">• Delicate illustrations and a variety of CG artwork</p><p class=\"bb_paragraph\" style=\"text-align: center\">• Quiet music and gentle, atmospheric presentation</p>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4846320/94dbd5aa440644a96150e86027dba856c9559a78/header.jpg?t=1789124417",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4846320/39dd3e5029b38872713c6332b02c0177955a479d/ss_39dd3e5029b38872713c6332b02c0177955a479d.1920x1080.jpg?t=1789124417",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4846320/82b8db01c8569feb7da99de0f35013fd00f77675/ss_82b8db01c8569feb7da99de0f35013fd00f77675.1920x1080.jpg?t=1789124417",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4846320/7958cf971fc300bbdbd08b904c3b01e339998571/ss_7958cf971fc300bbdbd08b904c3b01e339998571.1920x1080.jpg?t=1789124417",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4846320/4a74c2244ba695f870530a78f487a40bc4106506/ss_4a74c2244ba695f870530a78f487a40bc4106506.1920x1080.jpg?t=1789124417",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4846320/5ef4a605959cff503b85f1cab39c6ef94373fbfb/ss_5ef4a605959cff503b85f1cab39c6ef94373fbfb.1920x1080.jpg?t=1789124417",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4846320/417343cbbb8cd1ca4a766a3d009bd705e3cd3121/ss_417343cbbb8cd1ca4a766a3d009bd705e3cd3121.1920x1080.jpg?t=1789124417",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4846320/d623924483f7f38d4e9927567934fb60b87163c6/ss_d623924483f7f38d4e9927567934fb60b87163c6.1920x1080.jpg?t=1789124417"
+    ],
+    "trailers": [
+      {
+        "name": "Official Trailer",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/4846320/1789857759/dfe28475bd4fbb87737a73c12ef425ebd73fabdd/1785118554/dash_h264.mpd?t=1785120616",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257385572/0d73408241112920b54fe589d6b163c2aede4628/movie_600x337.jpg?t=1785120616"
+      }
+    ]
+  },
+  "genres": [
+    "Adventure",
+    "Casual",
+    "Indie"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+  },
+  "controller_support": null,
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [
+      5
+    ],
+    "notes": "This game contains themes of death, sacrifice, grief, and emotional distress. Romantic scenes, including kissing, are also present. The game does not contain explicit sexual content, nudity, graphic violence, or gore."
+  },
+  "required_age": 0,
+  "dlc_count": 0,
+  "reviews": {
+    "total_reviews": 2,
+    "total_positive": 2,
+    "total_negative": 0,
+    "review_score_desc": "2 user reviews",
+    "sample": [
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 161,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "strawberry flavor",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561199847452342/",
+        "text": "I liked how every ending felt different in its own way, and the story overall was really well written. One line that really stuck with me was \"I like waiting for you\", so simple yet something to think about :3\r\nThe art and music added a lot of charm to the game as well, very soothing and well designed~ hope to see more games like this in the future 🌙🐇\r\n\r\n"
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 27,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "Miss Zi Bunney",
+        "reviewer_profile_url": "https://steamcommunity.com/id/IntenseFluffinessAttack/",
+        "text": "It's a rather serene...  Mini Visual Novel?\n\nI tried to \"slow down and enjoy it\", but when you've done speed reading for years...  It's hard to turn that off!  XD\n\nYes well...  The music was pleasant and peaceful and the bird sounds did not entice my cat.  Thankfully.\n\nThe CGs/characters are beautiful.  I even like the dust motes floating around.\n\nThe story however is short and the moment stuff happens...  It's all done.\n\nThat's not to say it wasn't an enjoyable experience...  All that was to say that...  I wish it was longer lol.\n\nIt really feels like there is something to it and hell, I would [i]love[/i] to know more about everything...  And everyone.\n\nOtherwise this was a cute lil fun project and it sure was an interesting read.  :)"
+      }
+    ]
+  }
+}

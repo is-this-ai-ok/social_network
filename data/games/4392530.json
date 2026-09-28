@@ -1,0 +1,85 @@
+{
+  "steam_id": 4392530,
+  "title": "Hostile Paths",
+  "release_date": "Sep 16, 2026",
+  "developers": [
+    "Alberto Lanata"
+  ],
+  "publishers": [
+    "Alberto Lanata"
+  ],
+  "contact": {
+    "support_email": "alberto.lanata@gmail.com",
+    "support_url": null,
+    "website": null
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 249,
+    "final_price_usd_cents": 249,
+    "discount_percent": 0,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "A challenging top-down survival roguelike where scarcity is the real enemy. Manage limited resources and inventory space, explore unknown procedural routes, learn from every death, and decide which risks are worth taking.",
+    "about": "<p class=\"bb_paragraph\" ><strong>Hostile Paths</strong> is a challenging top-down survival roguelike about pushing deeper into an unknown post-apocalyptic world with limited resources and no guarantee that you will make it back.</p><p class=\"bb_paragraph\" >Every run is a journey into the unknown. Explore <strong>procedurally generated routes</strong> filled with resources, missions, points of interest, enemies, and threats you may not yet understand. Learn how the world works, remember what killed you, and use that knowledge to survive longer on the next run.</p><p class=\"bb_paragraph\" >Your tank gives you firepower, but it does not make you safe. <strong>Fuel, supplies, ammunition, repairs, and inventory space are limited.</strong> What you carry, what you leave behind, when you fight, and when you retreat are part of the challenge.</p><p class=\"bb_paragraph\" ><strong>Death is expected.</strong> Each failed run teaches you more about the enemies, resources, routes, and dangers waiting deeper in the wasteland. Progress comes from learning, adapting, and making better decisions, not simply from winning every fight.</p><p class=\"bb_paragraph\" >Scavenge <strong>weapons, equipment, and resources</strong> to adapt your tank during each run. Travel through frozen wastelands, scorched deserts, and toxic territories, each introducing new threats and forcing you to reconsider how far you are willing to push your luck.</p><p class=\"bb_paragraph\" >Combat is dangerous and often costly. Some encounters are worth the resources they consume. Others are better avoided. Survive long enough and you will eventually face <strong>unique boss encounters</strong> that test what you have learned along the way.</p><p class=\"bb_paragraph\" ><strong>Your tank is powerful. Your resources are not.</strong></p><p class=\"bb_paragraph\" >There are no safe routes, only hostile paths.</p><h2 class=\"bb_tag\" >Key Features</h2><ul class=\"bb_ul\"><li><strong>A challenging survival roguelike</strong> where death and failure are part of learning</li><li><strong>Manage scarce resources and limited inventory space</strong> throughout every run</li><li><strong>Explore the unknown</strong> through procedurally generated routes and points of interest</li><li><strong>Learn through every run</strong> as you discover enemies, mechanics, resources, and threats</li><li><strong>Choose your risks carefully</strong> — fighting is often costly and avoidance can be the smarter option</li><li><strong>Scavenge weapons, equipment, and supplies</strong> and decide what deserves your limited inventory space</li><li><strong>Adapt to increasingly hostile environments</strong> across frozen, desert, and toxic territories</li><li><strong>Face dangerous enemies and unique bosses</strong> when survival eventually requires a fight</li></ul>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4392530/eb07275ef00812471cc5efb37b11b72962265286/header.jpg?t=1790010829",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4392530/6d82dea3c7f7b738796bbb7371d649dc3816526d/ss_6d82dea3c7f7b738796bbb7371d649dc3816526d.1920x1080.jpg?t=1790010829",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4392530/bf342e18a02d183d0da653d1a599fcba08ef09a0/ss_bf342e18a02d183d0da653d1a599fcba08ef09a0.1920x1080.jpg?t=1790010829",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4392530/51e9b32a706bb894535c3582430df1c592ff1568/ss_51e9b32a706bb894535c3582430df1c592ff1568.1920x1080.jpg?t=1790010829",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4392530/b1146574ee2dc476f0c84a6941346ad2bcbd012a/ss_b1146574ee2dc476f0c84a6941346ad2bcbd012a.1920x1080.jpg?t=1790010829",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4392530/d434497297b09916876ced4c628ca5187decd4bd/ss_d434497297b09916876ced4c628ca5187decd4bd.1920x1080.jpg?t=1790010829",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4392530/af190215c0de3cac2ff4afdb584d1533f25d891b/ss_af190215c0de3cac2ff4afdb584d1533f25d891b.1920x1080.jpg?t=1790010829",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4392530/caf29db29d72ce2c3c371f111e4d9da6c1d7905f/ss_caf29db29d72ce2c3c371f111e4d9da6c1d7905f.1920x1080.jpg?t=1790010829",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4392530/5ec2d2a9049a5ecba3666f7c723a4c5e1b07a28c/ss_5ec2d2a9049a5ecba3666f7c723a4c5e1b07a28c.1920x1080.jpg?t=1790010829",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4392530/2851ac405fa9827ad253c78b3faebfddd99c58ed/ss_2851ac405fa9827ad253c78b3faebfddd99c58ed.1920x1080.jpg?t=1790010829",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4392530/97ca7af3a6630767678e1f3a135e76a6cb39ed9c/ss_97ca7af3a6630767678e1f3a135e76a6cb39ed9c.1920x1080.jpg?t=1790010829"
+    ],
+    "trailers": [
+      {
+        "name": "Hostile Paths Trailer",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/4392530/1718374094/430e807d2935121247f66aa060daea0271f181ff/1789581862/dash_h264.mpd?t=1789584257",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257415874/0eb7d7b3d33bfb745f05fd4a1b7154a033109262/movie_600x337.jpg?t=1789584257"
+      }
+    ]
+  },
+  "genres": [
+    "Action",
+    "Adventure",
+    "RPG"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+  },
+  "controller_support": "full",
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [],
+    "notes": null
+  },
+  "required_age": 0,
+  "dlc_count": 0,
+  "reviews": {
+    "total_reviews": 1,
+    "total_positive": 0,
+    "total_negative": 1,
+    "review_score_desc": "1 user reviews",
+    "sample": [
+      {
+        "voted_up": false,
+        "playtime_at_review_minutes": 14,
+        "written_during_early_access": true,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "TopIndieFinder",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561198068485737/",
+        "text": "The idea is cool: a post-war map with permadeath, at a price that sits in the right range for what it is.\n\nI played it. The idea holds. The hands do not. The controls fight you, and they at least need a way to remap them. It would also help to shoot with the mouse. Until that happens, the run is harder than the map.\n\nThe concept is there. The feel is not finished — and it is in early access. I hope it gets better so I can come back and play it again.\n\n\n"
+      }
+    ]
+  }
+}

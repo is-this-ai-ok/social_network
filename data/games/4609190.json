@@ -1,0 +1,84 @@
+{
+  "steam_id": 4609190,
+  "title": "Cats and Sushi",
+  "release_date": "Sep 17, 2026",
+  "developers": [
+    "GameGameGames"
+  ],
+  "publishers": [
+    "GameGameGames"
+  ],
+  "contact": {
+    "support_email": "abhay.s@mipl.us",
+    "support_url": "gamegamegames.com",
+    "website": null
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 399,
+    "final_price_usd_cents": 279,
+    "discount_percent": 30,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "Run a cozy sushi restaurant for adorable cats. Stock up the ingredients, prepare dishes requested by customers, earn tips and unlock new recipes.",
+    "about": "<p class=\"bb_paragraph\" >Welcome to Cats and Sushi!</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4609190/extras/0f9de1f6745289b18c4802a0de0ab7be.poster.avif?t=1789648115\" width=1170 height=194 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4609190/extras/0f9de1f6745289b18c4802a0de0ab7be.webm?t=1789648115\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4609190/extras/0f9de1f6745289b18c4802a0de0ab7be.mp4?t=1789648115\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" >Where we serve the best sushi around the town to our adorable cat customers.</p><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" >Your day begins with stocking up the ingredients for the upcoming day and adjust prices for the dishes if necessary.<br><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4609190/extras/0716877ff86ad61814592eb9afa63df8.poster.avif?t=1789648115\" width=1170 height=658 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4609190/extras/0716877ff86ad61814592eb9afa63df8.webm?t=1789648115\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4609190/extras/0716877ff86ad61814592eb9afa63df8.mp4?t=1789648115\" type=\"video/mp4\"></video></span></p></li></ul><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" >Prepare dishes requested by the customers and they are served on a conveyor belt.</p></li></ul><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" >You get extra tips for fast delivery and following recipes accurately.</p></li></ul><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" >By the end of the day, earn enough to atleast pay the rent for next day and survive for as long as possible.</p></li></ul><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" >Unlock 10+ dishes in this fast paced endless survival game.</p><p class=\"bb_paragraph\" ></p></li></ul><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4609190/extras/4369e34b4e9bcff60ed2c0cb9624428a.poster.avif?t=1789648115\" width=1170 height=878 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4609190/extras/4369e34b4e9bcff60ed2c0cb9624428a.webm?t=1789648115\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4609190/extras/4369e34b4e9bcff60ed2c0cb9624428a.mp4?t=1789648115\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ></p>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4609190/e6efa72f6c9a107c5c4eaad1e85661ee9b9275f0/header.jpg?t=1789648115",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4609190/af5491f25f548df063af08672bb1595d48ba42c4/ss_af5491f25f548df063af08672bb1595d48ba42c4.1920x1080.jpg?t=1789648115",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4609190/48e1e6281b590fc84332786156c04e586c0a4af1/ss_48e1e6281b590fc84332786156c04e586c0a4af1.1920x1080.jpg?t=1789648115",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4609190/581693ea7518fe403ffc4bbcb854e68aa7f94009/ss_581693ea7518fe403ffc4bbcb854e68aa7f94009.1920x1080.jpg?t=1789648115",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4609190/57e13836b86d1faee105b3045af5218a64456a54/ss_57e13836b86d1faee105b3045af5218a64456a54.1920x1080.jpg?t=1789648115",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4609190/6ec7f86622831e9dbb71c9f39ff3f628006511b7/ss_6ec7f86622831e9dbb71c9f39ff3f628006511b7.1920x1080.jpg?t=1789648115",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4609190/07380ad0660b20a3c5e60e78983f4435e49b51bf/ss_07380ad0660b20a3c5e60e78983f4435e49b51bf.1920x1080.jpg?t=1789648115",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4609190/044532ca70d9adb9897fc541076be6d7f0890d3f/ss_044532ca70d9adb9897fc541076be6d7f0890d3f.1920x1080.jpg?t=1789648115",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4609190/df384b54609b3d954bcd561bbf33fb4eab936917/ss_df384b54609b3d954bcd561bbf33fb4eab936917.1920x1080.jpg?t=1789648115",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4609190/27c3fe34600068952d62ab39986bda45fbcae2e7/ss_27c3fe34600068952d62ab39986bda45fbcae2e7.1920x1080.jpg?t=1789648115"
+    ],
+    "trailers": [
+      {
+        "name": "Gameplay Trailer 1",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/4609190/1061160801/043fd738cc92a7d8e135253a88174fe048c00833/1778765266/dash_h264.mpd?t=1778765817",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257324187/9c27ee7a18422af5089e7fd8dadf7fb73670ba3e/movie_600x337.jpg?t=1778765817"
+      }
+    ]
+  },
+  "genres": [
+    "Casual",
+    "Indie",
+    "Simulation"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+  },
+  "controller_support": "full",
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [],
+    "notes": null
+  },
+  "required_age": 0,
+  "dlc_count": 0,
+  "reviews": {
+    "total_reviews": 1,
+    "total_positive": 1,
+    "total_negative": 0,
+    "review_score_desc": "1 user reviews",
+    "sample": [
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 5,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "Bango",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561198416497097/",
+        "text": "This game is a bit buggy, the UI doesn't work that well and when resizing the game it doesn't adapt to the new resolution. \n\nCute game."
+      }
+    ]
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "steam_id": 5034070,
+  "title": "LED HEARTS",
+  "release_date": "Sep 9, 2026",
+  "developers": [
+    "Fugas Kitsune"
+  ],
+  "publishers": [
+    "Fugas Kitsune"
+  ],
+  "contact": {
+    "support_email": "gasters684@gmail.com",
+    "support_url": "https://www.twitch.tv/fugas_kitsune",
+    "website": null
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 499,
+    "final_price_usd_cents": 499,
+    "discount_percent": 0,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "LED HEARTS is an atmospheric sci-fi visual novel about programmer Max who creates the world's first conscious AI named Milly. What happens when the line between code and human soul begins to blur?",
+    "about": "<h2 class=\"bb_tag\" >ABOUT THIS GAME</h2><strong>LED HEARTS</strong> is an emotional sci-fi visual novel with romance elements, deep storyline, and meaningful choices.<br><br>Set in a futuristic world where humanity relies on autonomous AI robots, a talented programmer named Max creates a unique artificial consciousness named Milly.<h2 class=\"bb_tag\" >KEY FEATURES</h2><ul class=\"bb_ul\"><li> <strong>Deep Storyline:</strong> A gripping tale about friendship, artificial intelligence, and the secrets of humanity's Great Exodus.<br></li><li> <strong>Vivid Characters:</strong> Mysterious AI Milly and class representative Violetta!<br></li><li> <strong>Choices Matter:</strong> Make decisions that shape relationships and lead to multiple endings.<br></li><li> <strong>Atmospheric Soundtrack:</strong> Immersive audio design and original music.<br></li><li> <strong>Full Russian Voice Acting:</strong> Voiced characters including popular VTuber Kesha Vex.</li></ul>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5034070/7fce2699f444abf825c1e2ea09dfe1b7545707ac/header.jpg?t=1788996939",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5034070/a1b91eed3ead2c48ccba027fee6d66ad123c0b7c/ss_a1b91eed3ead2c48ccba027fee6d66ad123c0b7c.1920x1080.jpg?t=1788996939",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5034070/e5c54c5c3c314173dc8b97e9944011069d8f591f/ss_e5c54c5c3c314173dc8b97e9944011069d8f591f.1920x1080.jpg?t=1788996939",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5034070/904a420959391107cb58d30b4c9139422262ff4b/ss_904a420959391107cb58d30b4c9139422262ff4b.1920x1080.jpg?t=1788996939",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5034070/f12287879e61963c973675c0eaab408afa552266/ss_f12287879e61963c973675c0eaab408afa552266.1920x1080.jpg?t=1788996939",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5034070/ba7b5d37415a283899ccc3824584f08d5f8ed689/ss_ba7b5d37415a283899ccc3824584f08d5f8ed689.1920x1080.jpg?t=1788996939"
+    ],
+    "trailers": []
+  },
+  "genres": [
+    "Casual"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+  },
+  "controller_support": null,
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [],
+    "notes": null
+  },
+  "required_age": 0,
+  "dlc_count": 0,
+  "reviews": {
+    "total_reviews": 1,
+    "total_positive": 0,
+    "total_negative": 1,
+    "review_score_desc": "1 user reviews",
+    "sample": [
+      {
+        "voted_up": false,
+        "playtime_at_review_minutes": 47,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "ph0ne (greatijedi)",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561198019129560/",
+        "text": "This is my experience with this game:\n\n> Looks like the dev made the bewildering decision to voice the main character himself. I don't know Russian, so this might be tolerable.\n\n> What are these transitions? The MC goes from home, to the street, to the gas station, to back to home in like 5 lines.\n\n> Yeah the dev's voice is getting on my nerves. Echo echo echo!\n\n> The MC is voiced, but Milly isn't? Yep, voice is going off.\n\n> Wait how do I confirm the changes? These two buttons at the bottom are still in Russian. 50/50 chance. Left button, maybe?\n\n> I'm sent to the title screen. Wonderful.\n\n> I skip ahead to where I left off. I head to the cafeteria with Milly. The MC got transported to an AI school or something, so I'm having him work undercover.\n\n> Why is Neuro-sama here? The game mentioned her by name, and she literally just showed up in a CG with that turtle thing.\n\n> Whatever. It doesn't matter. I guess you can get away with a lot in Russia.\n\n> Looks like my character is taking a math class. Still on quadratic equations, huh? If you expand on that thing on the bottom left, you can enjoy some calculus instead, MC.\n\n> Looks like MC is wondering about how to get home. Buddy, the place looks like Earth, so just go back to where home is. Sure it could be occupied by now, but who cares?\n\n> The game is giving me Dark City vibes. Will I see a Tuning soon? I have the MC head to the library to read up on history.\n\n> Uhhh this might be Horizon Zero Dawn. Or the Matrix? I can't tell yet. Could be Girls' Frontline for all I know.\n\n> Good thinking, MC. Stick with the smart girl until she talks.\n\n> \"I once found a document that mentions the word 'operator'. That word doesn't exist in any dictionary. It was scrubbed.\"\n\n> The Matrix for sure, then. There's no need to retain such unimportant information, Mr. Anderson.\n\n> \"There was one robot. Last year. He also asked questions. He was transferred to another school.\"\n\n> We had to remove a disruptive instigator, Mr. Anderson. You understand.\n\n> I head to the library and...the game just ends? What happened?\n\n> Fortunately I have a save. Maybe I wound up in a bad end or something.\n\n> I stay in the cafeteria this time. I get \"End of Chapter 2\" and the game ends.\n\n> Apparently the game thinks I'm streaming. I am?\n\n> What the hell is happening? Is this game actually Early Access? It hasn't even been 30 minutes. Is that it?\n\n> I exit the game, but it tells me to verify I'm not a robot. It says \"I knew it\" and closes. Cool.\n\nSo to sum up: This game is hilariously incomplete. Is this game actually Early Access, but the dev didn't tell anybody? If the dev remains quiet, no one else should buy this.\n\nFrom what I understand of the plot, the MC is in a robot body in the far future, and some dystopia is going on. It's a good premise. A real shame the game ends before anything happens. There should've been a more obvious transition to the future though, like how SOMA did it. In that one, the transition makes sense since it happens during a brain scan.\n\nAnd of course, there are the untranslated menu options in the UI. That's annoying. The in-game options above the message box also have color contrast issues with the background. I could barely read the Save/Load button when I was reloading the final choice.\n\nOh, and the dev should've left the MC unvoiced. Not because of his voice acting ability, but because it's the standard. The heroines are the ones who should get voice, especially Milly.\n\nOh, and dev: Tell me how to access Chapter 3, or this review stays negative."
+      }
+    ]
+  }
+}

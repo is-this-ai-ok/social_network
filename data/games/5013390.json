@@ -1,0 +1,92 @@
+{
+  "steam_id": 5013390,
+  "title": "Sakura: The Eternal Night",
+  "release_date": "Sep 20, 2026",
+  "developers": [
+    "小方KAGAYA"
+  ],
+  "publishers": [
+    "小方KAGAYA"
+  ],
+  "contact": {
+    "support_email": "3176424629@qq.com",
+    "support_url": "https://steamcommunity.com/app/5013390/discussions/",
+    "website": null
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 99,
+    "final_price_usd_cents": 59,
+    "discount_percent": 40,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "In a virtual Kyoto, a boy meets a shrine maiden with no memory of her past. Together, they uncover the truth hidden within the game — and his own heart. Choices shape fate. In this eternal night, who will you protect?",
+    "about": "<p class=\"bb_paragraph\" >Game Description</p><p class=\"bb_paragraph\" >In the eternal night where cherry blossoms never fall, find the light that belongs to you.</p><p class=\"bb_paragraph\" >Tokoyo no Sakura is a visual novel about loss, encounter, and farewell. Set in a world where virtual reality and reality intertwine, you will meet a cast of unforgettable characters and uncover a truth that has been forgotten for years.</p><p class=\"bb_paragraph\" >Story</p><p class=\"bb_paragraph\" >The story takes place in Japan after the Third World War. To restore the ancient capital of Kyoto, which was destroyed by war, a virtual reality project called &quot;Tokoyo no Sakura&quot; was launched — a perfect replica of the ancient city, rebuilt on the far side of the moon, in an eternal night.</p><p class=\"bb_paragraph\" >You play as Haruka Watanabe, a young man haunted by his past and chosen as a tester for the game. During an accident, you become trapped in a &quot;Closed Domain&quot; within the virtual world, where you meet a mysterious shrine maiden named Inori Sakuraba.</p><p class=\"bb_paragraph\" >She is gentle, enigmatic, and seems to know everything — except for her own past. Her arrival will change the course of your life forever.</p><p class=\"bb_paragraph\" >Features</p><p class=\"bb_paragraph\" >· Immersive Eternal Night Kyoto — Explore a beautifully crafted ancient city that never sees daylight, with a unique visual atmosphere.</p><p class=\"bb_paragraph\" >· A Touching Story Across Time and Space — Unravel the mysteries of the &quot;Closed Domain,&quot; &quot;Spacequakes,&quot; and the legendary &quot;Yamata-no-Orochi&quot; as you delve deeper into the truth behind this virtual world.</p><p class=\"bb_paragraph\" >· A Cast of Vivid Characters — Meet a diverse cast of characters: the gentle yet clumsy Inori, the sharp-tongued but loyal Nagi Isozaki, the quiet and ever-supportive Shizuru Takanashi… each with their own complete story arc.</p><p class=\"bb_paragraph\" >· Multiple Endings — Your choices will shape the fate of everyone around you. Will you protect, let go, or chase a miracle that seems impossible?</p><p class=\"bb_paragraph\" >In this eternal night, who will you meet — and who will you lose?</p><p class=\"bb_paragraph\" >(This game was made entirely by a solo developer. Music and visuals are AI-assisted.)</p><p class=\"bb_paragraph\" >Walkthrough: The earlier choices do not affect the plot. Only the final choice impacts the story. After clearing Ending 1 and Ending 2, the true ending will unlock on the main menu.</p><p class=\"bb_paragraph\" >The English version is AI‑translated.</p>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5013390/28c418fc72c188011d900433ef82f3c027c22bd3/header.jpg?t=1789888552",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5013390/36325e51eb6b94561f4f0a3b8e44ed7cd6ea3d14/ss_36325e51eb6b94561f4f0a3b8e44ed7cd6ea3d14.1920x1080.jpg?t=1789888552",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5013390/634e28e9d9eb35db9fd94d1904d02307a664a2ac/ss_634e28e9d9eb35db9fd94d1904d02307a664a2ac.1920x1080.jpg?t=1789888552",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5013390/41845e0675bff5ccbc6d3728cc283d5d6797c8e7/ss_41845e0675bff5ccbc6d3728cc283d5d6797c8e7.1920x1080.jpg?t=1789888552",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5013390/b4db09419bac6eea6ac81b46a6b5aa114db1be11/ss_b4db09419bac6eea6ac81b46a6b5aa114db1be11.1920x1080.jpg?t=1789888552",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5013390/361db2d86cb240cddfe2d614467f07fe758ba0c7/ss_361db2d86cb240cddfe2d614467f07fe758ba0c7.1920x1080.jpg?t=1789888552"
+    ],
+    "trailers": [
+      {
+        "name": "在樱花永不凋零的永恒之夜cg",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/5013390/1583777515/9ef46e9403b04da0dfec756116d67083f9356f4f/1787884493/dash_h264.mpd?t=1788728557",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257410740/67a8abbe3594b8cbd2f6a44a883a0c0ba70a5404/movie_600x337.jpg?t=1788728557"
+      },
+      {
+        "name": "在樱花永不凋零的永恒之夜",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/5013390/454451299/49bbae5cf40027ad37aee11437333c32e5a26252/1787884282/dash_h264.mpd?t=1788728557",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257410739/aaaaee7ad40149e0a562003c13436392ee2c27ba/movie_600x337.jpg?t=1788728557"
+      }
+    ]
+  },
+  "genres": [
+    "RPG"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+  },
+  "controller_support": null,
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [],
+    "notes": null
+  },
+  "required_age": 0,
+  "dlc_count": 0,
+  "reviews": {
+    "total_reviews": 2,
+    "total_positive": 2,
+    "total_negative": 0,
+    "review_score_desc": "2 user reviews",
+    "sample": [
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 19,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "Sosich",
+        "reviewer_profile_url": "https://steamcommunity.com/id/sosich24/",
+        "text": "Considering the price, you can’t expect too much. The story is fairly long and generally decent, aside from a couple of paragraphs that are still in the original language. There are two endings, both of which can be obtained at the final decision point, along with an epilogue that unlocks after seeing both endings. Since you can save at any time, there’s no need to replay the entire game to experience everything. The other handful of choices don’t have any impact.\n\nMost of the value is in the script and story, while the AI generated images don’t add anything. Some of them look nice, but several contain obvious errors that seem to have been overlooked by the developer. Strangely, two of these images appear one after another. In one, a gun is floating away from the hand that is supposed to be holding it, while in the next, one of the characters has three arms."
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 825,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "xxadonisxx",
+        "reviewer_profile_url": "https://steamcommunity.com/id/xxadonisxx/",
+        "text": "Sakura: The Eternal Night is a narrative-driven visual novel that mixes science fiction, romance, Japanese mythology, and themes of memory and loss within an unusual futuristic setting. The story takes place after the Third World War, with Japan still living under the consequences of widespread destruction. Rather than simply rebuilding everything that was lost, humanity has created Tokoyo no Sakura, a virtual reconstruction of ancient Kyoto located on the far side of the moon. This simulated city exists beneath an everlasting night, where cherry blossoms remain suspended in an almost timeless state. Developer and publisher 小方KAGAYA uses this setting to create a melancholic atmosphere that complements the story's focus on people struggling to confront their past.\n\nThe protagonist, Haruka Watanabe, enters Tokoyo no Sakura as a tester but soon becomes trapped within a mysterious Closed Domain after an unexpected incident. There he meets Inori Sakuraba, a shrine maiden whose friendly and somewhat awkward personality contrasts with the mystery surrounding her existence. Inori understands many aspects of the virtual world yet cannot remember her own history. Haruka's attempt to understand her circumstances gradually develops into a larger investigation involving the Closed Domain, unusual phenomena known as Spacequakes, and secrets connected to both characters. The narrative therefore works as more than a straightforward romance, using the relationship between Haruka and Inori as the emotional center of a broader mystery.\n\nThe supporting characters help prevent the story from becoming too narrowly focused on the central pair. Nagi Isozaki brings a more forceful personality and a strong sense of loyalty, while Shizuru Takanashi provides a gentler presence. The story also draws upon Japanese mythology through concepts such as Yamata-no-Orochi. Combining legendary imagery with virtual reality and a technologically reconstructed Kyoto sounds strange on paper, but it fits the game's world surprisingly well. Ancient traditions exist alongside futuristic technology, allowing the narrative to repeatedly contrast humanity's desire to preserve the past with the necessity of eventually moving beyond it.\n\nGameplay is much closer to a traditional visual novel than a conventional RPG. Most of the player's time is spent reading dialogue, following character interactions, and uncovering information about the setting. Choices and multiple endings are present, although the branching system is relatively straightforward. Earlier choices do not radically reshape the storyline, while the most significant decision arrives near the conclusion. The first two endings can be completed before a true ending becomes available from the main menu. This makes seeing the complete narrative relatively convenient, but players expecting complicated routes where dozens of decisions create dramatically different storylines may find the interactive side fairly limited.\n\nThe strongest element is arguably the atmosphere. An artificial Kyoto permanently surrounded by darkness and endless cherry blossoms creates a beautiful but unsettling feeling of time having stopped. That imagery works particularly well alongside themes of remembrance, grief, separation, and accepting events that cannot be undone. The contrast between a carefully preserved virtual past and characters who must eventually face reality gives the premise emotional potential beyond its romantic elements. The game is essentially a solo-developed project, and its visual and musical assets involve AI-assisted generation followed by editing and post-processing by the creator. Players with strong preferences concerning generative AI should take this production method into consideration.\n\nEnglish localization is another factor worth noting because the English text is AI-translated. This matters considerably in a visual novel where dialogue carries most of the experience. The story deals with emotional conversations, fictional terminology, mythology, and character relationships, so occasional unnatural wording can have a greater impact than it would in a mechanically focused game. Nevertheless, English support makes the narrative accessible to players who cannot read the original Simplified Chinese text.\n\nTechnical demands are extremely modest, requiring little storage space and relatively basic PC hardware. That suits the straightforward visual-novel presentation and makes the game accessible even on older computers. Steam Deck compatibility, however, is currently listed as Unknown or Unverified rather than officially Verified or Playable. Given the game's lightweight nature and visual-novel controls, it may still be possible to run it through SteamOS and Proton, but players should not interpret that as guaranteed compatibility until Valve provides an official Deck rating or sufficient testing confirms otherwise.\n\nOverall, Sakura: The Eternal Night is most interesting for the unusual world it creates rather than for mechanical depth. The combination of a postwar future, a lunar virtual world, ancient Kyoto, perpetual cherry blossoms, romance, forgotten memories, and Japanese mythology gives it a recognizable personality. Its simple branching structure and AI-assisted production may limit its appeal for some players, while the machine-translated English text can potentially weaken moments that depend heavily on nuanced writing. Even so, the mysterious setting and melancholic themes provide a solid foundation for players who enjoy smaller visual novels centered on atmosphere and character relationships. It is an ambitious concept created on a modest scale, with enough distinctive ideas to make its eternal nighttime Kyoto worth exploring.\n\nRating: 7/10"
+      }
+    ]
+  }
+}

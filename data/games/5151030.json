@@ -1,0 +1,69 @@
+{
+  "steam_id": 5151030,
+  "title": "Desktop Fidget Spinner",
+  "release_date": "Sep 16, 2026",
+  "developers": [
+    "SALMON-RAT"
+  ],
+  "publishers": [
+    "SALMON-RAT"
+  ],
+  "contact": {
+    "support_email": null,
+    "support_url": "https://docs.google.com/forms/d/e/1FAIpQLSeSjIcXSDi-KOkhUZLs4WVfcOtuu6N9aEwlxk8s_Rdx5QoG4Q/viewform",
+    "website": "https://salmon-rat.jp/"
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 99,
+    "final_price_usd_cents": 99,
+    "discount_percent": 0,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "A fidget spinner you can keep on your desktop. Give it a spin!",
+    "about": "<p class=\"bb_paragraph\" >A fidget spinner that lives right on your desktop.</p><p class=\"bb_paragraph\" >Keep a realistically spinning 3D fidget spinner on your desktop. With every click, its soothing rotations will bring peace to your heart.</p><p class=\"bb_paragraph\" >An astonishing variety of spinners.<br>Mind-blowing resizing.<br>Lose yourself in the dizzying world of fidget spinners.</p>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5151030/75ba007fcf6e0b0658db2f4e49ea109725b083c4/header.jpg?t=1789559822",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5151030/a4f628cf042995e108e18358a5071d00feccb653/ss_a4f628cf042995e108e18358a5071d00feccb653.1920x1080.jpg?t=1789559822",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5151030/9d91c60c0efcda3e8e0b918774b55a8d4e5f0f1a/ss_9d91c60c0efcda3e8e0b918774b55a8d4e5f0f1a.1920x1080.jpg?t=1789559822",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5151030/39eb4cf4ac99a78269c8d88ea09da057333dc2d7/ss_39eb4cf4ac99a78269c8d88ea09da057333dc2d7.1920x1080.jpg?t=1789559822",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5151030/1a88f2df5f2e8b9db2dbde5c0770ba0aa34e56ec/ss_1a88f2df5f2e8b9db2dbde5c0770ba0aa34e56ec.1920x1080.jpg?t=1789559822",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5151030/21283da4c2589f766267b89e8301fc9c8b0f0e22/ss_21283da4c2589f766267b89e8301fc9c8b0f0e22.1920x1080.jpg?t=1789559822"
+    ],
+    "trailers": [
+      {
+        "name": "trailer",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/5151030/558641503/18211fdc340e11f1bd7e64ced9d20dd6354edf35/1788415952/dash_h264.mpd?t=1788416396",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257416259/a061eba3a5c6e4ec642839466a353613032fc02d/movie_600x337.jpg?t=1788416396"
+      }
+    ]
+  },
+  "genres": [
+    "Casual",
+    "Indie"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": true,
+    "linux": false
+  },
+  "controller_support": null,
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [],
+    "notes": null
+  },
+  "required_age": 0,
+  "dlc_count": 0,
+  "reviews": {
+    "total_reviews": 0,
+    "total_positive": 0,
+    "total_negative": 0,
+    "review_score_desc": "No user reviews",
+    "sample": []
+  }
+}

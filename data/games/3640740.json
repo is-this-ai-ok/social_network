@@ -1,0 +1,130 @@
+{
+  "steam_id": 3640740,
+  "title": "Anomaly Protocol",
+  "release_date": "Sep 22, 2026",
+  "developers": [
+    "Oriland"
+  ],
+  "publishers": [
+    "Oriland"
+  ],
+  "contact": {
+    "support_email": "unitydestek@gmail.com",
+    "support_url": null,
+    "website": null
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 499,
+    "final_price_usd_cents": 499,
+    "discount_percent": 0,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "You step through the doors of a bunker from which no one has ever returned, together with your team. The goal is to explore labyrinth-like rooms and corridors to collect valuable loot, and after grinding this loot,send it to our base in space via rocket.The greater the danger, the greater the reward",
+    "about": "<h2 class=\"bb_tag\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3640740/extras/d6843f627aec7caacfef60f9f4625b30.poster.avif?t=1790092725\" width=800 height=450 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3640740/extras/d6843f627aec7caacfef60f9f4625b30.webm?t=1790092725\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3640740/extras/d6843f627aec7caacfef60f9f4625b30.mp4?t=1790092725\" type=\"video/mp4\"></video></span><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3640740/extras/14295501d7347c3c0f95539d06ff5cd1.poster.avif?t=1790092725\" width=800 height=170 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3640740/extras/14295501d7347c3c0f95539d06ff5cd1.webm?t=1790092725\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3640740/extras/14295501d7347c3c0f95539d06ff5cd1.mp4?t=1790092725\" type=\"video/mp4\"></video></span><strong>No one has yet been able to complete this Brutal 10-Day Cycle! Everything is in your hands. - Orilande</strong></h2><p class=\"bb_paragraph\" ><strong>Anomaly Protocol</strong> is an online co-op survival and horror game for up to 4 players. Mission: Collect valuable relics from dark, ever-changing underground labyrinths, process these items in the surface grinder, and send them to our base in space via rocket.</p><p class=\"bb_paragraph\" >During the day, you must descend into underground dungeons filled with deadly dangers. While searching for valuable items, you will face not only the darkness but also lurking threats within. Be tactical; watch your back using the mine systems you set up. But watch your step, because you or your teammates can step on the mines you planted just as easily as the monsters can!<br><br><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3640740/extras/ee65bb16018a1dc08c9ba8355bc3b1dc.poster.avif?t=1790092725\" width=800 height=372 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3640740/extras/ee65bb16018a1dc08c9ba8355bc3b1dc.webm?t=1790092725\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3640740/extras/ee65bb16018a1dc08c9ba8355bc3b1dc.mp4?t=1790092725\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" ><strong>- Operate the Base and Complete the Mission</strong> If you manage to survive the underground, quickly transport the collected loot to the grinder. Load the processed materials onto the rocket and send them to the base in space. You will earn rewards for every successfully completed shipment. Your rewards will be delivered to you via a special vehicle.</p><p class=\"bb_paragraph\" ><strong>- Go on the Defense When Night Falls</strong> Pay attention to the time you spend underground; a warning siren will sound when night falls. When the sirens start wailing, the outside becomes swarming with creatures. Immediately take shelter in your base, connect to the computer terminal inside, and take control of the base's heavy weapon systems. Fight to survive the night and protect the base.</p><p class=\"bb_paragraph\" ><strong>- Upgrade Your Character</strong> Strategically use the money you earn for every item sent to the space base:</p><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" ><strong>Skills:</strong> Access the &quot;Character&quot; tab from the computer in your base to unlock new skills that will prepare you for the increasingly difficult days ahead.</p></li><li><p class=\"bb_paragraph\" ><strong>Cosmetics and Customization:</strong> Don't compromise on your style while braving the hardships. Use your earnings to buy brand-new costumes and various distinct headgear for your character.</p></li></ul><p class=\"bb_paragraph\" ><strong>- No one has yet been able to complete this Brutal 10-Day Cycle! - Orilande</strong> <br>For rookie teams embarking on the adventure, the radiation level is kept stable during the first few days. However, do not get complacent; after day 3, the rules of the game get tougher and you will face the real nightmare. For every new day you and your team manage to survive, you will earn a Steam Achievement and prove your endurance.</p><p class=\"bb_paragraph\" >Gather your team, descend underground, fire the rocket, and protect that base at all costs!</p>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3640740/9d7649ca9d36d9808000a8dd1477b51e85e7845b/header.jpg?t=1790092725",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3640740/69bd5c11bc0d85532e9fa3994216125c5b874d56/ss_69bd5c11bc0d85532e9fa3994216125c5b874d56.1920x1080.jpg?t=1790092725",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3640740/67084c6d2ae7014322dd38c77016941233bbe903/ss_67084c6d2ae7014322dd38c77016941233bbe903.1920x1080.jpg?t=1790092725",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3640740/cbb36c35b8b1f8f3306b1a77e30db819cb4c8c0f/ss_cbb36c35b8b1f8f3306b1a77e30db819cb4c8c0f.1920x1080.jpg?t=1790092725",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3640740/c23d8ead9048d6b527ab0a978ec8ddeda9ffa8a6/ss_c23d8ead9048d6b527ab0a978ec8ddeda9ffa8a6.1920x1080.jpg?t=1790092725",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3640740/e1e0b3129d0b106dabaf16c456df10fef4a049e3/ss_e1e0b3129d0b106dabaf16c456df10fef4a049e3.1920x1080.jpg?t=1790092725",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3640740/433ee8edf1daa6e6020396abebc935517c79a450/ss_433ee8edf1daa6e6020396abebc935517c79a450.1920x1080.jpg?t=1790092725",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3640740/d608121fecd1a71a49b18d68bb32a3c97fa59b6a/ss_d608121fecd1a71a49b18d68bb32a3c97fa59b6a.1920x1080.jpg?t=1790092725",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3640740/2d253913c15b7953430ce5b610e9978bffbb9210/ss_2d253913c15b7953430ce5b610e9978bffbb9210.1920x1080.jpg?t=1790092725",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3640740/8bc4d0b3f692c40dadc3d7837d4bbb3a4ec9f70d/ss_8bc4d0b3f692c40dadc3d7837d4bbb3a4ec9f70d.1920x1080.jpg?t=1790092725",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3640740/34179af10ebbaf29da39d0be30a703bc918d1802/ss_34179af10ebbaf29da39d0be30a703bc918d1802.1920x1080.jpg?t=1790092725",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3640740/060130025bc1b39bb0a3ae4def51df113670f178/ss_060130025bc1b39bb0a3ae4def51df113670f178.1920x1080.jpg?t=1790092725",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3640740/b956f282f772e088fbea7e0201b927bf2b5006c5/ss_b956f282f772e088fbea7e0201b927bf2b5006c5.1920x1080.jpg?t=1790092725",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3640740/3ca1f0ec6952888de9d9b090dc3e250e59d2a4e0/ss_3ca1f0ec6952888de9d9b090dc3e250e59d2a4e0.1920x1080.jpg?t=1790092725",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3640740/00ff5f05a5753eefaf0969422d09e679207c4c45/ss_00ff5f05a5753eefaf0969422d09e679207c4c45.1920x1080.jpg?t=1790092725",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3640740/43c5b9d0b712b829f496e9c0a1fb2e7d84894b4b/ss_43c5b9d0b712b829f496e9c0a1fb2e7d84894b4b.1920x1080.jpg?t=1790092725",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3640740/65f5b158dfab180ac00c901622b6de5803bd373a/ss_65f5b158dfab180ac00c901622b6de5803bd373a.1920x1080.jpg?t=1790092725",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3640740/f69fd9f8ba0354c0432ab0afcf0781058d485c1e/ss_f69fd9f8ba0354c0432ab0afcf0781058d485c1e.1920x1080.jpg?t=1790092725",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3640740/c70f2651998eeb3e887ccfcbc1153bee6f167a48/ss_c70f2651998eeb3e887ccfcbc1153bee6f167a48.1920x1080.jpg?t=1790092725",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3640740/49ade0a296fd5cb58c38e202a074e49d48c45fb4/ss_49ade0a296fd5cb58c38e202a074e49d48c45fb4.1920x1080.jpg?t=1790092725"
+    ],
+    "trailers": [
+      {
+        "name": "New Update - v3.0 !",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/3640740/1901740032/e15f111aedd6a94bf95ae1eb9e8cf6a2a00025f2/1766640588/dash_h264.mpd?t=1766641293",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257255112/ac21e3f921b570f451a332ef8750215332a3635d/movie_600x337.jpg?t=1766641293"
+      }
+    ]
+  },
+  "genres": [
+    "Action",
+    "Adventure",
+    "Indie"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+  },
+  "controller_support": null,
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [],
+    "notes": null
+  },
+  "required_age": 0,
+  "dlc_count": 0,
+  "reviews": {
+    "total_reviews": 17,
+    "total_positive": 9,
+    "total_negative": 8,
+    "review_score_desc": "Mixed",
+    "sample": [
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 112,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "Warte",
+        "reviewer_profile_url": "https://steamcommunity.com/id/enesmavi23/",
+        "text": "surprisingly fun with friends  exploring the dark areas, grabbing loot and trying to survive the night gets chaotic pretty fast.\ncould use a little more variety, but the core gameplay is already enjoyable."
+      },
+      {
+        "voted_up": false,
+        "playtime_at_review_minutes": 52,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "ishinyca",
+        "reviewer_profile_url": "https://steamcommunity.com/id/ishinyca/",
+        "text": "Has the potential but it's so buggy. Every time we fail, my friends have to rejoin me. Picking up items don't work half of the time. It's like the game barely functions. No tutorials on how things work or what we should even do.\n\nDespite having great PC specs, the game lags. Like no joke."
+      },
+      {
+        "voted_up": false,
+        "playtime_at_review_minutes": 56,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "TheRaptr",
+        "reviewer_profile_url": "https://steamcommunity.com/id/TheRaptr/",
+        "text": "Buggy, unplayable and no idea what the premise is to continue as we either got bugged out to the point we couldn't move or just had to die in order to reset the lobby."
+      },
+      {
+        "voted_up": false,
+        "playtime_at_review_minutes": 54,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "DemonBunny",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561197993425053/",
+        "text": "game has potential but bug ridden as heck and back plus semi unplayable between getting knocked out of the map a lot. and the thristy function with what the b button does is not needed"
+      },
+      {
+        "voted_up": false,
+        "playtime_at_review_minutes": 48,
+        "written_during_early_access": true,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "Sharky",
+        "reviewer_profile_url": "https://steamcommunity.com/id/Mrsharkplayz/",
+        "text": "poorly made, sorry if its a single dev but. The truth hurts, so does my wallet when i buy games like this "
+      }
+    ]
+  }
+}

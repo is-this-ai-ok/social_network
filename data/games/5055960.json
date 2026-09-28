@@ -1,0 +1,119 @@
+{
+  "steam_id": 5055960,
+  "title": "We Are Sisters",
+  "release_date": "Sep 18, 2026",
+  "developers": [
+    "BobaGames"
+  ],
+  "publishers": [
+    "BobaGames"
+  ],
+  "contact": {
+    "support_email": "Theissnemborg@rocketmail.com",
+    "support_url": null,
+    "website": null
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 399,
+    "final_price_usd_cents": 319,
+    "discount_percent": 20,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "We Are Sisters is a psychological horror experience that takes you deep beneath the forests of Eastbane. Solve puzzles and uncover dark secrets as you venture further underground, drawing ever closer to discovering what happened to your childhood friend, Aleks",
+    "about": "<p class=\"bb_paragraph\" ><strong>We Are Sisters</strong> is a psychological horror experience about uncovering the truth behind a childhood friend's disappearance.</p><p class=\"bb_paragraph\" >7 weeks after Aleks Varnokov went missing, you begin searching for answers. Your investigation leads you deep beneath the forests of Eastbane, where an abandoned underground facility hides dark secrets waiting to be uncovered.</p><p class=\"bb_paragraph\" >Solve puzzles and piece together what happened as you venture further into the unknown. But the deeper you go, the more you realize that some secrets were never meant to be found.</p><h2 class=\"bb_tag\" >Playtime: </h2><p class=\"bb_paragraph\" >50-60 minutes</p><h2 class=\"bb_tag\" >Features:</h2><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" >Immersive sound design</p></li><li><p class=\"bb_paragraph\" >Environmental puzzles </p></li><li><p class=\"bb_paragraph\" >Stealth sections</p></li><li><p class=\"bb_paragraph\" >Cinematics </p></li></ul>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5055960/b0b4a817705ebabeeae6a2449b21daf5278ba915/header.jpg?t=1789736458",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5055960/e5a2752d4b791bdf7a5fcbb761baf54b4367f290/ss_e5a2752d4b791bdf7a5fcbb761baf54b4367f290.1920x1080.jpg?t=1789736458",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5055960/3961f39fc8d08fa52376c028ba6c3da0d25e10a7/ss_3961f39fc8d08fa52376c028ba6c3da0d25e10a7.1920x1080.jpg?t=1789736458",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5055960/3fa704cc03813a8e2901a9a7c989e21085af3fbf/ss_3fa704cc03813a8e2901a9a7c989e21085af3fbf.1920x1080.jpg?t=1789736458",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5055960/5441518e5f11a0f327d03da98e316c3c16818d4d/ss_5441518e5f11a0f327d03da98e316c3c16818d4d.1920x1080.jpg?t=1789736458",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5055960/1844dff96ae86b4841ea4ad020e3aac36de43660/ss_1844dff96ae86b4841ea4ad020e3aac36de43660.1920x1080.jpg?t=1789736458",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5055960/9d2038c2369754a5c7bdebc59a8860aa84f70250/ss_9d2038c2369754a5c7bdebc59a8860aa84f70250.1920x1080.jpg?t=1789736458",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5055960/65464704e26d1ea883e57b33a1d88b95a8a78dc7/ss_65464704e26d1ea883e57b33a1d88b95a8a78dc7.1920x1080.jpg?t=1789736458",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5055960/78f477df2d5b244e34e28b304f86609d5ac122f1/ss_78f477df2d5b244e34e28b304f86609d5ac122f1.1920x1080.jpg?t=1789736458",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5055960/48f76e427e08f512baf63674274a449875a1075e/ss_48f76e427e08f512baf63674274a449875a1075e.1920x1080.jpg?t=1789736458"
+    ],
+    "trailers": [
+      {
+        "name": "We Are Sisters - Announcement Trailer",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/5055960/1511312683/2fec5dff5eb1525f25f37d326d54219ead33ed14/1788633639/dash_h264.mpd?t=1788842722",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257417969/805a2d29df3e389d5e5c7780de24069fd01ee2d2/movie_600x337.jpg?t=1788842722"
+      }
+    ]
+  },
+  "genres": [
+    "Adventure",
+    "Indie"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+  },
+  "controller_support": null,
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [],
+    "notes": null
+  },
+  "required_age": 0,
+  "dlc_count": 0,
+  "reviews": {
+    "total_reviews": 24,
+    "total_positive": 23,
+    "total_negative": 1,
+    "review_score_desc": "Positive",
+    "sample": [
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 112,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "zero",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561198983095383/",
+        "text": "Love the Puzzles and good scare! The pricing for a good game like this is a steal!  Highly Recommend!"
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 66,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "jaboogled",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561198123418517/",
+        "text": "Had a great time playing this game, loved the puzzles and the very atmospheric horror aspect of it. Not a ton of jump scares which i love, story was emotional. it was very dark i will say, but added to the anxiety of being in a horror game. 8/10, i couldn't see much and it scared me more lol, I would highly recommend this game, I had a blast playing it!!"
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 24,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "ccity16",
+        "reviewer_profile_url": "https://steamcommunity.com/id/ccity16/",
+        "text": "A fun short experience with really neet puzzles and a few jumps scares that got me (:"
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 97,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "ShadeBabe",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561198782288580/",
+        "text": "Good game! It's different, and the story is good. Puzzles are not too difficult, so if I could solve them, you can too :D. Good jumpscares, they doesnt appear all the time, which is good. Good job for a first time developing a game!"
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 20,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "yarmak.photography",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561198656062975/",
+        "text": "Super great game! I enjoyed every puzzle, and I am not a big puzzle fan. I also don't like computer games, but I found this one very interesting and catchy, the storyline is super interesting and sad, I felt it as a woman on different level. Can't wait to see more from this developer!"
+      }
+    ]
+  }
+}

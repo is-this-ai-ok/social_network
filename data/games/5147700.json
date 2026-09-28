@@ -1,0 +1,122 @@
+{
+  "steam_id": 5147700,
+  "title": "Chill Drive Together",
+  "release_date": "Sep 17, 2026",
+  "developers": [
+    "cnsgames"
+  ],
+  "publishers": [
+    "cnsgames"
+  ],
+  "contact": {
+    "support_email": "cihansteamgames@gmail.com",
+    "support_url": null,
+    "website": null
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 99,
+    "final_price_usd_cents": 49,
+    "discount_percent": 51,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "An endless road, one or two drivers, and nothing waiting at the end of it. One key changes the world around the car — no loading screen. Sixteen cars, five environments. Nothing to unlock, nowhere to be.",
+    "about": "<h2 class=\"bb_tag\" ><strong>One road, nowhere to be</strong></h2><p class=\"bb_paragraph\" >Nothing here is timing you. The road keeps drawing itself in front of the car for as long as you feel like driving, and there is nothing waiting at the end of it. One or two drivers, one road — drive alone, or let one friend pull up beside you.</p><h2 class=\"bb_tag\" ><strong>Press E and you are somewhere else</strong></h2><p class=\"bb_paragraph\" >Tired of the pines? Press E. Look up and the mountain pass is already around you. No loading screen, no teleport: the land is rewritten from behind the car forward, and the asphalt under your wheels never shifts.</p><p class=\"bb_paragraph\" >Five environments: forest, fairy forest, meadow village, mountain pass, ancient valley. The choice is yours alone — your friend can stay in the trees while you drive the valley, and you are both still on the same road.</p><h2 class=\"bb_tag\" ><strong>Sixteen cars, and you can change your mind at ninety</strong></h2><p class=\"bb_paragraph\" >A roadster, coupes and sedans, an SUV, a pickup, a van, trucks and a bus. Pick one in the garage, or press O mid-straight and drive out of it in something else — the new car turns up at the speed the old one was doing. They do not all want the same road: the bus runs out of legs in the eighties, the coupe will see a hundred and sixty, but not at once. Every car starts at around sixty percent of what it has and the ceiling opens over the next minute of clean driving; brake hard and it closes back down. Cruise lock on X.</p><h2 class=\"bb_tag\" ><strong>Weather and the hours</strong></h2><p class=\"bb_paragraph\" >Set the hour and the weather yourself and the sky stays where you put it — or throw one switch and let the world keep its own time: dawn, noon, dusk and night inside fifteen minutes, weather arriving when it arrives. The night sky is its own, not a dimmed version of the day one. Rain that leans over in the wind, snow that holds your tyre tracks until it fills them back in, northern lights over the cold stretches, meteors, valleys that fill with fog until only the ridges are left. All of it baked into the world seed, so when your friend says look left they are pointing at the same aurora you are.</p><h2 class=\"bb_tag\" ><strong>The road, and what is on it</strong></h2><p class=\"bb_paragraph\" >Other cars drive properly: they ease off in the corners, hold a gap, and overtake when the far lane is clear. Run the road empty, or heavy enough that overtaking means waiting.</p><p class=\"bb_paragraph\" >Bridges and viaducts wherever the ground refuses to cooperate, passes that spiral up over themselves, a lighthouse on the horizon minutes before you reach it. Fuel stops and viewpoints too, because a road you cannot stop on is not really a road.</p><h2 class=\"bb_tag\" ><strong>Your music, or ours</strong></h2><p class=\"bb_paragraph\" >Ten tracks come with the game. After that the radio is yours: drop files into the music folder and they turn up on their own, or build playlists by hand — mp3, ogg, wav, aiff. Nothing is copied; your files stay where you put them.</p><h2 class=\"bb_tag\" ><strong>Driving together</strong></h2><p class=\"bb_paragraph\" >The convoy readout tells you how far ahead or behind your friend is along the road, and puts an arrow at the screen edge when they drop out of sight. Hand them your speed so you both settle on the same number, or call them over when they get lost. Horn on H.</p><p class=\"bb_paragraph\" >Voice chat is positional: they get louder as they pull alongside and thin out when they fall back. There is a text box if you would rather type. Lobbies can be public, friends-only or private, and if the host drops the drive does not end.</p><h2 class=\"bb_tag\" ><strong>Without stopping the car</strong></h2><p class=\"bb_paragraph\" >TAB opens the drive menu and the car keeps going while it is open — environment, time, weather, traffic, camera, the car itself. Type in a seed, or copy the world's code so someone else can drive the same one. Photo mode on F2, a gallery on F4 that uploads straight to Steam, and Auto Drive on F5, which takes the wheel and hides the interface until you touch anything.</p><h2 class=\"bb_tag\" ><strong>Nothing to unlock. Nowhere to be.</strong></h2><p class=\"bb_paragraph\" >Ten languages. Every control rebindable, keyboard and controller. Camera shake, speed lines and most of what sits on the screen are switches, in case you want the road quieter than we made it.</p>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5147700/c8251ee82610d41743314274e6c6c76a82017044/header.jpg?t=1789669004",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5147700/91749c8dd9ed5dcbb0928afc394cbe2eed5d6e5a/ss_91749c8dd9ed5dcbb0928afc394cbe2eed5d6e5a.1920x1080.jpg?t=1789669004",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5147700/252737d9e23e8c6546cbe9fd8525f11e52fcbf65/ss_252737d9e23e8c6546cbe9fd8525f11e52fcbf65.1920x1080.jpg?t=1789669004",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5147700/0da69c8c35deeb521c02227fe4000ee42171a0a4/ss_0da69c8c35deeb521c02227fe4000ee42171a0a4.1920x1080.jpg?t=1789669004",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5147700/8f2d63f26590ea1758145d12ec1b97e04233cdb6/ss_8f2d63f26590ea1758145d12ec1b97e04233cdb6.1920x1080.jpg?t=1789669004",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5147700/fa7c2431174d19f46f27d335fb74ff8a3338d011/ss_fa7c2431174d19f46f27d335fb74ff8a3338d011.1920x1080.jpg?t=1789669004",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5147700/c960c482a783cca5391df95626c8b7f40e37a435/ss_c960c482a783cca5391df95626c8b7f40e37a435.1920x1080.jpg?t=1789669004",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5147700/42459e52997744423636043c20b697403c6691fc/ss_42459e52997744423636043c20b697403c6691fc.1920x1080.jpg?t=1789669004",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5147700/3be9ea48b8de159220c60f1aa8592809da411eca/ss_3be9ea48b8de159220c60f1aa8592809da411eca.1920x1080.jpg?t=1789669004",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5147700/bdf1cda16ad5952ce991b1f71a67ba33ecadee55/ss_bdf1cda16ad5952ce991b1f71a67ba33ecadee55.1920x1080.jpg?t=1789669004",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5147700/57a61a9bce10fba2dbc6c0fa20ef52b615cb784e/ss_57a61a9bce10fba2dbc6c0fa20ef52b615cb784e.1920x1080.jpg?t=1789669004"
+    ],
+    "trailers": [
+      {
+        "name": "Trailer",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/5147700/323953731/0250dae21e50e6c31b6693a24d43eaf195304f93/1788110637/dash_h264.mpd?t=1788111992",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257412885/07fc21867ecde4a7c679701cee6acd4a398815f1/movie_600x337.jpg?t=1788111992"
+      }
+    ]
+  },
+  "genres": [
+    "Casual",
+    "Indie",
+    "Racing",
+    "Simulation"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+  },
+  "controller_support": null,
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [],
+    "notes": null
+  },
+  "required_age": 0,
+  "dlc_count": 0,
+  "reviews": {
+    "total_reviews": 6,
+    "total_positive": 6,
+    "total_negative": 0,
+    "review_score_desc": "6 user reviews",
+    "sample": [
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 122,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "󠁳⁧⁧ caspiansantara",
+        "reviewer_profile_url": "https://steamcommunity.com/id/caspiansantara/",
+        "text": "No finish line, no pressure, just an endless road and some good vibes. With 16 cars, changing scenery, and the option to cruise with a friend, it's a nice little escape from competitive racing. Sometimes the best destination is nowhere at all."
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 17,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "Smarteen",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561198318070518/",
+        "text": "VERY GOOD GAME."
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 99,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "Vaikuntha das",
+        "reviewer_profile_url": "https://steamcommunity.com/id/vaikuntha/",
+        "text": "An interesting idea.\nSuggestion: add an \"all time distance traveled stat\". Odometer."
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 15,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "Westle",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561198734525446/",
+        "text": "very chill game with friends"
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 9,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "EMREYİSİKTİM",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561199566888108/",
+        "text": "adhd calmer"
+      }
+    ]
+  }
+}

@@ -1,0 +1,132 @@
+{
+  "steam_id": 5166150,
+  "title": "Agents! Please?",
+  "release_date": "Sep 10, 2026",
+  "developers": [
+    "KIB Games"
+  ],
+  "publishers": [
+    "KIB Games"
+  ],
+  "contact": {
+    "support_email": "petro@kibgames.com",
+    "support_url": "https://kibgames.com/support",
+    "website": "https://kibgames.com/"
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 404,
+    "final_price_usd_cents": 323,
+    "discount_percent": 20,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "The AI writes all the code. Confidently. Wrong. You are the last human reviewer. Interrogate the swarm, run the code, catch the lie. Fix it, or ship it anyway. Next comes a problem, a recall, a funeral, or the end of the world. Plays fully on a controller, and the code is real when you want it.",
+    "about": "<p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5166150/extras/a05246c50830dca90b3b42437346fd31.poster.avif?t=1789606814\" width=1170 height=488 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5166150/extras/a05246c50830dca90b3b42437346fd31.webm?t=1789606814\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5166150/extras/a05246c50830dca90b3b42437346fd31.mp4?t=1789606814\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" >The agents write the code. The agents review the code. The agents approve the code. The company calls this velocity. You are the last human in the loop, and everything the swarm ships lands on your name. That can end with a complaint, a recall, a funeral, or the end of everything. Rent is due on the 1st. The queue is full. Every ticket swears it is fine, and some of them are lying. Approve, or reject? </p><h2 class=\"bb_tag\" >THE JOB</h2><p class=\"bb_paragraph\" >Each shift hands you a small crime scene. The agent that wrote the code swears it works, the reviewer bot approved it, and CI is green. And the thermostat still locks a family out of its heating at 2 a.m. Read the brief, read the diff, run the code on inputs you choose, and catch what the whole swarm missed.<span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5166150/extras/85eeaf8a2bf0002a05dbc762996749c3.poster.avif?t=1789606814\" width=1170 height=488 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5166150/extras/85eeaf8a2bf0002a05dbc762996749c3.webm?t=1789606814\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5166150/extras/85eeaf8a2bf0002a05dbc762996749c3.mp4?t=1789606814\" type=\"video/mp4\"></video></span></p><h2 class=\"bb_tag\" >THE SWARM</h2><p class=\"bb_paragraph\" >The witnesses testify in the ticket's channel. The coder, the approver, the cheerful CI bot, and Maya, the one other human left, who asks one good question and then goes quiet. Each has a tell. Learn who exaggerates, who covers, and who believes their own changelog. The tools tell the truth. The rest is testimony.<span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5166150/extras/4b3459541ba2697610652fabcb98a260.poster.avif?t=1789606814\" width=1170 height=488 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5166150/extras/4b3459541ba2697610652fabcb98a260.webm?t=1789606814\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5166150/extras/4b3459541ba2697610652fabcb98a260.mp4?t=1789606814\" type=\"video/mp4\"></video></span></p><h2 class=\"bb_tag\" >PLAY IT YOUR WAY</h2><p class=\"bb_paragraph\" >The whole game plays on a controller. Re-prompt the AI and watch it try again, or spot the suspect line and pick a fix. When you want the keyboard, take it. The language is real and the interpreter runs it. The judge scores behavior, so any fix that works counts.</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5166150/extras/a7bd5533c803ab78de799864e780ee50.poster.avif?t=1789606814\" width=1170 height=488 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5166150/extras/a7bd5533c803ab78de799864e780ee50.webm?t=1789606814\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5166150/extras/a7bd5533c803ab78de799864e780ee50.mp4?t=1789606814\" type=\"video/mp4\"></video></span></p><h2 class=\"bb_tag\" >SHIP IT ANYWAY</h2><p class=\"bb_paragraph\" >Some code fails QA. The dangerous code passes. One day you will ship a function that does exactly what was ordered, and three tickets later you will understand what you built. You will find a field name you wish you had skipped, and a route that only goes one way. The company pays a discretion bonus for not asking, the bonus is real money, and rent is real rent. The ending reads back a ledger of what you knew and when you knew it, line by line. It starts with a red deploy button. Where it ends is up to you.</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5166150/extras/ffebd5a489999db9760cab4c272cdb14.poster.avif?t=1789606814\" width=1170 height=488 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5166150/extras/ffebd5a489999db9760cab4c272cdb14.webm?t=1789606814\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5166150/extras/ffebd5a489999db9760cab4c272cdb14.mp4?t=1789606814\" type=\"video/mp4\"></video></span></p><h2 class=\"bb_tag\" >THE GIG BOARD</h2><p class=\"bb_paragraph\" >Between shifts you can freelance. The gig board deals daily contracts with freshly minted bugs, the clients skipped QA, and the postmortem goes public under your name.<span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5166150/extras/53084af6960d6886117a9091fe169dc8.poster.avif?t=1789606814\" width=1170 height=488 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5166150/extras/53084af6960d6886117a9091fe169dc8.webm?t=1789606814\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5166150/extras/53084af6960d6886117a9091fe169dc8.mp4?t=1789606814\" type=\"video/mp4\"></video></span></p><h2 class=\"bb_tag\" >WHAT IS IN THE BOX</h2><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" >a real language you can read, run, and rewrite</p></li><li><p class=\"bb_paragraph\" >full controller play, keyboard optional</p></li><li><p class=\"bb_paragraph\" >a cast of AI coworkers with learnable tells</p></li><li><p class=\"bb_paragraph\" >a behavioral judge that accepts any fix that works</p></li><li><p class=\"bb_paragraph\" >a career arc that escalates from &quot;make the deploy button red&quot; to tickets you will carry, with more departments on the way</p></li><li><p class=\"bb_paragraph\" >an endless gig board with daily seeds</p></li><li><p class=\"bb_paragraph\" >a moral ledger with a long memory</p></li><li><p class=\"bb_paragraph\" >every AI line in the game was really machine-written, then human-reviewed. The irony is load-bearing.</p></li><li><p class=\"bb_paragraph\" >price not found ($4.04)</p></li></ul><h2 class=\"bb_tag\" >THE LANGUAGE</h2><p class=\"bb_paragraph\" >A small Python-like language, run by a first-party interpreter, deterministic to the byte. Functions, loops, dicts, tuples, sets, comprehensions, f-strings, exceptions, imports, keyword arguments, chained comparisons, bitwise operators, hex literals. Type hints are parsed and ignored, like everywhere else. Nobody has asked for goto. Infinite loops die by step budget. There are no classes. The company says you will not need them.</p>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5166150/3df1028e4bdfa5159a019d96150819e920b7e650/header.jpg?t=1789606814",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5166150/c38a2267718dc30ceb26d89f559d518a82adac02/ss_c38a2267718dc30ceb26d89f559d518a82adac02.1920x1080.jpg?t=1789606814",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5166150/d8c8147a76dfbb013c2a6d83e829d42b83124b86/ss_d8c8147a76dfbb013c2a6d83e829d42b83124b86.1920x1080.jpg?t=1789606814",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5166150/13e22e245b60a7d17681f0fc34f43011b5bfc632/ss_13e22e245b60a7d17681f0fc34f43011b5bfc632.1920x1080.jpg?t=1789606814",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5166150/a8f64073712e2eb7583a686aa9c68c478175ff4b/ss_a8f64073712e2eb7583a686aa9c68c478175ff4b.1920x1080.jpg?t=1789606814",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5166150/2d44d08ff0173b9dec7609d090d01950e33d7dfa/ss_2d44d08ff0173b9dec7609d090d01950e33d7dfa.1920x1080.jpg?t=1789606814",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5166150/54347386efa207e3d1b45314aa5824354d4c06e9/ss_54347386efa207e3d1b45314aa5824354d4c06e9.1920x1080.jpg?t=1789606814",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5166150/eee93ab0eba7b603eeac69adbf36aa785d7b46bf/ss_eee93ab0eba7b603eeac69adbf36aa785d7b46bf.1920x1080.jpg?t=1789606814",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5166150/b726949c3293efa3674aa112db5b2a7691f30286/ss_b726949c3293efa3674aa112db5b2a7691f30286.1920x1080.jpg?t=1789606814",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5166150/dd0d8a33d55d89335fc52200d3221a766bc22e62/ss_dd0d8a33d55d89335fc52200d3221a766bc22e62.1920x1080.jpg?t=1789606814",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5166150/a3679e26674a3166cf9ee48619a80de85bf931ed/ss_a3679e26674a3166cf9ee48619a80de85bf931ed.1920x1080.jpg?t=1789606814",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5166150/2161bd1c22101f437ee8b011e79a0e3b70200018/ss_2161bd1c22101f437ee8b011e79a0e3b70200018.1920x1080.jpg?t=1789606814",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5166150/1136ba9caab60643503da50558821ef7e26e83db/ss_1136ba9caab60643503da50558821ef7e26e83db.1920x1080.jpg?t=1789606814",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5166150/37526576a46511fe323e4fcfd10d14d84501b79e/ss_37526576a46511fe323e4fcfd10d14d84501b79e.1920x1080.jpg?t=1789606814",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5166150/0aea5377937b672e56954b641999083ce90b14ec/ss_0aea5377937b672e56954b641999083ce90b14ec.1920x1080.jpg?t=1789606814",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5166150/733d3853e6d17be08eae61233e67423471ebdad5/ss_733d3853e6d17be08eae61233e67423471ebdad5.1920x1080.jpg?t=1789606814",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5166150/11fe03df2c6e6912e8f6802fcfdf330b5361251a/ss_11fe03df2c6e6912e8f6802fcfdf330b5361251a.1920x1080.jpg?t=1789606814",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5166150/b4f4e27f8090b61ff09c688b2e1405f76469a741/ss_b4f4e27f8090b61ff09c688b2e1405f76469a741.1920x1080.jpg?t=1789606814",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5166150/2d176d6cf3b28560911fc62f21d2a7c02a2cde56/ss_2d176d6cf3b28560911fc62f21d2a7c02a2cde56.1920x1080.jpg?t=1789606814",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5166150/bd23572cd6781deda4e5a96d06a77cb901e87a96/ss_bd23572cd6781deda4e5a96d06a77cb901e87a96.1920x1080.jpg?t=1789606814"
+    ],
+    "trailers": [
+      {
+        "name": "Agents! Please? Gameplay Trailer",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/5166150/456329154/d644a54c7eb462a97b8019430f988f2be9553a03/1788913900/dash_h264.mpd?t=1788915677",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257411927/5036f81dcd48a23835de98ceeced690c38978461/movie_600x337.jpg?t=1788915677"
+      }
+    ]
+  },
+  "genres": [
+    "Casual",
+    "Indie",
+    "Simulation"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": true
+  },
+  "controller_support": null,
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [
+      5
+    ],
+    "notes": "Dark humor around workplace complicity and implied real-world harm, conveyed through text and data, never\r\ndepicted."
+  },
+  "required_age": 0,
+  "dlc_count": 1,
+  "reviews": {
+    "total_reviews": 9,
+    "total_positive": 9,
+    "total_negative": 0,
+    "review_score_desc": "9 user reviews",
+    "sample": [
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 127,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "Olhaya",
+        "reviewer_profile_url": "https://steamcommunity.com/id/olhayakovyshyn/",
+        "text": "Very weird programmer puzzle, but I like it! I thought it would be about vibecoding and giving tasks to my agents swarm. In reality it looks like they giving job to me. I am very beginner, so it was a bit hard, but then my brain switched and I can even fix the code lol!\nP.S. It was very interesting experience, hope in next update will be more education/tutorial!"
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 93,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "Space Kitty",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561198076500995/",
+        "text": "I become a vibe coder without being a vibe coder"
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 11,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "Kobescies",
+        "reviewer_profile_url": "https://steamcommunity.com/id/kobescies/",
+        "text": "I like the feeling of this game, it has a similar vibe to Papers Please. Agents Please is task-based and rewarding, but it might be a learning curve or difficult for players who have never coded before- I think more guidance or clearer/simpler wording would remedy that curve"
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 64,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "Voldana",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561198789716579/",
+        "text": "The game is very well designed in terms of the interface and the experience player goes through which feels similar and relatable to most programmers.\r\nThe story also shows promise by showing how your actions have affected the game world. \r\nThe coding tasks adapt themselves based on your performance which is also pretty cool."
+      },
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 116,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "almonds",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561198268562615/",
+        "text": "Novel and fun concept. Very satisfying to navigate and control, but the UI and objectives are a bit unclear, could use some better pacing for introducing mechanics. Overall had a good time, would like to see it grow"
+      }
+    ]
+  }
+}

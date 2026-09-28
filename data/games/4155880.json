@@ -1,0 +1,84 @@
+{
+  "steam_id": 4155880,
+  "title": "Lucky Break",
+  "release_date": "Sep 21, 2026",
+  "developers": [
+    "Ian Durra"
+  ],
+  "publishers": [
+    "Ian Durra"
+  ],
+  "contact": {
+    "support_email": "hello@iandurra.com",
+    "support_url": "https://iandurra.com/lucky-break",
+    "website": null
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 499,
+    "final_price_usd_cents": 424,
+    "discount_percent": 15,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "In this roguelike deckbuilder you’re an addict. Deep in debt to the mob, a little drunk, and out of time. Just one more spin, and then you'll quit.",
+    "about": "<p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4155880/extras/fd81877b90a83a79dfe7eca1ca19d4af.poster.avif?t=1790043290\" width=1170 height=658 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4155880/extras/fd81877b90a83a79dfe7eca1ca19d4af.webm?t=1790043290\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4155880/extras/fd81877b90a83a79dfe7eca1ca19d4af.mp4?t=1790043290\" type=\"video/mp4\"></video></span></p><h2 class=\"bb_tag\" >Just one more spin on a money machine!</h2><p class=\"bb_paragraph\" > Lucky Break is a roguelike deckbuilder that combines addiction, horror, and gambling! Play the slot machine, win big, buy a drink, and keep yourself safe from sadistic mobsters.</p><p class=\"bb_paragraph\" >The game is set in a dive bar. You play as an addict, who must pay off their gambling debts by playing a cursed slot machine. Fail to pay off your debts, and you might lose your fingers!</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4155880/extras/bd0c254a7cb45a714cdb81d6c2ce91ed.poster.avif?t=1790043290\" width=1170 height=658 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4155880/extras/bd0c254a7cb45a714cdb81d6c2ce91ed.webm?t=1790043290\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4155880/extras/bd0c254a7cb45a714cdb81d6c2ce91ed.mp4?t=1790043290\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" > </p><h2 class=\"bb_tag\" >Gameplay Features:</h2><p class=\"bb_paragraph\" >Talk to the scary mobsters</p><p class=\"bb_paragraph\" >Spin the slot machine</p><p class=\"bb_paragraph\" >Jackpots! Jackpots! Jackpots!</p><p class=\"bb_paragraph\" >Choose symbols after every spin</p><p class=\"bb_paragraph\" >Purchase drinks to stack the odds</p><p class=\"bb_paragraph\" >Survive to see the multiple endings</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4155880/extras/9201f020509803b5db95d2be3da6e581.poster.avif?t=1790043290\" width=1170 height=658 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4155880/extras/9201f020509803b5db95d2be3da6e581.webm?t=1790043290\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4155880/extras/9201f020509803b5db95d2be3da6e581.mp4?t=1790043290\" type=\"video/mp4\"></video></span><br> </p>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4155880/e82b4a9a52467b5b8c0d225a189e698eba8621f2/header.jpg?t=1790043290",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4155880/d551f8ad35c747f0ca3bbb983b8674511218d89d/ss_d551f8ad35c747f0ca3bbb983b8674511218d89d.1920x1080.jpg?t=1790043290",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4155880/dd26ebcc15765d0d4001d7be547c443ecf4d8152/ss_dd26ebcc15765d0d4001d7be547c443ecf4d8152.1920x1080.jpg?t=1790043290",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4155880/2c3356a1697ed3388c2946f5a6634f7d377c46ff/ss_2c3356a1697ed3388c2946f5a6634f7d377c46ff.1920x1080.jpg?t=1790043290",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4155880/6299900c03592d9d5d29db65d10731b478fb2fb3/ss_6299900c03592d9d5d29db65d10731b478fb2fb3.1920x1080.jpg?t=1790043290",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4155880/b326f5e55f66b8b2dde91dc6690f13aa3b56dc8d/ss_b326f5e55f66b8b2dde91dc6690f13aa3b56dc8d.1920x1080.jpg?t=1790043290",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4155880/4ab8c60437114bc40f4cbb70e0e3af3f9fdabd9e/ss_4ab8c60437114bc40f4cbb70e0e3af3f9fdabd9e.1920x1080.jpg?t=1790043290",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4155880/555f8642162c0dbeda29d9620a377b7f238f8a5c/ss_555f8642162c0dbeda29d9620a377b7f238f8a5c.1920x1080.jpg?t=1790043290"
+    ],
+    "trailers": [
+      {
+        "name": "Lucky Break Trailer",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/4155880/739908534/4da30d2a71b7e804ab5a30351c47ce6c9921bfab/1777411435/dash_h264.mpd?t=1777582246",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257328438/dd0bcc06061d7c93f43e613032560d58df7443fa/movie_600x337.jpg?t=1777582246"
+      }
+    ]
+  },
+  "genres": [
+    "Indie",
+    "Simulation",
+    "Strategy"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+  },
+  "controller_support": "full",
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [
+      5
+    ],
+    "notes": "Depictions of violence, and consumption of alcohol, tobacco, and drugs."
+  },
+  "required_age": 0,
+  "dlc_count": 1,
+  "reviews": {
+    "total_reviews": 1,
+    "total_positive": 1,
+    "total_negative": 0,
+    "review_score_desc": "1 user reviews",
+    "sample": [
+      {
+        "voted_up": true,
+        "playtime_at_review_minutes": 66,
+        "written_during_early_access": false,
+        "primarily_steam_deck": false,
+        "reviewer_personaname": "gabby.d.trujillo",
+        "reviewer_profile_url": "https://steamcommunity.com/profiles/76561199334192073/",
+        "text": "Enjoying it so far. I'm still trying to figure out how all of the symbol interact and which ones might be a little over powered. The art is cool and different. Love to see something looking handmade"
+      }
+    ]
+  }
+}

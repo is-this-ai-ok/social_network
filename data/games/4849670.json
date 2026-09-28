@@ -1,0 +1,90 @@
+{
+  "steam_id": 4849670,
+  "title": "Dark Avos",
+  "release_date": "Sep 12, 2026",
+  "developers": [
+    "V1S"
+  ],
+  "publishers": [
+    "V1S"
+  ],
+  "contact": {
+    "support_email": "vladoneass@gmail.com",
+    "support_url": null,
+    "website": null
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 499,
+    "final_price_usd_cents": 499,
+    "discount_percent": 0,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "You are the guild master, gathering random adventurers! Each expedition of your party will be unique. Collect resources, develop your camp, and improve your party. Become the most powerful guild in this dark world!",
+    "about": "<p class=\"bb_paragraph\" style=\"text-align: center\"><strong>Manage and develop a guild of adventurers, sending them on quests to increase your reputation among other guilds in this dark world. A dark fantasy game featuring isometric and 2D pixel art graphics.</strong> <br><br>Each new campaign is a unique adventure, where you'll need to choose new tactics and a new development path not only for your party, but also for each individual hero. <br><br><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4849670/extras/7b4d88ca183e84f6ac2bf54c88135bad.poster.avif?t=1789205692\" width=1170 height=658 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4849670/extras/7b4d88ca183e84f6ac2bf54c88135bad.webm?t=1789205692\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4849670/extras/7b4d88ca183e84f6ac2bf54c88135bad.mp4?t=1789205692\" type=\"video/mp4\"></video></span><strong>Develop your own guild!</strong> <br>Collect materials to improve your guild and your party. <br><br><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4849670/extras/7c8977de3b18927acf67afe32be5dfb7.poster.avif?t=1789205692\" width=1170 height=658 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4849670/extras/7c8977de3b18927acf67afe32be5dfb7.webm?t=1789205692\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4849670/extras/7c8977de3b18927acf67afe32be5dfb7.mp4?t=1789205692\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" style=\"text-align: center\"></p><p class=\"bb_paragraph\" style=\"text-align: center\"><strong>Find adventurers!</strong> </p><p class=\"bb_paragraph\" style=\"text-align: center\">Assemble parties of random heroes with their own unique traits. If your party is defeated, assemble a new one.<br><br><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4849670/extras/d32f167b2355b2f160b72f7fb7864332.poster.avif?t=1789205692\" width=1170 height=658 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4849670/extras/d32f167b2355b2f160b72f7fb7864332.webm?t=1789205692\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4849670/extras/d32f167b2355b2f160b72f7fb7864332.mp4?t=1789205692\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" style=\"text-align: center\"></p><p class=\"bb_paragraph\" style=\"text-align: center\"><strong>Complete guild missions!</strong> </p><p class=\"bb_paragraph\" style=\"text-align: center\">Explore generated locations, gather resources, inspect objects, defeat enemies, and level up your squad for more challenging missions! <br><br><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4849670/extras/d87c69ff6a0aa6f7eec32fd806cb8aad.poster.avif?t=1789205692\" width=1170 height=658 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4849670/extras/d87c69ff6a0aa6f7eec32fd806cb8aad.webm?t=1789205692\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4849670/extras/d87c69ff6a0aa6f7eec32fd806cb8aad.mp4?t=1789205692\" type=\"video/mp4\"></video></span><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4849670/extras/240d61005f5d97833bcf57768e152ea4.poster.avif?t=1789205692\" width=1170 height=658 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4849670/extras/240d61005f5d97833bcf57768e152ea4.webm?t=1789205692\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4849670/extras/240d61005f5d97833bcf57768e152ea4.mp4?t=1789205692\" type=\"video/mp4\"></video></span><strong>New mission – new location!</strong> </p><p class=\"bb_paragraph\" style=\"text-align: center\">Each location has its own unique objects and enemies, and each location will require a different approach to keep your squad entertained! <br><br>And remember, exploration supplies are limited. Plan your route to ensure your squad makes it out alive.</p>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4849670/17d01e5ef0d50fe2dade61598a381e489679e1d2/header.jpg?t=1789205692",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4849670/7127602ed9fca6ec1ee4d39fd908f3fffc0ea74d/ss_7127602ed9fca6ec1ee4d39fd908f3fffc0ea74d.1920x1080.jpg?t=1789205692",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4849670/7fc001cbc491bb78b339de3f93a85bd0924f0208/ss_7fc001cbc491bb78b339de3f93a85bd0924f0208.1920x1080.jpg?t=1789205692",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4849670/d75b3c33207e13f2734556dba9629f1e936121a8/ss_d75b3c33207e13f2734556dba9629f1e936121a8.1920x1080.jpg?t=1789205692",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4849670/778e35f1b21b2c1e03cac8742d2075aa0ce1b01c/ss_778e35f1b21b2c1e03cac8742d2075aa0ce1b01c.1920x1080.jpg?t=1789205692",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4849670/7e70a16fef4f9a69afc620f2e770e6c476a88b64/ss_7e70a16fef4f9a69afc620f2e770e6c476a88b64.1920x1080.jpg?t=1789205692",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4849670/a91bdcf7de533507021644052fda0d0e4e4ad73f/ss_a91bdcf7de533507021644052fda0d0e4e4ad73f.1920x1080.jpg?t=1789205692",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4849670/8fa1a116c45eabea93d09d35203e95f8347755aa/ss_8fa1a116c45eabea93d09d35203e95f8347755aa.1920x1080.jpg?t=1789205692",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4849670/22c313549ef8afe94224575f45cf4e4c389dafbd/ss_22c313549ef8afe94224575f45cf4e4c389dafbd.1920x1080.jpg?t=1789205692",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4849670/902d053a70f202ba1f56aa232ab3886a21e538bb/ss_902d053a70f202ba1f56aa232ab3886a21e538bb.1920x1080.jpg?t=1789205692",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4849670/5bf7440a3a3fad2b4d4a93eb4509486fbb95b876/ss_5bf7440a3a3fad2b4d4a93eb4509486fbb95b876.1920x1080.jpg?t=1789205692",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4849670/06f4607b1088c4c8a236f83f320f7a885ff75683/ss_06f4607b1088c4c8a236f83f320f7a885ff75683.1920x1080.jpg?t=1789205692",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4849670/fd1a6023ad6e42260a74b53402cc79dd10ecd791/ss_fd1a6023ad6e42260a74b53402cc79dd10ecd791.1920x1080.jpg?t=1789205692",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4849670/adaacca98015e73dc5e6d08713489a1165fac238/ss_adaacca98015e73dc5e6d08713489a1165fac238.1920x1080.jpg?t=1789205692",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4849670/f5557f54f67ce07d7a0b2bd86fcd4f51741a8e79/ss_f5557f54f67ce07d7a0b2bd86fcd4f51741a8e79.1920x1080.jpg?t=1789205692",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4849670/9cd317fb059447f707ebdb636553a507321c1391/ss_9cd317fb059447f707ebdb636553a507321c1391.1920x1080.jpg?t=1789205692",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4849670/d255b7e3f703901ee33f959a6278eea52dfd02d0/ss_d255b7e3f703901ee33f959a6278eea52dfd02d0.1920x1080.jpg?t=1789205692",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4849670/12d4cf62453a2995ad3d8bd76c6cdefa64a7fe59/ss_12d4cf62453a2995ad3d8bd76c6cdefa64a7fe59.1920x1080.jpg?t=1789205692",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4849670/e71004382abd3e4bd5c9a494d7a16f5fef483d86/ss_e71004382abd3e4bd5c9a494d7a16f5fef483d86.1920x1080.jpg?t=1789205692",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4849670/1114aebb5735080e0151c501df2434b8ffe40c83/ss_1114aebb5735080e0151c501df2434b8ffe40c83.1920x1080.jpg?t=1789205692",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4849670/fddda27b962418f9b79cbc8d88e5cdc7a0a064a3/ss_fddda27b962418f9b79cbc8d88e5cdc7a0a064a3.1920x1080.jpg?t=1789205692",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4849670/507bb15a1a1ebb3c40e1fcdac1a4418fbf15e239/ss_507bb15a1a1ebb3c40e1fcdac1a4418fbf15e239.1920x1080.jpg?t=1789205692",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4849670/2a0e336d941d1b9ae02318a4b0b70367baeb71a5/ss_2a0e336d941d1b9ae02318a4b0b70367baeb71a5.1920x1080.jpg?t=1789205692"
+    ],
+    "trailers": [
+      {
+        "name": "Dark Avos Trailer",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/4849670/520101481/b73378f6f0a2f63ae51b268be6ca82ed9d76d13b/1789202295/dash_h264.mpd?t=1789202863",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257423277/a8d409097159e7a263ca2c748c61becb27909f7e/movie_600x337.jpg?t=1789202863"
+      },
+      {
+        "name": "Dark Avos Teaser",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/4849670/1369466011/45b136126671e4d0c1adf30d39ff67fe4c8bb92b/1782715069/dash_h264.mpd?t=1782715343",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257367448/34744af425375f8f264dc85cc3ce3f5885cee824/movie_600x337.jpg?t=1782715343"
+      }
+    ]
+  },
+  "genres": [
+    "Strategy"
+  ],
+  "tags": {},
+  "platforms": {
+    "windows": true,
+    "mac": false,
+    "linux": false
+  },
+  "controller_support": null,
+  "metacritic": null,
+  "content_descriptors": {
+    "ids": [],
+    "notes": null
+  },
+  "required_age": 0,
+  "dlc_count": 1,
+  "reviews": {
+    "total_reviews": 0,
+    "total_positive": 0,
+    "total_negative": 0,
+    "review_score_desc": "No user reviews",
+    "sample": []
+  }
+}
