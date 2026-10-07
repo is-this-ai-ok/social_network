@@ -23,7 +23,7 @@ Finding and vetting candidates comes first — see [SOURCING.md](SOURCING.md).
 
 1. **The game** — its appid. `data/details/<appid>.json` already exists (title, price, artwork incl. trailer + header image URLs). If not: `python3 src/get_details.py <appid>` (reads `data/reviews/<appid>.json`, from `src/get_reviews.py`).
 2. **The voice memo** — a Voice Memos `.m4a`. Paths under `~/Library/Containers/com.apple.VoiceMemos/.../tmp/` are share-sheet temp copies that vanish within minutes: run `prep_voice.py` on it **immediately**, before anything else. If it's gone, ask them to Share → Save to Files and give you that path.
-3. **The script they meant to say** — the embedded transcript mishears a lot ("5000 mustard games" = "$5 a month for games"); the script is what you place cues against. Save it to the folder's `script.md`. Three beats: HOOK "You've got $5 a month for games. And this fiver just dropped." → GAME pitch (any length) → ACTION "Go to Steam. Search '<name>.' Wishlist it, cart it, and for $X buy it."
+3. **The script they meant to say** — the embedded transcript mishears a lot ("5000 mustard games" = "$5 a month for games"); the script is what you place cues against. Save it to the folder's `script.md`. Three beats: HOOK "You've got $5 a month for games. And this fiver just dropped." → GAME pitch (any length) → ACTION "Go to Steam. Search '<name>.' Wishlist it, cart it, and for $X buy it." ($X is the full price, never a sale price)
 4. Optionally, where in the trailer the clip should start. Otherwise pick it yourself (step 4).
 
 ## Workflow
@@ -46,14 +46,15 @@ python3 src/fetch_assets.py <appid>      # --trailer N for another trailer, --fo
 ```bash
 python3 src/new_video.py <appid>
 ```
-Copies the template in, writes `game.js` with id, prices and discount from details, and a `script.md` stub if there's no script yet. Fill in the rest of `game.js`:
+Copies the template in, writes `game.js` with id and the full price from details (always full price, `discount: 0`; sales come and go), and a `script.md` stub if there's no script yet. Fill in the rest of `game.js`:
 
 | field | what |
 |---|---|
 | `name` | the short name said in the voiceover and typed into search (`"Brazilian Drug Dealer Before 4"`, not the 150-char Steam title) |
-| `titleLines` | trailer top bar, 1–2 lines, ≤21 chars each, UPPERCASE. 5×7 bitmap font: `A–Z 0–9 space $ . , ' " : / - ! ? >` only — anything else renders as `?` |
+| `titleLines` | trailer top bar, 1–2 lines, UPPERCASE, ~21 chars each (longer lines shrink to fit). Drawn in bold sans, not the 5×7 font, so any character works |
 | `storeLines` | Steam-style title for store/suggestion/cart, 1–2 lines, normal case |
 | `clipStart` | trailer.mp4 second the clip starts at |
+| `captions` | the GAME pitch as text under the trailer: `[[second, "LINE 1\|LINE 2"], …]`, each chunk at its first word (voiceover clock) and up until the next; 1–3 lines of ~21 chars, bold sans like `titleLines`. Spell it from the script, time it from the transcript |
 | `cues.*` | seconds on the trimmed voiceover (below) |
 
 **4. Cues and clip.** Map the script onto the transcript words, then land each cue:
@@ -72,13 +73,13 @@ Use `pauses` for the two scene cuts (exact); words are only a rough map. The tra
 ffmpeg -v error -i videos/<folder>/trailer.mp4 -vf "fps=1/2,scale=320:-1,tile=6x5" -frames:v 1 /tmp/trailer_sheet.png   # one frame / 2s
 ```
 
-**5. Preview.** `node src/snap.js videos/<folder>` → `/tmp/snap/<folder>/sheet.png` (every click-state; reports page errors) — check it yourself first. Then have the creator open `videos/<folder>/index.html` in a browser and press **p**: it plays from the top with the voiceover, every scene/step on its cue (clicks/arrows take over manually). Adjust `game.js` cues from their feedback ("the wishlist click is late by half a second").
+**5. Preview.** `node src/snap.js videos/<folder>` → `/tmp/snap/<folder>/sheet.png` (every click-state; reports page errors) — check it yourself first. Then have the creator open `videos/<folder>/index.html` in Chrome (Safari blocks the `../../assets/` images from a local file) and press **p**: it plays from the top with the voiceover, every scene/step on its cue (clicks/arrows take over manually). Adjust `game.js` cues from their feedback ("the wishlist click is late by half a second").
 
 **6. Render — only after the creator approves the preview.** Ask first; don't render unprompted.
 ```bash
 node src/render_mov.js videos/<folder>        # → videos/<folder>/<appid>.mov
 ```
-1080×1920 30fps ProRes 422 + PCM stereo: frames stepped exactly in headless Chrome (trailer seeked per frame), SFX bounced offline from the page itself, mixed with the voiceover and the trailer's audio (deck volume 0.3) through a -1 dBFS limiter. ~3 min and ~160 MB for a 27s video. It refuses to run with TODO/null left in `game.js`, cues out of order, or a clip past the trailer's end. Spot-check a few frames afterwards (`ffmpeg -ss <t> -i … -frames:v 1 x.png`). A second argument writes elsewhere; the default overwrites the folder's `<appid>.mov`.
+1080×1920 30fps ProRes 422 + PCM stereo: frames stepped exactly in headless Chrome (trailer seeked per frame), SFX bounced offline from the page itself, mixed with the voiceover and the trailer's audio (deck volume 0.1) through a -1 dBFS limiter. ~3 min and ~160 MB for a 27s video. It refuses to run with TODO/null left in `game.js`, cues out of order, or a clip past the trailer's end. Spot-check a few frames afterwards (`ffmpeg -ss <t> -i … -frames:v 1 x.png`). A second argument writes elsewhere; the default overwrites the folder's `<appid>.mov`.
 
 ## Changing the look
 

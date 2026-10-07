@@ -24,6 +24,7 @@ A rule for every format: its sound effects never change from video to video, bec
   - The creator previews the deck in a browser (press **p**) before anything is rendered.
   - Render only after the creator approves the preview.
   - The 1-bit classic-Mac look is the series style.
+  - Decks and voiceovers always use the full price, never a sale price; discounts come and go.
   - `verdict` / `featured_date` in `data/ledger.csv` are the creator's to fill in. Check the ledger before featuring a game, to avoid repeats.
 
 ## Repo layout

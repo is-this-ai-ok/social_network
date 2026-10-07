@@ -1,6 +1,9 @@
 # Rendered video output (too large for git; produced by src/render_mov.js)
 *.mov
 
+# Steam trailers (re-downloadable with src/fetch_assets.py)
+videos/*/trailer.mp4
+
 # macOS
 .DS_Store
 

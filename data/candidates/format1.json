@@ -1,5 +1,1235 @@
 [
   {
+    "steam_id": 5282150,
+    "title": "再刷一把：远征",
+    "release_date": "Oct 6, 2026",
+    "full_price_usd": 1.99,
+    "current_price_usd": 1.39,
+    "discount_percent": 30,
+    "review_count": 17,
+    "review_score_desc": "Mostly Positive"
+  },
+  {
+    "steam_id": 5208470,
+    "title": "Miniciv",
+    "release_date": "Oct 6, 2026",
+    "full_price_usd": 2.55,
+    "current_price_usd": 1.53,
+    "discount_percent": 40,
+    "review_count": null,
+    "review_score_desc": null
+  },
+  {
+    "steam_id": 4778840,
+    "title": "The Clown's Forest: Shadows of Blood",
+    "release_date": "Oct 6, 2026",
+    "full_price_usd": 1.99,
+    "current_price_usd": 1.99,
+    "discount_percent": 0,
+    "review_count": null,
+    "review_score_desc": null
+  },
+  {
+    "steam_id": 4675610,
+    "title": "Missing Link",
+    "release_date": "Oct 6, 2026",
+    "full_price_usd": 4.99,
+    "current_price_usd": 4.99,
+    "discount_percent": 0,
+    "review_count": null,
+    "review_score_desc": null
+  },
+  {
+    "steam_id": 4025930,
+    "title": "Tower Craft",
+    "release_date": "Oct 6, 2026",
+    "full_price_usd": 4.99,
+    "current_price_usd": 3.99,
+    "discount_percent": 20,
+    "review_count": null,
+    "review_score_desc": null
+  },
+  {
+    "steam_id": 3451820,
+    "title": "Plates of Peril",
+    "release_date": "Oct 6, 2026",
+    "full_price_usd": 4.99,
+    "current_price_usd": 4.99,
+    "discount_percent": 0,
+    "review_count": null,
+    "review_score_desc": null
+  },
+  {
+    "steam_id": 3583470,
+    "title": "Prison Escape io",
+    "release_date": "Oct 6, 2026",
+    "full_price_usd": 4.99,
+    "current_price_usd": 2.99,
+    "discount_percent": 40,
+    "review_count": null,
+    "review_score_desc": null
+  },
+  {
+    "steam_id": 5235730,
+    "title": "Don't Click",
+    "release_date": "Oct 6, 2026",
+    "full_price_usd": 5.0,
+    "current_price_usd": 4.5,
+    "discount_percent": 10,
+    "review_count": null,
+    "review_score_desc": null
+  },
+  {
+    "steam_id": 5087060,
+    "title": "Gravebound Rising",
+    "release_date": "Oct 6, 2026",
+    "full_price_usd": 4.99,
+    "current_price_usd": 3.99,
+    "discount_percent": 20,
+    "review_count": null,
+    "review_score_desc": null
+  },
+  {
+    "steam_id": 5269790,
+    "title": "Flappy Wings Multiplayer",
+    "release_date": "Oct 6, 2026",
+    "full_price_usd": 0.99,
+    "current_price_usd": 0.59,
+    "discount_percent": 40,
+    "review_count": null,
+    "review_score_desc": null
+  },
+  {
+    "steam_id": 5018780,
+    "title": "Artifact Extract",
+    "release_date": "Oct 6, 2026",
+    "full_price_usd": 4.99,
+    "current_price_usd": 3.74,
+    "discount_percent": 25,
+    "review_count": null,
+    "review_score_desc": null
+  },
+  {
+    "steam_id": 5260480,
+    "title": "BORK",
+    "release_date": "Oct 6, 2026",
+    "full_price_usd": 2.99,
+    "current_price_usd": 2.39,
+    "discount_percent": 20,
+    "review_count": null,
+    "review_score_desc": null
+  },
+  {
+    "steam_id": 4197500,
+    "title": "Pinball Chemist",
+    "release_date": "Oct 6, 2026",
+    "full_price_usd": 4.99,
+    "current_price_usd": 4.49,
+    "discount_percent": 10,
+    "review_count": null,
+    "review_score_desc": null
+  },
+  {
+    "steam_id": 2097640,
+    "title": "STAtIC",
+    "release_date": "Oct 6, 2026",
+    "full_price_usd": 1.7,
+    "current_price_usd": 1.7,
+    "discount_percent": 0,
+    "review_count": null,
+    "review_score_desc": null
+  },
+  {
+    "steam_id": 5283410,
+    "title": "PATH IT",
+    "release_date": "Oct 6, 2026",
+    "full_price_usd": 4.99,
+    "current_price_usd": 3.99,
+    "discount_percent": 20,
+    "review_count": null,
+    "review_score_desc": null
+  },
+  {
+    "steam_id": 5284980,
+    "title": "AeroBloom",
+    "release_date": "Oct 6, 2026",
+    "full_price_usd": 3.99,
+    "current_price_usd": 2.79,
+    "discount_percent": 30,
+    "review_count": null,
+    "review_score_desc": null
+  },
+  {
+    "steam_id": 5071540,
+    "title": "Weekend Solitaire 7 Grace In Motion",
+    "release_date": "Oct 6, 2026",
+    "full_price_usd": 2.99,
+    "current_price_usd": 2.24,
+    "discount_percent": 25,
+    "review_count": null,
+    "review_score_desc": null
+  },
+  {
+    "steam_id": 5041970,
+    "title": "StarL 9 Ashes Of The Past",
+    "release_date": "Oct 6, 2026",
+    "full_price_usd": 2.99,
+    "current_price_usd": 2.39,
+    "discount_percent": 20,
+    "review_count": null,
+    "review_score_desc": null
+  },
+  {
+    "steam_id": 5096290,
+    "title": "ClearIt M4",
+    "release_date": "Oct 6, 2026",
+    "full_price_usd": 2.99,
+    "current_price_usd": 2.24,
+    "discount_percent": 25,
+    "review_count": null,
+    "review_score_desc": null
+  },
+  {
+    "steam_id": 5285080,
+    "title": "Stick Life: The Daily Grind",
+    "release_date": "Oct 6, 2026",
+    "full_price_usd": 4.99,
+    "current_price_usd": 4.99,
+    "discount_percent": 0,
+    "review_count": null,
+    "review_score_desc": null
+  },
+  {
+    "steam_id": 5293260,
+    "title": "Horror Runner",
+    "release_date": "Oct 6, 2026",
+    "full_price_usd": 0.99,
+    "current_price_usd": 0.59,
+    "discount_percent": 40,
+    "review_count": null,
+    "review_score_desc": null
+  },
+  {
+    "steam_id": 4411010,
+    "title": "Beat the Meat",
+    "release_date": "Oct 6, 2026",
+    "full_price_usd": 0.99,
+    "current_price_usd": 0.89,
+    "discount_percent": 10,
+    "review_count": null,
+    "review_score_desc": null
+  },
+  {
+    "steam_id": 1506610,
+    "title": "King's Cup: The online multiplayer drinking game",
+    "release_date": "Oct 5, 2026",
+    "full_price_usd": 4.99,
+    "current_price_usd": 2.99,
+    "discount_percent": 40,
+    "review_count": 22,
+    "review_score_desc": "Positive"
+  },
+  {
+    "steam_id": 1114230,
+    "title": "Gear Puzzle: the inheritance of grandpa",
+    "release_date": "Oct 5, 2026",
+    "full_price_usd": 4.99,
+    "current_price_usd": 4.49,
+    "discount_percent": 10,
+    "review_count": 40,
+    "review_score_desc": "Mixed"
+  },
+  {
+    "steam_id": 5245170,
+    "title": "第三定律 THIRD LAW",
+    "release_date": "Oct 5, 2026",
+    "full_price_usd": 0.99,
+    "current_price_usd": 0.99,
+    "discount_percent": 0,
+    "review_count": null,
+    "review_score_desc": null
+  },
+  {
+    "steam_id": 5178990,
+    "title": "Empty Inbox",
+    "release_date": "Oct 5, 2026",
+    "full_price_usd": 2.99,
+    "current_price_usd": 2.99,
+    "discount_percent": 0,
+    "review_count": null,
+    "review_score_desc": null
+  },
+  {
+    "steam_id": 4355070,
+    "title": "A.I.ttorney",
+    "release_date": "Oct 5, 2026",
+    "full_price_usd": 0.99,
+    "current_price_usd": 0.69,
+    "discount_percent": 30,
+    "review_count": null,
+    "review_score_desc": null
+  },
+  {
+    "steam_id": 5081600,
+    "title": "Beast Survivor",
+    "release_date": "Oct 5, 2026",
+    "full_price_usd": 4.99,
+    "current_price_usd": 4.99,
+    "discount_percent": 0,
+    "review_count": null,
+    "review_score_desc": null
+  },
+  {
+    "steam_id": 5031550,
+    "title": "Damage Xiangqi",
+    "release_date": "Oct 5, 2026",
+    "full_price_usd": 3.99,
+    "current_price_usd": 3.99,
+    "discount_percent": 0,
+    "review_count": null,
+    "review_score_desc": null
+  },
+  {
+    "steam_id": 5255350,
+    "title": "Idle Miner",
+    "release_date": "Oct 5, 2026",
+    "full_price_usd": 3.99,
+    "current_price_usd": 3.39,
+    "discount_percent": 15,
+    "review_count": null,
+    "review_score_desc": null
+  },
+  {
+    "steam_id": 5193580,
+    "title": "In Your Hands",
+    "release_date": "Oct 5, 2026",
+    "full_price_usd": 4.99,
+    "current_price_usd": 4.49,
+    "discount_percent": 10,
+    "review_count": null,
+    "review_score_desc": null
+  },
+  {
+    "steam_id": 5274390,
+    "title": "Chase The Number",
+    "release_date": "Oct 5, 2026",
+    "full_price_usd": 1.99,
+    "current_price_usd": 1.99,
+    "discount_percent": 0,
+    "review_count": null,
+    "review_score_desc": null
+  },
+  {
+    "steam_id": 5278370,
+    "title": "Night Study",
+    "release_date": "Oct 5, 2026",
+    "full_price_usd": 1.99,
+    "current_price_usd": 1.69,
+    "discount_percent": 15,
+    "review_count": null,
+    "review_score_desc": null
+  },
+  {
+    "steam_id": 3971240,
+    "title": "Space Tech Botanist",
+    "release_date": "Oct 5, 2026",
+    "full_price_usd": 0.99,
+    "current_price_usd": 0.74,
+    "discount_percent": 25,
+    "review_count": null,
+    "review_score_desc": null
+  },
+  {
+    "steam_id": 5226480,
+    "title": "SightSplice",
+    "release_date": "Oct 5, 2026",
+    "full_price_usd": 4.5,
+    "current_price_usd": 4.05,
+    "discount_percent": 10,
+    "review_count": null,
+    "review_score_desc": null
+  },
+  {
+    "steam_id": 5207060,
+    "title": "宗门轮回",
+    "release_date": "Oct 5, 2026",
+    "full_price_usd": 3.99,
+    "current_price_usd": 2.79,
+    "discount_percent": 30,
+    "review_count": null,
+    "review_score_desc": null
+  },
+  {
+    "steam_id": 2101640,
+    "title": "GACHA AND SLEEP",
+    "release_date": "Oct 5, 2026",
+    "full_price_usd": 4.99,
+    "current_price_usd": 3.99,
+    "discount_percent": 20,
+    "review_count": null,
+    "review_score_desc": null
+  },
+  {
+    "steam_id": 2350190,
+    "title": "Ascendant's Roguelike",
+    "release_date": "Oct 5, 2026",
+    "full_price_usd": 0.99,
+    "current_price_usd": 0.89,
+    "discount_percent": 10,
+    "review_count": null,
+    "review_score_desc": null
+  },
+  {
+    "steam_id": 5116610,
+    "title": "Master Gourmet Cook",
+    "release_date": "Oct 5, 2026",
+    "full_price_usd": 1.99,
+    "current_price_usd": 1.57,
+    "discount_percent": 21,
+    "review_count": null,
+    "review_score_desc": null
+  },
+  {
+    "steam_id": 5223280,
+    "title": "THE MIDNIGHT QUEENS 2",
+    "release_date": "Oct 5, 2026",
+    "full_price_usd": 2.99,
+    "current_price_usd": 2.99,
+    "discount_percent": 0,
+    "review_count": null,
+    "review_score_desc": null
+  },
+  {
+    "steam_id": 5271960,
+    "title": "Corridors",
+    "release_date": "Oct 5, 2026",
+    "full_price_usd": 0.99,
+    "current_price_usd": 0.89,
+    "discount_percent": 10,
+    "review_count": null,
+    "review_score_desc": null
+  },
+  {
+    "steam_id": 5207630,
+    "title": "Ragnar Goes Fishing",
+    "release_date": "Oct 5, 2026",
+    "full_price_usd": 2.99,
+    "current_price_usd": 2.99,
+    "discount_percent": 0,
+    "review_count": null,
+    "review_score_desc": null
+  },
+  {
+    "steam_id": 5144390,
+    "title": "OverBlocked",
+    "release_date": "Oct 5, 2026",
+    "full_price_usd": 3.99,
+    "current_price_usd": 3.99,
+    "discount_percent": 0,
+    "review_count": null,
+    "review_score_desc": null
+  },
+  {
+    "steam_id": 5239020,
+    "title": "Sandburied",
+    "release_date": "Oct 5, 2026",
+    "full_price_usd": 1.99,
+    "current_price_usd": 1.99,
+    "discount_percent": 0,
+    "review_count": null,
+    "review_score_desc": null
+  },
+  {
+    "steam_id": 2411880,
+    "title": "SYSTEMCRASH 92",
+    "release_date": "Oct 5, 2026",
+    "full_price_usd": 2.99,
+    "current_price_usd": 2.99,
+    "discount_percent": 0,
+    "review_count": null,
+    "review_score_desc": null
+  },
+  {
+    "steam_id": 1869060,
+    "title": "Chesspath Dungeon",
+    "release_date": "Oct 5, 2026",
+    "full_price_usd": 3.99,
+    "current_price_usd": 2.39,
+    "discount_percent": 40,
+    "review_count": null,
+    "review_score_desc": null
+  },
+  {
+    "steam_id": 4838690,
+    "title": "Chill Cat",
+    "release_date": "Oct 5, 2026",
+    "full_price_usd": 1.0,
+    "current_price_usd": 1.0,
+    "discount_percent": 0,
+    "review_count": null,
+    "review_score_desc": null
+  },
+  {
+    "steam_id": 5208960,
+    "title": "CROVA CHAIN",
+    "release_date": "Oct 5, 2026",
+    "full_price_usd": 3.99,
+    "current_price_usd": 3.99,
+    "discount_percent": 0,
+    "review_count": null,
+    "review_score_desc": null
+  },
+  {
+    "steam_id": 5218430,
+    "title": "Ping Ball!",
+    "release_date": "Oct 5, 2026",
+    "full_price_usd": 1.99,
+    "current_price_usd": 1.79,
+    "discount_percent": 10,
+    "review_count": null,
+    "review_score_desc": null
+  },
+  {
+    "steam_id": 4905490,
+    "title": "Service, please",
+    "release_date": "Oct 5, 2026",
+    "full_price_usd": 3.0,
+    "current_price_usd": 3.0,
+    "discount_percent": 0,
+    "review_count": null,
+    "review_score_desc": null
+  },
+  {
+    "steam_id": 5116960,
+    "title": "寻真仙侠传",
+    "release_date": "Oct 5, 2026",
+    "full_price_usd": 2.99,
+    "current_price_usd": 2.99,
+    "discount_percent": 0,
+    "review_count": null,
+    "review_score_desc": null
+  },
+  {
+    "steam_id": 5272760,
+    "title": "Taktiko Maxima",
+    "release_date": "Oct 5, 2026",
+    "full_price_usd": 2.0,
+    "current_price_usd": 2.0,
+    "discount_percent": 0,
+    "review_count": null,
+    "review_score_desc": null
+  },
+  {
+    "steam_id": 5238890,
+    "title": "Catkin Hollow: The Moonbell Mystery",
+    "release_date": "Oct 5, 2026",
+    "full_price_usd": 4.99,
+    "current_price_usd": 4.99,
+    "discount_percent": 0,
+    "review_count": null,
+    "review_score_desc": null
+  },
+  {
+    "steam_id": 3434370,
+    "title": "Remembrance",
+    "release_date": "Oct 5, 2026",
+    "full_price_usd": 3.99,
+    "current_price_usd": 3.99,
+    "discount_percent": 0,
+    "review_count": null,
+    "review_score_desc": null
+  },
+  {
+    "steam_id": 5220870,
+    "title": "HOUSE OF FEAR",
+    "release_date": "Oct 5, 2026",
+    "full_price_usd": 1.99,
+    "current_price_usd": 1.79,
+    "discount_percent": 10,
+    "review_count": null,
+    "review_score_desc": null
+  },
+  {
+    "steam_id": 5257510,
+    "title": "Prison Break: Thirty Walls",
+    "release_date": "Oct 5, 2026",
+    "full_price_usd": 4.99,
+    "current_price_usd": 3.99,
+    "discount_percent": 20,
+    "review_count": null,
+    "review_score_desc": null
+  },
+  {
+    "steam_id": 4982890,
+    "title": "Dokaebi Gate",
+    "release_date": "Oct 5, 2026",
+    "full_price_usd": 3.99,
+    "current_price_usd": 3.39,
+    "discount_percent": 15,
+    "review_count": null,
+    "review_score_desc": null
+  },
+  {
+    "steam_id": 4246730,
+    "title": "Idle: Shuguang's Alchemy Store",
+    "release_date": "Oct 5, 2026",
+    "full_price_usd": 2.99,
+    "current_price_usd": 2.39,
+    "discount_percent": 20,
+    "review_count": null,
+    "review_score_desc": null
+  },
+  {
+    "steam_id": 4886050,
+    "title": "WanderingChaoticEra流浪乱纪元",
+    "release_date": "Oct 5, 2026",
+    "full_price_usd": 0.99,
+    "current_price_usd": 0.99,
+    "discount_percent": 0,
+    "review_count": null,
+    "review_score_desc": null
+  },
+  {
+    "steam_id": 4928620,
+    "title": "Ancestral Orb",
+    "release_date": "Oct 5, 2026",
+    "full_price_usd": 2.99,
+    "current_price_usd": 2.99,
+    "discount_percent": 0,
+    "review_count": null,
+    "review_score_desc": null
+  },
+  {
+    "steam_id": 5286780,
+    "title": "回南天 The Ferry",
+    "release_date": "Oct 5, 2026",
+    "full_price_usd": 1.0,
+    "current_price_usd": 0.6,
+    "discount_percent": 40,
+    "review_count": null,
+    "review_score_desc": null
+  },
+  {
+    "steam_id": 5281760,
+    "title": "Horror In Santa Land",
+    "release_date": "Oct 5, 2026",
+    "full_price_usd": 2.99,
+    "current_price_usd": 1.79,
+    "discount_percent": 40,
+    "review_count": null,
+    "review_score_desc": null
+  },
+  {
+    "steam_id": 4614210,
+    "title": "Crack the Pack",
+    "release_date": "Oct 2, 2026",
+    "full_price_usd": 2.99,
+    "current_price_usd": 2.69,
+    "discount_percent": 10,
+    "review_count": 184,
+    "review_score_desc": "Very Positive"
+  },
+  {
+    "steam_id": 4364930,
+    "title": "Birb",
+    "release_date": "Oct 2, 2026",
+    "full_price_usd": 4.99,
+    "current_price_usd": 3.99,
+    "discount_percent": 20,
+    "review_count": 75,
+    "review_score_desc": "Very Positive"
+  },
+  {
+    "steam_id": 3737680,
+    "title": "Bloodspill",
+    "release_date": "Oct 2, 2026",
+    "full_price_usd": 4.5,
+    "current_price_usd": 3.6,
+    "discount_percent": 20,
+    "review_count": 53,
+    "review_score_desc": "Very Positive"
+  },
+  {
+    "steam_id": 5012840,
+    "title": "Tooth for Tooth",
+    "release_date": "Oct 2, 2026",
+    "full_price_usd": 4.99,
+    "current_price_usd": 2.99,
+    "discount_percent": 40,
+    "review_count": 29,
+    "review_score_desc": "Mostly Positive"
+  },
+  {
+    "steam_id": 4958470,
+    "title": "MarbleGo",
+    "release_date": "Oct 2, 2026",
+    "full_price_usd": 0.99,
+    "current_price_usd": 0.84,
+    "discount_percent": 15,
+    "review_count": 25,
+    "review_score_desc": "Mostly Positive"
+  },
+  {
+    "steam_id": 5023770,
+    "title": "Let's Tidy Up! : Treasure",
+    "release_date": "Oct 2, 2026",
+    "full_price_usd": 4.99,
+    "current_price_usd": 4.49,
+    "discount_percent": 10,
+    "review_count": 62,
+    "review_score_desc": "Mixed"
+  },
+  {
+    "steam_id": 5221540,
+    "title": "Emojix",
+    "release_date": "Oct 1, 2026",
+    "full_price_usd": 4.99,
+    "current_price_usd": 3.74,
+    "discount_percent": 25,
+    "review_count": 14,
+    "review_score_desc": "Positive"
+  },
+  {
+    "steam_id": 5138000,
+    "title": "Better Chaos",
+    "release_date": "Oct 1, 2026",
+    "full_price_usd": 3.99,
+    "current_price_usd": 3.59,
+    "discount_percent": 10,
+    "review_count": 27,
+    "review_score_desc": "Mostly Positive"
+  },
+  {
+    "steam_id": 5204830,
+    "title": "Deleted Wiki: Clean Up the Lost Files",
+    "release_date": "Sep 30, 2026",
+    "full_price_usd": 3.99,
+    "current_price_usd": 3.59,
+    "discount_percent": 10,
+    "review_count": 64,
+    "review_score_desc": "Very Positive"
+  },
+  {
+    "steam_id": 4884960,
+    "title": "VESSELS: Noiret Mansion",
+    "release_date": "Sep 30, 2026",
+    "full_price_usd": 4.99,
+    "current_price_usd": 4.24,
+    "discount_percent": 15,
+    "review_count": 82,
+    "review_score_desc": "Very Positive"
+  },
+  {
+    "steam_id": 5256480,
+    "title": "Little Sister",
+    "release_date": "Sep 30, 2026",
+    "full_price_usd": 0.99,
+    "current_price_usd": 0.79,
+    "discount_percent": 20,
+    "review_count": 40,
+    "review_score_desc": "Positive"
+  },
+  {
+    "steam_id": 5208240,
+    "title": "ESC ape, You died?",
+    "release_date": "Sep 30, 2026",
+    "full_price_usd": 0.99,
+    "current_price_usd": 0.79,
+    "discount_percent": 20,
+    "review_count": 26,
+    "review_score_desc": "Positive"
+  },
+  {
+    "steam_id": 3230470,
+    "title": "Mahou Shoujo Escape",
+    "release_date": "Sep 30, 2026",
+    "full_price_usd": 2.99,
+    "current_price_usd": 2.39,
+    "discount_percent": 20,
+    "review_count": 19,
+    "review_score_desc": "Positive"
+  },
+  {
+    "steam_id": 3396560,
+    "title": "The Blessed Fool",
+    "release_date": "Sep 30, 2026",
+    "full_price_usd": 4.99,
+    "current_price_usd": 4.49,
+    "discount_percent": 10,
+    "review_count": 19,
+    "review_score_desc": "Positive"
+  },
+  {
+    "steam_id": 5097630,
+    "title": "Swarm Idle",
+    "release_date": "Sep 30, 2026",
+    "full_price_usd": 4.99,
+    "current_price_usd": 4.99,
+    "discount_percent": 0,
+    "review_count": 29,
+    "review_score_desc": "Mostly Positive"
+  },
+  {
+    "steam_id": 4415120,
+    "title": "Growing My Manhole",
+    "release_date": "Sep 30, 2026",
+    "full_price_usd": 4.99,
+    "current_price_usd": 3.99,
+    "discount_percent": 20,
+    "review_count": 87,
+    "review_score_desc": "Mostly Positive"
+  },
+  {
+    "steam_id": 5193380,
+    "title": "Deep Space Idle: Frontier Era",
+    "release_date": "Sep 30, 2026",
+    "full_price_usd": 1.99,
+    "current_price_usd": 1.59,
+    "discount_percent": 20,
+    "review_count": 43,
+    "review_score_desc": "Mixed"
+  },
+  {
+    "steam_id": 4491690,
+    "title": "KANTEYNIR",
+    "release_date": "Sep 29, 2026",
+    "full_price_usd": 1.99,
+    "current_price_usd": 1.99,
+    "discount_percent": 0,
+    "review_count": 64,
+    "review_score_desc": "Very Positive"
+  },
+  {
+    "steam_id": 5034300,
+    "title": "Cosmo Cat: A Cozy Desktop Idler",
+    "release_date": "Sep 29, 2026",
+    "full_price_usd": 2.99,
+    "current_price_usd": 2.69,
+    "discount_percent": 10,
+    "review_count": 13,
+    "review_score_desc": "Positive"
+  },
+  {
+    "steam_id": 5065510,
+    "title": "Bullet Banshee",
+    "release_date": "Sep 29, 2026",
+    "full_price_usd": 4.99,
+    "current_price_usd": 4.49,
+    "discount_percent": 10,
+    "review_count": 12,
+    "review_score_desc": "Positive"
+  },
+  {
+    "steam_id": 4924820,
+    "title": "Space Civilization Clicker",
+    "release_date": "Sep 29, 2026",
+    "full_price_usd": 4.99,
+    "current_price_usd": 4.99,
+    "discount_percent": 0,
+    "review_count": 11,
+    "review_score_desc": "Positive"
+  },
+  {
+    "steam_id": 4918300,
+    "title": "The Wheelchair Man 2",
+    "release_date": "Sep 29, 2026",
+    "full_price_usd": 2.99,
+    "current_price_usd": 2.99,
+    "discount_percent": 0,
+    "review_count": 32,
+    "review_score_desc": "Positive"
+  },
+  {
+    "steam_id": 5245810,
+    "title": "ForgeTax",
+    "release_date": "Sep 29, 2026",
+    "full_price_usd": 2.99,
+    "current_price_usd": 2.99,
+    "discount_percent": 0,
+    "review_count": 157,
+    "review_score_desc": "Mixed"
+  },
+  {
+    "steam_id": 3386350,
+    "title": "Shinjuku Anomaly",
+    "release_date": "Sep 29, 2026",
+    "full_price_usd": 3.99,
+    "current_price_usd": 3.59,
+    "discount_percent": 10,
+    "review_count": 10,
+    "review_score_desc": "Mostly Negative"
+  },
+  {
+    "steam_id": 4813190,
+    "title": "Camp Whittlewood",
+    "release_date": "Sep 28, 2026",
+    "full_price_usd": 4.99,
+    "current_price_usd": 4.99,
+    "discount_percent": 0,
+    "review_count": 55,
+    "review_score_desc": "Very Positive"
+  },
+  {
+    "steam_id": 3935530,
+    "title": "Frutiger Home",
+    "release_date": "Sep 28, 2026",
+    "full_price_usd": 4.99,
+    "current_price_usd": 4.49,
+    "discount_percent": 10,
+    "review_count": 209,
+    "review_score_desc": "Very Positive"
+  },
+  {
+    "steam_id": 5247970,
+    "title": "Visual Novel: The Neighbor with My Face",
+    "release_date": "Sep 28, 2026",
+    "full_price_usd": 0.99,
+    "current_price_usd": 0.69,
+    "discount_percent": 30,
+    "review_count": 12,
+    "review_score_desc": "Positive"
+  },
+  {
+    "steam_id": 5146200,
+    "title": "Greenhouse: Tidy Up!",
+    "release_date": "Sep 28, 2026",
+    "full_price_usd": 4.99,
+    "current_price_usd": 4.24,
+    "discount_percent": 15,
+    "review_count": 28,
+    "review_score_desc": "Mixed"
+  },
+  {
+    "steam_id": 4867650,
+    "title": "TWIN Hotel, Spa and More",
+    "release_date": "Sep 28, 2026",
+    "full_price_usd": 4.99,
+    "current_price_usd": 4.49,
+    "discount_percent": 10,
+    "review_count": 33,
+    "review_score_desc": "Mixed"
+  },
+  {
+    "steam_id": 5088290,
+    "title": "Vinyl Store: Tidy Up!",
+    "release_date": "Sep 28, 2026",
+    "full_price_usd": 4.99,
+    "current_price_usd": 4.24,
+    "discount_percent": 15,
+    "review_count": 17,
+    "review_score_desc": "Mixed"
+  },
+  {
+    "steam_id": 5075340,
+    "title": "Infinite Three Kingdoms",
+    "release_date": "Sep 27, 2026",
+    "full_price_usd": 0.99,
+    "current_price_usd": 0.99,
+    "discount_percent": 0,
+    "review_count": 13,
+    "review_score_desc": "Positive"
+  },
+  {
+    "steam_id": 3023020,
+    "title": "Cats in Wonderland",
+    "release_date": "Sep 27, 2026",
+    "full_price_usd": 4.99,
+    "current_price_usd": 3.99,
+    "discount_percent": 20,
+    "review_count": 19,
+    "review_score_desc": "Positive"
+  },
+  {
+    "steam_id": 4459540,
+    "title": "SS13 BAR SIM",
+    "release_date": "Sep 27, 2026",
+    "full_price_usd": 4.99,
+    "current_price_usd": 4.99,
+    "discount_percent": 0,
+    "review_count": 15,
+    "review_score_desc": "Positive"
+  },
+  {
+    "steam_id": 3303790,
+    "title": "Death Delivery",
+    "release_date": "Sep 27, 2026",
+    "full_price_usd": 4.99,
+    "current_price_usd": 4.99,
+    "discount_percent": 0,
+    "review_count": 37,
+    "review_score_desc": "Mostly Positive"
+  },
+  {
+    "steam_id": 5194140,
+    "title": "Crime Podcast: 1976",
+    "release_date": "Sep 27, 2026",
+    "full_price_usd": 2.99,
+    "current_price_usd": 2.99,
+    "discount_percent": 0,
+    "review_count": 10,
+    "review_score_desc": "Mixed"
+  },
+  {
+    "steam_id": 3865000,
+    "title": "Neko Diary🐾 猫愿日记",
+    "release_date": "Sep 25, 2026",
+    "full_price_usd": 2.99,
+    "current_price_usd": 2.39,
+    "discount_percent": 20,
+    "review_count": 64,
+    "review_score_desc": "Very Positive"
+  },
+  {
+    "steam_id": 5206350,
+    "title": "高三最后300天",
+    "release_date": "Sep 25, 2026",
+    "full_price_usd": 4.99,
+    "current_price_usd": 3.99,
+    "discount_percent": 20,
+    "review_count": 91,
+    "review_score_desc": "Very Positive"
+  },
+  {
+    "steam_id": 3972410,
+    "title": "Black Cat Book Club",
+    "release_date": "Sep 25, 2026",
+    "full_price_usd": 4.99,
+    "current_price_usd": 4.49,
+    "discount_percent": 10,
+    "review_count": 49,
+    "review_score_desc": "Positive"
+  },
+  {
+    "steam_id": 4511900,
+    "title": "Sandwich +1",
+    "release_date": "Sep 25, 2026",
+    "full_price_usd": 4.99,
+    "current_price_usd": 2.99,
+    "discount_percent": 40,
+    "review_count": 37,
+    "review_score_desc": "Positive"
+  },
+  {
+    "steam_id": 4264240,
+    "title": "King of Pickaxe",
+    "release_date": "Sep 25, 2026",
+    "full_price_usd": 2.99,
+    "current_price_usd": 2.99,
+    "discount_percent": 0,
+    "review_count": 11,
+    "review_score_desc": "Positive"
+  },
+  {
+    "steam_id": 5236010,
+    "title": "Assassin Of Werewolf",
+    "release_date": "Sep 25, 2026",
+    "full_price_usd": 3.99,
+    "current_price_usd": 2.39,
+    "discount_percent": 40,
+    "review_count": 10,
+    "review_score_desc": "Positive"
+  },
+  {
+    "steam_id": 1172730,
+    "title": "The Handler of Dragons",
+    "release_date": "Sep 25, 2026",
+    "full_price_usd": 4.99,
+    "current_price_usd": 4.99,
+    "discount_percent": 0,
+    "review_count": 20,
+    "review_score_desc": "Mostly Positive"
+  },
+  {
+    "steam_id": 4451740,
+    "title": "Soul Reaper: Endless Harvest",
+    "release_date": "Sep 25, 2026",
+    "full_price_usd": 3.99,
+    "current_price_usd": 2.39,
+    "discount_percent": 40,
+    "review_count": 12,
+    "review_score_desc": "Mostly Positive"
+  },
+  {
+    "steam_id": 2936750,
+    "title": "Loki's Revenge",
+    "release_date": "Sep 25, 2026",
+    "full_price_usd": 2.99,
+    "current_price_usd": 1.79,
+    "discount_percent": 40,
+    "review_count": 15,
+    "review_score_desc": "Mostly Positive"
+  },
+  {
+    "steam_id": 5194330,
+    "title": "AFK - Army For Keyboard",
+    "release_date": "Sep 25, 2026",
+    "full_price_usd": 2.99,
+    "current_price_usd": 2.69,
+    "discount_percent": 10,
+    "review_count": 18,
+    "review_score_desc": "Mixed"
+  },
+  {
+    "steam_id": 5223690,
+    "title": "A Needle In A Haystack: Sorting Game",
+    "release_date": "Sep 25, 2026",
+    "full_price_usd": 4.99,
+    "current_price_usd": 3.99,
+    "discount_percent": 20,
+    "review_count": 13,
+    "review_score_desc": "Mostly Negative"
+  },
+  {
+    "steam_id": 4084120,
+    "title": "CODEX MORTIS",
+    "release_date": "Sep 24, 2026",
+    "full_price_usd": 3.99,
+    "current_price_usd": 2.79,
+    "discount_percent": 30,
+    "review_count": 90,
+    "review_score_desc": "Very Positive"
+  },
+  {
+    "steam_id": 3952050,
+    "title": "Turtle Game",
+    "release_date": "Sep 24, 2026",
+    "full_price_usd": 2.99,
+    "current_price_usd": 1.79,
+    "discount_percent": 40,
+    "review_count": 18,
+    "review_score_desc": "Positive"
+  },
+  {
+    "steam_id": 3122470,
+    "title": "Boulder Smash",
+    "release_date": "Sep 24, 2026",
+    "full_price_usd": 4.75,
+    "current_price_usd": 3.8,
+    "discount_percent": 20,
+    "review_count": 17,
+    "review_score_desc": "Positive"
+  },
+  {
+    "steam_id": 3702140,
+    "title": "Gunblade Ranger",
+    "release_date": "Sep 24, 2026",
+    "full_price_usd": 4.99,
+    "current_price_usd": 4.24,
+    "discount_percent": 15,
+    "review_count": 16,
+    "review_score_desc": "Positive"
+  },
+  {
+    "steam_id": 5100610,
+    "title": "This is a Gift",
+    "release_date": "Sep 24, 2026",
+    "full_price_usd": 2.99,
+    "current_price_usd": 2.99,
+    "discount_percent": 0,
+    "review_count": 12,
+    "review_score_desc": "Positive"
+  },
+  {
+    "steam_id": 5198760,
+    "title": "PaoDeKuai",
+    "release_date": "Sep 24, 2026",
+    "full_price_usd": 4.49,
+    "current_price_usd": 2.69,
+    "discount_percent": 40,
+    "review_count": 11,
+    "review_score_desc": "Positive"
+  },
+  {
+    "steam_id": 3887240,
+    "title": "Palm Simulator 2",
+    "release_date": "Sep 24, 2026",
+    "full_price_usd": 0.99,
+    "current_price_usd": 0.69,
+    "discount_percent": 30,
+    "review_count": 10,
+    "review_score_desc": "Positive"
+  },
+  {
+    "steam_id": 4810980,
+    "title": "异馆十二月",
+    "release_date": "Sep 24, 2026",
+    "full_price_usd": 3.99,
+    "current_price_usd": 3.99,
+    "discount_percent": 0,
+    "review_count": 10,
+    "review_score_desc": "Positive"
+  },
+  {
+    "steam_id": 4950720,
+    "title": "Kill The Frog!",
+    "release_date": "Sep 24, 2026",
+    "full_price_usd": 1.99,
+    "current_price_usd": 1.19,
+    "discount_percent": 40,
+    "review_count": 12,
+    "review_score_desc": "Positive"
+  },
+  {
+    "steam_id": 5119790,
+    "title": "Death Momotaro",
+    "release_date": "Sep 24, 2026",
+    "full_price_usd": 3.99,
+    "current_price_usd": 3.59,
+    "discount_percent": 10,
+    "review_count": 31,
+    "review_score_desc": "Positive"
+  },
+  {
+    "steam_id": 5092960,
+    "title": "Survival Project: Island",
+    "release_date": "Sep 24, 2026",
+    "full_price_usd": 4.99,
+    "current_price_usd": 4.49,
+    "discount_percent": 10,
+    "review_count": 17,
+    "review_score_desc": "Positive"
+  },
+  {
+    "steam_id": 5121690,
+    "title": "Worker Survival Simulator",
+    "release_date": "Sep 24, 2026",
+    "full_price_usd": 4.99,
+    "current_price_usd": 3.99,
+    "discount_percent": 20,
+    "review_count": 30,
+    "review_score_desc": "Positive"
+  },
+  {
+    "steam_id": 2443170,
+    "title": "Survivor Challenge TD",
+    "release_date": "Sep 24, 2026",
+    "full_price_usd": 4.99,
+    "current_price_usd": 3.74,
+    "discount_percent": 25,
+    "review_count": 42,
+    "review_score_desc": "Mostly Positive"
+  },
+  {
+    "steam_id": 3834340,
+    "title": "Mayor Life Simulator",
+    "release_date": "Sep 24, 2026",
+    "full_price_usd": 4.99,
+    "current_price_usd": 4.49,
+    "discount_percent": 10,
+    "review_count": 13,
+    "review_score_desc": "Mixed"
+  },
+  {
+    "steam_id": 4366980,
+    "title": "Best Puppy Certificate",
+    "release_date": "Sep 24, 2026",
+    "full_price_usd": 2.99,
+    "current_price_usd": 2.54,
+    "discount_percent": 15,
+    "review_count": 139,
+    "review_score_desc": "Mixed"
+  },
+  {
     "steam_id": 4239070,
     "title": "BULLET CHAIN - Vessels",
     "release_date": "Sep 23, 2026",
@@ -16,7 +1246,7 @@
     "full_price_usd": 4.99,
     "current_price_usd": 4.99,
     "discount_percent": 0,
-    "review_count": 12,
+    "review_count": 31,
     "review_score_desc": "Positive"
   },
   {
@@ -24,10 +1254,10 @@
     "title": "Nature Hike",
     "release_date": "Sep 23, 2026",
     "full_price_usd": 2.0,
-    "current_price_usd": 1.8,
-    "discount_percent": 10,
-    "review_count": 11,
-    "review_score_desc": "Positive"
+    "current_price_usd": 2.0,
+    "discount_percent": 0,
+    "review_count": 50,
+    "review_score_desc": "Very Positive"
   },
   {
     "steam_id": 5212940,
@@ -36,8 +1266,8 @@
     "full_price_usd": 4.99,
     "current_price_usd": 3.99,
     "discount_percent": 20,
-    "review_count": 21,
-    "review_score_desc": "Positive"
+    "review_count": 709,
+    "review_score_desc": "Very Positive"
   },
   {
     "steam_id": 4617430,
@@ -66,7 +1296,7 @@
     "full_price_usd": 4.99,
     "current_price_usd": 3.99,
     "discount_percent": 20,
-    "review_count": 13,
+    "review_count": 16,
     "review_score_desc": "Positive"
   },
   {
@@ -76,8 +1306,8 @@
     "full_price_usd": 2.99,
     "current_price_usd": 2.39,
     "discount_percent": 20,
-    "review_count": 17,
-    "review_score_desc": "Positive"
+    "review_count": 69,
+    "review_score_desc": "Very Positive"
   },
   {
     "steam_id": 4544820,
@@ -94,9 +1324,9 @@
     "title": "Idle Monkey Theorem",
     "release_date": "Sep 23, 2026",
     "full_price_usd": 4.99,
-    "current_price_usd": 4.24,
-    "discount_percent": 15,
-    "review_count": 10,
+    "current_price_usd": 4.99,
+    "discount_percent": 0,
+    "review_count": 13,
     "review_score_desc": "Negative"
   },
   {
@@ -106,8 +1336,8 @@
     "full_price_usd": 0.99,
     "current_price_usd": 0.69,
     "discount_percent": 30,
-    "review_count": 9,
-    "review_score_desc": "9 user reviews"
+    "review_count": 11,
+    "review_score_desc": "Positive"
   },
   {
     "steam_id": 5198550,
@@ -166,8 +1396,8 @@
     "full_price_usd": 3.99,
     "current_price_usd": 3.59,
     "discount_percent": 10,
-    "review_count": null,
-    "review_score_desc": null
+    "review_count": 11,
+    "review_score_desc": "Mostly Positive"
   },
   {
     "steam_id": 3892380,
@@ -216,8 +1446,8 @@
     "full_price_usd": 4.99,
     "current_price_usd": 4.49,
     "discount_percent": 10,
-    "review_count": null,
-    "review_score_desc": null
+    "review_count": 55,
+    "review_score_desc": "Very Positive"
   },
   {
     "steam_id": 4863430,
@@ -294,10 +1524,10 @@
     "title": "Blackjack Training",
     "release_date": "Sep 23, 2026",
     "full_price_usd": 4.99,
-    "current_price_usd": 4.24,
-    "discount_percent": 15,
-    "review_count": null,
-    "review_score_desc": null
+    "current_price_usd": 4.99,
+    "discount_percent": 0,
+    "review_count": 12,
+    "review_score_desc": "Positive"
   },
   {
     "steam_id": 5130470,
@@ -314,10 +1544,10 @@
     "title": "Monitor State",
     "release_date": "Sep 23, 2026",
     "full_price_usd": 4.99,
-    "current_price_usd": 3.99,
-    "discount_percent": 20,
-    "review_count": null,
-    "review_score_desc": null
+    "current_price_usd": 4.99,
+    "discount_percent": 0,
+    "review_count": 12,
+    "review_score_desc": "Mostly Positive"
   },
   {
     "steam_id": 4367070,
@@ -334,10 +1564,10 @@
     "title": "Still Sorting",
     "release_date": "Sep 23, 2026",
     "full_price_usd": 4.99,
-    "current_price_usd": 3.99,
-    "discount_percent": 20,
-    "review_count": null,
-    "review_score_desc": null
+    "current_price_usd": 4.99,
+    "discount_percent": 0,
+    "review_count": 14,
+    "review_score_desc": "Positive"
   },
   {
     "steam_id": 5067100,
@@ -476,18 +1706,18 @@
     "full_price_usd": 2.99,
     "current_price_usd": 2.99,
     "discount_percent": 0,
-    "review_count": 7,
-    "review_score_desc": "7 user reviews"
+    "review_count": 25,
+    "review_score_desc": "Positive"
   },
   {
     "steam_id": 4800440,
     "title": "One More Pearl!",
     "release_date": "Sep 22, 2026",
     "full_price_usd": 1.99,
-    "current_price_usd": 1.69,
-    "discount_percent": 15,
-    "review_count": 5,
-    "review_score_desc": "5 user reviews"
+    "current_price_usd": 1.99,
+    "discount_percent": 0,
+    "review_count": 18,
+    "review_score_desc": "Mostly Positive"
   },
   {
     "steam_id": 4696240,
@@ -496,7 +1726,7 @@
     "full_price_usd": 0.99,
     "current_price_usd": 0.99,
     "discount_percent": 0,
-    "review_count": 18,
+    "review_count": 40,
     "review_score_desc": "Positive"
   },
   {
@@ -554,9 +1784,9 @@
     "title": "Five Nights with Dino",
     "release_date": "Sep 22, 2026",
     "full_price_usd": 0.99,
-    "current_price_usd": 0.69,
-    "discount_percent": 30,
-    "review_count": 12,
+    "current_price_usd": 0.99,
+    "discount_percent": 0,
+    "review_count": 13,
     "review_score_desc": "Positive"
   },
   {
@@ -574,9 +1804,9 @@
     "title": "Dear Diary",
     "release_date": "Sep 22, 2026",
     "full_price_usd": 4.99,
-    "current_price_usd": 2.99,
-    "discount_percent": 40,
-    "review_count": 15,
+    "current_price_usd": 4.99,
+    "discount_percent": 0,
+    "review_count": 16,
     "review_score_desc": "Positive"
   },
   {
@@ -636,18 +1866,18 @@
     "full_price_usd": 2.99,
     "current_price_usd": 2.99,
     "discount_percent": 0,
-    "review_count": 10,
-    "review_score_desc": "Positive"
+    "review_count": 29,
+    "review_score_desc": "Mostly Positive"
   },
   {
     "steam_id": 4617090,
     "title": "Farm Harbeest",
     "release_date": "Sep 22, 2026",
     "full_price_usd": 4.99,
-    "current_price_usd": 4.49,
-    "discount_percent": 10,
-    "review_count": 3,
-    "review_score_desc": "3 user reviews"
+    "current_price_usd": 4.99,
+    "discount_percent": 0,
+    "review_count": 20,
+    "review_score_desc": "Positive"
   },
   {
     "steam_id": 4384040,
@@ -704,10 +1934,10 @@
     "title": "妹控计划",
     "release_date": "Sep 22, 2026",
     "full_price_usd": 1.99,
-    "current_price_usd": 1.79,
-    "discount_percent": 10,
-    "review_count": 30,
-    "review_score_desc": "Positive"
+    "current_price_usd": 1.99,
+    "discount_percent": 0,
+    "review_count": 73,
+    "review_score_desc": "Very Positive"
   },
   {
     "steam_id": 5180680,

@@ -276,14 +276,17 @@ def diff_and_merge(fresh_candidates, existing):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--sort-by", choices=["released", "reviews"], default="released")
-    parser.add_argument("--days", type=int, default=30, help="fallback lookback window when format1.json has no existing entries yet")
+    parser.add_argument("--days", type=int, default=30, help="reviews: the lookback window; released: fallback when format1.json has no entries yet")
     parser.add_argument("--max-price", type=int, default=500, help="max full price in USD cents")
     parser.add_argument("--cc", default="us")
     parser.add_argument("--no-save", action="store_true", help="dry run: skip diff/merge and writing to data/")
     args = parser.parse_args()
 
     existing = load_existing_candidates()
-    cutoff = compute_cutoff(existing, args.days)
+    if args.sort_by == "reviews":
+        cutoff = datetime.now() - timedelta(days=args.days)  # fixed window: re-checks older entries' counts too
+    else:
+        cutoff = compute_cutoff(existing, args.days)
     fresh = fetch_fresh_candidates(args.cc, args.max_price, args.sort_by, cutoff)
 
     if args.no_save:

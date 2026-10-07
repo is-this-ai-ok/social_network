@@ -19,7 +19,7 @@
 // Keys: Space/→/Enter next · ← previous scene · Esc first scene · p auto-play with voiceover
 //       f fullscreen · c crop/letterbox trailer · ↑/↓ trailer volume. The tab title shows the current scene number.
 (() => {
-  const cfg = { clipStart: 10, clipEnd: 20, volume: 0.3, ...(window.DECK || {}) };
+  const cfg = { clipStart: 10, clipEnd: 20, volume: 0.1, ...(window.DECK || {}) };
   const stage = document.getElementById("stage");
   const scenes = [...stage.querySelectorAll(":scope > .scene")];
   const video = document.getElementById("video");

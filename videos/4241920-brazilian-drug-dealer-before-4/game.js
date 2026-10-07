@@ -2,20 +2,30 @@
 window.GAME = {
   id: 4241920,
   name: "Brazilian Drug Dealer Before 4",           // short name: what the voiceover says and the outro types into search
-  titleLines: ["BRAZILIAN DRUG", "DEALER BEFORE 4"],  // trailer top bar, 1-2 lines of <=21 chars, 5x7 bitmap font (A-Z 0-9 space $.,'":/-!?>)
+  titleLines: ["BRAZILIAN DRUG", "DEALER BEFORE 4"],  // trailer top bar, 1-2 uppercase lines of ~21 chars (bold sans; longer lines shrink to fit)
   storeLines: ["Brazilian Drug Dealer", "Before 4"],  // Steam store / suggestion / cart title, 1-2 lines
-  price: "$4.49",
+  price: "$4.99",
   fullPrice: "$4.99",
-  discount: 10,           // percent; 0 = no badge or strike-through
+  discount: 0,            // always 0: the deck shows the full price (discounts come and go)
   clipStart: 18,          // trailer.mp4 second the clip starts at; it runs for (outro - trailer) seconds
+  captions: [            // under the trailer: [voiceover second, "LINE 1|LINE 2"], each up until the next
+    [3.61, "IT'S CALLED BRAZILIAN|DRUG DEALER BEFORE 4"],
+    [6.25, "AND YEAH, THAT'S|REALLY THE NAME."],
+    [7.75, "IT'S A QUAKE-ENGINE|BOOMER SHOOTER,"],
+    [9.85, "AND REVIEWERS ARE|CALLING THE MOVEMENT"],
+    [11.41, "'AWESOME' AND|'REALLY WELL|BALANCED.'"],
+    [13.33, "ONE GUY HAS 24 HOURS|LOGGED THE DAY IT|CAME OUT."],
+    [16.57, "IT'S ABSURD,|IT'S CHAOTIC,"],
+    [18.31, "AND PEOPLE CAN'T STOP|PLAYING IT."],
+  ],
   cues: {                 // seconds into voiceover.m4a (the trimmed file)
-    fiver: 2.02,          // the bill drops (lands .33s later) -- aim the landing at "fiver"
-    trailer: 3.3,         // cut to the trailer: the pause after "...just dropped"
-    outro: 19.55,         // cut to the desktop: the pause before "Go to Steam"
-    steam: 20.1,          // double-click lands .14s later -- "Steam"
-    search: 20.55,        // search-bar click .11s later -- "Search"
-    wishlist: 23.2,       // button press .15s later -- "Wishlist"
-    cart: 24.1,           // "cart"
-    buy: 25.45,           // "buy"
+    fiver: 2.12,          // the bill drops (lands .33s later) -- aim the landing at "fiver"
+    trailer: 3.5,         // cut to the trailer: the pause after "...just dropped"
+    outro: 19.6,          // cut to the desktop: the pause before "Go to Steam"
+    steam: 20.38,         // double-click lands .14s later -- "Steam"
+    search: 20.85,        // search-bar click .11s later -- "Search"
+    wishlist: 23.22,      // button press .15s later -- "Wishlist"
+    cart: 23.94,          // "cart"
+    buy: 25.67,           // "buy"
   },
 };

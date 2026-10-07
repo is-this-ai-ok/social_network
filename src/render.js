@@ -22,13 +22,18 @@ const { fileURLToPath, pathToFileURL } = require("node:url");
 const WIDTH = 1080;
 const HEIGHT = 1920;
 const FPS = 30;
-const CHROME = path.join(
+// Chrome: $CHROME if set, else puppeteer's headless shell if it's still cached, else the installed Google
+// Chrome run with --headless (same engine; the shell is just a smaller build of it).
+const HEADLESS_SHELL = path.join(
   os.homedir(),
   ".cache/puppeteer/chrome-headless-shell/mac_arm-131.0.6778.204/chrome-headless-shell-mac-arm64/chrome-headless-shell",
 );
+const CHROME = process.env.CHROME
+  || (fs.existsSync(HEADLESS_SHELL) ? HEADLESS_SHELL : "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome");
 
 function launchChrome(userDataDir) {
   const proc = spawn(CHROME, [
+    ...(CHROME === HEADLESS_SHELL ? [] : ["--headless", "--no-first-run", "--no-default-browser-check"]),
     "--remote-debugging-port=0",
     `--user-data-dir=${userDataDir}`,
     "--hide-scrollbars",
