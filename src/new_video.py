@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Start (or refresh) one Format 1 video's deck in its folder, videos/<appid>-<slug>/: copy the
 template (src/format1_template/) in and write game.js with everything data/details/<appid>.json
-already knows (id, prices, discount), plus a script.md stub if there's no script yet.
+already knows (id, full price), plus a script.md stub if there's no script yet. Decks always show
+the full price, never a sale price: discounts come and go, and the video outlives them.
 
 Usage: python3 src/new_video.py <appid> [--force]
 
@@ -24,12 +25,13 @@ GAME_JS = """// Per-game values for this deck (see the format1 skill). Title: {t
 window.GAME = {{
   id: {id},
   name: "TODO",           // short name: what the voiceover says and the outro types into search
-  titleLines: ["TODO"],   // trailer top bar, 1-2 lines of <=21 chars, 5x7 bitmap font (A-Z 0-9 space $.,'":/-!?>)
+  titleLines: ["TODO"],   // trailer top bar, 1-2 uppercase lines of ~21 chars (bold sans; longer lines shrink to fit)
   storeLines: ["TODO"],   // Steam store / suggestion / cart title, 1-2 lines
   price: "{price}",
   fullPrice: "{full}",
-  {discount}// percent; 0 = no badge or strike-through
+  discount: 0,            // always 0: the deck shows the full price (discounts come and go)
   clipStart: null,        // trailer.mp4 second the clip starts at; it runs for (outro - trailer) seconds
+  captions: [],           // under the trailer: [[voiceover second, "LINE 1|LINE 2"], ...], ~21 chars/line, bold sans like titleLines
   cues: {{                 // seconds into voiceover.m4a (the trimmed file)
     fiver: null,          // the bill drops (lands .33s later) -- aim the landing at "fiver"
     trailer: null,        // cut to the trailer: the pause after "...just dropped"
@@ -45,7 +47,7 @@ window.GAME = {{
 
 SCRIPT_MD = """# {title}
 
-Steam {id} · {price_line} · This Fiver Just Dropped
+Steam {id} · {price} full price · This Fiver Just Dropped
 
 ## Script
 
@@ -74,7 +76,7 @@ def main():
     price = details["price"]
     if not price.get("is_full_price_under_5"):
         print(f"warning: full price {usd(price['initial_price_usd_cents'])} is over $5 -- not a Format 1 game", file=sys.stderr)
-    final, full, discount = usd(price["final_price_usd_cents"]), usd(price["initial_price_usd_cents"]), price.get("discount_percent") or 0
+    full = usd(price["initial_price_usd_cents"])
 
     out = video_dir(a.appid)
     if (out / "index.html").exists() and not a.force:
@@ -86,14 +88,12 @@ def main():
     if game.exists():
         print(f"kept existing {game.relative_to(REPO_ROOT)}", file=sys.stderr)
     else:
-        game.write_text(GAME_JS.format(title=details["title"], id=a.appid, price=final, full=full,
-                                       discount=f"discount: {discount},".ljust(24)))
+        game.write_text(GAME_JS.format(title=details["title"], id=a.appid, price=full, full=full))
         print(f"wrote {game.relative_to(REPO_ROOT)} -- fill in the TODO / null fields", file=sys.stderr)
 
     script = out / "script.md"
     if not script.exists():
-        price_line = f"{final} ({discount}% off {full})" if discount else final
-        script.write_text(SCRIPT_MD.format(title=details["title"], id=a.appid, price=final, price_line=price_line))
+        script.write_text(SCRIPT_MD.format(title=details["title"], id=a.appid, price=full))
         print(f"wrote {script.relative_to(REPO_ROOT)} -- replace the TODOs with what was actually said", file=sys.stderr)
     print(out.relative_to(REPO_ROOT))
 

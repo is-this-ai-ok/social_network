@@ -20,11 +20,16 @@
   .scene > .step { position: absolute; inset: 0; }
   .clip video { z-index: 1; }
   .clip .px { z-index: 2; }
+  /* trailer title + captions: a clean sans at full output resolution (not the 5×7 font), in screen px */
+  .hi { position: absolute; left: 0; top: calc(var(--y) * var(--px)); width: calc(135 * var(--px)); height: calc(var(--h) * var(--px)); z-index: 2; }
 
   /* typing: one character per step */
   .step.on .type, [data-at].on .type {
     animation: type calc(var(--n) * 45ms) var(--d, 0s) steps(var(--n), end) both;
   }
+  .hi.type { clip-path: inset(0 var(--pad) 0 var(--pad)); }  /* type the text, not the canvas's empty margins */
+  @keyframes type-hi { from { clip-path: inset(0 calc(100% - var(--pad)) 0 var(--pad)); } to { clip-path: inset(0 var(--pad) 0 var(--pad)); } }
+  [data-at].on .hi.type { animation-name: type-hi; }
   @keyframes type { from { clip-path: inset(0 100% 0 0); } to { clip-path: inset(0); } }
   .step.on .pop { animation: pop 1ms var(--d, 0s) both; }
   @keyframes pop { from { visibility: hidden; } to { visibility: visible; } }
@@ -165,14 +170,14 @@
     </div>
   </section>
 
-  <!-- TRAILER — game title in the top bar. The bottom bar (below the scrubber) is left empty for the transcript. -->
+  <!-- TRAILER — game title in the top bar; game.js captions (the voiceover, a chunk at a time) are added below the scrubber. -->
   <section class="scene clip" id="trailer" data-cue="{cues.trailer}">
     <video id="video" preload="auto" playsinline></video>
     <canvas class="px" data-draw="screen"></canvas>
     <div class="scrub"></div>
     <div data-at="0.3">
-      <canvas class="px type" data-text="{title1}" data-bold data-color="w" data-cx="67" data-y="26"></canvas>
-      <canvas class="px type" data-text="{title2}" data-bold data-color="w" data-cx="67" data-y="37" style="--d: .7s"></canvas>
+      <canvas class="hi type" data-hi="{title1}" data-size="11" data-y="21"></canvas>
+      <canvas class="hi type" data-hi="{title2}" data-size="11" data-y="35" style="--d: .7s"></canvas>
     </div>
   </section>
 
@@ -247,6 +252,7 @@
 
 </div>
 <script src="game.js"></script>
+<script src="../../assets/money_bag.js"></script>
 <script>
   // Setup only: fill in game.js, draw every sprite/screen into its low-res canvas once, draw the
   // outro's Steam UI text and thumbnails, and generate the outro pointer path + search typing
@@ -268,7 +274,22 @@
         });
       }
     }
-    document.querySelectorAll('#stage [data-text=""]').forEach((el) => el.remove());  // one-line title
+    document.querySelectorAll('#stage [data-text=""], #stage [data-hi=""]').forEach((el) => el.remove());  // one-line title
+    // Trailer captions: game.captions = [[second on the voiceover, "LINE 1|LINE 2"], ...], each up until
+    // the next one starts (the last until the outro), in the 5×7 font under the scrubber.
+    const caps = game.captions ?? [];
+    caps.forEach(([t, s], i) => {
+      const div = document.createElement("div");
+      div.dataset.at = Math.max(0, t - game.cues.trailer).toFixed(2);
+      if (i + 1 < caps.length) div.dataset.until = (caps[i + 1][0] - game.cues.trailer).toFixed(2);
+      s.split("|").forEach((line, k) => {
+        const el = document.createElement("canvas");
+        el.className = "hi";
+        Object.assign(el.dataset, { hi: line, size: 8, y: 177 + k * 10 });
+        div.append(el);
+      });
+      document.getElementById("trailer").append(div);
+    });
     if (!game.discount) {  // full price: no badge or strike-through, just the price
       document.querySelectorAll("#outro .disc").forEach((el) => el.remove());
       Object.assign(document.querySelector("#outro .price").dataset, { sy: 351, col: "#fff" });
@@ -425,6 +446,25 @@
       } },
     };
 
+    // Trailer text: bold sans, white, drawn at output resolution (8 canvas px per screen px, 1080 / 135),
+    // centred, shrunk to fit 127 screen px. data-size = font size in screen px; --n drives the typing.
+    for (const el of document.querySelectorAll("canvas.hi")) {
+      const HI = 8, s = el.dataset.hi, h = Math.round(+el.dataset.size * 1.3);
+      const c = el.getContext("2d");
+      el.width = 135 * HI; el.height = h * HI;
+      let fs = +el.dataset.size * HI;
+      const font = () => (c.font = `bold ${fs}px "Helvetica Neue", Helvetica, Arial, sans-serif`);
+      font();
+      while (c.measureText(s).width > 127 * HI) { fs--; font(); }
+      c.fillStyle = WH; c.textAlign = "center"; c.textBaseline = "middle";
+      c.fillText(s, el.width / 2, el.height / 2);
+      const pad = (1 - c.measureText(s).width / el.width) / 2 * 100;
+      el.style.setProperty("--pad", `${pad.toFixed(2)}%`);
+      el.style.setProperty("--n", s.length);
+      el.style.setProperty("--y", el.dataset.y);
+      el.style.setProperty("--h", h);
+    }
+
     for (const el of document.querySelectorAll("canvas.px")) {
       const c = el.getContext("2d");
       if (el.dataset.text) {
@@ -540,12 +580,10 @@
     });
     document.head.insertAdjacentHTML("beforeend", `<style>${css}</style>`);
 
-    // SFX, synthesized with Web Audio (no sound files). Each click-step schedules its sounds at the
+    // SFX, synthesized with Web Audio (the coin bag is a recorded sample). Each click-step schedules its sounds at the
     // same offsets as its CSS animation (seconds after the click) — keep them in sync. Leaving a
     // scene cuts anything still pending. The deck click that reveals a step unlocks audio.
     let ctx, live = [];
-    let seed = 7;
-    const rnd = () => ((seed = (seed * 16807) % 2147483647) / 2147483647);  // fixed seed: same jingle every time
     const out = (node, t, gain, decay) => {
       const g = ctx.createGain();
       g.gain.setValueAtTime(gain, t); g.gain.exponentialRampToValueAtTime(.001, t + decay);
@@ -575,17 +613,21 @@
     // mouse: switch press + softer release; keyboard: one tick per character
     const click = (t) => { burst(t, .014, 3200, 1.2, .9); burst(t + .045, .01, 4200, 1.5, .35); };
     const key = (t, i) => burst(t, .022, 1500 + ((i * 397) % 900), .9, .35 + ((i * 131) % 20) / 100);
-    // coin bag: a leather thud, then metal pings (inharmonic partials) that thin out as the coins settle
+    // coin bag: the recorded sample (assets/money_bag.js), decoded once and shared by the live and
+    // offline contexts. Its thud peaks BAG_HIT into the file, so it starts that much before t (the
+    // frame the pouch touches the table), and live also by the output latency (offline has none).
+    const BAG_HIT = .25;
+    let bag;
+    const loadBag = () => bag ?? ctx.decodeAudioData(Uint8Array.from(atob(window.MONEY_BAG_WAV), (c) => c.charCodeAt(0)).buffer)
+      .then((buf) => (bag = buf));
     const coinBag = (t) => {
-      const body = tone(t, 120, .25);
-      body.frequency.exponentialRampToValueAtTime(42, t + .14);
-      out(body, t, .9, .22);
-      out(filtered(noise(t, .1), "lowpass", 500), t, .7, .1);
-      seed = 7;
-      for (let i = 0; i < 16; i++) {
-        const at = t + .006 + (i / 16) ** 1.7 * .45 + rnd() * .02, f = 2400 + rnd() * 2800, g = (.22 - i * .009) * (.6 + rnd() * .4);
-        [[1, 1], [2.76, .45], [5.4, .2]].forEach(([m, k]) => out(tone(at, f * m, .25), at, g * k, .07 + rnd() * .14));
-      }
+      const play = (buf) => {
+        const src = ctx.createBufferSource(), g = ctx.createGain();
+        src.buffer = buf; g.gain.value = .8;
+        src.connect(g).connect(ctx.destination);
+        src.start(Math.max(ctx.currentTime, t - BAG_HIT - (ctx.baseLatency ?? 0) - (ctx.outputLatency ?? 0))); live.push(src);
+      };
+      bag ? play(bag) : loadBag().then(play);
     };
     // fiver: paper whoosh while it falls, a slap on landing, a lighter one on the little bounce
     const fiver = (t, land, bounce) => {
@@ -627,6 +669,7 @@
           }
           if (!el.classList.contains("step") || !el.classList.contains("on") || /\bon\b/.test(m.oldValue || "")) continue;
           ctx ??= new AudioContext();
+          loadBag();
           ctx.resume();
           handlers[steps.indexOf(el)]?.(ctx.currentTime + .01);
         }
@@ -638,6 +681,7 @@
     window.renderSfx = async (seconds, rate = 48000) => {
       window.sfxOff = true;
       ctx = new OfflineAudioContext(2, Math.ceil(seconds * rate), rate);
+      await loadBag();
       for (const [id, handlers] of Object.entries(SFX)) {
         document.getElementById(id).querySelectorAll(".step").forEach((el, i) => handlers[i]?.(+el.dataset.cue));
       }

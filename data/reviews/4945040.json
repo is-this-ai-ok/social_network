@@ -1,10 +1,10 @@
 {
   "steam_id": 4945040,
-  "total_reviews": 137,
-  "total_positive": 129,
-  "total_negative": 8,
+  "total_reviews": 154,
+  "total_positive": 145,
+  "total_negative": 9,
   "review_score_desc": "Very Positive",
-  "fetched_count": 137,
+  "fetched_count": 152,
   "pages_fetched": 3,
   "reviews": [
     {
@@ -12,7 +12,7 @@
       "voted_up": true,
       "votes_up": 8,
       "votes_funny": 0,
-      "weighted_vote_score": "0.641064286231994629",
+      "weighted_vote_score": "0.620806992053985596",
       "posted_date": "2026-09-07",
       "updated_date": "2026-09-07",
       "playtime_at_review_minutes": 313,
@@ -23,23 +23,6 @@
       "reviewer_profile_url": "https://steamcommunity.com/profiles/76561198367084468/",
       "reviewer_num_reviews": 3,
       "text": "Finished it in one sitting. Very addictive but appropriately long because of that. When I got the Pulsar I almost came."
-    },
-    {
-      "recommendation_id": "235276504",
-      "voted_up": false,
-      "votes_up": 2,
-      "votes_funny": 0,
-      "weighted_vote_score": "0.547325074672698975",
-      "posted_date": "2026-09-14",
-      "updated_date": "2026-09-14",
-      "playtime_at_review_minutes": 170,
-      "playtime_forever_minutes": 170,
-      "written_during_early_access": false,
-      "primarily_steam_deck": false,
-      "reviewer_personaname": "Depi",
-      "reviewer_profile_url": "https://steamcommunity.com/profiles/76561198047269173/",
-      "reviewer_num_reviews": 214,
-      "text": "100% achievements in < 3 hours\n\nIt's not terrible because so many aspects of Space Rock Breakers (SRB hereafter) was copied and that was one of the best incrementals of 2025 but still mid\n\nPros:\n+ SRB clone\n\nCons:\n- Forced prestige every 5 LY but even with this playtime dragging move game is way too short (how SRB is $2.99 base price and still offers more playtime than this game). Can't preview prestige upgrade tree nor see how much points you'll get on prestige, due to the point of prestige being dragging on the game not actually offer a prestige layer\n- Stage transition is unnecessarily long, they'd have felt it if the devs played their own game\n- Overreliance on anomalies in later half of the game is extremely underwhelming and uninteresting\n"
     },
     {
       "recommendation_id": "235428201",
@@ -106,7 +89,7 @@
       "primarily_steam_deck": false,
       "reviewer_personaname": "tgajoju",
       "reviewer_profile_url": "https://steamcommunity.com/profiles/76561198802804516/",
-      "reviewer_num_reviews": 109,
+      "reviewer_num_reviews": 121,
       "text": "중반까진 재밌음 확실히 재밌는데 후반이 진짜 개쓰레기같음\n후반부는 인크리멘탈 장르 달고있는 모든 게임들의 단점들을 하나도 빠짐없이 다 갖다박음\n불쾌감 역대 최고치였음"
     },
     {
@@ -123,7 +106,7 @@
       "primarily_steam_deck": false,
       "reviewer_personaname": "Somebody",
       "reviewer_profile_url": "https://steamcommunity.com/id/somebody_cares/",
-      "reviewer_num_reviews": 69,
+      "reviewer_num_reviews": 72,
       "text": "as mentioned in other comments, this is a clone of space rock breaker. different mechanics but *identical* featureset\n\nalso as the other comment said, the prestige system is kinda just a chore"
     },
     {
@@ -140,7 +123,7 @@
       "primarily_steam_deck": false,
       "reviewer_personaname": "YH",
       "reviewer_profile_url": "https://steamcommunity.com/id/yhk0520/",
-      "reviewer_num_reviews": 197,
+      "reviewer_num_reviews": 200,
       "text": "[h1] 근본적인 기획의 한계가 [/h1]\n\n추천을 누르긴 합니다만 \"후반부가 인크리멘탈 장르의 모든 단점을 전부 달고 있다\"는 평가에 몹시 공감합니다. 왜 그런지에 대해서 설명하겠습니다. 우선 이 게임은 Space Rock Breaker이라는 걸출한 명작의 시스템을 기초로, 주인공이 중력장을 조작하여 '운석을 끌어당겨서 부딪히게 만든다'는 차별화 요소를 내세우고 있습니다. 초중반부까지는 나쁘지 않았습니다만, 거기서 오는 스트레스를 완화할 만한 기획이 부재한 채 스트레스 요소만 쌓인다는 점이 문제로 작용합니다.\n\n[1] 무척 늘어지는 템포\n\n중후반부에 가장 문제로 작용하는 지점입니다. 템포가 무척 느립니다. 왜 그런가 하면, 로딩 시간이 너무 깁니다. Space Rock Breaker을 해보신 분들은 아시겠지만, 몇몇 게임에서는 일정량 이상 채굴 - 다음 지역으로 진입하는 메커니즘이 있습니다. 여기도 당연히 그 시스템이 있는데요, 로딩 시간이 정신 나갔습니다.\n\n마우스를 꾹 누르고, 로딩 화면을 보고, 다음 화면으로 진입하는 데에 8.5초가 걸립니다. 제가 타이머를 재봤습니다. 그런데 이걸 한 세션에서 약 4~5번 정도 해야합니다. 그러니까 게임 내에서 로딩만 40초씩 하고 있는 겁니다. 정신이 나가지 않을 수가 없습니다.\n\n그런데 막상 채굴하는 데에는 한 지역에서 짧으면 5초, 길어야 10초도 안 걸릴 때가 있습니다. 낮은 지역에서는 할당량 채우기가 너무 쉽고, 높은 지역에서는 너무 빨리 죽거든요. 그 말은 뭐겠습니까. 로딩하는 시간이 채굴하는 시간이랑 거의 1:1로 비등하거나 더 적다는 소리입니다. 템포가 무척 늘어지고 지루할 수밖에 없습니다.\n\n유독 더 느리게 느끼는 게 착각인가 싶어서 Space Rock Breaker도 깔아서 다시 해봤습니다. 그 게임은 약 5초가 걸리더군요. 왜 원조가 되는 게임에서도 5초면 되는 걸 더 늘려서 템포를 루즈하게 만드는 건지 도통 이해가 가지 않습니다.\n\n[2] 거의 차이가 없는 환생\n\n이 게임은 환생 반복이 반쯤 강요되는 게임입니다. 그런데 문제는 환생을 해도 별반 차이가 없다는 점입니다. 환생 보상이 사실상 거의 쓸모가 없어서, 환생을 하기 이전과 거의 유사한 경험을 환생 이후에도 똑같이 해야 합니다. 템포도 느린데 똑같은 짓을 5번씩 하고 있으면 무척 지루하다고 느낄 수밖에요.\n\n[3] '끌어당긴다'는 시스템의 한계\n\n보통 채광류 게임은 후반부에 가면 한 대 한 대가 강해서 스테이지에 진입하자마자 광물을 싹 쓸어담지 않습니까? 이 게임은 그렇지 못합니다. 왜냐면 플레이어가 직접적으로 물리력을 투사하는 게 아니고, 중력장으로 간접적인 영향만을 미치기 때문에 '운석끼리 서로 부딪히게 만들어야만' 채굴을 할 수 있읍니다. 그 말이 뭐냐. 후반부에 가도 시원하게 싹~~ 쓸어버릴 수 없고 운석끼리 서로 끌어당기는 최소한의 시간을 보고만 있어야 한다는 소리입니다. 덕분에 후반으로 가면 갈수록 성장 체감이 떨어집니다.\n\n이걸 완화하기 위해 직접 공격하는 파워업 기믹이 극후반부에 나옵니다만, 너무 극후반부에 나오는데다가 드랍률도 매우 낮아서 솔직히 있으나 마나입니다.\n\n이 세 가지 요소가 합쳐지면서 이 게임의 후반부는 '아무 성장 체감도 느끼지 못하고 절반 이상을 로딩 화면만 보면서 무척 지루하게 똑같은 환생만 반복하는 게임'이 되어버립니다. 초중반부에 느꼈던 기쁨이 무척 빠르게 사라지고 제발 엔딩이 났으면 좋겠다는 생각이 들 정도입니다. 마음 속에서 게임의 평가가 어찌나 수직하락하던지.\n\n그러나..... 하........ 요즘 게임같지도 않은 게임이 너무 많아서 일단 추천을 합니다.\n\n요즘 인크리멘탈 게임은 무척 많은데 재밌는 게임은 과거보다도 손에 꼽을 정도라는 게 슬플 따름입니다.\n\n[hr][/hr]\n\n[b]취미로 인크리멘탈 게임 리뷰를 남기고 있습니다. \n하루종일인크리멘탈하면서쉬었음 청년의 인크리멘탈 평가&점수를 보고 싶다면 \n큐레이터 페이지에 방문해 주세요. [/b]\n\n[quote=][url=https://store.steampowered.com/curator/46159068-%25EC%259D%25B8%25ED%2581%25AC%25EB%25A6%25AC%25EB%25A9%2598%25ED%2583%2588%25EC%259D%25B4-%25EC%25A1%25B0%25EC%2595%2584%25EC%259A%2594/lists/] 인크리멘탈이 조아요 큐레이터 페이지 [/url] [/quote]"
     },
     {
@@ -191,7 +174,7 @@
       "primarily_steam_deck": false,
       "reviewer_personaname": "i",
       "reviewer_profile_url": "https://steamcommunity.com/id/monsieurzy/",
-      "reviewer_num_reviews": 50,
+      "reviewer_num_reviews": 51,
       "text": "Did it on stream today, I must say in the jungle of incremental games and as a fan of the genre, this one stands out! 10/10 !"
     },
     {
@@ -212,6 +195,23 @@
       "text": "Relatively short and pretty similar to others in the genre (which is not to its detriment). The gameplay is very satisfying. If you like other simple. brain-off steam incrementals, its worth a play."
     },
     {
+      "recommendation_id": "235276504",
+      "voted_up": false,
+      "votes_up": 2,
+      "votes_funny": 0,
+      "weighted_vote_score": "0.521568655967712402",
+      "posted_date": "2026-09-14",
+      "updated_date": "2026-09-14",
+      "playtime_at_review_minutes": 170,
+      "playtime_forever_minutes": 170,
+      "written_during_early_access": false,
+      "primarily_steam_deck": false,
+      "reviewer_personaname": "Depi",
+      "reviewer_profile_url": "https://steamcommunity.com/profiles/76561198047269173/",
+      "reviewer_num_reviews": 218,
+      "text": "100% achievements in < 3 hours\n\nIt's not terrible because so many aspects of Space Rock Breakers (SRB hereafter) was copied and that was one of the best incrementals of 2025 but still mid\n\nPros:\n+ SRB clone\n\nCons:\n- Forced prestige every 5 LY but even with this playtime dragging move game is way too short (how SRB is $2.99 base price and still offers more playtime than this game). Can't preview prestige upgrade tree nor see how much points you'll get on prestige, due to the point of prestige being dragging on the game not actually offer a prestige layer\n- Stage transition is unnecessarily long, they'd have felt it if the devs played their own game\n- Overreliance on anomalies in later half of the game is extremely underwhelming and uninteresting\n"
+    },
+    {
       "recommendation_id": "234712964",
       "voted_up": true,
       "votes_up": 1,
@@ -229,6 +229,176 @@
       "text": "Eins der besten Incremental games der letzten Monate! Der Progress war genau perfekt. Mega!"
     },
     {
+      "recommendation_id": "236802170",
+      "voted_up": true,
+      "votes_up": 0,
+      "votes_funny": 0,
+      "weighted_vote_score": 0.5,
+      "posted_date": "2026-10-03",
+      "updated_date": "2026-10-03",
+      "playtime_at_review_minutes": 161,
+      "playtime_forever_minutes": 161,
+      "written_during_early_access": false,
+      "primarily_steam_deck": false,
+      "reviewer_personaname": "Nick Scopre",
+      "reviewer_profile_url": "https://steamcommunity.com/id/fill_the_void_with_watermelon/",
+      "reviewer_num_reviews": 105,
+      "text": "One of the more satisfying iterations on the nodebuster-like incremental game. The particle visuals are very pretty, the generous and random magnification of your resources feels good, and the overall skills you unlock have enough room for skill and knowledge expression to accelerate faster without feeling punishing or halting.\r\n\r\nI appreciated that while there was a prestige mechanic, it was more of a formality instead of cyclic resets. I think I only prestiged 3 times, and each time you prestige you can easily unlock the ability to save more and more of your progress until you lose absolutely nothing. \r\n\r\nI appreciate the lack of prestige loops, though I do wonder if you could just cut the prestige system and move that content into the skill tree proper, adding more endless nodes throughout the somewhat linear progression of the skill tree as optional easing between each stage."
+    },
+    {
+      "recommendation_id": "236744031",
+      "voted_up": true,
+      "votes_up": 0,
+      "votes_funny": 0,
+      "weighted_vote_score": 0.5,
+      "posted_date": "2026-10-03",
+      "updated_date": "2026-10-03",
+      "playtime_at_review_minutes": 235,
+      "playtime_forever_minutes": 235,
+      "written_during_early_access": false,
+      "primarily_steam_deck": false,
+      "reviewer_personaname": "Pain Wizard",
+      "reviewer_profile_url": "https://steamcommunity.com/id/painwizard/",
+      "reviewer_num_reviews": 23,
+      "text": "Very solid, however pushing the lower limit for how short a game can be before I'm annoyed with it - 100% after less than 4 hours including some amount of AFK time. The fundamental gravity well, rock smashing gameplay is good and while the upgrades are mostly not that interesting (just more explosions generally or effectively stat boosts, don't change how you play or anything at all) they're fine and satisfying to get still. \n\nWhat's new and interesting is actually the mechanisms for unlocking upgrades - the ore depositing systems that provide your money, the unique upgrades from what passes for bosses, and the Vault are all compelling and a bit different from what you normally get in an incremental. \n\nOverall a healthy 8/10, worth $5. I'm also extremely demanding and have played way too many incremental games so at this point getting anything other than a \"3/10 boring, refunded\" from me is hard."
+    },
+    {
+      "recommendation_id": "236614509",
+      "voted_up": true,
+      "votes_up": 0,
+      "votes_funny": 0,
+      "weighted_vote_score": 0.5,
+      "posted_date": "2026-10-01",
+      "updated_date": "2026-10-01",
+      "playtime_at_review_minutes": 172,
+      "playtime_forever_minutes": 172,
+      "written_during_early_access": false,
+      "primarily_steam_deck": false,
+      "reviewer_personaname": "Glichingshadow",
+      "reviewer_profile_url": "https://steamcommunity.com/profiles/76561199489742536/",
+      "reviewer_num_reviews": 3,
+      "text": "holy peak, loved it, tho it is short, it is worth every cent. 10/10 (one sugestion, add some interativeivity with the core in the lobby.core menu)"
+    },
+    {
+      "recommendation_id": "236602040",
+      "voted_up": true,
+      "votes_up": 0,
+      "votes_funny": 0,
+      "weighted_vote_score": 0.5,
+      "posted_date": "2026-10-01",
+      "updated_date": "2026-10-01",
+      "playtime_at_review_minutes": 640,
+      "playtime_forever_minutes": 640,
+      "written_during_early_access": false,
+      "primarily_steam_deck": false,
+      "reviewer_personaname": "Runi",
+      "reviewer_profile_url": "https://steamcommunity.com/profiles/76561199831519016/",
+      "reviewer_num_reviews": 7,
+      "text": "Am Anfang war ich nicht überzeugt doch dann kam der Grind und Fortschritt.\r\nJetzt hoffe ich auf weitere Titel und kann das Spiel sehr empfehlen!\r\nEs war eine echt schöne Zockung!"
+    },
+    {
+      "recommendation_id": "236563010",
+      "voted_up": true,
+      "votes_up": 0,
+      "votes_funny": 0,
+      "weighted_vote_score": 0.5,
+      "posted_date": "2026-09-30",
+      "updated_date": "2026-09-30",
+      "playtime_at_review_minutes": 139,
+      "playtime_forever_minutes": 139,
+      "written_during_early_access": false,
+      "primarily_steam_deck": false,
+      "reviewer_personaname": "youthful_avenger",
+      "reviewer_profile_url": "https://steamcommunity.com/id/youthful_avenger/",
+      "reviewer_num_reviews": 119,
+      "text": "Yeah, this is a decent incremental.\r\n\r\nSatisfying sounds, and you get to smash increasing quantities of asteroids into each other. What's not to love?\r\n\r\nThere is a small dip in observable progression during the mid to late game, where upgrades start feeling less impactful, but overall it's pretty fun.\r\n\r\nNothing groundbreaking, but it's a good time.\r\n"
+    },
+    {
+      "recommendation_id": "236529893",
+      "voted_up": true,
+      "votes_up": 0,
+      "votes_funny": 0,
+      "weighted_vote_score": 0.5,
+      "posted_date": "2026-09-30",
+      "updated_date": "2026-09-30",
+      "playtime_at_review_minutes": 231,
+      "playtime_forever_minutes": 231,
+      "written_during_early_access": false,
+      "primarily_steam_deck": false,
+      "reviewer_personaname": "Stargazer",
+      "reviewer_profile_url": "https://steamcommunity.com/profiles/76561199737151382/",
+      "reviewer_num_reviews": 9,
+      "text": "Отличная игра, на самом деле. Да, она как и многие в жанре про постоянное развитие, следует многим штукам из жанра, в том числе и \"возвышение\" когда твой прогресс сбрасывается для дальнейших бонусов, но есть нюанс.\n\nОна не душная. Она не пытается растянуться на бесконечность, не смотря на то, что ядро голодно всегда. В отличии от своих коллег по цеху, она даёт возможность сохранить прогресс. Достижения Steam в ней это то, что ты достигаешь не по принципу \"Не трогай траву ближайшие пять лет\", а по принципу \"Да ладно, играй. Просто открой всё и пройди саму игру, приятель\". Этого... в своём роде не хватало.\n\nИ всё это идёт в комплекте с крутым визуалом и музыкой, а также сюжетом, чьё развитие хотелось бы увидеть, но в это же время хочется, чтобы его таинственность сохранилась. \n\nВ общем, товарищ-разработчик завоевал свои деньги с моего кошелька вполне себе честно."
+    },
+    {
+      "recommendation_id": "236381401",
+      "voted_up": true,
+      "votes_up": 0,
+      "votes_funny": 0,
+      "weighted_vote_score": 0.5,
+      "posted_date": "2026-09-28",
+      "updated_date": "2026-09-28",
+      "playtime_at_review_minutes": 181,
+      "playtime_forever_minutes": 181,
+      "written_during_early_access": false,
+      "primarily_steam_deck": false,
+      "reviewer_personaname": "Zyphrus",
+      "reviewer_profile_url": "https://steamcommunity.com/id/Zyphrus2/",
+      "reviewer_num_reviews": 142,
+      "text": "This is one of my favorite incremental games, for two reasons. First, the asteroid smashing game is a lot more entertaining than whatever minigame most other incremental games have as their theme (I like it a lot better than the minigame in Space Rock Breaker, for example). Second, the atmosphere. Most levels have some sort of derelict space station or spaceship in the background. But you only get glimpses at it through the pulsating red nebula. The music nicely complements these seemingly abandoned megastructures in deep space. That said, all incremental games use the same formula, and this one is no different: play the minigame, progress in a research tree, repeat until you win. It's a great formula for a casual game that lets you decompress and that still gives a sense of progression."
+    },
+    {
+      "recommendation_id": "236201137",
+      "voted_up": true,
+      "votes_up": 0,
+      "votes_funny": 0,
+      "weighted_vote_score": 0.5,
+      "posted_date": "2026-09-26",
+      "updated_date": "2026-09-26",
+      "playtime_at_review_minutes": 301,
+      "playtime_forever_minutes": 301,
+      "written_during_early_access": false,
+      "primarily_steam_deck": false,
+      "reviewer_personaname": "Sarcastick",
+      "reviewer_profile_url": "https://steamcommunity.com/id/sarcastick/",
+      "reviewer_num_reviews": 69,
+      "text": "Good little game, took about 5 hours passively playing it;\r\ngreat soundtrack, great art style, solid gameplay\r\nwould love to see this get an endless mode where upgrades do more than unique features\r\n9/10"
+    },
+    {
+      "recommendation_id": "236172300",
+      "voted_up": true,
+      "votes_up": 0,
+      "votes_funny": 0,
+      "weighted_vote_score": 0.5,
+      "posted_date": "2026-09-25",
+      "updated_date": "2026-09-25",
+      "playtime_at_review_minutes": 208,
+      "playtime_forever_minutes": 208,
+      "written_during_early_access": false,
+      "primarily_steam_deck": false,
+      "reviewer_personaname": "Ebic",
+      "reviewer_profile_url": "https://steamcommunity.com/id/Ebic2004/",
+      "reviewer_num_reviews": 41,
+      "text": "SmashCore succeeds at scratching quite a few itches I have for incremental games. Progress feels meaningful and genuine, every step forward (and even the steps backwards) feel like they're contributing to a greater purpose, they don't ever really feel like filler.\r\n\r\nThis game nails the pseudo-3D bitcrunched aesthetic, it has a visual identity that I find perfect for the gameplay. A bit of color variety (like new color theming as you travel further out) would be nice, but red suits things well enough that I could take or leave the idea.\r\n\r\nSPOILER FOR THE ENDING:\r\n[spoiler] I only have one gripe with this game, which is the significantly underwhelming and vague ending. You'd think some kind of spectacle or big finale would take place for a game revolving around an infinitely-processing core in space, but nope. You 'become like it' and... That's it. Some kind of visual ending rather than 3 lines of text would've been really cool. [/spoiler]"
+    },
+    {
+      "recommendation_id": "236070792",
+      "voted_up": true,
+      "votes_up": 0,
+      "votes_funny": 0,
+      "weighted_vote_score": 0.5,
+      "posted_date": "2026-09-24",
+      "updated_date": "2026-09-24",
+      "playtime_at_review_minutes": 440,
+      "playtime_forever_minutes": 440,
+      "written_during_early_access": false,
+      "primarily_steam_deck": false,
+      "reviewer_personaname": "dylanmichael.jcs",
+      "reviewer_profile_url": "https://steamcommunity.com/id/jesus_is_awesome/",
+      "reviewer_num_reviews": 4,
+      "text": "Fun game. Worth it for the price. Not very long (which is fine and im sure by design). Either way i would recommend. \r\n"
+    },
+    {
       "recommendation_id": "235884647",
       "voted_up": true,
       "votes_up": 0,
@@ -242,7 +412,7 @@
       "primarily_steam_deck": false,
       "reviewer_personaname": "AlexWayfer",
       "reviewer_profile_url": "https://steamcommunity.com/id/alexwayfer/",
-      "reviewer_num_reviews": 142,
+      "reviewer_num_reviews": 147,
       "text": "Nice game with interesting mechanics, okay graphics, okay music (but too repetitive), enough balanced economic (but there are pits sometimes). Even with some story, lore.\r\nDark mode is good. And I want a true pause, it's inconvenient that you can't pause and be AFK for some time."
     },
     {
@@ -276,7 +446,7 @@
       "primarily_steam_deck": false,
       "reviewer_personaname": "Deja",
       "reviewer_profile_url": "https://steamcommunity.com/profiles/76561199333896878/",
-      "reviewer_num_reviews": 48,
+      "reviewer_num_reviews": 53,
       "text": "良ゲー\r\n\r\nツリーのバランスが終わってはいるがおもしろいゲームだった"
     },
     {
@@ -424,12 +594,12 @@
       "posted_date": "2026-09-15",
       "updated_date": "2026-09-15",
       "playtime_at_review_minutes": 695,
-      "playtime_forever_minutes": 695,
+      "playtime_forever_minutes": 699,
       "written_during_early_access": false,
       "primarily_steam_deck": false,
       "reviewer_personaname": "General Mud",
       "reviewer_profile_url": "https://steamcommunity.com/profiles/76561199080546434/",
-      "reviewer_num_reviews": 40,
+      "reviewer_num_reviews": 41,
       "text": "enjoyed very much, one thing though, after setting the volume to zero there would still be a crackly fire like noise"
     },
     {
@@ -463,7 +633,7 @@
       "primarily_steam_deck": false,
       "reviewer_personaname": "George3011",
       "reviewer_profile_url": "https://steamcommunity.com/id/george3011/",
-      "reviewer_num_reviews": 220,
+      "reviewer_num_reviews": 222,
       "text": "Enjoyable active incremental game, took 2.6 hours to complete, mid-game was slightly middling but it turned around and got quite good again. Barebones but decent story, all in all a solid game"
     },
     {
@@ -480,7 +650,7 @@
       "primarily_steam_deck": false,
       "reviewer_personaname": "☭(BA3_2114)☭",
       "reviewer_profile_url": "https://steamcommunity.com/id/BA3_2114/",
-      "reviewer_num_reviews": 144,
+      "reviewer_num_reviews": 145,
       "text": "[h1]Great filler[/h1]\nIt's not bad, main \"gravitational pull\" gimmick of this game is satisfying to use, but mid-late game can get grindy and repetitive for some.\n\n[hr][/hr][b]Progression[/b] is [b]very[/b] similar to \"[url=https://store.steampowered.com/app/4035270/Space_Rock_Breaker/]Space rock breaker[/url]\": nicely paced out main upgrade tree and [b]very[/b] linear/fixed progression prestige tree which i didnt like in that game, and so in this one. Made me feel like prestiges here were an [b]unnecessary padding[/b]. It felt like this due to some of the upgrades/passive bonuses were [b]based on chance[/b]: chance to get more money after run's end, chance to clear a level effortlessly because a power up spawned in, chance to get a good card from the vault, etc. To make the game not end too fast, dev balanced the game around these, so its a hit-or-miss in that regard, i am personally not a fan.\n\nWhat i did enjoy though is its [b]main gimmick[/b]. You use your cursor to pull asteroids around towards it and smash them against each other. This process is satisfying, responsive and gets funny when revisiting early levels when upgraded beyond its needed requirements. And the fact that there's no \"magnet range\" upgrade because its set to infinite by default is a [b]big plus[/b]. Another nice bonus is how this game's particle system interacts with this gimmick, background fog and asteroid's crushed particles are being affected by your pulls and they feel natural and smooth to look at.\n\nAnd a huge [b][u]cheese[/u] opportunity[/b]: [spoiler]when you pause your game - its not [b]actually[/b] paused, only your energy drain is. So you can use it to pull asteroids, \"pause\", wait for them to break stuff around, repeat. That will save you from \"passively drained energy\" and \"next level transfer delay\". Not that its needed, but in some cases it can be more efficient compared to legit play.[/spoiler][hr][/hr]\nGame's worthy to try out on a sale or in a bundle (or both), late game's grindy nature can be excused by it's wormhole gimmick and the power curves in progression, i liked them. Prestige is subpar, but i've seen worse."
     },
     {
@@ -548,7 +718,7 @@
       "primarily_steam_deck": false,
       "reviewer_personaname": "theonlynova911",
       "reviewer_profile_url": "https://steamcommunity.com/profiles/76561198303683157/",
-      "reviewer_num_reviews": 763,
+      "reviewer_num_reviews": 784,
       "text": "I was expecting just another asteroid-clicker—yet another entry in the ever-growing niche of the clicker genre—but  SmashCore immediately proved considerably more inventive.\n\nThe game utilizes gravity-based mechanics that require one to actually use the gravitational well manifested by one's clicks to destroy asteroids...and for the most part, merely \"clicking\" them is not enough. That's where things begin to get interesting: one can fling them into each other, crash them together, draw them into a single point, crush them, and generally abuse the physics-engine in increasingly satisfying ways.\n\nBut it doesn't end there, ladies and gentlemen. \nOne is eventually taken to the titular \"Core,\" where resources are refined and fed into a singularity (or whatever the hell it is) and processed into currency which can be used on a rather extensive upgrade tree which effects both the asteroid smashing and the core refining. After a few upgrade cycles, one acquires a wormhole, allowing travel to other randomly generated levels in search of increasingly valuable resources.\n\nRinse-Wash-Repeat...Awesome.\n\nAll of this happens within the first few minutes of gameplay, and Smash Core instantly succeeds by making resource collection feel considerably more interactive than the typical asteroid-clicker or black-hole simulator. Rather than merely watching numbers increase, one is actively manipulating the environment—and that makes the genre feel surprisingly fresh."
     },
     {
@@ -633,7 +803,7 @@
       "primarily_steam_deck": false,
       "reviewer_personaname": "KacHaL",
       "reviewer_profile_url": "https://steamcommunity.com/id/KacHaL/",
-      "reviewer_num_reviews": 73,
+      "reviewer_num_reviews": 74,
       "text": "A gem in the world of incremental games. It's really good but KIND OF overstayed it's welcome, just by a little bit. If you like incremental games, then this game is a really good choice."
     },
     {
@@ -650,7 +820,7 @@
       "primarily_steam_deck": false,
       "reviewer_personaname": "加帕里高阶圣堂",
       "reviewer_profile_url": "https://steamcommunity.com/profiles/76561198301889932/",
-      "reviewer_num_reviews": 118,
+      "reviewer_num_reviews": 119,
       "text": "能力成长很清晰，数值平滑，全成就的过程中完全没有垃圾时间，还有那么一个有点科幻也有点土的短小剧情（什么叫主角本来是凡人，你这个玩法我还以为主角是个小黑洞呢）。唯一的遗憾是钥匙给得太扣，直到通关也没有实现所有把精炼姬和机器人变成红色品质。"
     },
     {
@@ -701,7 +871,7 @@
       "primarily_steam_deck": false,
       "reviewer_personaname": "vertigo",
       "reviewer_profile_url": "https://steamcommunity.com/id/v3rt1go/",
-      "reviewer_num_reviews": 56,
+      "reviewer_num_reviews": 57,
       "text": "Easy recommendation - it's well worth playing even at full price.  100% completion in 3.3hr."
     },
     {
@@ -718,7 +888,7 @@
       "primarily_steam_deck": false,
       "reviewer_personaname": "Kaimi",
       "reviewer_profile_url": "https://steamcommunity.com/profiles/76561199516532551/",
-      "reviewer_num_reviews": 26,
+      "reviewer_num_reviews": 29,
       "text": "Me ha gustado mucho. Fácil de manejar, se progresa rápidamente para poder avanzar.\nMuy recomendable."
     },
     {
@@ -837,7 +1007,7 @@
       "primarily_steam_deck": false,
       "reviewer_personaname": "ВТОРОЙ ОТЕЦ",
       "reviewer_profile_url": "https://steamcommunity.com/profiles/76561198076609743/",
-      "reviewer_num_reviews": 13,
+      "reviewer_num_reviews": 14,
       "text": "нравится rock breaker? та же история, только с гравитацией, играется весело и недолго. отличный представитель жанра"
     },
     {
@@ -854,7 +1024,7 @@
       "primarily_steam_deck": false,
       "reviewer_personaname": "krelian88",
       "reviewer_profile_url": "https://steamcommunity.com/profiles/76561198895377710/",
-      "reviewer_num_reviews": 14,
+      "reviewer_num_reviews": 17,
       "text": "Very well made incremental game, fun and a bit addictive. Cool MS-DOS graphics era effect. Recommend."
     },
     {
@@ -1019,12 +1189,12 @@
       "posted_date": "2026-09-07",
       "updated_date": "2026-09-19",
       "playtime_at_review_minutes": 92,
-      "playtime_forever_minutes": 207,
+      "playtime_forever_minutes": 430,
       "written_during_early_access": false,
       "primarily_steam_deck": false,
       "reviewer_personaname": "Aquarius11Cz",
       "reviewer_profile_url": "https://steamcommunity.com/profiles/76561198880328490/",
-      "reviewer_num_reviews": 98,
+      "reviewer_num_reviews": 102,
       "text": "I really liked Space Rock Breaker and the same goes for this amazing incremental game but it is identical to SRB (excluding the gameplay) It does not look like it is made by his friend but by himself or either his friend wanted to make almost identical game with different gameplay. I like smashing rocks against each other also I have not progressed much in the game but so far I like it. (Mostly because of the red background IG since I really like the color) This game is so similar to SRB yet so fundamentally different. Honestly< AMazing game.\n\nWhen i was playing this on an OS similar to SteamOS. Game was crashing every 30 mins resulting in entire progress loss therefore i had to start a new game because it did not gave me different choice. Makes sense since i looked just now and it is not verified on Steamdeck {Running on SteamOS}."
     },
     {
@@ -1075,7 +1245,7 @@
       "primarily_steam_deck": false,
       "reviewer_personaname": "xxadonisxx",
       "reviewer_profile_url": "https://steamcommunity.com/id/xxadonisxx/",
-      "reviewer_num_reviews": 27047,
+      "reviewer_num_reviews": 27873,
       "text": "SmashCore takes a simple incremental-game concept and gives it a satisfying physical twist by making asteroid destruction the foundation of its progression. Developed and published by Braian, the game places players in control of gravitational powers that can manipulate chunks of space rock, smash objects together, and harvest the resulting material. Instead of relying entirely on clicking buttons and watching numbers increase, it makes the process of gathering resources something players can actively see and influence.\n\nThe gravity cursor is the feature that gives the experience its identity. Asteroids are not simply targets with conventional health bars. Collisions can physically remove sections of them, creating a much more tangible sense of destruction. Throwing rocks into one another and watching pieces break away makes routine resource collection surprisingly entertaining. It also provides immediate visual feedback for progression because increasingly powerful abilities make previously stubborn objects much easier to dismantle.\n\nDestroyed material serves a larger purpose through the mysterious Core. Asteroid dust can be consumed by this strange and perpetually hungry entity in exchange for valuable rewards. Those resources are then reinvested into upgrades, creating a straightforward but effective cycle of destruction, consumption, improvement, and further exploration. The loop is easy to learn, while the increasing efficiency of the player's abilities supplies the steady feeling of advancement expected from an incremental game.\n\nProgression becomes more interesting through a sizable skill tree centered around improving gravitational abilities. Upgrades provide reasons to continue gathering resources beyond simply accumulating larger numbers. Becoming more powerful changes how efficiently asteroids can be manipulated and destroyed, allowing players to push deeper into space. The constant transition from struggling with certain objects to effortlessly smashing them provides much of the game's sense of satisfaction.\n\nExploration adds another layer to the progression. Moving farther into space can reveal different ores and ancient technology, giving players something new to pursue as their capabilities improve. The ultimate objective involving a vault also provides direction to an experience that might otherwise become an endless resource grind. This is important because SmashCore is intended to be a relatively short incremental adventure rather than a massive idle game designed around hundreds of hours of repetitive accumulation.\n\nIts presentation complements the focused scope well. The stylized 2D visuals prioritize readable physics and satisfying destruction rather than elaborate graphical effects. Seeing an asteroid lose actual portions of its structure makes every collision more convincing than simply watching damage numbers appear. The space setting, mysterious technology, valuable minerals, and hungry Core also create enough atmosphere to make the progression feel like more than an abstract mathematical exercise.\n\nThe smaller scale is both an advantage and a limitation. Players who enjoy incremental games because they can continuously optimize systems for dozens or hundreds of hours may find the amount of content relatively modest. On the other hand, the shorter structure allows upgrades and discoveries to arrive without excessive padding. There is a recognizable goal to pursue, and reaching it can feel more meaningful than endlessly increasing statistics without a conclusion.\n\nSteam Deck compatibility is currently best regarded as unverified rather than officially guaranteed. The game's relatively lightweight presentation and straightforward controls may make portable play feasible, but the absence of an official Verified or Playable designation means Steam Deck users should not assume completely optimized functionality. Controller behavior, interface readability, and other compatibility details may therefore require additional consideration when playing on the handheld.\n\nSmashCore ultimately works because its progression systems are closely connected to an enjoyable central mechanic. Asteroids provide material, the Core converts that material into rewards, upgrades strengthen gravitational abilities, and stronger abilities make it possible to destroy objects more efficiently while traveling farther into space. It is a simple cycle, but the physics-based interaction gives it considerably more personality than an incremental game built exclusively around menus.\n\nFor players who enjoy incremental progression, mining, physics-driven destruction, skill trees, and rapidly increasing power, this is a compact and entertaining experiment. Its limited scale and inherently repetitive resource loop prevent it from becoming a particularly deep space adventure, but it does not need to be one. The tactile asteroid destruction and steady upgrades provide the main attraction, while exploration and the vault objective keep the journey moving toward a tangible conclusion. As a focused incremental experience with an unusual gravitational destruction system, it offers a satisfying combination of experimentation and progression.\n\nRating: 7/10"
     },
     {
@@ -1126,7 +1296,7 @@
       "primarily_steam_deck": false,
       "reviewer_personaname": "TheRedWisdom",
       "reviewer_profile_url": "https://steamcommunity.com/profiles/76561197993735524/",
-      "reviewer_num_reviews": 43,
+      "reviewer_num_reviews": 44,
       "text": "Weirdly identical to Space Rock Breakers\r\n\r\nbut I had fun."
     },
     {
@@ -1143,7 +1313,7 @@
       "primarily_steam_deck": false,
       "reviewer_personaname": "Nowhere",
       "reviewer_profile_url": "https://steamcommunity.com/id/nowhere9393/",
-      "reviewer_num_reviews": 161,
+      "reviewer_num_reviews": 168,
       "text": "最初は小惑星同士の挙動が面白かった\nボリューム的にも丁度いい塩梅で終わるのが良いね\n\nただ終盤はスキルでドンパチしてもはや重力とか関係ない感じになってしまったのがちょっと残念かも\n総合的には面白いが勝つ"
     },
     {
@@ -1172,7 +1342,7 @@
       "posted_date": "2026-09-07",
       "updated_date": "2026-09-07",
       "playtime_at_review_minutes": 117,
-      "playtime_forever_minutes": 117,
+      "playtime_forever_minutes": 118,
       "written_during_early_access": false,
       "primarily_steam_deck": false,
       "reviewer_personaname": "PegLegStump",
@@ -1228,7 +1398,7 @@
       "primarily_steam_deck": false,
       "reviewer_personaname": "butts",
       "reviewer_profile_url": "https://steamcommunity.com/profiles/76561198042138732/",
-      "reviewer_num_reviews": 64,
+      "reviewer_num_reviews": 67,
       "text": "pretty good, the main mechanic of smashing rocks into dust is satisfying"
     },
     {
@@ -1279,7 +1449,7 @@
       "primarily_steam_deck": false,
       "reviewer_personaname": "BATMANx",
       "reviewer_profile_url": "https://steamcommunity.com/profiles/76561198121762837/",
-      "reviewer_num_reviews": 61,
+      "reviewer_num_reviews": 63,
       "text": "yea I liked it for the price asked hope the next game gets a bit longer <3"
     },
     {
@@ -1296,7 +1466,7 @@
       "primarily_steam_deck": false,
       "reviewer_personaname": "Gray Knight",
       "reviewer_profile_url": "https://steamcommunity.com/profiles/76561198064043270/",
-      "reviewer_num_reviews": 196,
+      "reviewer_num_reviews": 200,
       "text": "ROCK SMASH ROCK SMASH ROCK SMASH ROCK SMASH ROCK SMASH ROCK SMASH ROCK SMASH ROCK SMASH"
     },
     {
@@ -1432,7 +1602,7 @@
       "primarily_steam_deck": false,
       "reviewer_personaname": "Morbo",
       "reviewer_profile_url": "https://steamcommunity.com/id/Subrize/",
-      "reviewer_num_reviews": 279,
+      "reviewer_num_reviews": 283,
       "text": "Well done game. Kept me hooked. Worth your bucks."
     },
     {
@@ -1487,6 +1657,23 @@
       "text": "Good little incremental. Pulsar is overpowered."
     },
     {
+      "recommendation_id": "236023479",
+      "voted_up": true,
+      "votes_up": 0,
+      "votes_funny": 0,
+      "weighted_vote_score": 0.5,
+      "posted_date": "2026-09-24",
+      "updated_date": "2026-09-24",
+      "playtime_at_review_minutes": 189,
+      "playtime_forever_minutes": 189,
+      "written_during_early_access": false,
+      "primarily_steam_deck": false,
+      "reviewer_personaname": "felisrandomis",
+      "reviewer_profile_url": "https://steamcommunity.com/id/felisrandomis/",
+      "reviewer_num_reviews": 9,
+      "text": "Fun game to get you through a few hours. I 100% it in my first go lmao"
+    },
+    {
       "recommendation_id": "234803634",
       "voted_up": true,
       "votes_up": 0,
@@ -1500,7 +1687,7 @@
       "primarily_steam_deck": false,
       "reviewer_personaname": "LokoTheBeast",
       "reviewer_profile_url": "https://steamcommunity.com/id/LokoTheBeast/",
-      "reviewer_num_reviews": 31,
+      "reviewer_num_reviews": 32,
       "text": "Fun physics, nice art style"
     },
     {
@@ -1517,7 +1704,7 @@
       "primarily_steam_deck": false,
       "reviewer_personaname": "lendorethemagnificent",
       "reviewer_profile_url": "https://steamcommunity.com/id/lendore/",
-      "reviewer_num_reviews": 81,
+      "reviewer_num_reviews": 85,
       "text": "ONE OF THE BEST INCREMENTAL GAMES OUT THERE.....10/10!!! GREAT GAME...ADDICTING AF"
     },
     {
@@ -1536,6 +1723,23 @@
       "reviewer_profile_url": "https://steamcommunity.com/profiles/76561198217985751/",
       "reviewer_num_reviews": 1,
       "text": "prefect chill incremental game"
+    },
+    {
+      "recommendation_id": "236573351",
+      "voted_up": true,
+      "votes_up": 0,
+      "votes_funny": 0,
+      "weighted_vote_score": 0.5,
+      "posted_date": "2026-09-30",
+      "updated_date": "2026-09-30",
+      "playtime_at_review_minutes": 231,
+      "playtime_forever_minutes": 249,
+      "written_during_early_access": false,
+      "primarily_steam_deck": false,
+      "reviewer_personaname": "gnosiologyGeneral",
+      "reviewer_profile_url": "https://steamcommunity.com/id/Jamesdragonmancer/",
+      "reviewer_num_reviews": 7,
+      "text": "Very well balanced with a smooth curve from start to finish."
     },
     {
       "recommendation_id": "234917025",
@@ -1606,6 +1810,23 @@
       "text": "Best £5 for 5h I've ever spent. Kudos to Braian."
     },
     {
+      "recommendation_id": "236626848",
+      "voted_up": true,
+      "votes_up": 0,
+      "votes_funny": 0,
+      "weighted_vote_score": 0.5,
+      "posted_date": "2026-10-01",
+      "updated_date": "2026-10-01",
+      "playtime_at_review_minutes": 293,
+      "playtime_forever_minutes": 326,
+      "written_during_early_access": false,
+      "primarily_steam_deck": false,
+      "reviewer_personaname": "Arik De Frasia",
+      "reviewer_profile_url": "https://steamcommunity.com/id/arikdefrasia/",
+      "reviewer_num_reviews": 44,
+      "text": "Is good, but i wish there were more upgrades."
+    },
+    {
       "recommendation_id": "235745508",
       "voted_up": true,
       "votes_up": 0,
@@ -1636,7 +1857,7 @@
       "primarily_steam_deck": false,
       "reviewer_personaname": "d3rmy",
       "reviewer_profile_url": "https://steamcommunity.com/id/d3rmy/",
-      "reviewer_num_reviews": 27,
+      "reviewer_num_reviews": 28,
       "text": "I like turning big rocks into small rocks"
     },
     {
@@ -1789,7 +2010,7 @@
       "primarily_steam_deck": false,
       "reviewer_personaname": "masterscruffies",
       "reviewer_profile_url": "https://steamcommunity.com/id/masterscruffies/",
-      "reviewer_num_reviews": 20,
+      "reviewer_num_reviews": 21,
       "text": "Very cool very well made yippee"
     },
     {
@@ -1874,7 +2095,7 @@
       "primarily_steam_deck": false,
       "reviewer_personaname": "Skylark-X",
       "reviewer_profile_url": "https://steamcommunity.com/profiles/76561197995175176/",
-      "reviewer_num_reviews": 87,
+      "reviewer_num_reviews": 88,
       "text": "Fun little game!"
     },
     {
@@ -1942,7 +2163,7 @@
       "primarily_steam_deck": false,
       "reviewer_personaname": "julesdbd",
       "reviewer_profile_url": "https://steamcommunity.com/profiles/76561198002521848/",
-      "reviewer_num_reviews": 331,
+      "reviewer_num_reviews": 336,
       "text": "Smash? Yes, I believe I will."
     },
     {
@@ -1976,7 +2197,7 @@
       "primarily_steam_deck": false,
       "reviewer_personaname": "Ractor",
       "reviewer_profile_url": "https://steamcommunity.com/profiles/76561198153975164/",
-      "reviewer_num_reviews": 32,
+      "reviewer_num_reviews": 33,
       "text": "Yeah, it's fun."
     },
     {
@@ -1993,7 +2214,7 @@
       "primarily_steam_deck": false,
       "reviewer_personaname": "Marliardo",
       "reviewer_profile_url": "https://steamcommunity.com/profiles/76561198053879193/",
-      "reviewer_num_reviews": 43,
+      "reviewer_num_reviews": 46,
       "text": "good"
     },
     {
@@ -2061,7 +2282,7 @@
       "primarily_steam_deck": false,
       "reviewer_personaname": "Gambler",
       "reviewer_profile_url": "https://steamcommunity.com/id/gambln/",
-      "reviewer_num_reviews": 11,
+      "reviewer_num_reviews": 12,
       "text": "enjoyable couple of hours"
     },
     {
@@ -2078,7 +2299,7 @@
       "primarily_steam_deck": false,
       "reviewer_personaname": "cat",
       "reviewer_profile_url": "https://steamcommunity.com/profiles/76561199833974399/",
-      "reviewer_num_reviews": 6,
+      "reviewer_num_reviews": 7,
       "text": "бомбезная игра\n"
     },
     {
@@ -2150,6 +2371,40 @@
       "text": "爽完"
     },
     {
+      "recommendation_id": "236668032",
+      "voted_up": true,
+      "votes_up": 0,
+      "votes_funny": 0,
+      "weighted_vote_score": 0.5,
+      "posted_date": "2026-10-02",
+      "updated_date": "2026-10-02",
+      "playtime_at_review_minutes": 689,
+      "playtime_forever_minutes": 689,
+      "written_during_early_access": false,
+      "primarily_steam_deck": false,
+      "reviewer_personaname": "1621595570",
+      "reviewer_profile_url": "https://steamcommunity.com/profiles/76561199442524369/",
+      "reviewer_num_reviews": 220,
+      "text": "还不错"
+    },
+    {
+      "recommendation_id": "236474142",
+      "voted_up": true,
+      "votes_up": 0,
+      "votes_funny": 0,
+      "weighted_vote_score": 0.5,
+      "posted_date": "2026-09-29",
+      "updated_date": "2026-09-29",
+      "playtime_at_review_minutes": 626,
+      "playtime_forever_minutes": 626,
+      "written_during_early_access": false,
+      "primarily_steam_deck": false,
+      "reviewer_personaname": "2 Kilo Mett",
+      "reviewer_profile_url": "https://steamcommunity.com/profiles/76561198060988033/",
+      "reviewer_num_reviews": 3,
+      "text": "ROCK AND STONE"
+    },
+    {
       "recommendation_id": "234937255",
       "voted_up": true,
       "votes_up": 0,
@@ -2163,7 +2418,7 @@
       "primarily_steam_deck": false,
       "reviewer_personaname": "EXSTERMINATOR306",
       "reviewer_profile_url": "https://steamcommunity.com/profiles/76561199156457922/",
-      "reviewer_num_reviews": 15,
+      "reviewer_num_reviews": 16,
       "text": "epic"
     },
     {
@@ -2248,7 +2503,7 @@
       "primarily_steam_deck": false,
       "reviewer_personaname": "oeg",
       "reviewer_profile_url": "https://steamcommunity.com/profiles/76561198403130352/",
-      "reviewer_num_reviews": 13,
+      "reviewer_num_reviews": 15,
       "text": "yup"
     },
     {
@@ -2316,7 +2571,7 @@
       "primarily_steam_deck": false,
       "reviewer_personaname": "mucauk",
       "reviewer_profile_url": "https://steamcommunity.com/profiles/76561199242051354/",
-      "reviewer_num_reviews": 2,
+      "reviewer_num_reviews": 3,
       "text": ""
     },
     {
@@ -2331,7 +2586,7 @@
       "playtime_forever_minutes": 345,
       "written_during_early_access": false,
       "primarily_steam_deck": false,
-      "reviewer_personaname": "Goobie",
+      "reviewer_personaname": "Goobert",
       "reviewer_profile_url": "https://steamcommunity.com/id/AntiFood/",
       "reviewer_num_reviews": 3,
       "text": "My wife? Gone. The kids? Gone. My house? Is a mess. I only care about the core. The core is my life. The core is my future. The core."
