@@ -81,7 +81,7 @@ ffmpeg -v error -i videos/<folder>/trailer.mp4 -vf "fps=1/2,scale=320:-1,tile=6x
 ```bash
 node src/render_video.js videos/<folder>      # → videos/<folder>/<appid>.mp4
 ```
-1080×1920 30fps H.264 (CRF 14, tune animation) + AAC 320k stereo MP4, uploadable as-is to YouTube and TikTok: frames stepped exactly in headless Chrome (trailer seeked per frame), SFX bounced offline from the page itself, mixed with the voiceover and the trailer's audio (deck volume 0.1) through a -1 dBFS limiter. ~3 min and ~160 MB for a 27s video. It refuses to run with TODO/null left in `game.js`, cues out of order, or a clip past the trailer's end. Spot-check a few frames afterwards (`ffmpeg -ss <t> -i … -frames:v 1 x.png`). A second argument writes elsewhere; the default overwrites the folder's `<appid>.mp4`.
+1080×1920 30fps H.264 (CRF 14, tune animation) + AAC 320k stereo MP4, uploadable as-is to YouTube and TikTok: frames stepped exactly in headless Chrome (trailer seeked per frame), SFX bounced offline from the page itself, mixed with the voiceover and the trailer's audio (deck volume 0.1) through a -1 dBFS limiter. ~2 min and ~5–40 MB for a 30s video (more motion in the trailer, bigger file). It refuses to run with TODO/null left in `game.js`, cues out of order, or a clip past the trailer's end. Spot-check a few frames afterwards (`ffmpeg -ss <t> -i … -frames:v 1 x.png`). A second argument writes elsewhere; the default overwrites the folder's `<appid>.mp4`.
 
 ## Changing the look
 
@@ -93,7 +93,7 @@ Per-video tweaks go in that video's `index.html` (it's a copy). Changes meant fo
 
 ## Files
 
-- `src/prep_voice.py` · `fetch_assets.py` · `new_video.py` · `render_video.js` · `snap.js` — the pipeline above; `videos.py` — folder lookup; `render.js` — the older slide-deck renderer (its Chrome/DevTools helpers are shared with render_mov.js and snap.js).
+- `src/prep_voice.py` · `fetch_assets.py` · `new_video.py` · `render_video.js` · `snap.js` — the pipeline above; `videos.py` — folder lookup; `render.js` — the older slide-deck renderer (its Chrome/DevTools helpers are shared with render_video.js and snap.js).
 - `src/format1_template/` — `index.html`, `deck.js` (click-through + auto mode), `deck.css`.
 - `videos/4241920-brazilian-drug-dealer-before-4/prototypes/` — earlier work on the first game: the 10 style prototypes the 1-bit deck came from, their draft scripts, and the first slide-deck version + its render. Not used by the pipeline.
 
