@@ -2,7 +2,7 @@
 
 Everything for that video goes in its folder -- script.md, voiceover_raw.m4a / voiceover.m4a /
 voiceover.json, trailer.mp4, header.jpg, the deck (index.html, game.js, deck.js, deck.css) and the
-rendered <appid>.mov. data/ stays sourcing-only; the slug comes from data/details/<appid>.json.
+rendered <appid>.mp4 (older videos: <appid>.mov). data/ stays sourcing-only; the slug comes from data/details/<appid>.json.
 """
 import json
 import re

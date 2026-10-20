@@ -1,5 +1,11 @@
-# Rendered video output (too large for git; produced by src/render_mov.js)
+# Rendered video output (too large for git; produced by src/render_video.js; older renders are .mov)
 *.mov
+videos/*/[0-9]*.mp4
+
+# Voiceovers: the original recordings (WAV) and their trimmed/raw .m4a copies. The creator keeps
+# these locally; a fresh clone can't re-render a video without them.
+videos/**/*.wav
+videos/**/*.m4a
 
 # Steam trailers (re-downloadable with src/fetch_assets.py)
 videos/*/trailer.mp4

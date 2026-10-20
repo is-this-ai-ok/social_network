@@ -1,0 +1,28 @@
+{
+  "source": "videos/4588930-the-old-flesh-of-nuraga/voiceover.wav",
+  "trim": [
+    0.0,
+    28.181
+  ],
+  "tempo": 1.0,
+  "duration": 28.181,
+  "words": [],
+  "pauses": [
+    {
+      "start": 5.54,
+      "end": 5.86
+    },
+    {
+      "start": 16.22,
+      "end": 16.53
+    },
+    {
+      "start": 21.3,
+      "end": 21.79
+    },
+    {
+      "start": 27.57,
+      "end": 27.96
+    }
+  ]
+}

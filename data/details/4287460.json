@@ -1,0 +1,65 @@
+{
+  "steam_id": 4287460,
+  "title": "POOL LOOP",
+  "release_date": "Sep 22, 2026",
+  "developers": [
+    "Oneul Bros"
+  ],
+  "publishers": [
+    "Oneul Bros"
+  ],
+  "contact": {
+    "support_email": "oneulbros@gmail.com",
+    "support_url": null,
+    "website": null
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 299,
+    "final_price_usd_cents": 299,
+    "discount_percent": 0,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "You are trapped in an endlessly looping indoor swimming pool. Inspect the pool carefully and look for anomalies. If anything feels wrong, press the RED button. If everything seems normal, press the GREEN button. Make the wrong call, and the loop continues.",
+    "about": "<p class=\"bb_paragraph\" >You are trapped in an endlessly looping indoor swimming pool.</p><p class=\"bb_paragraph\" >Watch carefully. Find a way out.</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4287460/extras/e7e1eae4ba7ea8269b9be0c082e467a9.poster.avif?t=1791877049\" width=1170 height=658 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4287460/extras/e7e1eae4ba7ea8269b9be0c082e467a9.webm?t=1791877049\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4287460/extras/e7e1eae4ba7ea8269b9be0c082e467a9.mp4?t=1791877049\" type=\"video/mp4\"></video></span></p><h2 class=\"bb_tag\" ><strong>WHAT YOU DO</strong></h2><p class=\"bb_paragraph\" >Look for anomalies as the pool repeats.</p><p class=\"bb_paragraph\" >If anything feels wrong, press RED.</p><p class=\"bb_paragraph\" >If everything seems normal, press GREEN.</p><p class=\"bb_paragraph\" >Make the wrong call, and the loop continues.</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4287460/extras/692b67c9e01303399843a5c2fe0fb1e4.poster.avif?t=1791877049\" width=1170 height=658 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4287460/extras/692b67c9e01303399843a5c2fe0fb1e4.webm?t=1791877049\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4287460/extras/692b67c9e01303399843a5c2fe0fb1e4.mp4?t=1791877049\" type=\"video/mp4\"></video></span></p><h2 class=\"bb_tag\" ><strong>WATCH CAREFULLY</strong></h2><p class=\"bb_paragraph\" >The pool may look the same each time.</p><p class=\"bb_paragraph\" >Look closely. Something may have changed.</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4287460/extras/cf8331c2bb83d31c3f41a0bb85ed5fc9.poster.avif?t=1791877049\" width=800 height=450 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4287460/extras/cf8331c2bb83d31c3f41a0bb85ed5fc9.webm?t=1791877049\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4287460/extras/cf8331c2bb83d31c3f41a0bb85ed5fc9.mp4?t=1791877049\" type=\"video/mp4\"></video></span></p><h2 class=\"bb_tag\" ><strong>GO DEEPER</strong></h2><p class=\"bb_paragraph\" >The loop doesn’t end at the surface.</p><p class=\"bb_paragraph\" >Dive beneath the water and discover what lies below.</p><p class=\"bb_paragraph\" ></p><h2 class=\"bb_tag\" ><strong>FIND A WAY OUT</strong></h2><p class=\"bb_paragraph\" >Stay alert.</p><p class=\"bb_paragraph\" >Trust your judgment.</p><p class=\"bb_paragraph\" >Find a way out of the endless pool.</p><p class=\"bb_paragraph\" > </p><h2 class=\"bb_tag\" >Developer’s Note</h2><p class=\"bb_paragraph\" >POOL LOOP was inspired by <strong>INSIDE</strong>, <strong>The Exit 8</strong>, <strong>Who's at the door?</strong>, and <strong>The Cabin Factory</strong>. It also incorporates the unsettling atmosphere of liminal spaces and elements of observation-based horror.</p>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4287460/96d8706cc9cae4ab449c57f0d46d3bfff14cd775/header.jpg?t=1791877049",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4287460/a3823e64fb1d0476e27e5398a57451c20ca764d6/ss_a3823e64fb1d0476e27e5398a57451c20ca764d6.1920x1080.jpg?t=1791877049",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4287460/2c750a7d18b5a637965d89aa78a06116c38ffbbc/ss_2c750a7d18b5a637965d89aa78a06116c38ffbbc.1920x1080.jpg?t=1791877049",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4287460/3e08cad42b59c4fc4a2e47c2d4f36a1d3da0b115/ss_3e08cad42b59c4fc4a2e47c2d4f36a1d3da0b115.1920x1080.jpg?t=1791877049",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4287460/22d3edf0d7b0ed3d4123826ff50bca8bce5e848f/ss_22d3edf0d7b0ed3d4123826ff50bca8bce5e848f.1920x1080.jpg?t=1791877049",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4287460/f963881f70bdab9fd4e70e44a9916efbec5bae3f/ss_f963881f70bdab9fd4e70e44a9916efbec5bae3f.1920x1080.jpg?t=1791877049",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4287460/364daaf4d11f19484a268406f6fb559929614d3f/ss_364daaf4d11f19484a268406f6fb559929614d3f.1920x1080.jpg?t=1791877049",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4287460/26b5aca6c1b7bbce79e759668b3aabac143b6442/ss_26b5aca6c1b7bbce79e759668b3aabac143b6442.1920x1080.jpg?t=1791877049",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4287460/a994021d71c2affe3d9935a5ca33948f5fbb1c84/ss_a994021d71c2affe3d9935a5ca33948f5fbb1c84.1920x1080.jpg?t=1791877049"
+    ],
+    "trailers": [
+      {
+        "name": "POOL LOOP",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/4287460/237312261/f8903c530f5db24fec6060196cc89e0fe844699c/1789086703/dash_h264.mpd?t=1790439284",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257293054/3fbf6d54f10ae3cfe3961c697f4b0d686cce3989/movie_600x337.jpg?t=1790439284"
+      }
+    ]
+  },
+  "genres": [
+    "Adventure",
+    "Indie",
+    "Simulation"
+  ],
+  "tags": {},
+  "runtime": {
+    "steamspy": null,
+    "reviewer_playtime_proxy": {
+      "source": "data/reviews/4287460.json",
+      "sample_size": 55,
+      "average_hours": 2.6,
+      "median_hours": 1.7,
+      "min_hours": 0.2,
+      "max_hours": 10.6,
+      "caveat": "total playtime logged at time of review, not a confirmed completion time"
+    }
+  }
+}

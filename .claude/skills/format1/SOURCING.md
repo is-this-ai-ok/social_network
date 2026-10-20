@@ -4,8 +4,8 @@ Everything before a video exists: which new ≤$5 games are worth one, and the d
 
 ## The pipeline
 
-1. **Refresh candidates** — `python3 src/find_new_releases.py` (full price ≤$5, released within the lookback window). Prints the new/updated `steam_id` lists to stderr.
-2. **Pull reviews** for the ones worth a look — `python3 src/get_reviews.py <appid>` → `data/reviews/<appid>.json` (every review, cursor-paginated). `python3 src/sample_reviews.py` prints 10 random reviews + stats per game in `data/reviews/`.
+1. **Refresh candidates** — `python3 src/find_new_releases.py [--days N]` (full price ≤$5, released within the lookback window; pass `--days` when the creator names a time frame, see below). Prints the new/updated `steam_id` lists to stderr, plus a `Needs reviews:` line for step 2.
+2. **Pull reviews** for every ID on the `Needs reviews:` line — `python3 src/get_reviews.py <appid> [<appid> …]` → `data/reviews/<appid>.json` (every review, cursor-paginated). `python3 src/sample_reviews.py` prints 10 random reviews + stats per game in `data/reviews/`.
 3. **Surface the reviews for the creator.** Review counts this fresh are too low for a numeric score to mean anything, and there's deliberately no threshold. Whether a game is "good" is the creator's call from reading them.
 4. **Details for the shortlist** — `python3 src/get_details.py <appid> [<appid> …]` → `data/details/<appid>.json`: price (incl. `is_full_price_under_5`), dev/publisher, contact, description, artwork (**header image, trailer URLs**), SteamSpy tags, and a runtime proxy from the reviews' logged playtime. This is the video pipeline's input (SKILL.md).
 5. **Ledger** — check `data/ledger.csv` before featuring a game (avoid repeats); `verdict` / `featured_date` are filled in by hand.
@@ -17,15 +17,19 @@ Everything before a video exists: which new ≤$5 games are worth one, and the d
 Search-only — the only network call is Steam's `search/results` page (plain HTML, not `json=1`), filtered server-side to price≤$5 + Games + hide-F2P. Every row already embeds release date, final price, the pre-discount ("full") price, discount %, and tag ids, so no `appdetails` call is needed.
 
 Two sort modes via `--sort-by`:
-- `released` (default) — `Released_DESC`, cutoff is `max(release_date in format1.json) - 1 day` (falls back to `--days` if the file is empty). Stops as soon as a row crosses the cutoff — fast, incremental, the normal day-to-day mode.
-- `reviews` — `Reviews_DESC`, cutoff is a fixed `--days`-day window from today. Recent low-review games are scattered through the whole filtered catalog under this sort, so there's **no early exit** — it pages through the entire pool (~200+ pages). Slow; an occasional full re-scan if you suspect the incremental mode missed something.
+- `released` (default) — `Released_DESC`. Stops as soon as a row crosses the cutoff, so it's fast however long the window is. The cutoff is `--days N` back from today when given; otherwise `max(release_date in format1.json) - 1 day` (30 days if the file is empty).
+  - **When the creator asks for new releases "from X ago" / "in the last X"**, run `python3 src/find_new_releases.py --days <X in days>` (e.g. 3 weeks → `--days 21`). Use this mode, not `reviews`: a release-date scan over the window also refreshes review counts for every game in it.
+  - With no time frame given, run it with no flags (incremental from the newest known release).
+- `reviews` — `Reviews_DESC`, cutoff is a fixed `--days`-day window from today. Recent low-review games are scattered through the whole filtered catalog under this sort, so there's **no early exit** — it pages through the entire pool (~200+ pages). Slow (~340 pages, ~10 min); only for a suspected miss that a `released` scan wouldn't catch. Never use it just to get a fixed window. That's `released --days N`.
 
-Other flags: `--max-price` (cents), `--days` (fallback lookback, only matters when `format1.json` is empty), `--cc` (country code), `--no-save` (dry run, stdout only).
+Other flags: `--max-price` (cents), `--days` (lookback from today; see above), `--cc` (country code), `--no-save` (dry run, stdout only).
 
 **Diff/merge.** `data/candidates/format1.json` is a running, never-pruned list of every game Format 1 has surfaced. Each run diffs the fresh pool against it by `steam_id`:
 - **New** — not in the file yet → added.
 - **Updated** — already there, and the fresh `review_count` is an actual, higher number → entry overwritten.
 - **Same** — fresh `review_count` is `null` or no higher → untouched. A `null` never overwrites a known count.
+
+**Needs reviews.** New or Updated games (count went `null` → N, or rose) whose `review_count` is 10+. `null` or under-10 counts are skipped until a later run shows 10+. Every ID on this list gets `get_reviews.py` (step 2), so a rising count always means a fresh pull.
 
 `review_count` / `review_score_desc` come only from the search row's review tooltip, which Steam populates once a game has ~10+ reviews; below that both are `null` and there's no fallback call. Price and release date are the only hard filters.
 

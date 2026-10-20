@@ -1,0 +1,20 @@
+/* Shared frame for the intro → trailer → outro variations. See deck.js for the page contract. */
+html, body { margin: 0; height: 100%; background: #111; overflow: hidden; cursor: pointer; }
+body { display: flex; align-items: center; justify-content: center; }
+
+/* 9:16 YouTube Shorts frame, as large as the window allows. cqw/cqh units are % of this frame. */
+#stage {
+  position: relative; overflow: hidden; background: #000;
+  height: min(100vh, calc(100vw * 16 / 9)); aspect-ratio: 9 / 16;
+  container-type: size;
+}
+
+.scene { position: absolute; inset: 0; display: none; box-sizing: border-box; }
+.scene.active { display: flex; flex-direction: column; align-items: center; justify-content: center; }
+
+/* Unrevealed click-steps keep their layout space. Override per variation (e.g. display: none) if they shouldn't. */
+.step:not(.on) { visibility: hidden; }
+
+.clip video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; }
+.clip video.crop { object-fit: cover; }
+.clip [data-at]:not(.on) { visibility: hidden; }

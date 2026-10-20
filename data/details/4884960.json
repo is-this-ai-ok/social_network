@@ -1,0 +1,81 @@
+{
+  "steam_id": 4884960,
+  "title": "VESSELS: Noiret Mansion",
+  "release_date": "Sep 30, 2026",
+  "developers": [
+    "Rosenshine Games"
+  ],
+  "publishers": [
+    "Rosenshine Games"
+  ],
+  "contact": {
+    "support_email": "rosenshine.ad@gmail.com",
+    "support_url": null,
+    "website": null
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 499,
+    "final_price_usd_cents": 499,
+    "discount_percent": 0,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "A retro-inspired PSX survival horror game set in the mysterious Noiret Mansion. Explore a cursed estate, solve puzzles, uncover the fate of the Noiret family, and survive the horrors lurking within its walls.",
+    "about": "<p class=\"bb_paragraph\" >Uncover the mystery of the Noiret family of dollmakers as you explore their abandoned estate.</p><p class=\"bb_paragraph\" >For years, the story of the Noiret family has been surrounded by rumors and legends. The official version claims that the entire family was murdered by business rivals. Others believe financial troubles and the collapse of their company led to their downfall. Some whisper about darker, supernatural forces at work.</p><p class=\"bb_paragraph\" >Iris Hale, a young journalist determined to write the article that will make her career, travels to the Noiret Mansion in search of the truth.</p><p class=\"bb_paragraph\" >What begins as a simple investigation quickly turns into a dangerous nightmare. The mansion proves far more hostile than expected, and the deeper Iris ventures into its halls, the more she becomes entangled in the secrets of the Noiret family. To uncover the truth, she must survive deadly trials, confront living dolls, and face horrors hidden for decades.</p><p class=\"bb_paragraph\" >The mansion is not what it seems, and some secrets were never meant to be uncovered.</p><h2 class=\"bb_tag\" >GAME FEATURES</h2><p class=\"bb_paragraph\" >Explore the abandoned Noiret Mansion and uncover the secrets hidden within its walls.</p><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" >Investigate the tragic fate of Noiret family of dollmakers.</p></li><li><p class=\"bb_paragraph\" >Encounter living dolls and other horrors lurking throughout the mansion.</p></li><li><p class=\"bb_paragraph\" >Search for clues, keys, and important items to progress through the mansion.</p></li><li><p class=\"bb_paragraph\" >Solve puzzles and unravel mysteries connected to the family's dark past.</p></li><li><p class=\"bb_paragraph\" >Experience a retro-inspired PSX horror aesthetic with atmospheric visuals and sound design.</p></li></ul>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4884960/a883d176f8c4f97ddfb304062487b29a9239762a/header.jpg?t=1791222801",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4884960/17afa3bed8bc3e2fa9eaefb4fc199d9a0e2649da/ss_17afa3bed8bc3e2fa9eaefb4fc199d9a0e2649da.1920x1080.jpg?t=1791222801",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4884960/b556b4a1efb900f37fdefab77a2cc4b3c745eb2a/ss_b556b4a1efb900f37fdefab77a2cc4b3c745eb2a.1920x1080.jpg?t=1791222801",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4884960/cb84352871e096e2aa4dbdfd8b1cb1ea21fe0e21/ss_cb84352871e096e2aa4dbdfd8b1cb1ea21fe0e21.1920x1080.jpg?t=1791222801",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4884960/bbafee0462c4e6b10d6fc54bc70d737f1e2dc0e6/ss_bbafee0462c4e6b10d6fc54bc70d737f1e2dc0e6.1920x1080.jpg?t=1791222801",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4884960/d84041d096acc19122f5619077235f927b3aa715/ss_d84041d096acc19122f5619077235f927b3aa715.1920x1080.jpg?t=1791222801",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4884960/a4c2edd7c46f1db172ecf4bc8773c621c9cec116/ss_a4c2edd7c46f1db172ecf4bc8773c621c9cec116.1920x1080.jpg?t=1791222801",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4884960/ae439956943483dd6a1cad71378cf56dc18ea83f/ss_ae439956943483dd6a1cad71378cf56dc18ea83f.1920x1080.jpg?t=1791222801",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4884960/883982b37e31969cb8dcc76bb4e3c4effbbaee3f/ss_883982b37e31969cb8dcc76bb4e3c4effbbaee3f.1920x1080.jpg?t=1791222801",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4884960/e9d643d469ba06fb25fb83e87b74959b28c2bd7a/ss_e9d643d469ba06fb25fb83e87b74959b28c2bd7a.1920x1080.jpg?t=1791222801",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4884960/362a81b0280c5352600e015f707f64e8399114a7/ss_362a81b0280c5352600e015f707f64e8399114a7.1920x1080.jpg?t=1791222801",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4884960/61b0da3a45c97c7e7ca64a10d8a4337bb96c343b/ss_61b0da3a45c97c7e7ca64a10d8a4337bb96c343b.1920x1080.jpg?t=1791222801",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4884960/6f1615481ae2c83355e99d715d2fdc029a4b0d54/ss_6f1615481ae2c83355e99d715d2fdc029a4b0d54.1920x1080.jpg?t=1791222801",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4884960/bc6ec503473e9eac33badea6c8cb7a44c1d65ca5/ss_bc6ec503473e9eac33badea6c8cb7a44c1d65ca5.1920x1080.jpg?t=1791222801",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4884960/cf81c99a90a1cc8f2898639fc96dd930a7f66e5f/ss_cf81c99a90a1cc8f2898639fc96dd930a7f66e5f.1920x1080.jpg?t=1791222801",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4884960/61e02950652235083ebd90ce0db8ef8ea4891b38/ss_61e02950652235083ebd90ce0db8ef8ea4891b38.1920x1080.jpg?t=1791222801",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4884960/3e85ef2e59cece50270c4b661ce88863965ed10f/ss_3e85ef2e59cece50270c4b661ce88863965ed10f.1920x1080.jpg?t=1791222801",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4884960/bb5915e89b76bcfad28e7eb70aa02cd842dccaa6/ss_bb5915e89b76bcfad28e7eb70aa02cd842dccaa6.1920x1080.jpg?t=1791222801",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4884960/badb57a04d922344e7c5c5c3e06d217c9fafa228/ss_badb57a04d922344e7c5c5c3e06d217c9fafa228.1920x1080.jpg?t=1791222801",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4884960/6f716fdb4c02c5f7e01dc7a308b891f50fe98f23/ss_6f716fdb4c02c5f7e01dc7a308b891f50fe98f23.1920x1080.jpg?t=1791222801"
+    ],
+    "trailers": [
+      {
+        "name": "VESSELS: Noiret Mansion | Release Trailer",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/4884960/1355073391/38c265023fb489568d068926d6adb9c7ed8556c3/1788993671/dash_h264.mpd?t=1788994592",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257421286/92ab4b3ca0691c2dc041e3c364a6e4d07867cb8f/movie_600x337.jpg?t=1788994592"
+      },
+      {
+        "name": "VESSELS: Noiret Mansion | Demo Gameplay Trailer",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/4884960/1316994211/68e504837a149cd84706ffb0a7138ce9d685c653/1784503696/dash_h264.mpd?t=1788994593",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257380551/f6b736f04ed41b24aa88229dff9d1226878d5d81/movie_600x337.jpg?t=1788994593"
+      }
+    ]
+  },
+  "genres": [
+    "Action",
+    "Adventure",
+    "Indie"
+  ],
+  "tags": {},
+  "runtime": {
+    "steamspy": null,
+    "reviewer_playtime_proxy": {
+      "source": "data/reviews/4884960.json",
+      "sample_size": 94,
+      "average_hours": 3.8,
+      "median_hours": 2.8,
+      "min_hours": 0.2,
+      "max_hours": 17.5,
+      "caveat": "total playtime logged at time of review, not a confirmed completion time"
+    }
+  }
+}

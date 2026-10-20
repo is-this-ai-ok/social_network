@@ -6,8 +6,9 @@ Paginates via the cursor Steam returns until the pool is exhausted (or
 --max-reviews is hit), since popular candidates can carry thousands of
 reviews across many 100-per-page requests.
 
-Usage: python3 get_reviews.py <appid> [--language all] [--max-reviews N]
-Output: JSON on stdout, and saved to data/reviews/<appid>.json.
+Usage: python3 get_reviews.py <appid> [<appid> ...] [--language all] [--max-reviews N]
+Output: JSON on stdout (one record, or a list of records for several appids),
+and each saved to data/reviews/<appid>.json.
 """
 import argparse
 import json
@@ -137,31 +138,34 @@ def save_record(record):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("appid", type=int)
+    parser.add_argument("appids", type=int, nargs="+", metavar="appid")
     parser.add_argument("--language", default="all", help="Steam review language filter (default: all)")
     parser.add_argument("--cc", default="us")
     parser.add_argument("--max-reviews", type=int, default=None, help="stop after this many reviews (default: fetch all)")
     parser.add_argument("--no-save", action="store_true", help="skip writing to data/reviews (stdout only)")
     args = parser.parse_args()
 
-    query_summary, reviews, pages_fetched = fetch_all_reviews(args.appid, args.language, args.cc, args.max_reviews)
+    records = []
+    for appid in args.appids:
+        query_summary, reviews, pages_fetched = fetch_all_reviews(appid, args.language, args.cc, args.max_reviews)
 
-    record = {
-        "steam_id": args.appid,
-        "total_reviews": query_summary.get("total_reviews"),
-        "total_positive": query_summary.get("total_positive"),
-        "total_negative": query_summary.get("total_negative"),
-        "review_score_desc": query_summary.get("review_score_desc"),
-        "fetched_count": len(reviews),
-        "pages_fetched": pages_fetched,
-        "reviews": reviews,
-    }
+        record = {
+            "steam_id": appid,
+            "total_reviews": query_summary.get("total_reviews"),
+            "total_positive": query_summary.get("total_positive"),
+            "total_negative": query_summary.get("total_negative"),
+            "review_score_desc": query_summary.get("review_score_desc"),
+            "fetched_count": len(reviews),
+            "pages_fetched": pages_fetched,
+            "reviews": reviews,
+        }
+        records.append(record)
 
-    print(json.dumps(record, indent=2, ensure_ascii=False))
+        if not args.no_save:
+            path = save_record(record)
+            print(f"Saved to {path.relative_to(REPO_ROOT)}", file=sys.stderr)
 
-    if not args.no_save:
-        path = save_record(record)
-        print(f"\nSaved to {path.relative_to(REPO_ROOT)}", file=sys.stderr)
+    print(json.dumps(records[0] if len(records) == 1 else records, indent=2, ensure_ascii=False))
 
 
 if __name__ == "__main__":

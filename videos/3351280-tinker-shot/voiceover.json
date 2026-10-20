@@ -1,0 +1,44 @@
+{
+  "source": "videos/3351280-tinker-shot/voiceover.wav",
+  "trim": [
+    0.39,
+    37.646
+  ],
+  "tempo": 1.04977,
+  "duration": 35.49,
+  "words": [],
+  "pauses": [
+    {
+      "start": 5.0,
+      "end": 5.33
+    },
+    {
+      "start": 8.39,
+      "end": 8.73
+    },
+    {
+      "start": 11.77,
+      "end": 12.24
+    },
+    {
+      "start": 18.87,
+      "end": 19.17
+    },
+    {
+      "start": 22.55,
+      "end": 22.81
+    },
+    {
+      "start": 27.66,
+      "end": 27.98
+    },
+    {
+      "start": 29.56,
+      "end": 29.82
+    },
+    {
+      "start": 30.88,
+      "end": 31.16
+    }
+  ]
+}

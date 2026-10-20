@@ -1,0 +1,16 @@
+{
+  "source": "videos/5067360-thank-you-bus-driver/voiceover.wav",
+  "trim": [
+    0.0,
+    31.598
+  ],
+  "tempo": 1.0,
+  "duration": 31.598,
+  "words": [],
+  "pauses": [
+    {
+      "start": 0.44,
+      "end": 0.71
+    }
+  ]
+}

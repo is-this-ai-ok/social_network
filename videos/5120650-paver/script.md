@@ -7,13 +7,15 @@ Steam 5120650 · $4.99 full price · This Fiver Just Dropped · released Sep 18,
 [HOOK — on the scattered-plaza flyover]
 "You've got $5 a month for games. And this fiver just dropped."
 
-[GAME — trailer: tiles snapping into the pattern, the co-op players, the finished plaza]
-"It's called Paver: Tidy Up Together. Four thousand paving stones, and you put every one back. Sounds like a chore. But a real-life tiler plays it to unwind after work. Players say they fall into a flow, and then, poof, it's done. One only stopped to eat and go to the bathroom. Bring a friend, though, and it gets heated: one couple spent two hours arguing over which way a tile looks prettier. And when that last stone drops in, one player got goosebumps just looking at what they'd built."
+[GAME — trailer: tiles snapping into the pattern, the co-op players, the finished plaza; Steam's "All Reviews: Very Positive (396)" row pops in under the title on "Very Positive"]
+"It's called Paver: Tidy Up Together. Very Positive on Steam, with 396 reviews. Four thousand paving stones, and you put every one back. Sounds like a chore. But a real-life tiler plays it to unwind after work. Players say they fall into a flow, and then, poof, it's done. One only stopped to eat and go to the bathroom. Bring a friend, though, and it gets heated: one couple spent two hours arguing over which way a tile looks prettier. And when that last stone drops in, one player got goosebumps just looking at what they'd built."
 
 [ACTION — on-screen text overlays each step]
 "So go to Steam. Search 'Paver: Tidy Up Together.' Wishlist it, cart it, and for $4.99 buy it."
 
 ## Where the lines come from
+
+- **Very Positive, 396 reviews.** The store page's "All Reviews" row, checked 2026-10-07. That count is Steam purchases only; the API total with key activations is 437. It's growing fast: `data/reviews/5120650.json` had 263 on 2026-10-06. Re-check it right before recording and update the line and `rating.count` in `game.js` to match.
 
 `data/reviews/5120650.json` (263 reviews, 234 positive, Very Positive). The pitch is about what players felt, not the premise or the score. Many reviews aren't in English; those quotes are my translations.
 

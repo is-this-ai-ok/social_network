@@ -1,0 +1,64 @@
+{
+  "steam_id": 3946950,
+  "title": "Click the Button",
+  "release_date": "Aug 26, 2026",
+  "developers": [
+    "LoopCap"
+  ],
+  "publishers": [
+    "LoopCap"
+  ],
+  "contact": {
+    "support_email": "loopcap.dev@gmail.com",
+    "support_url": null,
+    "website": null
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 399,
+    "final_price_usd_cents": 399,
+    "discount_percent": 0,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "Click the Button is an incremental game about clicking a button to receive chests that deliver incredible rewards. Improve your skills to become the strongest.",
+    "about": "<p class=\"bb_paragraph\" style=\"text-align: center\"><i><strong>Click the button. Receive chests. Collect items. Earn money.</strong></i></p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3946950/extras/c7bcc101cb6664844e0188ff71dba54e.poster.avif?t=1788017433\" width=1170 height=468 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3946950/extras/c7bcc101cb6664844e0188ff71dba54e.webm?t=1788017433\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3946950/extras/c7bcc101cb6664844e0188ff71dba54e.mp4?t=1788017433\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" style=\"text-align: center\"><i><strong>Manage resources. Unlock incredible skills.</strong></i></p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3946950/extras/e1257afc7d5a20343a8b80c505a8afe5.poster.avif?t=1788017433\" width=1170 height=468 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3946950/extras/e1257afc7d5a20343a8b80c505a8afe5.webm?t=1788017433\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3946950/extras/e1257afc7d5a20343a8b80c505a8afe5.mp4?t=1788017433\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" style=\"text-align: center\"><strong><i>Earn cute items.</i></strong></p><p class=\"bb_paragraph\" style=\"text-align: center\"><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3946950/extras/fa50282be9a1b9cf80d08cff1d2b04fe.poster.avif?t=1788017433\" width=1170 height=468 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3946950/extras/fa50282be9a1b9cf80d08cff1d2b04fe.webm?t=1788017433\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3946950/extras/fa50282be9a1b9cf80d08cff1d2b04fe.mp4?t=1788017433\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" style=\"text-align: center\"><strong><i>Become the strongest. </i></strong></p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3946950/extras/15080928860abd91b748c49cc00d738a.poster.avif?t=1788017433\" width=1170 height=468 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3946950/extras/15080928860abd91b748c49cc00d738a.webm?t=1788017433\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3946950/extras/15080928860abd91b748c49cc00d738a.mp4?t=1788017433\" type=\"video/mp4\"></video></span></p>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3946950/15ece08bab35f4935d997dc44870d73aed3974bf/header.jpg?t=1788017433",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3946950/05937937005831878f8f551ef6f850cd9e0b4221/ss_05937937005831878f8f551ef6f850cd9e0b4221.1920x1080.jpg?t=1788017433",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3946950/bf6324dfe5c64eedc61985b026d6602860d5be9c/ss_bf6324dfe5c64eedc61985b026d6602860d5be9c.1920x1080.jpg?t=1788017433",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3946950/fe4a61d4a3181e322452659c39a94bd9b3250c19/ss_fe4a61d4a3181e322452659c39a94bd9b3250c19.1920x1080.jpg?t=1788017433",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3946950/1d707153560cb02e2a60626a916bc774753b364f/ss_1d707153560cb02e2a60626a916bc774753b364f.1920x1080.jpg?t=1788017433",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3946950/46e6dc21fdd4646ec16f3f65094a6e2d45b5ba53/ss_46e6dc21fdd4646ec16f3f65094a6e2d45b5ba53.1920x1080.jpg?t=1788017433",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3946950/f4a57b545282cd5618db8e2b2e7ac5ded9680cec/ss_f4a57b545282cd5618db8e2b2e7ac5ded9680cec.1920x1080.jpg?t=1788017433",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3946950/1ab98bce8aa28223cdad94b53a0531073bc0e863/ss_1ab98bce8aa28223cdad94b53a0531073bc0e863.1920x1080.jpg?t=1788017433"
+    ],
+    "trailers": [
+      {
+        "name": "MAIN_TRAILER",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/3946950/207613012/61db850cc3e429d9e4fa7e4264f9d842e104cb81/1787751831/dash_h264.mpd?t=1787752437",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257402837/4385dcc153b33f84d31c196ccdb86e7ae56fc5c6/movie_600x337.jpg?t=1787752437"
+      }
+    ]
+  },
+  "genres": [
+    "Casual",
+    "Indie",
+    "Simulation"
+  ],
+  "tags": {},
+  "runtime": {
+    "steamspy": null,
+    "reviewer_playtime_proxy": {
+      "source": "data/reviews/3946950.json",
+      "sample_size": 4150,
+      "average_hours": 3.5,
+      "median_hours": 2.8,
+      "min_hours": 0.1,
+      "max_hours": 224.3,
+      "caveat": "total playtime logged at time of review, not a confirmed completion time"
+    }
+  }
+}

@@ -1,13 +1,15 @@
 #!/usr/bin/env node
-// Render a Format 1 video's deck (videos/<appid>-<slug>/) to a 1080×1920 ProRes .mov synced to its
+// Render a Format 1 video's deck (videos/<appid>-<slug>/) to a 1080×1920 H.264 .mp4 synced to its
 // voiceover: every scene/step is revealed at its data-cue, same as auto mode (p) in the browser.
 //
-// Usage: node src/render_mov.js videos/<appid>-<slug> [out.mov]      (default out: <that folder>/<appid>.mov)
+// Usage: node src/render_video.js videos/<appid>-<slug> [out.mp4]      (default out: <that folder>/<appid>.mp4)
 //
 // Video: headless Chrome with every CSS animation paused and stepped to the exact frame time (each
 // animation's clock starts at the cue that created it), and the trailer <video> seeked per frame.
 // Audio: the page's synthesized SFX bounced offline (window.renderSfx), the voiceover, and the
 // trailer's own audio under its scene at the deck's volume — mixed by ffmpeg.
+// Output: one H.264/AAC MP4 that uploads as-is to YouTube and TikTok. Low CRF + tune=animation keep the
+// 1-bit dither crisp (a bitrate-starved encode smears it before the platforms re-encode it again).
 //
 // Chrome + DevTools plumbing is shared with render.js (the older slide-deck renderer).
 
@@ -69,7 +71,7 @@ function wav(pcmBase64, file) {
 async function main() {
   const [deckArg, outArg] = process.argv.slice(2);
   if (!deckArg) {
-    console.error("usage: node src/render_mov.js videos/<appid>-<slug> [out.mov]");
+    console.error("usage: node src/render_video.js videos/<appid>-<slug> [out.mp4]");
     process.exit(2);
   }
   let pagePath = path.resolve(deckArg);
@@ -120,7 +122,7 @@ async function main() {
 
     const duration = +probe(voicePath, ["-show_entries", "format=duration"]) + TAIL;
     const frames = Math.round(duration * FPS);
-    const outPath = path.resolve(outArg ?? path.join(path.dirname(pagePath), `${info.game.id}.mov`));
+    const outPath = path.resolve(outArg ?? path.join(path.dirname(pagePath), `${info.game.id}.mp4`));
     fs.mkdirSync(path.dirname(outPath), { recursive: true });
 
     // Timeline: show(0), then one advance() per later cue; trailer captions toggle on their data-at.
@@ -148,15 +150,17 @@ async function main() {
       "-i", voicePath,
       ...(trailerHasAudio ? ["-ss", String(clipStart), "-t", String(clipEnd - clipStart), "-i", videoPath] : []),
       "-filter_complex",
-      "[0:v]format=yuv422p10le,setsar=1[v];" +
+      "[0:v]scale=out_color_matrix=bt709:out_range=tv,format=yuv420p,setsar=1[v];" +
       "[1:a]aformat=sample_rates=48000:channel_layouts=stereo[sfx];" +
       "[2:a]aformat=sample_rates=48000:channel_layouts=stereo[vo];" +
       (trailerHasAudio
         ? `[3:a]aformat=sample_rates=48000:channel_layouts=stereo,volume=${volume},adelay=${clipDelay}:all=1[tr];` +
           `[sfx][vo][tr]amix=inputs=3:duration=longest:normalize=0,${LIMIT},apad,atrim=0:${duration}[a]`
         : `[sfx][vo]amix=inputs=2:duration=longest:normalize=0,${LIMIT},apad,atrim=0:${duration}[a]`),
-      "-map", "[v]", "-map", "[a]",
-      "-c:v", "prores_ks", "-profile:v", "2", "-c:a", "pcm_s16le",
+      "-map", "[v]", "-map", "[a]", "-map_chapters", "-1",  // the voiceover may carry a chapter longer than the video (e.g. "Tempo: 120.0" from a WAV export)
+      "-c:v", "libx264", "-preset", "slow", "-crf", "14", "-tune", "animation", "-profile:v", "high",
+      "-colorspace", "bt709", "-color_primaries", "bt709", "-color_trc", "bt709",
+      "-c:a", "aac", "-b:a", "320k", "-movflags", "+faststart",
       outPath,
     ], { stdio: ["pipe", "inherit", "inherit"] });
     const done = new Promise((res, rej) => ffmpeg.on("exit", (c) => (c === 0 ? res() : rej(new Error(`ffmpeg exited ${c}`)))));

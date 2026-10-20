@@ -7,13 +7,15 @@ Steam 4614210 · $2.99 full price · This Fiver Just Dropped · released Oct 2, 
 [HOOK — on the pack being torn open]
 "You've got $5 a month for games. And this fiver just dropped."
 
-[GAME — trailer: packs bursting, NEW! cards, the collection, the card flood]
-"It's called Crack the Pack. You open booster packs, sell the cards, and buy better packs. One reviewer's warning: don't open it if you've got anything to do in the next four hours. It starts slow, then shifts into fifth gear, until thousands of cards are flying across your screen. One player finally pulled the chase card they'd been hunting for: 'Though financially ruined, I have never been so happy in my life.' Another wrote: the art's great, the humor's great, the numbers going up are great. It's 4 a.m. My night won't be great."
+[GAME — trailer: packs bursting, NEW! cards, the collection, the card flood; Steam's "All Reviews: Very Positive (191)" row pops in under the title on "Very Positive"]
+"It's called Crack the Pack. Very Positive on Steam, with 191 reviews. You open booster packs, sell the cards, and buy better packs. One reviewer's warning: don't open it if you've got anything to do in the next four hours. It starts slow, then shifts into fifth gear, until thousands of cards are flying across your screen. One player finally pulled the chase card they'd been hunting for: 'Though financially ruined, I have never been so happy in my life.' Another wrote: the art's great, the humor's great, the numbers going up are great. It's 4 a.m. My night won't be great."
 
 [ACTION — on-screen text overlays each step]
 "So go to Steam. Search 'Crack the Pack.' Wishlist it, cart it, and for $2.99 buy it."
 
 ## Where the lines come from
+
+- **Very Positive, 191 reviews.** The store page's "All Reviews" row, checked 2026-10-07: 94% of 191. That count is Steam purchases only. The API total with key activations is 197, and `data/reviews/4614210.json` (fetched the day before) has 190. Re-check it right before recording and update the line and `rating.count` in `game.js` to match.
 
 `data/reviews/4614210.json`, fetched 2026-10-06: 190 reviews, 179 positive, Very Positive. The pitch is about what players felt. Most reviews are in French; those quotes are my translations.
 

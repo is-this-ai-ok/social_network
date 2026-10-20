@@ -1,20 +1,22 @@
 #!/usr/bin/env python3
 """Prepare a Voice Memos recording as a Format 1 deck's voiceover.
 
-Usage: python3 src/prep_voice.py <appid> <memo.m4a> [--threshold -45] [--pause-threshold -40]
+Usage: python3 src/prep_voice.py <appid> <memo.m4a> [--length SECONDS] [--threshold -45] [--pause-threshold -40]
 
 Into the video's folder (videos/<appid>-<slug>/, created if needed -- see videos.py):
-  voiceover_raw.m4a   untouched copy (Voice Memos' share/temp files vanish quickly)
+  voiceover_raw.m4a   untouched copy (Voice Memos' share/temp files vanish quickly); a recording
+                      already in the folder (e.g. voiceover.wav) is used in place instead
   voiceover.m4a       trimmed to speech (+0.1s each side), loudness-normalized to -16 LUFS (phone
                       recordings come in quiet, and the trailer's own audio plays under the
-                      voice), 50ms/100ms fades
+                      voice), 50ms/100ms fades; --length speeds the speech up (pitch kept) to
+                      that many seconds -- the render runs voiceover + 0.5s
   voiceover.json      trim window, the transcript's words, and the pauses -- all in seconds on the
                       TRIMMED timeline, i.e. the deck's data-cue clock
 
 Voice Memos embeds its on-device transcript in the file (a `tsrp` atom holding JSON: words in
 attributedString.runs, per-word [start, end] in attributeTable). Those words are often misheard
 and their times drift ~0.3s, so treat them as a rough map and use the pauses (ffmpeg
-silencedetect, which is exact) to land scene cuts.
+silencedetect, which is exact) to land scene cuts. Other recordings (WAVs) have no transcript.
 """
 import argparse
 import json
@@ -59,11 +61,14 @@ def main():
     ap.add_argument("--threshold", type=float, default=-45, help="silence level for finding speech start/end (dB, default -45)")
     ap.add_argument("--pause-threshold", type=float, default=-40, help="silence level for listing pauses (dB, default -40;"
                     " looser, so trailing-off words still count as a pause)")
+    ap.add_argument("--length", type=float, help="speed the trimmed speech up/down (pitch kept) to this many seconds")
     a = ap.parse_args()
 
     out = video_dir(a.appid)
     raw_path, out_path = out / "voiceover_raw.m4a", out / "voiceover.m4a"
-    if a.memo.resolve() != raw_path.resolve():
+    if a.memo.resolve().parent == out.resolve():
+        raw_path = a.memo  # already kept in the video's folder
+    elif a.memo.resolve() != raw_path.resolve():
         shutil.copyfile(a.memo, raw_path)
 
     quiet, dur = silences(raw_path, a.threshold, 0.1)
@@ -81,7 +86,8 @@ def main():
     if not sound:
         sys.exit("no speech found -- try a lower --threshold")
     start, end = max(0.0, sound[0][0] - PAD), min(dur, sound[-1][1] + PAD)
-    length = end - start
+    tempo = (end - start) / a.length if a.length else 1.0
+    length = (end - start) / tempo
 
     trim = f"atrim={start:.3f}:{end:.3f},asetpts=PTS-STARTPTS"
     # two-pass loudnorm: measure the trimmed speech, then apply one linear gain (no pumping)
@@ -91,18 +97,18 @@ def main():
     norm = (f"loudnorm={LOUDNESS}:linear=true:measured_I={m['input_i']}:measured_TP={m['input_tp']}"
             f":measured_LRA={m['input_lra']}:measured_thresh={m['input_thresh']}:offset={m['target_offset']}")
     subprocess.run(["ffmpeg", "-hide_banner", "-loglevel", "error", "-y", "-i", str(raw_path), "-af",
-                    f"{trim},{norm},aresample=48000,afade=t=in:d=0.05,afade=t=out:st={length - 0.1:.3f}:d=0.1",
-                    "-c:a", "aac", "-b:a", "96k", str(out_path)], check=True)
+                    f"{trim},{norm},atempo={tempo:.5f},aresample=48000,afade=t=in:d=0.05,afade=t=out:st={length - 0.1:.3f}:d=0.1",
+                    "-c:a", "aac", "-b:a", "96k", "-map_chapters", "-1", str(out_path)], check=True)
 
-    shift = lambda t: round(max(0.0, min(length, t - start)), 2)
+    shift = lambda t: round(max(0.0, min(length, (t - start) / tempo)), 2)
     words = [{"word": w, "start": shift(s), "end": shift(e)} for w, s, e in transcript(raw_path.read_bytes())]
     pauses = [{"start": shift(s), "end": shift(e)} for s, e in silences(raw_path, a.pause_threshold, MIN_PAUSE)[0]
               if start < s and e < end]
     (out / "voiceover.json").write_text(json.dumps(
-        {"source": str(a.memo), "trim": [round(start, 3), round(end, 3)], "duration": round(length, 3),
+        {"source": str(a.memo), "trim": [round(start, 3), round(end, 3)], "tempo": round(tempo, 5), "duration": round(length, 3),
          "words": words, "pauses": pauses}, indent=2))
 
-    print(f"trimmed {start:.2f}s-{end:.2f}s of {dur:.2f}s -> {out_path.relative_to(REPO_ROOT)} ({length:.2f}s),"
+    print(f"trimmed {start:.2f}s-{end:.2f}s of {dur:.2f}s, x{tempo:.3f} -> {out_path.relative_to(REPO_ROOT)} ({length:.2f}s),"
           f" {float(m['input_i']):.1f} -> -16 LUFS")
     print("\npauses (trimmed timeline, exact):")
     for p in pauses:
