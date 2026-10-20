@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Channel art</title>
+<style>
+  /* YouTube channel art in the deck's 1-bit classic-Mac style. ?which=banner (2048×1152) or
+     ?which=avatar (800×800) or
+     ?which=watermark (150×150, transparent). Each is drawn once into a tiny canvas (banner: 512×288 screen px at 4×;
+     avatar: 80×80 at 10×) and scaled up pixelated. Sprites and the 5×7 font are copied from
+     src/format1_template/index.html; game windows show videos/<appid>-<slug>/header.jpg, Atkinson-dithered.
+     Rendered by social_network/render_brand.js. */
+  html, body { margin: 0; background: #000; overflow: hidden; }
+  canvas { display: block; image-rendering: pixelated; }
+</style>
+</head>
+<body>
+<canvas id="out"></canvas>
+<script>
+  // Banner games: [video folder, window title]. The creator's pick; swap freely.
+  const GAMES = [
+    ["4884960-vessels", "VESSELS"],
+    ["5120650-paver", "PAVER"],
+    ["4614210-crack-the-pack", "CRACK THE PACK"],
+    ["3524950-the-last-good-boy", "LAST GOOD BOY"],
+    ["4940570-1-hp-dungeon", "1 HP DUNGEON"],
+    ["4457150-chomp-garden", "CHOMP GARDEN"],
+    ["4287460-pool-loop", "POOL LOOP"],
+    ["3737680-bloodspill", "BLOODSPILL"],
+    ["4810070-concrete-burial", "CONCRETE"],
+    ["5204830-deleted-wiki", "DELETED WIKI"],
+  ];
+
+  const K = "#000", WH = "#fff";
+  const F = {
+    " ": "00000 00000 00000 00000 00000 00000 00000",
+    A: "01110 10001 10001 11111 10001 10001 10001", B: "11110 10001 10001 11110 10001 10001 11110",
+    C: "01110 10001 10000 10000 10000 10001 01110", D: "11100 10010 10001 10001 10001 10010 11100",
+    E: "11111 10000 10000 11110 10000 10000 11111", F: "11111 10000 10000 11110 10000 10000 10000",
+    G: "01110 10001 10000 10111 10001 10001 01111", H: "10001 10001 10001 11111 10001 10001 10001",
+    I: "01110 00100 00100 00100 00100 00100 01110", J: "00111 00010 00010 00010 00010 10010 01100",
+    K: "10001 10010 10100 11000 10100 10010 10001", L: "10000 10000 10000 10000 10000 10000 11111",
+    M: "10001 11011 10101 10101 10001 10001 10001", N: "10001 10001 11001 10101 10011 10001 10001",
+    O: "01110 10001 10001 10001 10001 10001 01110", P: "11110 10001 10001 11110 10000 10000 10000",
+    Q: "01110 10001 10001 10001 10101 10010 01101", R: "11110 10001 10001 11110 10100 10010 10001",
+    S: "01111 10000 10000 01110 00001 00001 11110", T: "11111 00100 00100 00100 00100 00100 00100",
+    U: "10001 10001 10001 10001 10001 10001 01110", V: "10001 10001 10001 10001 10001 01010 00100",
+    W: "10001 10001 10001 10101 10101 10101 01010", X: "10001 10001 01010 00100 01010 10001 10001",
+    Y: "10001 10001 01010 00100 00100 00100 00100", Z: "11111 00001 00010 00100 01000 10000 11111",
+    0: "01110 10001 10011 10101 11001 10001 01110", 1: "00100 01100 00100 00100 00100 00100 01110",
+    2: "01110 10001 00001 00010 00100 01000 11111", 3: "11111 00010 00100 00010 00001 10001 01110",
+    4: "00010 00110 01010 10010 11111 00010 00010", 5: "11111 10000 11110 00001 00001 10001 01110",
+    6: "00110 01000 10000 11110 10001 10001 01110", 7: "11111 00001 00010 00100 01000 01000 01000",
+    8: "01110 10001 10001 01110 10001 10001 01110", 9: "01110 10001 10001 01111 00001 00010 01100",
+    $: "00100 01111 10100 01110 00101 11110 00100", ".": "00000 00000 00000 00000 00000 01100 01100",
+    ",": "00000 00000 00000 00000 01100 00100 01000", "'": "01100 00100 01000 00000 00000 00000 00000",
+    ":": "00000 01100 01100 00000 01100 01100 00000", "/": "00000 00001 00010 00100 01000 10000 00000",
+    "-": "00000 00000 00000 11111 00000 00000 00000", "!": "00100 00100 00100 00100 00100 00000 00100",
+    "?": "01110 10001 00001 00010 00100 00000 00100",
+  };
+  const G = Object.fromEntries(Object.entries(F).map(([c, s]) => [c, s.split(" ")]));
+  const tw = (s, sc = 1) => (s.length * 6 - 1) * sc;
+  const rect = (c, x, y, w, h, col = K) => { c.fillStyle = col; c.fillRect(x, y, w, h); };
+  const box = (c, x, y, w, h, col = K) => { rect(c, x, y, w, 1, col); rect(c, x, y + h - 1, w, 1, col); rect(c, x, y, 1, h, col); rect(c, x + w - 1, y, 1, h, col); };
+  const text = (c, s, x, y, col = K, sc = 1, bold = false) => {
+    c.fillStyle = col;
+    [...s].forEach((ch, i) => (G[ch] || G["?"]).forEach((row, r) => [...row].forEach((b, k) => {
+      if (b === "1") { c.fillRect(x + (i * 6 + k) * sc, y + r * sc, sc, sc); if (bold) c.fillRect(x + (i * 6 + k) * sc + 1, y + r * sc, sc, sc); }
+    })));
+  };
+  const BAYER = [[0, 8, 2, 10], [12, 4, 14, 6], [3, 11, 1, 9], [15, 7, 13, 5]];
+  const dither = (c, x, y, w, h, level, col = K) => {
+    c.fillStyle = col;
+    for (let j = y; j < y + h; j++) for (let i = x; i < x + w; i++) if (BAYER[j & 3][i & 3] < level) c.fillRect(i, j, 1, 1);
+  };
+  const windowAt = (c, x, y, w, h, title) => {
+    rect(c, x + 1, y + 1, w, h, K); rect(c, x, y, w, h, WH); box(c, x, y, w, h);
+    rect(c, x, y + 11, w, 1);
+    for (let r = 2; r <= 9; r += 2) rect(c, x + 2, y + r, w - 4, 1);
+    rect(c, x + 6, y + 1, 11, 10, WH); box(c, x + 7, y + 2, 9, 8);
+    const t = tw(title), tx = x + Math.floor((w - t) / 2);
+    rect(c, tx - 3, y + 1, t + 6, 10, WH); text(c, title, tx, y + 3);
+  };
+
+  // pouch, bill, flash rays: as in the deck's intro
+  const pouch = (c, ox, oy) => {
+    const cx = 22, cy = 30, r = 17.5, inside = (x, y) => {
+      const body = (x - cx) ** 2 + (y - cy) ** 2 <= r * r;
+      const neck = y >= 10 && y <= 14 && Math.abs(x - cx + .5) <= 6;
+      const top = ((x - cx + .5) / 10) ** 2 + ((y - 5.5) / 5.5) ** 2 <= 1;
+      return body || neck || top;
+    };
+    for (let y = 0; y < 48; y++) for (let x = 0; x < 44; x++) {
+      if (!inside(x, y)) continue;
+      const edge = !inside(x - 1, y) || !inside(x + 1, y) || !inside(x, y - 1) || !inside(x, y + 1);
+      let col = WH;
+      if (edge) col = K;
+      else if (y >= 11 && y <= 13) col = (x + y) % 3 ? K : WH;
+      else if ((x - cx) * .6 + (y - cy) * .8 > 9 && y > 14) col = BAYER[y & 3][x & 3] < 8 ? K : WH;
+      else if (y < 10 && (x - cx) > 4) col = BAYER[y & 3][x & 3] < 8 ? K : WH;
+      rect(c, ox + x, oy + y, 1, 1, col);
+    }
+    text(c, "$5", ox + 11, oy + 24, K, 2);
+    return inside;
+  };
+  const bill = (c, ox, oy) => {
+    rect(c, ox, oy, 44, 22, WH); box(c, ox, oy, 44, 22);
+    dither(c, ox + 2, oy + 2, 40, 18, 6); rect(c, ox + 4, oy + 4, 36, 14, WH); box(c, ox + 3, oy + 3, 38, 16);
+    text(c, "5", ox + 5, oy + 6); text(c, "5", ox + 34, oy + 9);
+    for (let y = 0; y < 22; y++) for (let x = 12; x < 32; x++) {
+      const d = ((x - 21.5) / 7.5) ** 2 + ((y - 10.5) / 6.5) ** 2;
+      if (d <= 1) rect(c, ox + x, oy + y, 1, 1, d > .72 ? K : (BAYER[y & 3][x & 3] < 3 ? K : WH));
+    }
+    text(c, "$", ox + 19, oy + 7);
+  };
+  const rays = (c, cx, cy, r0, r1, n = 8, col = K) => {
+    for (let k = 0; k < n; k++) {
+      const a = (k / n) * Math.PI * 2 + Math.PI / 8;
+      for (let r = r0; r <= r1; r++) rect(c, Math.round(cx + Math.cos(a) * r), Math.round(cy + Math.sin(a) * r), 1, 1, col);
+    }
+  };
+
+  // A header image, fit to w×h and Atkinson-dithered to 1 bit (the classic-Mac dither).
+  const load = (src) => new Promise((ok, no) => { const i = new Image(); i.onload = () => ok(i); i.onerror = no; i.src = src; });
+  const atkinson = (img, w, h) => {
+    const t = document.createElement("canvas"); t.width = w; t.height = h;
+    const tc = t.getContext("2d", { willReadFrequently: true });
+    tc.imageSmoothingQuality = "high";
+    const s = Math.max(w / img.width, h / img.height), dw = img.width * s, dh = img.height * s;
+    tc.drawImage(img, (w - dw) / 2, (h - dh) / 2, dw, dh);
+    const d = tc.getImageData(0, 0, w, h), px = d.data, L = new Float32Array(w * h);
+    for (let i = 0; i < w * h; i++) L[i] = .299 * px[i * 4] + .587 * px[i * 4 + 1] + .114 * px[i * 4 + 2];
+    let lo = 255, hi = 0;  // stretch contrast so dark key art doesn't go solid black
+    for (const v of L) { lo = Math.min(lo, v); hi = Math.max(hi, v); }
+    for (let i = 0; i < L.length; i++) L[i] = ((L[i] - lo) / Math.max(1, hi - lo)) ** .8 * 255;
+    for (let y = 0; y < h; y++) for (let x = 0; x < w; x++) {
+      const i = y * w + x, o = L[i] < 128 ? 0 : 255, e = (L[i] - o) / 8;
+      L[i] = o;
+      for (const [dx, dy] of [[1, 0], [2, 0], [-1, 1], [0, 1], [1, 1], [0, 2]]) {
+        const X = x + dx, Y = y + dy;
+        if (X >= 0 && X < w && Y < h) L[Y * w + X] += e;
+      }
+    }
+    for (let i = 0; i < w * h; i++) { px[i * 4] = px[i * 4 + 1] = px[i * 4 + 2] = L[i]; px[i * 4 + 3] = 255; }
+    tc.putImageData(d, 0, 0);
+    return t;
+  };
+  // A desktop window holding a dithered game header (460×215 → 92×43).
+  const gameWindow = async (c, x, y, [folder, title]) => {
+    const TW = 92, TH = 43, w = TW + 4, h = TH + 15;
+    windowAt(c, x, y, w, h, title);
+    c.drawImage(atkinson(await load(`../videos/${folder}/header.jpg`), TW, TH), x + 2, y + 13);
+  };
+
+  async function banner() {
+    // 512×288 at 4× = 2048×1152. YouTube's all-devices safe area is the centre 1546×423
+    // (≈ x 63–449, y 91–197 here); everything outside it is TV/desktop-only decoration.
+    const W = 512, H = 288, c = mk(W, H);
+    rect(c, 0, 0, W, H, WH); dither(c, 0, 0, W, H, 8);
+    rect(c, 0, 0, W, 11, WH); rect(c, 0, 11, W, 1);
+    text(c, "FILE EDIT VIEW SPECIAL", 8, 2); text(c, "$5.00", W - 8 - tw("$5.00"), 2);
+
+    // game windows, a messy desktop around the centre dialog
+    const spots = [
+      [14, 22], [140, 30], [276, 20], [404, 28],      // top: TV only
+      [-30, 104], [446, 112],                           // sides: desktop + TV
+      [36, 214], [168, 222], [300, 212], [426, 220],    // bottom: TV only
+    ];
+    for (let i = 0; i < spots.length; i++) await gameWindow(c, ...spots[i], GAMES[i % GAMES.length]);
+
+    // centre dialog, inside the safe area
+    const X = 92, Y = 93, DW = 328, DH = 102;
+    windowAt(c, X, Y, DW, DH, "FIVER");
+    rect(c, X + 6, Y + DH - 18, DW - 12, 1); dither(c, X + 6, Y + DH - 17, DW - 12, 5, 4);  // the intro's ground line
+    pouch(c, X + 18, Y + 34);
+    bill(c, X + 62, Y + 62);
+    rays(c, X + 84, Y + 58, 13, 16);
+    const tx = X + 128;
+    text(c, "STEAM GAMES", tx, Y + 22, K, 2, true);
+    text(c, "$5 OR LESS", tx, Y + 40, K, 3, true);
+    text(c, "WORTH YOUR ONE $5 SHOT?", tx + 1, Y + 70);
+    return [c.canvas, 4];
+  }
+
+  async function avatar() {
+    // 80×80 at 10× = 800×800; YouTube crops it to a circle, so keep everything inside r ≈ 38.
+    const S = 80, c = mk(S, S);
+    rect(c, 0, 0, S, S, K);
+    const ox = 18, oy = 15;
+    outlined(c, ox, oy);
+    rays(c, 40, 40, 30, 33, 8, WH);
+    return [c.canvas, 10];
+  }
+
+  async function watermark() {
+    // 50×50 at 3× = 150×150, transparent: the pouch with a white ring sits on any video, light or dark.
+    const c = mk(50, 50);
+    outlined(c, 3, 1);
+    return [c.canvas, 3];
+  }
+
+  // The pouch plus a 1px white outline, so its black edge reads on dark backgrounds too.
+  function outlined(c, ox, oy) {
+    const inside = pouch(c, ox, oy);
+    for (let y = -1; y < 49; y++) for (let x = -1; x < 45; x++) {
+      if (inside(x, y)) continue;
+      if (inside(x - 1, y) || inside(x + 1, y) || inside(x, y - 1) || inside(x, y + 1)) rect(c, ox + x, oy + y, 1, 1, WH);
+    }
+  }
+
+  function mk(w, h) { const t = document.createElement("canvas"); t.width = w; t.height = h; return t.getContext("2d"); }
+
+  window.ready = (async () => {
+    const which = new URLSearchParams(location.search).get("which") ?? "banner";
+    const [src, scale] = await ({ banner, avatar, watermark }[which])();
+    if (which === "watermark") document.documentElement.style.background = document.body.style.background = "transparent";
+    const out = document.getElementById("out"), o = out.getContext("2d");
+    out.width = src.width * scale; out.height = src.height * scale;
+    o.imageSmoothingEnabled = false;
+    o.drawImage(src, 0, 0, out.width, out.height);
+    return [out.width, out.height];
+  })();
+</script>
+</body>
+</html>

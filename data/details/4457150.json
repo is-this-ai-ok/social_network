@@ -1,0 +1,62 @@
+{
+  "steam_id": 4457150,
+  "title": "Chomp Garden",
+  "release_date": "Sep 23, 2026",
+  "developers": [
+    "PawPaw Games"
+  ],
+  "publishers": [
+    "PawPaw Games"
+  ],
+  "contact": {
+    "support_email": "pawpawgames.studio@gmail.com",
+    "support_url": null,
+    "website": null
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 299,
+    "final_price_usd_cents": 299,
+    "discount_percent": 0,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "A bite-sized puzzle adventure in a garden full of deceptively cute plants. Play as a tiny glowing lamp and shape them with your light to make your way deeper and find your pup.",
+    "about": "<p class=\"bb_paragraph\" ><strong>Chomp Garden is a puzzle game about guiding plants with light.</strong></p><p class=\"bb_paragraph\" >To catch up with your pup, you enter a garden full of strange plants.</p><p class=\"bb_paragraph\" >Chomp Plants grow toward the light, Thief Plants move away from it, and Hidey Bushes can hide your light.</p><p class=\"bb_paragraph\" >You are a tiny lamp. Use your light to shape plants, solve puzzles, open the way forward, explore the garden, and find your pup.</p><h2 class=\"bb_tag\" >Features</h2><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" >Thoughtfully crafted puzzles</p></li><li><p class=\"bb_paragraph\" >Fun and surprising plant behaviors</p></li><li><p class=\"bb_paragraph\" >Little secrets hidden throughout the garden</p></li><li><p class=\"bb_paragraph\" >A compact 1–2 hour puzzle experience</p></li></ul>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4457150/38400342412b4be303679357558ecf6aa2ffa0b7/header.jpg?t=1791577737",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4457150/a86571247f39719daad30da199ddfde5b2275853/ss_a86571247f39719daad30da199ddfde5b2275853.1920x1080.jpg?t=1791577737",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4457150/444c36f12fd7d152c0b2779cc960de0db0e4c71b/ss_444c36f12fd7d152c0b2779cc960de0db0e4c71b.1920x1080.jpg?t=1791577737",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4457150/9aba373e626c4de6999cee7dff43aac85bf0466a/ss_9aba373e626c4de6999cee7dff43aac85bf0466a.1920x1080.jpg?t=1791577737",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4457150/4895e8bc76a06e6f6350cafab97c22fe04f0f19d/ss_4895e8bc76a06e6f6350cafab97c22fe04f0f19d.1920x1080.jpg?t=1791577737",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4457150/98da54346395e5ecb22aa3a2e05c7a3f0712135b/ss_98da54346395e5ecb22aa3a2e05c7a3f0712135b.1920x1080.jpg?t=1791577737"
+    ],
+    "trailers": [
+      {
+        "name": "Gameplay",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/4457150/364782102/e7a2beb6e61a0fbc7ff51e49645afceda4c6960f/1789945919/dash_h264.mpd?t=1789947258",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257415725/2ca45101e6fe5a74166cf715ea46038308d96591/movie_600x337.jpg?t=1789947258"
+      }
+    ]
+  },
+  "genres": [
+    "Casual",
+    "Indie",
+    "Strategy"
+  ],
+  "tags": {},
+  "runtime": {
+    "steamspy": null,
+    "reviewer_playtime_proxy": {
+      "source": "data/reviews/4457150.json",
+      "sample_size": 77,
+      "average_hours": 2.7,
+      "median_hours": 2.5,
+      "min_hours": 0.9,
+      "max_hours": 6.6,
+      "caveat": "total playtime logged at time of review, not a confirmed completion time"
+    }
+  }
+}

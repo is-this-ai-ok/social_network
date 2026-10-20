@@ -1,0 +1,70 @@
+{
+  "steam_id": 4810070,
+  "title": "CONCRETE BURIAL",
+  "release_date": "Sep 17, 2026",
+  "developers": [
+    "Games From The Abyss"
+  ],
+  "publishers": [
+    "DreadXP"
+  ],
+  "contact": {
+    "support_email": "support@dreadxp.com",
+    "support_url": "https://dreadxp.com/contact/",
+    "website": null
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 399,
+    "final_price_usd_cents": 399,
+    "discount_percent": 0,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "Equipped only with a weapon that consumes your own blood, explore an ancient brutalist catacomb. Beware the Eyes of The Whispering Crypt. Find the 4 artifacts of desire. Confront God.",
+    "about": "<p class=\"bb_paragraph\" ><strong>CONCRETE BURIAL </strong>is a short, first-person horror game designed to be completed in a single sitting of 1-2 hours.</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >Thou art a Knight of the Crimson Clan on a perilous quest into ancient catacombs known as The Whispering Crypt.<br><br> Equipped only with a weapon that consumes your blood, thou must face what the unknown darkness holds.</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4810070/extras/7396500e3d75a40cda2c944667531ac4.poster.avif?t=1790272989\" width=716 height=180 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4810070/extras/7396500e3d75a40cda2c944667531ac4.webm?t=1790272989\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4810070/extras/7396500e3d75a40cda2c944667531ac4.mp4?t=1790272989\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" >Legend proclaims any who complete the trials and collect the four Artifacts of Desire shall be granted their irrefutable wish. <i>However</i>… none have yet returned alive.</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><strong>Will <i>you</i>?</strong></p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4810070/extras/469f2b0dad3ae23c72f29a73e1376b2e.poster.avif?t=1790272989\" width=716 height=180 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4810070/extras/469f2b0dad3ae23c72f29a73e1376b2e.webm?t=1790272989\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4810070/extras/469f2b0dad3ae23c72f29a73e1376b2e.mp4?t=1790272989\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" ><strong>FEATURES</strong></p><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" >Wield a weapon that uses your own blood as ammunition</p></li><li><p class=\"bb_paragraph\" >Explore Catacombs full of brutalist architecture</p></li><li><p class=\"bb_paragraph\" >Avoid the ancient entity that is always watching</p></li><li><p class=\"bb_paragraph\" >Survive each of the four uniquely designed trials</p></li><li><p class=\"bb_paragraph\" >Unlock Speedrun Mode after completing the game</p><p class=\"bb_paragraph\" ></p></li></ul>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4810070/31be922da1b9dd7dcc3f0a6d79109ecfbcd0e2a2/header.jpg?t=1790272989",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4810070/7bb165b2707d853c18da9ddabf9acc6dd8dd7e73/ss_7bb165b2707d853c18da9ddabf9acc6dd8dd7e73.1920x1080.jpg?t=1790272989",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4810070/553ebe39abcd46a3bfa537d1945ce9ea73c0f899/ss_553ebe39abcd46a3bfa537d1945ce9ea73c0f899.1920x1080.jpg?t=1790272989",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4810070/41afc3b61ad6a7b3d89bac26d2ff581057670ffc/ss_41afc3b61ad6a7b3d89bac26d2ff581057670ffc.1920x1080.jpg?t=1790272989",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4810070/70a2a22c1f953b8e5e7c38d1062b893d7a40bcfe/ss_70a2a22c1f953b8e5e7c38d1062b893d7a40bcfe.1920x1080.jpg?t=1790272989",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4810070/1e670c472da7d891ce7e39563455390930e80d89/ss_1e670c472da7d891ce7e39563455390930e80d89.1920x1080.jpg?t=1790272989",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4810070/225c6366a958bed8ab230480094f62081f270bf8/ss_225c6366a958bed8ab230480094f62081f270bf8.1920x1080.jpg?t=1790272989",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4810070/b6431454a7966a2cd5782fe77169e0a937d421ad/ss_b6431454a7966a2cd5782fe77169e0a937d421ad.1920x1080.jpg?t=1790272989",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4810070/48a9a9369e768e61747c2f935e144e346c40c629/ss_48a9a9369e768e61747c2f935e144e346c40c629.1920x1080.jpg?t=1790272989"
+    ],
+    "trailers": [
+      {
+        "name": "Concrete Burial | Out Now Trailer",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/4810070/1917893604/a251c100962d62a116e798e1cf16cce48915ef8a/1789571812/dash_h264.mpd?t=1789656712",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257426637/4cb87b7b0dfeb3ff29a7d622a40488de6d2dc157/movie_600x337.jpg?t=1789656712"
+      },
+      {
+        "name": "Concrete Burial | Announcement Trailer",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/4810070/647132961/9f827d4eb4a4c3a6df45354b166b13e488de806e/1787241368/dash_h264.mpd?t=1787242079",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257404188/3fff8ab8d788dd43463fe94d93de50fd48407a9c/movie_600x337.jpg?t=1787242079"
+      }
+    ]
+  },
+  "genres": [
+    "Action",
+    "Adventure",
+    "Indie"
+  ],
+  "tags": {},
+  "runtime": {
+    "steamspy": null,
+    "reviewer_playtime_proxy": {
+      "source": "data/reviews/4810070.json",
+      "sample_size": 107,
+      "average_hours": 1.5,
+      "median_hours": 1.2,
+      "min_hours": 0.1,
+      "max_hours": 10.0,
+      "caveat": "total playtime logged at time of review, not a confirmed completion time"
+    }
+  }
+}

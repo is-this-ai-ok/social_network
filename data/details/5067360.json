@@ -1,0 +1,70 @@
+{
+  "steam_id": 5067360,
+  "title": "Thank You Bus Driver",
+  "release_date": "Oct 14, 2026",
+  "developers": [
+    "Double Fine Productions"
+  ],
+  "publishers": [
+    "Double Fine Action Labs"
+  ],
+  "contact": {
+    "support_email": "support@doublefine.com",
+    "support_url": "https://www.doublefine.com/games/support",
+    "website": "https://www.doublefine.com/games/thank-you-bus-driver"
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 499,
+    "final_price_usd_cents": 499,
+    "discount_percent": 0,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "Take on the role of a town’s rules-driven (and reckless) bus driver in Thank You Bus Driver! Drive fast, slap faster, and toss any rulebreakers out of your bus to reach true victory: being appreciated.",
+    "about": "<p class=\"bb_paragraph\" ><i>Thank You Bus Driver</i> is a chaotic bus driving game, where you take on the role of a town’s bus driver just trying to get through the day with minimal rule breaking and maximum gratitude... in the form of Thank Yous! </p><p class=\"bb_paragraph\" >Get behind the wheel and remember the three main priorities on your bus:</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5067360/extras/4507b355ccfb349ac0563ee9fafc48b2.poster.avif?t=1791982808\" width=780 height=236 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5067360/extras/4507b355ccfb349ac0563ee9fafc48b2.webm?t=1791982808\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5067360/extras/4507b355ccfb349ac0563ee9fafc48b2.mp4?t=1791982808\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" ><strong>No Rule Breaking</strong></p><p class=\"bb_paragraph\" >Your bus, your rules! Who cares that they change every single day? And that you keep adding rules? And that some of these rules are just itching to be broken?</p><p class=\"bb_paragraph\" >No matter! Slap any of those annoying rulebreakers to remind them of who runs the road. And if they’re repeat offenders? Revoke their bus privileges.</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5067360/extras/685c3765d9a877aa369aa0c18248dfa2.poster.avif?t=1791982808\" width=780 height=236 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5067360/extras/685c3765d9a877aa369aa0c18248dfa2.webm?t=1791982808\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5067360/extras/685c3765d9a877aa369aa0c18248dfa2.mp4?t=1791982808\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" ><strong>Stay on Track</strong></p><p class=\"bb_paragraph\" >Getting to your next stop is all that matters. That might mean pulling up your map mid-turn or it might mean a shortcut through the corn field. Avoiding pedestrians, incoming traffic, or the fence directly in front of you is optional. </p><p class=\"bb_paragraph\" >Your passengers certainly don’t care as long as you make it to your next stop before they get upset!</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5067360/extras/cf028eb3f63547c99cec6d4c0bc19461.poster.avif?t=1791982808\" width=780 height=236 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5067360/extras/cf028eb3f63547c99cec6d4c0bc19461.webm?t=1791982808\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5067360/extras/cf028eb3f63547c99cec6d4c0bc19461.mp4?t=1791982808\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" ><strong>Be on Schedule</strong></p><p class=\"bb_paragraph\" >You have a tight timeline! Get to the next stop before your time runs out. And remember: the only thing that fuels you is a happy rider. The more Thank Yous, the more time you have to get to the next stop.</p><p class=\"bb_paragraph\" >Collect even more Thank Yous to unlock additional bus tchotchkes, town variants, and more!</p><p class=\"bb_paragraph\" >Run a strict bus and you may very well become the best bus driver this town has ever seen. </p><p class=\"bb_paragraph\" >Just don’t forget, Bus Driver: <i>Keep 'em in line... but get there on time!</i></p><p class=\"bb_paragraph\" ></p>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5067360/def92c9dbefce68b5741098ea486f15060547635/header.jpg?t=1791982808",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5067360/4dff09c13c0db0c23d120d3304121efa29266c50/ss_4dff09c13c0db0c23d120d3304121efa29266c50.1920x1080.jpg?t=1791982808",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5067360/9a0fcd63cc73d204c20f98c09c89463037fd6fd4/ss_9a0fcd63cc73d204c20f98c09c89463037fd6fd4.1920x1080.jpg?t=1791982808",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5067360/f42426443b152cad3912bd92d1467e0537a3b8cd/ss_f42426443b152cad3912bd92d1467e0537a3b8cd.1920x1080.jpg?t=1791982808",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5067360/3f3de80493c3a3a2626dd20109d2a8fb1622ee4b/ss_3f3de80493c3a3a2626dd20109d2a8fb1622ee4b.1920x1080.jpg?t=1791982808",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5067360/42df887a17850e73bb88a1ec1567abe598154af0/ss_42df887a17850e73bb88a1ec1567abe598154af0.1920x1080.jpg?t=1791982808",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5067360/78c764bed97463d8dfdae4b3c52bf05abde09d33/ss_78c764bed97463d8dfdae4b3c52bf05abde09d33.1920x1080.jpg?t=1791982808",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5067360/e84fac04bd20b03a7055f1baa85b8c37d1c5edc1/ss_e84fac04bd20b03a7055f1baa85b8c37d1c5edc1.1920x1080.jpg?t=1791982808",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5067360/6756df7ee54bf2c5764bf3b27ca0b99ab29ecee0/ss_6756df7ee54bf2c5764bf3b27ca0b99ab29ecee0.1920x1080.jpg?t=1791982808",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5067360/6627388b65ac2f18980392b7d3284877af4718ae/ss_6627388b65ac2f18980392b7d3284877af4718ae.1920x1080.jpg?t=1791982808",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5067360/1b2d68f4bda3ea73c57c45ff60f1302d6dc06e94/ss_1b2d68f4bda3ea73c57c45ff60f1302d6dc06e94.1920x1080.jpg?t=1791982808"
+    ],
+    "trailers": [
+      {
+        "name": "Launch Trailer",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/5067360/360020604/b95ac98bace4d37d04c170e93cfc150f1ec5e0bf/1791588169/dash_h264.mpd?t=1791891235",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257455035/0366dbab091786430951617c6847bc82ea1434ec/movie_600x337.jpg?t=1791891235"
+      },
+      {
+        "name": "Announce Trailer",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/5067360/555684441/144daabeec687b7b46089abd14d380543c415071/1788186838/dash_h264.mpd?t=1791891236",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257413653/9e662a9363f0c2f34f9a4f2a7fe10837f813ad3c/movie_600x337.jpg?t=1791891236"
+      }
+    ]
+  },
+  "genres": [
+    "Indie"
+  ],
+  "tags": {},
+  "runtime": {
+    "steamspy": null,
+    "reviewer_playtime_proxy": {
+      "source": "data/reviews/5067360.json",
+      "sample_size": 38,
+      "average_hours": 1.5,
+      "median_hours": 0.9,
+      "min_hours": 0.1,
+      "max_hours": 5.5,
+      "caveat": "total playtime logged at time of review, not a confirmed completion time"
+    }
+  }
+}

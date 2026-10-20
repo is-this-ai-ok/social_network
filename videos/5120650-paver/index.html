@@ -290,6 +290,17 @@
       });
       document.getElementById("trailer").append(div);
     });
+    // Optional Steam rating under the title: game.rating = { desc: "Very Positive", count: 191 } (the store
+    // page's "All Reviews" row), shown from cues.rating (when the voiceover says it) to the outro.
+    if (game.rating) {
+      const div = document.createElement("div");
+      div.dataset.at = Math.max(0, game.cues.rating - game.cues.trailer).toFixed(2);
+      const el = document.createElement("canvas");
+      el.className = "hi";
+      Object.assign(el.dataset, { rev: `${game.rating.desc}|${game.rating.count}`, size: 7, y: game.titleLines.length > 1 ? 52 : 38 });
+      div.append(el);
+      document.getElementById("trailer").append(div);
+    }
     if (!game.discount) {  // full price: no badge or strike-through, just the price
       document.querySelectorAll("#outro .disc").forEach((el) => el.remove());
       Object.assign(document.querySelector("#outro .price").dataset, { sy: 351, col: "#fff" });
@@ -298,7 +309,7 @@
     document.getElementById("video").src = P.trailer;
     document.getElementById("trailer").style.setProperty("--clip", clip);
     window.DECK = { ...window.DECK, clipStart: game.clipStart, clipEnd: game.clipStart + clip, voice: P.voice };
-    const loads = [];  // async image draws; src/render_mov.js waits on window.deckReady
+    const loads = [];  // async image draws; src/render_video.js waits on window.deckReady
 
     const K = "#000", WH = "#fff";
     const F = {
@@ -366,6 +377,8 @@
           text(c, "FILE EDIT VIEW", 5, 2); text(c, "$5.00", 130 - tw("$5.00"), 2);
         }
         windowAt(c, 5, 16, 123, 213, el.dataset.title);
+        // under .steam: black, so fractional preview scaling can't leave a white sliver at its edges
+        if (el.hasAttribute("data-clear")) rect(c, 6, 28, 121, 200, K);
       } },
       ground: { w: 135, h: 240, draw(c) { rect(c, 6, 138, 121, 1); dither(c, 6, 139, 121, 7, 4); } },
       pouch: { w: 44, h: 48, draw(c) {
@@ -449,16 +462,32 @@
     // Trailer text: bold sans, white, drawn at output resolution (8 canvas px per screen px, 1080 / 135),
     // centred, shrunk to fit 127 screen px. data-size = font size in screen px; --n drives the typing.
     for (const el of document.querySelectorAll("canvas.hi")) {
-      const HI = 8, s = el.dataset.hi, h = Math.round(+el.dataset.size * 1.3);
+      const HI = 8, s = el.dataset.rev ?? el.dataset.hi, h = Math.round(+el.dataset.size * 1.3);
       const c = el.getContext("2d");
       el.width = 135 * HI; el.height = h * HI;
       let fs = +el.dataset.size * HI;
-      const font = () => (c.font = `bold ${fs}px "Helvetica Neue", Helvetica, Arial, sans-serif`);
-      font();
-      while (c.measureText(s).width > 127 * HI) { fs--; font(); }
-      c.fillStyle = WH; c.textAlign = "center"; c.textBaseline = "middle";
-      c.fillText(s, el.width / 2, el.height / 2);
-      const pad = (1 - c.measureText(s).width / el.width) / 2 * 100;
+      let w;
+      if (el.dataset.rev) {  // Steam's review row: small grey "ALL REVIEWS:", the score in its colour, grey count, on store blue
+        const [desc, count] = s.split("|");
+        const col = /Positive/.test(desc) ? "#66c0f4" : /Negative/.test(desc) ? "#a34c25" : "#b9a074";
+        const parts = [["ALL REVIEWS:  ", "#556772", .75], [desc, col, 1], [` (${count})`, "#8f98a0", 1]];
+        const font = (k) => (c.font = `${Math.round(k * fs)}px Arial, Helvetica, sans-serif`);
+        const total = () => parts.reduce((sum, [t, , k]) => (font(k), sum + c.measureText(t).width), 0);
+        while (total() > 121 * HI) fs--;
+        w = total() + 6 * HI;
+        let x = (el.width - w) / 2;
+        c.fillStyle = "#1b2838"; c.fillRect(x, 0, w, el.height);
+        x += 3 * HI; c.textBaseline = "middle";
+        for (const [t, colr, k] of parts) { font(k); c.fillStyle = colr; c.fillText(t, x, el.height / 2); x += c.measureText(t).width; }
+      } else {
+        const font = () => (c.font = `bold ${fs}px "Helvetica Neue", Helvetica, Arial, sans-serif`);
+        font();
+        while (c.measureText(s).width > 127 * HI) { fs--; font(); }
+        c.fillStyle = WH; c.textAlign = "center"; c.textBaseline = "middle";
+        c.fillText(s, el.width / 2, el.height / 2);
+        w = c.measureText(s).width;
+      }
+      const pad = (1 - w / el.width) / 2 * 100;
       el.style.setProperty("--pad", `${pad.toFixed(2)}%`);
       el.style.setProperty("--n", s.length);
       el.style.setProperty("--y", el.dataset.y);
@@ -676,7 +705,7 @@
       }).observe(scene, { subtree: true, attributes: true, attributeFilter: ["class"], attributeOldValue: true });
     }
 
-    // For render_mov.js: bounce every step's sounds offline at its data-cue (same handlers,
+    // For render_video.js: bounce every step's sounds offline at its data-cue (same handlers,
     // sample-accurate) and return 16-bit stereo PCM as base64. Switches the live sounds off for good.
     window.renderSfx = async (seconds, rate = 48000) => {
       window.sfxOff = true;

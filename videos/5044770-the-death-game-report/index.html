@@ -310,7 +310,7 @@
     document.getElementById("video").src = P.trailer;
     document.getElementById("trailer").style.setProperty("--clip", clip);
     window.DECK = { ...window.DECK, clipStart: game.clipStart, clipEnd: game.clipStart + clip, voice: P.voice };
-    const loads = [];  // async image draws; src/render_mov.js waits on window.deckReady
+    const loads = [];  // async image draws; src/render_video.js waits on window.deckReady
 
     const K = "#000", WH = "#fff";
     const F = {
@@ -378,6 +378,8 @@
           text(c, "FILE EDIT VIEW", 5, 2); text(c, "$5.00", 130 - tw("$5.00"), 2);
         }
         windowAt(c, 5, 16, 123, 213, el.dataset.title);
+        // under .steam: black, so fractional preview scaling can't leave a white sliver at its edges
+        if (el.hasAttribute("data-clear")) rect(c, 6, 28, 121, 200, K);
       } },
       ground: { w: 135, h: 240, draw(c) { rect(c, 6, 138, 121, 1); dither(c, 6, 139, 121, 7, 4); } },
       pouch: { w: 44, h: 48, draw(c) {
@@ -698,7 +700,7 @@
       }).observe(scene, { subtree: true, attributes: true, attributeFilter: ["class"], attributeOldValue: true });
     }
 
-    // For render_mov.js: bounce every step's sounds offline at its data-cue (same handlers,
+    // For render_video.js: bounce every step's sounds offline at its data-cue (same handlers,
     // sample-accurate) and return 16-bit stereo PCM as base64. Switches the live sounds off for good.
     window.renderSfx = async (seconds, rate = 48000) => {
       window.sfxOff = true;

@@ -14,14 +14,16 @@ Consequently there's no "at least 1 review" filter here anymore -- price and
 release date are the only hard filters.
 
 Two sort modes (--sort-by):
-  released (default): sort_by=Released_DESC. The cutoff is dynamic:
+  released (default): sort_by=Released_DESC. With an explicit `--days N`,
+    the cutoff is N days back from today (e.g. "new releases from the last 3
+    weeks" -> --days 21). Without it, the cutoff is dynamic:
     max(release_date across data/candidates/format1.json) - 1 day (the -1 is
-    a buffer in case a previous run only caught part of that day's releases).
-    Falls back to `--days` if the file doesn't exist yet / has no candidates.
+    a buffer in case a previous run only caught part of that day's releases),
+    falling back to 30 days if the file doesn't exist yet / has no candidates.
     Since the pool is sorted by date, this stops as soon as a row crosses the
-    cutoff -- cheap, incremental.
+    cutoff -- cheap, even for a multi-week window.
   reviews: sort_by=Reviews_DESC, cutoff is a fixed `--days`-day window from
-    today. Recent, low-review games are scattered through the whole filtered
+    today (default 30). Recent, low-review games are scattered through the whole filtered
     catalog under this sort (not clustered at one end), so there's no early
     exit -- the entire filtered pool gets paginated through. Useful for an
     occasional full re-scan, not the routine incremental update.
@@ -35,7 +37,11 @@ Diffs against data/candidates/format1.json:
 Existing entries are never removed, even once a game ages out of the
 lookback window.
 
-Usage: python3 find_new_releases.py [--sort-by released|reviews] [--days 30] [--max-price 500] [--cc us]
+Also prints a "Needs reviews:" line of appids to pass to get_reviews.py:
+new or updated games (count went null -> N, or rose) whose review_count is
+10+. Null or under-10 counts are left out.
+
+Usage: python3 find_new_releases.py [--sort-by released|reviews] [--days N] [--max-price 500] [--cc us]
 Output: JSON list on stdout (the full merged candidate list), most-recent first.
 """
 import argparse
@@ -73,6 +79,11 @@ DISCOUNT_PCT_RE = re.compile(r'data-discount="(\d+)"')
 REVIEW_TOOLTIP_RE = re.compile(r'data-tooltip-html="([^"]+)"')
 REVIEW_COUNT_IN_TOOLTIP_RE = re.compile(r'of the ([\d,]+) user reviews')
 REVIEW_DESC_IN_TOOLTIP_RE = re.compile(r'^([^&]+)')
+
+# get_reviews.py is only worth running once a game has this many reviews.
+MIN_REVIEWS_FOR_FETCH = 10
+
+DEFAULT_DAYS = 30
 
 SORT_BY_API_VALUE = {"released": "Released_DESC", "reviews": "Reviews_DESC"}
 
@@ -270,23 +281,29 @@ def diff_and_merge(fresh_candidates, existing):
         key=lambda c: parse_release_date(c.get("release_date", "")) or datetime.min,
         reverse=True,
     )
-    return merged, new_ids, updated_ids
+    # Reviews are worth (re)fetching once a game has 10+ reviews, and again
+    # whenever that count rises. Null or under-10 counts are skipped.
+    needs_reviews_ids = [
+        sid for sid in new_ids + updated_ids
+        if (merged_by_id[sid].get("review_count") or 0) >= MIN_REVIEWS_FOR_FETCH
+    ]
+    return merged, new_ids, updated_ids, needs_reviews_ids
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--sort-by", choices=["released", "reviews"], default="released")
-    parser.add_argument("--days", type=int, default=30, help="reviews: the lookback window; released: fallback when format1.json has no entries yet")
+    parser.add_argument("--days", type=int, default=None, help="lookback window in days from today; released mode without it anchors on format1.json's newest date (30 if empty), reviews mode defaults to 30")
     parser.add_argument("--max-price", type=int, default=500, help="max full price in USD cents")
     parser.add_argument("--cc", default="us")
     parser.add_argument("--no-save", action="store_true", help="dry run: skip diff/merge and writing to data/")
     args = parser.parse_args()
 
     existing = load_existing_candidates()
-    if args.sort_by == "reviews":
-        cutoff = datetime.now() - timedelta(days=args.days)  # fixed window: re-checks older entries' counts too
+    if args.days is not None or args.sort_by == "reviews":
+        cutoff = datetime.now() - timedelta(days=args.days or DEFAULT_DAYS)  # fixed window: re-checks older entries' counts too
     else:
-        cutoff = compute_cutoff(existing, args.days)
+        cutoff = compute_cutoff(existing, DEFAULT_DAYS)
     fresh = fetch_fresh_candidates(args.cc, args.max_price, args.sort_by, cutoff)
 
     if args.no_save:
@@ -294,7 +311,7 @@ def main():
         print(json.dumps(fresh, indent=2, ensure_ascii=False))
         return
 
-    merged, new_ids, updated_ids = diff_and_merge(fresh, existing)
+    merged, new_ids, updated_ids, needs_reviews_ids = diff_and_merge(fresh, existing)
 
     CANDIDATES_PATH.parent.mkdir(parents=True, exist_ok=True)
     CANDIDATES_PATH.write_text(json.dumps(merged, indent=2, ensure_ascii=False), encoding="utf-8")
@@ -310,6 +327,8 @@ def main():
         print(f"New: {new_ids}", file=sys.stderr)
     if updated_ids:
         print(f"Updated: {updated_ids}", file=sys.stderr)
+    if needs_reviews_ids:
+        print(f"Needs reviews: {' '.join(str(sid) for sid in needs_reviews_ids)}", file=sys.stderr)
 
 
 if __name__ == "__main__":

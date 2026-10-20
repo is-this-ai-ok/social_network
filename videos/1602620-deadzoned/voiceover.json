@@ -1,0 +1,36 @@
+{
+  "source": "videos/1602620-deadzoned/voiceover.wav",
+  "trim": [
+    0.225,
+    31.358
+  ],
+  "tempo": 1.0,
+  "duration": 31.133,
+  "words": [],
+  "pauses": [
+    {
+      "start": 4.62,
+      "end": 5.17
+    },
+    {
+      "start": 8.65,
+      "end": 8.94
+    },
+    {
+      "start": 10.49,
+      "end": 10.76
+    },
+    {
+      "start": 20.78,
+      "end": 21.08
+    },
+    {
+      "start": 25.63,
+      "end": 26.16
+    },
+    {
+      "start": 27.96,
+      "end": 28.25
+    }
+  ]
+}

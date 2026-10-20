@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 // Render a slide-deck HTML page (the first Format 1 deck style, e.g.
 // videos/4241920-*/prototypes/slide_deck.html) to a ProRes .mov, frame by frame. Current decks
-// render with render_mov.js, which reuses this file's Chrome/DevTools helpers.
+// render with render_video.js, which reuses this file's Chrome/DevTools helpers.
 //
 // Usage: node src/render.js <page.html> [out.mov]      (default out: next to the page, <page name>.mov)
 //

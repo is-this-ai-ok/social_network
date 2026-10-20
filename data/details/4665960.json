@@ -1,0 +1,70 @@
+{
+  "steam_id": 4665960,
+  "title": "Buitopia DVD",
+  "release_date": "Oct 9, 2026",
+  "developers": [
+    "Ben Wheele"
+  ],
+  "publishers": [
+    "Nondoon"
+  ],
+  "contact": {
+    "support_email": "whenbeel@gmail.com",
+    "support_url": "nondoon.com",
+    "website": "https://nondoon.com/"
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 499,
+    "final_price_usd_cents": 449,
+    "discount_percent": 10,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "A short interactive DVD game. Today is Jess's Birthday! Can you find her a suitable gift? Just don't get distracted and forget about Jess. DVDs can't be cursed... right? Yeah it's fine.",
+    "about": "<h2 class=\"bb_tag\" ><strong>It's Jess's Birthday</strong></h2><p class=\"bb_paragraph\" >Make choices, solve puzzles and discover secrets as you explore the surreal world of Buitopia DVD. <br>A game about nostalgia, escapism and what lurks inside 'dead' physical media. Created by animator Ben Wheele.<br><br><i><strong>Note:</strong> Press <strong>M</strong> or 'select button' to enter the main menu.</i><br><i>Here you can toggle<strong> </strong>Subtitles, Volume and Rumble.</i></p><h2 class=\"bb_tag\" ><strong>Features</strong></h2><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" >Animated interactive fiction</p></li><li><p class=\"bb_paragraph\" >Short duration</p></li><li><p class=\"bb_paragraph\" >Original soundtrack</p></li><li><p class=\"bb_paragraph\" >Voice acting</p></li><li><p class=\"bb_paragraph\" >Light puzzle elements</p></li><li><p class=\"bb_paragraph\" >Various endings</p></li><li><p class=\"bb_paragraph\" ><span class=\"bb_strike\">It's a nightmare, never ever put this in your DVD player</span><br><br><br>   </p></li></ul><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4665960/extras/4445e6272e3379b67c3f938fe14be463.poster.avif?t=1791914328\" width=1026 height=384 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4665960/extras/4445e6272e3379b67c3f938fe14be463.webm?t=1791914328\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4665960/extras/4445e6272e3379b67c3f938fe14be463.mp4?t=1791914328\" type=\"video/mp4\"></video></span></p><h2 class=\"bb_tag\" ><strong>It's a DVD game...?</strong></h2><p class=\"bb_paragraph\" >Yes this is actually a real DVD game! This <strong>digital edition</strong> makes it playable on PC, but this is still a DVD.  <br>   Expect lofi video, interlaced visuals and classic DVD-menu navigation. </p><p class=\"bb_paragraph\" > <br> As a bonus, the DVD file is also included; <strong>burn it to disc yourself</strong> for the full DVD experience! Enjoy the whirring, chugging sounds of your DVD player struggling through the menus.</p><h2 class=\"bb_tag\" ><strong>It's been 20 Years</strong></h2><p class=\"bb_paragraph\" >Originally started back in 2006... the project was abandoned and lost for many years... only to be re-discovered and now finally completed.  </p><p class=\"bb_paragraph\" > </p><h2 class=\"bb_tag\" ><strong> Physical Edition</strong></h2><p class=\"bb_paragraph\" >The 'collectors' <strong>physical edition</strong> <strong>DVD </strong>is available to purchase separately, which includes a Steam key. </p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4665960/extras/0ea2bf0c753a4cf45c3862c11f407e5a.avif?t=1791914328\" data-big-src=https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4665960/extras_big/0ea2bf0c753a4cf45c3862c11f407e5a.avif?t=1791914328 width=1560 height=568 /></span></p>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4665960/3ab2de3d64c3b9fec113a33d8e7ff7e2af836d74/header.jpg?t=1791914328",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4665960/2ddbb1aaa532d7c35d74a83b92144d851362adbb/ss_2ddbb1aaa532d7c35d74a83b92144d851362adbb.1920x1080.jpg?t=1791914328",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4665960/b61e0be6c9ca034b9b4bc67b3ea525e9064405c3/ss_b61e0be6c9ca034b9b4bc67b3ea525e9064405c3.1920x1080.jpg?t=1791914328",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4665960/46814634d5cb00783d96525afdb230272d730fd7/ss_46814634d5cb00783d96525afdb230272d730fd7.1920x1080.jpg?t=1791914328",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4665960/0a131a4ee6d1d206d2b13fdf454f42a88680b2e4/ss_0a131a4ee6d1d206d2b13fdf454f42a88680b2e4.1920x1080.jpg?t=1791914328",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4665960/c93f0e4fb2c582c5a3b0ccd00d3435b882e2162e/ss_c93f0e4fb2c582c5a3b0ccd00d3435b882e2162e.1920x1080.jpg?t=1791914328",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4665960/758211a10d48176402edae14350ebdbafba89ee6/ss_758211a10d48176402edae14350ebdbafba89ee6.1920x1080.jpg?t=1791914328",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4665960/8e5ba3324126efd606568ad35336de1904b91d2c/ss_8e5ba3324126efd606568ad35336de1904b91d2c.1920x1080.jpg?t=1791914328",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4665960/03b4221ae225d12cd1ee9a178e196782304816bd/ss_03b4221ae225d12cd1ee9a178e196782304816bd.1920x1080.jpg?t=1791914328",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4665960/59ef8e3cf1abd2df4532b55c62fc3dd013faaea9/ss_59ef8e3cf1abd2df4532b55c62fc3dd013faaea9.1920x1080.jpg?t=1791914328"
+    ],
+    "trailers": [
+      {
+        "name": "Buitopia DVD - Launch Trailer",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/4665960/231199942/b992eeb5d5cb56dfcc0655eebb32641c058bb1ce/1786021184/dash_h264.mpd?t=1789066960",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257340902/8c3936fa33b5ca409b782c81ee68764bb0129f89/movie_600x337.jpg?t=1789066960"
+      },
+      {
+        "name": "Buitopia DVD - Announcement Trailer",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/4665960/1815843045/db10d328d5d20fc6afe5a4c2e4458ffb80efef03/1786020765/dash_h264.mpd?t=1788193200",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257335577/d6ec977ccbd8dcd89bac617056371ffcdf5b9fce/movie_600x337.jpg?t=1788193200"
+      }
+    ]
+  },
+  "genres": [
+    "Casual",
+    "Indie"
+  ],
+  "tags": {},
+  "runtime": {
+    "steamspy": null,
+    "reviewer_playtime_proxy": {
+      "source": "data/reviews/4665960.json",
+      "sample_size": 20,
+      "average_hours": 4.5,
+      "median_hours": 4.5,
+      "min_hours": 0.9,
+      "max_hours": 9.3,
+      "caveat": "total playtime logged at time of review, not a confirmed completion time"
+    }
+  }
+}
