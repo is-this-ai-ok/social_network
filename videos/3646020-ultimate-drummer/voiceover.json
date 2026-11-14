@@ -1,0 +1,16 @@
+{
+  "source": "videos/3646020-ultimate-drummer/voiceover.wav",
+  "trim": [
+    0.0,
+    12.314
+  ],
+  "tempo": 1.0,
+  "duration": 12.314,
+  "words": [],
+  "pauses": [
+    {
+      "start": 9.34,
+      "end": 9.6
+    }
+  ]
+}

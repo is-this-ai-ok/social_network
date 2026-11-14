@@ -1,0 +1,69 @@
+{
+  "steam_id": 5457690,
+  "title": "Sea to Land",
+  "developers": [
+    "EXP Games"
+  ],
+  "publishers": [
+    "EXP Games"
+  ],
+  "self_published": true,
+  "contact": {
+    "support_email": "minimoss@126.com",
+    "support_url": null,
+    "website": null
+  },
+  "links": [],
+  "catalog": {
+    "developer: EXP Games": [
+      {
+        "steam_id": 5457690,
+        "title": "Sea to Land",
+        "release_date": "Nov 13, 2026",
+        "full_price_usd": 4.99,
+        "review_count": null,
+        "review_score_desc": null
+      },
+      {
+        "steam_id": 5457550,
+        "title": "Tidy Up: A Witch’s Cottage",
+        "release_date": "Nov 9, 2026",
+        "full_price_usd": 2.99,
+        "review_count": null,
+        "review_score_desc": null
+      },
+      {
+        "steam_id": 5417030,
+        "title": "Find The Gold",
+        "release_date": "Oct 31, 2026",
+        "full_price_usd": 4.99,
+        "review_count": null,
+        "review_score_desc": null
+      },
+      {
+        "steam_id": 5302180,
+        "title": "Everything Must Go!",
+        "release_date": "Oct 29, 2026",
+        "full_price_usd": 3.99,
+        "review_count": null,
+        "review_score_desc": null
+      },
+      {
+        "steam_id": 5345960,
+        "title": "Swat Mosquito: Sleepless Nights",
+        "release_date": "Oct 22, 2026",
+        "full_price_usd": 2.99,
+        "review_count": null,
+        "review_score_desc": null
+      },
+      {
+        "steam_id": 5287760,
+        "title": "Karmic Wonders",
+        "release_date": "Oct 12, 2026",
+        "full_price_usd": 2.99,
+        "review_count": null,
+        "review_score_desc": null
+      }
+    ]
+  }
+}

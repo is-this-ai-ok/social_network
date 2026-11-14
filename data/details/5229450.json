@@ -1,0 +1,79 @@
+{
+  "steam_id": 5229450,
+  "title": "Hammer these nails!",
+  "release_date": "Nov 4, 2026",
+  "developers": [
+    "PIPAPOU"
+  ],
+  "publishers": [
+    "Coduck Studio"
+  ],
+  "contact": {
+    "support_email": "support@coduckstudio.com",
+    "support_url": "https://coduckstudio.com/",
+    "website": "https://linktr.ee/CoduckStudio"
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 399,
+    "final_price_usd_cents": 399,
+    "discount_percent": 0,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "Hammer 10,000 nails.",
+    "about": "Someone stripped every single nail from your house.<br>Your mission is simple: pick up and hammer them back in. All 10,000 of them.<br>Grab your hammer, get to work, and make sure to upgrade your tools along the way!<h2 class=\"bb_tag\" >Gather Every Single Nail</h2><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5229450/extras/be6f7d3716b372fe5f663dc6fe21cd00.poster.avif?t=1793814397\" width=1170 height=658 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5229450/extras/be6f7d3716b372fe5f663dc6fe21cd00.webm?t=1793814397\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5229450/extras/be6f7d3716b372fe5f663dc6fe21cd00.mp4?t=1793814397\" type=\"video/mp4\"></video></span><br>At first, you'll pick up nails one by one... but not for long.<h2 class=\"bb_tag\" >Hammer Every Single Nail</h2><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5229450/extras/727968f5d60869146af0e78a753a31e3.poster.avif?t=1793814397\" width=1170 height=658 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5229450/extras/727968f5d60869146af0e78a753a31e3.webm?t=1793814397\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5229450/extras/727968f5d60869146af0e78a753a31e3.mp4?t=1793814397\" type=\"video/mp4\"></video></span><br>Hammer nails and earn money while doing do.<br>Some doors have a nails requirement to be opened. What secrets lie behind them?<h2 class=\"bb_tag\" >Upgrades &amp; Abilities</h2><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5229450/extras/303e5c7d23603a6611206899c9649131.poster.avif?t=1793814397\" width=1170 height=658 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5229450/extras/303e5c7d23603a6611206899c9649131.webm?t=1793814397\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5229450/extras/303e5c7d23603a6611206899c9649131.mp4?t=1793814397\" type=\"video/mp4\"></video></span><br>Spend your hard-earned cash on upgrades and abilities:<br>• Automatic Pickup &amp; Placement to let the game work for you.<br>• Chain Lightning to hammer multiple nails at once.<br>• And much more!<br><br><i><strong>Hammer these nails!</strong> is a short experience designed to be completed in one sitting (~2 hours).</i>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5229450/bc70d9df1785728c5a0b4120612724095a46e00b/header.jpg?t=1793814397",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5229450/146bfee8321b26ec0944b692d6880b539b1ec53c/ss_146bfee8321b26ec0944b692d6880b539b1ec53c.1920x1080.jpg?t=1793814397",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5229450/838e6727c3536c96e4806a306dc02e6266fe4064/ss_838e6727c3536c96e4806a306dc02e6266fe4064.1920x1080.jpg?t=1793814397",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5229450/c7c08c03b807ffb624102c0e48a08bccfe698ccc/ss_c7c08c03b807ffb624102c0e48a08bccfe698ccc.1920x1080.jpg?t=1793814397",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5229450/37cd4f15388782f17b85aa6f7a5ee2104ceae00f/ss_37cd4f15388782f17b85aa6f7a5ee2104ceae00f.1920x1080.jpg?t=1793814397",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5229450/6c6715afefa4a2c1883296a8b8f60802442de2e2/ss_6c6715afefa4a2c1883296a8b8f60802442de2e2.1920x1080.jpg?t=1793814397",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5229450/36dfbf0a6f20e12c16cafe387b26e9bff6635417/ss_36dfbf0a6f20e12c16cafe387b26e9bff6635417.1920x1080.jpg?t=1793814397",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5229450/0e6ceb3552f89d99e03c078bb9bfa50b18277885/ss_0e6ceb3552f89d99e03c078bb9bfa50b18277885.1920x1080.jpg?t=1793814397",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5229450/dc1a061c72658a1c5bc02ac2470645b9a85ea0c3/ss_dc1a061c72658a1c5bc02ac2470645b9a85ea0c3.1920x1080.jpg?t=1793814397",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5229450/143dcdd2a848d01326ade8d203e5e159ab003c06/ss_143dcdd2a848d01326ade8d203e5e159ab003c06.1920x1080.jpg?t=1793814397",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5229450/44974d8adc47c43eae3fe86706d666ea7acc01b9/ss_44974d8adc47c43eae3fe86706d666ea7acc01b9.1920x1080.jpg?t=1793814397"
+    ],
+    "trailers": [
+      {
+        "name": "Gameplay Trailer",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/5229450/589078369/2aa5f2cc56c049c3f8a39017c5f4d8596406524e/1793204298/dash_h264.mpd?t=1793206079",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257448768/79d1a6af7668c1f4e88f908115cab9873e0f9364/movie_600x337.jpg?t=1793206079"
+      }
+    ]
+  },
+  "genres": [
+    "Casual",
+    "Simulation"
+  ],
+  "tags": {
+    "Casual": 85,
+    "Cleaning": 80,
+    "Relaxing": 76,
+    "Simulation": 73,
+    "Job Simulator": 68,
+    "Incremental": 65,
+    "Singleplayer": 60,
+    "Immersive Sim": 57,
+    "Cozy": 56,
+    "First-Person": 49,
+    "3D": 44,
+    "Short": 41,
+    "Colorful": 39,
+    "Sandbox": 37,
+    "Collectathon": 36,
+    "Hidden Object": 33,
+    "Organizing": 32,
+    "Wholesome": 29,
+    "Stylized": 27,
+    "Funny": 25
+  },
+  "runtime": {
+    "steamspy": null,
+    "reviewer_playtime_proxy": null
+  }
+}

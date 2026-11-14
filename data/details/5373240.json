@@ -1,0 +1,57 @@
+{
+  "steam_id": 5373240,
+  "title": "Junk Rocket Party",
+  "release_date": "Nov 13, 2026",
+  "developers": [
+    "TOWA YOSHIDA"
+  ],
+  "publishers": [
+    "TOWA YOSHIDA"
+  ],
+  "contact": {
+    "support_email": "support@voxshift.app",
+    "support_url": null,
+    "website": null
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 499,
+    "final_price_usd_cents": 349,
+    "discount_percent": 30,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "Grab the junk, build a rocket, and launch! Scramble for scrap on a spinning table, build your own rocket from toilets, sofas and jet engines, then fire them all at once. Farthest flight wins! Ranked online quick match for 2-4, up to 8 with Steam friends, or solo against bots.",
+    "about": "<h2 class=\"bb_tag\" >Grab the junk. Build a rocket. Launch it!</h2>JUNK ROCKET PARTY is a chaotic rocket-building party game for up to 8 players.<h2 class=\"bb_tag\" >GRAB</h2><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5373240/extras/07657844c6440021286524ac4d6f822a.poster.avif?t=1794557327\" width=1170 height=658 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5373240/extras/07657844c6440021286524ac4d6f822a.webm?t=1794557327\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5373240/extras/07657844c6440021286524ac4d6f822a.mp4?t=1794557327\" type=\"video/mp4\"></video></span><br>Junk keeps dropping onto a spinning table in the middle of the arena: sofas, toilets, shopping carts, and, if you're lucky, a legendary hyper booster. Grab it and haul it back to your launch pad.<h2 class=\"bb_tag\" >BUILD</h2><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5373240/extras/b1ef3019cd2b89a015094717a47d1c00.poster.avif?t=1794557327\" width=1170 height=658 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5373240/extras/b1ef3019cd2b89a015094717a47d1c00.webm?t=1794557327\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5373240/extras/b1ef3019cd2b89a015094717a47d1c00.mp4?t=1794557327\" type=\"video/mp4\"></video></span><br>Use unlimited fuselages, nose cones, wings and tail fins, plus whatever you grabbed, in a simple CAD mode. Center of mass, thrust direction and drag all change how your rocket flies.<h2 class=\"bb_tag\" >SABOTAGE</h2><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5373240/extras/897defd55dc560741a09cbedba172391.poster.avif?t=1794557327\" width=1170 height=658 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5373240/extras/897defd55dc560741a09cbedba172391.webm?t=1794557327\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5373240/extras/897defd55dc560741a09cbedba172391.mp4?t=1794557327\" type=\"video/mp4\"></video></span><br>Tackle rivals to make them drop their loot. Stun guns, spring punches, bats, banana peels, time bombs... or sneak a heavy weight onto someone else's rocket.<h2 class=\"bb_tag\" >LAUNCH</h2><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5373240/extras/be58864853d30903a965dc3f63104462.poster.avif?t=1794557327\" width=1170 height=658 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5373240/extras/be58864853d30903a965dc3f63104462.webm?t=1794557327\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5373240/extras/be58864853d30903a965dc3f63104462.mp4?t=1794557327\" type=\"video/mp4\"></video></span><br>When the timer ends, every rocket launches at once. Steer mid-flight or pop a gas canister to change course. Whoever flies the farthest wins the round.<h2 class=\"bb_tag\" >RANKED</h2><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5373240/extras/45f2509df4ec86a08ab51951565caf48.avif?t=1794557327\" data-big-src=https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5373240/extras_big/45f2509df4ec86a08ab51951565caf48.avif?t=1794557327 width=1560 height=780 /></span><br>Online quick match is ranked. Climb from Bronze to Master: beating stronger players earns more points, and losing to weaker ones costs more. Your rank is saved to your Steam account, and the world and friends leaderboards show where you stand.<h2 class=\"bb_tag\" >FEATURES</h2><ul class=\"bb_ul\"><li> Ranked online quick match for 2-4 players, with world and friends leaderboards<br></li><li> Lobbies of up to 8 with your Steam friends, one screen per player (fill empty slots with bots)<br></li><li> Solo mode against 1-7 bots with 3 difficulty levels<br></li><li> 49 parts: propulsion, aerodynamics, gear, junk and sabotage<br></li><li> Physics-based flight with per-part drag, lift and breakage<br></li><li> A 12 km course and 4 stages that change each round (meadow / desert / snowfield / volcano)<br></li><li> Rule twists such as target, altitude and airtime rounds, plus events like tailwinds and low gravity<br></li><li> A 3-minute tutorial and a test flight range with every part unlocked<br></li><li> 14 achievements<br></li><li> 84 sound effects and 8 music tracks, all synthesized by the game itself</li></ul><h2 class=\"bb_tag\" >STREAMING &amp; VIDEOS</h2>Streams and videos are welcome, no permission needed, whether you are an individual or a company (including agency VTubers). Monetization and clips are fine too. We'd love it if you put the game's name in your title."
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5373240/549174b1a0de5d40a7563123de13542ea2b82eb5/header.jpg?t=1794557327",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5373240/4e51e15c5f2ceab638a9e34651ea7e922e3676b1/ss_4e51e15c5f2ceab638a9e34651ea7e922e3676b1.1920x1080.jpg?t=1794557327",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5373240/c70da4c3d82e7702e858183baf0870f4e0d253fc/ss_c70da4c3d82e7702e858183baf0870f4e0d253fc.1920x1080.jpg?t=1794557327",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5373240/f8ba9659dce8f3dfab98896c59054ca79996a7ee/ss_f8ba9659dce8f3dfab98896c59054ca79996a7ee.1920x1080.jpg?t=1794557327",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5373240/a4f14ecde897db78d7de1607f0129fc3722b0080/ss_a4f14ecde897db78d7de1607f0129fc3722b0080.1920x1080.jpg?t=1794557327",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5373240/8a61bcf0e176bc1511072950ec619f6b09b07ced/ss_8a61bcf0e176bc1511072950ec619f6b09b07ced.1920x1080.jpg?t=1794557327",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5373240/49e7eecc90b4c2a4278259650dc3f8169a797a3c/ss_49e7eecc90b4c2a4278259650dc3f8169a797a3c.1920x1080.jpg?t=1794557327",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5373240/ee6c2ccc358372a0bab5b08bbeacd3857bbc8cd0/ss_ee6c2ccc358372a0bab5b08bbeacd3857bbc8cd0.1920x1080.jpg?t=1794557327",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5373240/bb1f752ed977dac0cbe20790699a109ccc335fd6/ss_bb1f752ed977dac0cbe20790699a109ccc335fd6.1920x1080.jpg?t=1794557327"
+    ],
+    "trailers": [
+      {
+        "name": "Junk Rocket Party - Official Trailer",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/5373240/232543287/7d14994e07b5948d20a503d0d866dd35212d5325/1790935733/dash_h264.mpd?t=1793064955",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257443771/3d84bf0154131eb66fd406cdff39cd4c59acae71/movie_600x337.jpg?t=1793064955"
+      }
+    ]
+  },
+  "genres": [
+    "Action",
+    "Casual",
+    "Indie"
+  ],
+  "tags": {},
+  "runtime": {
+    "steamspy": null,
+    "reviewer_playtime_proxy": null
+  }
+}

@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Trailer triage</title>
+<style>
+  * { box-sizing: border-box; }
+  html, body { margin: 0; height: 100%; background: #111; color: #eee; font: 15px/1.4 -apple-system, sans-serif; }
+  body { display: flex; flex-direction: column; }
+  header { display: flex; align-items: baseline; gap: 16px; padding: 12px 20px; }
+  header h1 { margin: 0; font-size: 22px; }
+  header .meta { color: #aaa; }
+  header .counts { margin-left: auto; color: #aaa; white-space: nowrap; }
+  main { flex: 1; min-height: 0; display: flex; align-items: center; justify-content: center; position: relative; }
+  video { max-width: 100%; max-height: 100%; background: #000; outline: none; cursor: pointer; }
+  #progress { position: absolute; left: 0; right: 0; bottom: 0; height: 4px; background: #333; }
+  #bar { height: 100%; width: 0; background: #66c0f4; }
+  #flash { position: absolute; font-size: 96px; font-weight: 700; opacity: 0; transition: opacity .35s; pointer-events: none; }
+  #flash.yes { color: #5c7e10; } #flash.no { color: #c0392b; }
+  #empty, #start { position: absolute; text-align: center; color: #aaa; }
+  #start { cursor: pointer; font-size: 22px; color: #eee; background: #000a; inset: 0; display: flex; align-items: center; justify-content: center; }
+  footer { display: flex; gap: 22px; padding: 10px 20px; color: #888; font-size: 13px; }
+  footer b { color: #eee; }
+  footer .status { margin-left: auto; }
+  a { color: #66c0f4; }
+</style>
+</head>
+<body>
+<header>
+  <h1 id="title">Loading…</h1>
+  <span class="meta" id="meta"></span>
+  <span class="counts" id="counts"></span>
+</header>
+<main>
+  <video id="video" playsinline></video>
+  <div id="progress"><div id="bar"></div></div>
+  <div id="flash"></div>
+  <div id="empty" hidden>Waiting for trailers to download…</div>
+  <div id="start">Click or press any key to start</div>
+</main>
+<footer>
+  <span><b>Y</b> / <b>→</b> yes</span>
+  <span><b>N</b> / <b>←</b> no</span>
+  <span><b>U</b> undo</span>
+  <span><b>Space</b> pause</span>
+  <span><b>R</b> restart</span>
+  <span><b>S</b> Steam page</span>
+  <span class="status" id="status"></span>
+</footer>
+<script>
+const $ = id => document.getElementById(id);
+const video = $("video");
+let current = null;   // the trailer on screen
+let started = false;  // browsers block autoplay with sound until the first click/keypress
+const history = [];   // marked trailers, for undo
+const replay = [];    // undone trailers to show again before the queue
+
+async function refresh() {
+  const r = await (await fetch("/api/queue")).json();
+  $("counts").textContent = `${r.marked.yes} yes · ${r.marked.no} no · ${r.pending} ready`;
+  $("status").textContent = r.downloader;
+  return r.queue;
+}
+
+async function next() {
+  const queue = await refresh();
+  const item = replay.pop() || queue[0] || null;
+  if (item && current && item.trailer_id === current.trailer_id) return;
+  show(item);
+}
+
+function show(item) {
+  current = item;
+  $("empty").hidden = !!item;
+  if (!item) {
+    $("title").textContent = "No trailers ready";
+    $("meta").textContent = "";
+    video.removeAttribute("src");
+    video.load();
+    return;
+  }
+  $("title").textContent = item.title;
+  const n = item.review_count;
+  const reviews = item.review_score_desc ? `${item.review_score_desc} (${n})` : `${n} user review${n === 1 ? "" : "s"}`;
+  const which = item.trailer_count > 1 ? ` · trailer ${item.trailer_number} of ${item.trailer_count}` : "";
+  $("meta").textContent = `$${item.full_price_usd.toFixed(2)} · ${item.release_date} · ${reviews}${which}`;
+  video.src = item.src;
+  if (started) video.play().catch(() => {});
+}
+
+async function mark(value) {
+  if (!current) return;
+  const item = current;
+  await fetch("/api/mark", { method: "POST", body: JSON.stringify({ ...item, mark: value }) });
+  history.push(item);
+  flash(value);
+  current = null;
+  next();
+}
+
+async function undo() {
+  const item = history.pop();
+  if (!item) return;
+  $("status").textContent = "restoring the last trailer…";
+  await fetch("/api/mark", { method: "POST", body: JSON.stringify({ ...item, mark: null }) });
+  if (current) replay.push(current);
+  current = null;
+  show(item);
+  refresh();
+}
+
+function flash(value) {
+  const f = $("flash");
+  f.className = value;
+  f.textContent = value.toUpperCase();
+  f.style.opacity = 1;
+  setTimeout(() => (f.style.opacity = 0), 300);
+}
+
+function start() {
+  if (started) return;
+  started = true;
+  $("start").remove();
+  if (current) video.play().catch(() => {});
+}
+
+$("start").addEventListener("click", start);
+video.addEventListener("click", () => (video.paused ? video.play() : video.pause()));
+video.addEventListener("timeupdate", () => {
+  $("bar").style.width = video.duration ? `${(100 * video.currentTime) / video.duration}%` : "0";
+});
+document.addEventListener("keydown", e => {
+  if (e.metaKey || e.ctrlKey || e.altKey) return;
+  if (!started) { start(); e.preventDefault(); return; }
+  const k = e.key.toLowerCase();
+  if (k === "y" || k === "arrowright") mark("yes");
+  else if (k === "n" || k === "arrowleft") mark("no");
+  else if (k === "u" || k === "backspace") undo();
+  else if (k === " ") video.paused ? video.play() : video.pause();
+  else if (k === "r") { video.currentTime = 0; video.play(); }
+  else if (k === "s" && current) window.open(`https://store.steampowered.com/app/${current.appid}/`, "_blank");
+  else return;
+  e.preventDefault();
+});
+
+// Keep the counts fresh, and pick up the first trailer once one finishes downloading.
+setInterval(() => (current ? refresh() : next()), 3000);
+next();
+</script>
+</body>
+</html>

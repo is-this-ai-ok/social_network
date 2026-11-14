@@ -1,0 +1,54 @@
+{
+  "steam_id": 5353830,
+  "title": "Tavern Aftermath",
+  "release_date": "Nov 12, 2026",
+  "developers": [
+    "PeaceMK"
+  ],
+  "publishers": [
+    "PeaceMK"
+  ],
+  "contact": {
+    "support_email": "final25000@gmail.com",
+    "support_url": null,
+    "website": null
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 499,
+    "final_price_usd_cents": 499,
+    "discount_percent": 0,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "Royal soldiers ransacked your late father's tavern. Put 2,500 scattered things back where they belong, earn helpful abilities, and follow a hidden mage's notes to the secret the soldiers were after. A cozy first-person tidying game with no timers and no pressure.",
+    "about": "<p class=\"bb_paragraph\" ><strong>Tavern Aftermath</strong> is a cozy tidying game set in a ransacked medieval tavern. Pick up everything the soldiers threw around, put each thing back where it belongs, and piece together the secret that brought them through the door.</p><p class=\"bb_paragraph\" ><strong>A Cozy Tavern Clean-Up</strong><br>Lorrie’s late father ran this tavern for years. Then soldiers came looking for something, and they turned the place upside down to find it. Bottles, books, bread, barrels, swords, flour sacks, instruments and card chips are all over the floor, from the kitchen to the upstairs gallery. It’s your job to put the tavern back together, one shelf at a time.</p><p class=\"bb_paragraph\" >No timers. No penalties. Just you, the firelight and a very big mess.</p><p class=\"bb_paragraph\" ><strong>From Ruin to Home Again</strong><br>Every shelf, rack and cubby starts out empty, and 2,500 items are scattered across the floors.</p><p class=\"bb_paragraph\" >As you work, the racks fill with bottles, the library fills with rows of books and the weapon walls fill with swords and shields. Each room slowly turns back into the warm, lived-in tavern it used to be.</p><p class=\"bb_paragraph\" ><strong>Pick Up, Carry, Put Away</strong><br>Every shelf holds one kind of item. Work out where each thing goes, carry it over and set it in its place. A ghost preview shows you exactly where it will sit. Broken glass goes in the trash barrel, and you can throw it in from across the room if you like.</p><p class=\"bb_paragraph\" >Old order scrolls left on the tables are clues to what belonged where, if you know how to read them.</p><p class=\"bb_paragraph\" ><strong>A Story Hidden in the Mess</strong><br>As the tavern comes back together, torn pages start to turn up, written by Merrin Vale, a royal advisor who once hid something precious under this roof. Pin each page to the desk and follow her trail. What the soldiers missed is still here, waiting for whoever puts the tavern right.</p><p class=\"bb_paragraph\" ><strong>Grow Your Tidying Skills</strong><br>Eight abilities unlock as you put things away. You can move faster, carry with both hands and then a whole armful, reach and throw further, and see every free spot on a shelf. Keen Eye lights up every matching item and the shelf it belongs on, Steady Hands puts away everything you’re carrying in one go, and Gather pulls nearby items straight into your arms.</p><p class=\"bb_paragraph\" >Any ability can be switched off at any time if you’d rather do things by hand.</p><p class=\"bb_paragraph\" ><strong>Key Features</strong><br>🍺 Put 2,500 scattered items back in their places across a fully furnished medieval tavern.</p><p class=\"bb_paragraph\" >🏰 Restore the kitchen, the saloon, the bar, the library and the upstairs gallery.</p><p class=\"bb_paragraph\" >📜 Find and pin the lost pages of Merrin Vale’s story, and uncover what she hid.</p><p class=\"bb_paragraph\" >✨ Unlock eight abilities that change how you carry, find and put things away, and turn off any of them when you like.</p><p class=\"bb_paragraph\" >🔥 Moody firelit rooms, a jukebox playing the tavern’s own soundtrack, and no timers or penalties.</p><p class=\"bb_paragraph\" >🧹 Watch the tavern go from total chaos to a warm, tidy home again.</p>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5353830/a292810a146440cf9484e41dde062de1b7427f78/header.jpg?t=1794477572",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5353830/80c8f473ce9016e5f7928a03fa743ece2f285821/ss_80c8f473ce9016e5f7928a03fa743ece2f285821.1920x1080.jpg?t=1794477572",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5353830/326f859bbfed2b77dd2450090a053a39fa005fd7/ss_326f859bbfed2b77dd2450090a053a39fa005fd7.1920x1080.jpg?t=1794477572",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5353830/4b470e88b1c4b8b15c386807c7f0d20855d8eabc/ss_4b470e88b1c4b8b15c386807c7f0d20855d8eabc.1920x1080.jpg?t=1794477572",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5353830/bfb078d44e3bbad77ea890437238c609742802ce/ss_bfb078d44e3bbad77ea890437238c609742802ce.1920x1080.jpg?t=1794477572",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5353830/0112dffdeed9835e64ac2670cd6bc952fb986689/ss_0112dffdeed9835e64ac2670cd6bc952fb986689.1920x1080.jpg?t=1794477572"
+    ],
+    "trailers": [
+      {
+        "name": "Tavern Aftermath Trailer",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/5353830/1205893735/0f4305993d392bb9ed15871e795adbba10e800e6/1793194308/dash_h264.mpd?t=1793206327",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257482564/78439e8ac1f897ed05027d24a03fcce9a532441d/movie_600x337.jpg?t=1793206327"
+      }
+    ]
+  },
+  "genres": [
+    "Casual",
+    "Indie",
+    "Simulation"
+  ],
+  "tags": {},
+  "runtime": {
+    "steamspy": null,
+    "reviewer_playtime_proxy": null
+  }
+}

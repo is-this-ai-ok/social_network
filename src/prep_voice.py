@@ -1,7 +1,10 @@
 #!/usr/bin/env python3
 """Prepare a Voice Memos recording as a Format 1 deck's voiceover.
 
-Usage: python3 src/prep_voice.py <appid> <memo.m4a> [--length SECONDS] [--threshold -45] [--pause-threshold -40]
+Usage: python3 src/prep_voice.py <appid> <memo.m4a> [--name voiceover] [--length SECONDS] [--threshold -45] [--pause-threshold -40]
+
+--name devintro writes devintro_raw.m4a / devintro.m4a / devintro.json instead: the optional developer
+intro's recording (GAME.v2.dev), prepared the same way.
 
 Into the video's folder (videos/<appid>-<slug>/, created if needed -- see videos.py):
   voiceover_raw.m4a   untouched copy (Voice Memos' share/temp files vanish quickly); a recording
@@ -61,11 +64,12 @@ def main():
     ap.add_argument("--threshold", type=float, default=-45, help="silence level for finding speech start/end (dB, default -45)")
     ap.add_argument("--pause-threshold", type=float, default=-40, help="silence level for listing pauses (dB, default -40;"
                     " looser, so trailing-off words still count as a pause)")
+    ap.add_argument("--name", default="voiceover", help="output name: voiceover (the reaction, default) or devintro")
     ap.add_argument("--length", type=float, help="speed the trimmed speech up/down (pitch kept) to this many seconds")
     a = ap.parse_args()
 
     out = video_dir(a.appid)
-    raw_path, out_path = out / "voiceover_raw.m4a", out / "voiceover.m4a"
+    raw_path, out_path = out / f"{a.name}_raw.m4a", out / f"{a.name}.m4a"
     if a.memo.resolve().parent == out.resolve():
         raw_path = a.memo  # already kept in the video's folder
     elif a.memo.resolve() != raw_path.resolve():
@@ -104,7 +108,7 @@ def main():
     words = [{"word": w, "start": shift(s), "end": shift(e)} for w, s, e in transcript(raw_path.read_bytes())]
     pauses = [{"start": shift(s), "end": shift(e)} for s, e in silences(raw_path, a.pause_threshold, MIN_PAUSE)[0]
               if start < s and e < end]
-    (out / "voiceover.json").write_text(json.dumps(
+    (out / f"{a.name}.json").write_text(json.dumps(
         {"source": str(a.memo), "trim": [round(start, 3), round(end, 3)], "tempo": round(tempo, 5), "duration": round(length, 3),
          "words": words, "pauses": pauses}, indent=2))
 

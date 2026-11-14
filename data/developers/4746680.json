@@ -1,0 +1,39 @@
+{
+  "steam_id": 4746680,
+  "title": "Feypath",
+  "developers": [
+    "Styrbjorn Andersson"
+  ],
+  "publishers": [
+    "Styrbjorn Games"
+  ],
+  "self_published": false,
+  "contact": {
+    "support_email": "contact@styrbjornandersson.com",
+    "support_url": null,
+    "website": null
+  },
+  "links": [],
+  "catalog": {
+    "developer: Styrbjorn Andersson": [
+      {
+        "steam_id": 4746680,
+        "title": "Feypath",
+        "release_date": "Nov 12, 2026",
+        "full_price_usd": 3.99,
+        "review_count": null,
+        "review_score_desc": null
+      }
+    ],
+    "publisher: Styrbjorn Games": [
+      {
+        "steam_id": 4746680,
+        "title": "Feypath",
+        "release_date": "Nov 12, 2026",
+        "full_price_usd": 3.99,
+        "review_count": null,
+        "review_score_desc": null
+      }
+    ]
+  }
+}

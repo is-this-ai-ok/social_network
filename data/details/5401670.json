@@ -1,0 +1,57 @@
+{
+  "steam_id": 5401670,
+  "title": "Toys, Please!",
+  "release_date": "Nov 12, 2026",
+  "developers": [
+    "Kickflip Games"
+  ],
+  "publishers": [
+    "Kickflip Games"
+  ],
+  "contact": {
+    "support_email": "kickflip.team@gmail.com",
+    "support_url": null,
+    "website": null
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 399,
+    "final_price_usd_cents": 359,
+    "discount_percent": 10,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "Christmas is coming and the toy warehouse is a mess! Read the kids’ letters, find the right toys, pack them and pull the lever. But be careful! Some kids don’t deserve toys, and the coal crate is right there!",
+    "about": "<h2 class=\"bb_tag\" ><strong><i>Dear Elf helper,</i></strong></h2><p class=\"bb_paragraph\" >The letters are piling up, the warehouse is a mess, and Christmas is almost here! Find the right toys, pack the right boxes and make sure every kid gets exactly what they asked for. And the naughty ones? Coal.</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><strong>Toys, Please!</strong> is a cozy first-person Christmas job simulator. You work the night shift in a toy warehouse where kids' letters arrive on a conveyor belt. Read each letter, hunt down the toy, put it in the gift box and pull the lever.</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5401670/extras/88edcc70200f0bb576b82d048f186cd2.poster.avif?t=1794509657\" width=1170 height=658 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5401670/extras/88edcc70200f0bb576b82d048f186cd2.webm?t=1794509657\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5401670/extras/88edcc70200f0bb576b82d048f186cd2.mp4?t=1794509657\" type=\"video/mp4\"></video></span></p><h2 class=\"bb_tag\" >How a shift works</h2><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" ><strong>Read the letter.</strong> A kid's name, and a photo or a short description of the toy they want.</p></li><li><p class=\"bb_paragraph\" ><strong>Find the toy.</strong> 130+ different toys, from plush animals, wooden trains and rockets to nutcrackers and consoles, in many colors, on shelves and in piles.</p></li><li><p class=\"bb_paragraph\" ><strong>Pack the box.</strong> Pick up, put in, take out, swap. Up to five boxes roll in at once.</p></li><li><p class=\"bb_paragraph\" ><strong>Pull the lever.</strong> The right toy gets a happy ding. A wrong one is thrown back out of the box.</p></li><li><p class=\"bb_paragraph\" ><strong>Nice or naughty?</strong> Every letter is stamped GOOD or BAD. Bad kids get coal. Check the stamp!</p></li></ul><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5401670/extras/3dc73373de6fe7d78c3e53f1a4791061.poster.avif?t=1794509657\" width=1170 height=658 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5401670/extras/3dc73373de6fe7d78c3e53f1a4791061.webm?t=1794509657\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5401670/extras/3dc73373de6fe7d78c3e53f1a4791061.mp4?t=1794509657\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" ></p><h2 class=\"bb_tag\" >Features</h2><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" >500+ toys to find, pack and send, from a single box to a conveyor full of presents</p></li><li><p class=\"bb_paragraph\" >Tidy up as you go: put toys back on the shelves, or leave the mess. Your warehouse, your rules!</p></li><li><p class=\"bb_paragraph\" >No timer, no score, no fail state: relax and dive into Christmas</p></li><li><p class=\"bb_paragraph\" >Cozy Christmas music from the radio in the warehouse</p></li></ul>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5401670/70153bb3c7eed725aa853aaaa9453f1c259216b3/header.jpg?t=1794509657",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5401670/61cc5090131b7bf843be8325d4a2b7c251103f75/ss_61cc5090131b7bf843be8325d4a2b7c251103f75.1920x1080.jpg?t=1794509657",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5401670/8f02a7b2c48e35b7b585b9ea47bd293efa7a46f8/ss_8f02a7b2c48e35b7b585b9ea47bd293efa7a46f8.1920x1080.jpg?t=1794509657",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5401670/8e0531c5e6db34795cd542857f2f91f409b20a3a/ss_8e0531c5e6db34795cd542857f2f91f409b20a3a.1920x1080.jpg?t=1794509657",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5401670/ce160f4a43b4794f497a835dac1188690477b256/ss_ce160f4a43b4794f497a835dac1188690477b256.1920x1080.jpg?t=1794509657",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5401670/533f52b1971d555b0ec84b28987b4c8c20bbc388/ss_533f52b1971d555b0ec84b28987b4c8c20bbc388.1920x1080.jpg?t=1794509657",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5401670/6ca7167d9b1d46db145c8d967fe7ac0201154c83/ss_6ca7167d9b1d46db145c8d967fe7ac0201154c83.1920x1080.jpg?t=1794509657",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5401670/128880fad388ee44fe72e7a23f967739ed17be19/ss_128880fad388ee44fe72e7a23f967739ed17be19.1920x1080.jpg?t=1794509657",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5401670/9042caeb09a267f431e519ab22e5e3a8f9b048de/ss_9042caeb09a267f431e519ab22e5e3a8f9b048de.1920x1080.jpg?t=1794509657"
+    ],
+    "trailers": [
+      {
+        "name": "Official Trailer",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/5401670/1997238928/51cee2297c76962510b60d34f58c05e01f35773a/1793105236/dash_h264.mpd?t=1793105639",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257466981/c8bb3661cc75cd2c28870514340dcb104695fd1e/movie_600x337.jpg?t=1793105639"
+      }
+    ]
+  },
+  "genres": [
+    "Casual",
+    "Indie",
+    "Simulation"
+  ],
+  "tags": {},
+  "runtime": {
+    "steamspy": null,
+    "reviewer_playtime_proxy": null
+  }
+}

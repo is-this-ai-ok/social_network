@@ -1,0 +1,55 @@
+{
+  "steam_id": 4452440,
+  "title": "Angler's Lake",
+  "developers": [
+    "Great Oak Games"
+  ],
+  "publishers": [
+    "Loopr Partners"
+  ],
+  "self_published": false,
+  "contact": {
+    "support_email": "contact@greatoak.gg",
+    "support_url": "https://greatoak.gg/",
+    "website": "https://greatoak.gg/our-games/"
+  },
+  "links": [],
+  "catalog": {
+    "developer: Great Oak Games": [
+      {
+        "steam_id": 4452440,
+        "title": "Angler's Lake",
+        "release_date": "Nov 12, 2026",
+        "full_price_usd": 4.99,
+        "review_count": null,
+        "review_score_desc": null
+      }
+    ],
+    "publisher: Loopr Partners": [
+      {
+        "steam_id": 4452440,
+        "title": "Angler's Lake",
+        "release_date": "Nov 12, 2026",
+        "full_price_usd": 4.99,
+        "review_count": null,
+        "review_score_desc": null
+      },
+      {
+        "steam_id": 4949400,
+        "title": "MY CAT SCATTERED GAMES: Tidy Videogame Supermarket",
+        "release_date": "Nov 11, 2026",
+        "full_price_usd": 5.99,
+        "review_count": null,
+        "review_score_desc": null
+      },
+      {
+        "steam_id": 4039900,
+        "title": "ZOMBUTCHER: Monster Business Simulator",
+        "release_date": "Jun 11, 2026",
+        "full_price_usd": 12.99,
+        "review_count": 145,
+        "review_score_desc": "Mixed"
+      }
+    ]
+  }
+}

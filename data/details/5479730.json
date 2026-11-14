@@ -1,0 +1,53 @@
+{
+  "steam_id": 5479730,
+  "title": "BLIP",
+  "release_date": "Nov 12, 2026",
+  "developers": [
+    "Poquinette"
+  ],
+  "publishers": [
+    "Poquinette"
+  ],
+  "contact": {
+    "support_email": "help@poquinette.net",
+    "support_url": null,
+    "website": null
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 249,
+    "final_price_usd_cents": 199,
+    "discount_percent": 20,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "Welcome to B.L.I.P., a semi-idle incremental game about a tiny lab with unreasonable ambitions! Build machines, recruit Scientists, and make an absurd number of Blips.",
+    "about": "<p class=\"bb_paragraph\" ><strong>Description</strong>: BLIP is a short, semi-idle incremental game where you help Scientists work on their thesis about a very serious subject: the Blips. </p><p class=\"bb_paragraph\" ><strong>Playtime</strong>: The game can be completed in about 2-3 hours.</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" style=\"text-align: center\"><i><strong>Build machines, gather Blips and automate the work</strong></i></p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5479730/extras/16926265c78d033cba4a2a0998253bb0.poster.avif?t=1794506447\" width=1170 height=380 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5479730/extras/16926265c78d033cba4a2a0998253bb0.webm?t=1794506447\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5479730/extras/16926265c78d033cba4a2a0998253bb0.mp4?t=1794506447\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" style=\"text-align: center\"></p><p class=\"bb_paragraph\" style=\"text-align: center\"><i><strong>Unlock new machines, boosts and special events to accelerate your Lab</strong></i></p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5479730/extras/13bca007e5bee44eabf15add072b0204.poster.avif?t=1794506447\" width=1170 height=380 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5479730/extras/13bca007e5bee44eabf15add072b0204.webm?t=1794506447\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5479730/extras/13bca007e5bee44eabf15add072b0204.mp4?t=1794506447\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" style=\"text-align: center\"></p><p class=\"bb_paragraph\" style=\"text-align: center\"><i><strong>Recruit and discover new types of Scientists!</strong></i></p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5479730/extras/aabe0ea71a0f1386659174f4b2cd21c7.poster.avif?t=1794506447\" width=1170 height=380 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5479730/extras/aabe0ea71a0f1386659174f4b2cd21c7.webm?t=1794506447\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5479730/extras/aabe0ea71a0f1386659174f4b2cd21c7.mp4?t=1794506447\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" style=\"text-align: center\"></p><p class=\"bb_paragraph\" style=\"text-align: center\"><strong><i>Rearrange your Lab on the fly to produce even more Blips</i></strong></p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5479730/extras/ad2cc9a42636d4ae2390b9c66f0a5816.poster.avif?t=1794506447\" width=1170 height=380 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5479730/extras/ad2cc9a42636d4ae2390b9c66f0a5816.webm?t=1794506447\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5479730/extras/ad2cc9a42636d4ae2390b9c66f0a5816.mp4?t=1794506447\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ></p>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5479730/18b8177914ab16d638ac4ffb352d130ba1c1da6d/header.jpg?t=1794506447",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5479730/72b66d4601e90b6edbe63bea864c8fee47e5269f/ss_72b66d4601e90b6edbe63bea864c8fee47e5269f.1920x1080.jpg?t=1794506447",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5479730/1b96df82b45e8071f33f8e7dc9866c2ea8c70130/ss_1b96df82b45e8071f33f8e7dc9866c2ea8c70130.1920x1080.jpg?t=1794506447",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5479730/109f886739a3c80f75cc63d0c7bae21e7d188170/ss_109f886739a3c80f75cc63d0c7bae21e7d188170.1920x1080.jpg?t=1794506447",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5479730/c10ef1a350aa8381246f2c89c2cf6cc1c73482b9/ss_c10ef1a350aa8381246f2c89c2cf6cc1c73482b9.1920x1080.jpg?t=1794506447",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5479730/e9df483ae97a8c2228267a6e05641645c75ad847/ss_e9df483ae97a8c2228267a6e05641645c75ad847.1920x1080.jpg?t=1794506447",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5479730/c86ed59d022679a25c9c3969e3cf191b01ba28e6/ss_c86ed59d022679a25c9c3969e3cf191b01ba28e6.1920x1080.jpg?t=1794506447"
+    ],
+    "trailers": [
+      {
+        "name": "",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/5479730/1024299844/00288df9b48f9b49d889c102a83cc4a5d3d3ff76/1792848551/dash_h264.mpd?t=1793133809",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257476523/4c879d053c3bb865cc36b811f28b703b65dc7bfd/movie_600x337.jpg?t=1793133809"
+      }
+    ]
+  },
+  "genres": [
+    "Casual"
+  ],
+  "tags": {},
+  "runtime": {
+    "steamspy": null,
+    "reviewer_playtime_proxy": null
+  }
+}

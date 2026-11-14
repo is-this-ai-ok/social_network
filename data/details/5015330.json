@@ -1,0 +1,63 @@
+{
+  "steam_id": 5015330,
+  "title": "Death Row",
+  "release_date": "Nov 13, 2026",
+  "developers": [
+    "Dynamic Dice"
+  ],
+  "publishers": [
+    "Dynamic Dice"
+  ],
+  "contact": {
+    "support_email": "dynamicdicegamestudio@gmail.com",
+    "support_url": "https://dynamicdice.games/",
+    "website": "https://dynamicdice.games/"
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 299,
+    "final_price_usd_cents": 269,
+    "discount_percent": 10,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "You are sentenced to death in the torture chamber! To stop the approaching saw, you must solve 2-player co-op or 4-player 2v2 competitive asymmetric puzzles. As the silent guide and the circuit solver, race against time and escape execution!",
+    "about": "<h2 class=\"bb_tag\" ><strong>Death Row</strong></h2><p class=\"bb_paragraph\" >You are inmates sentenced to execution in a prison torture chamber. A relentless, deadly saw is advancing toward you, and your only chance of survival is to sever the main power supply feeding this machine.</p><p class=\"bb_paragraph\" >You are here for a reason: the system wants to eliminate you, and you must break the rules to survive. Every second counts against you as you race against time to stop your execution and escape this cell alive. Your only goal: <strong>Disrupt the current, escape execution!</strong></p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5015330/extras/f08ae206708dc70b2184fe1efcc094e7.poster.avif?t=1794579708\" width=800 height=500 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5015330/extras/f08ae206708dc70b2184fe1efcc094e7.webm?t=1794579708\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5015330/extras/f08ae206708dc70b2184fe1efcc094e7.mp4?t=1794579708\" type=\"video/mp4\"></video></span></p><h2 class=\"bb_tag\" ><strong>Role Distribution and Communication</strong></h2><p class=\"bb_paragraph\" >Whether you fight for survival with your <strong>2-player co-op</strong> team or race to escape before the rival team in the <strong>4-player 2v2 competitive mode</strong>! The game is built on two distinct roles that are completely interdependent for survival:</p><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" ><strong>Silent Guide:</strong> Sees how the circuits need to be solved but <strong>cannot speak</strong>. They must use limited guidance mechanics, such as head movements and hand gestures, to direct their teammate.</p></li><li><p class=\"bb_paragraph\" ><strong>Circuit Solver:</strong> Cannot see the clues, but can interact with the control panel and circuits. They must correctly read the guide's directions, keep their nerves in check, and make the right move at the right time.</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5015330/extras/9b1c5fe413f3ef060afadad4ab365143.poster.avif?t=1794579708\" width=800 height=450 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5015330/extras/9b1c5fe413f3ef060afadad4ab365143.webm?t=1794579708\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5015330/extras/9b1c5fe413f3ef060afadad4ab365143.mp4?t=1794579708\" type=\"video/mp4\"></video></span></p></li></ul><h2 class=\"bb_tag\" ><strong>Solve the Circuits, Cut the Power!</strong></h2><p class=\"bb_paragraph\" >The only way to stop the execution is to solve the electrical schematics on the control panel under the deafening noise and heavy psychological pressure of the approaching saw:</p><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" ><strong>Direct the Current Correctly:</strong> Connect the cables to the right spots, balance the voltage, and divert the energy away from the deadly saw.</p></li><li><p class=\"bb_paragraph\" ><strong>Combine Logic and Speed:</strong> Flawlessly overcome asymmetrical puzzles that grow progressively harder at every stage, from simple current matching to high-voltage maze schematics.</p></li><li><p class=\"bb_paragraph\" ><strong>Make No Mistakes:</strong> A wrong connection or faulty current doesn't just cost you time—it increases the speed of the saw, bringing the lethal end even closer!</p></li></ul>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5015330/f51109a84ea33b75e074c9152624982f1899ac67/header.jpg?t=1794579708",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5015330/d33e47694ea27902204f57599334f85ef9692d93/ss_d33e47694ea27902204f57599334f85ef9692d93.1920x1080.jpg?t=1794579708",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5015330/5dac5d3c1dfd16423591637d7170d92761847767/ss_5dac5d3c1dfd16423591637d7170d92761847767.1920x1080.jpg?t=1794579708",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5015330/3c4174a1b75359d2e9dfd001aaf746affc6c7c55/ss_3c4174a1b75359d2e9dfd001aaf746affc6c7c55.1920x1080.jpg?t=1794579708",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5015330/2edc3f0eb351cbd69fa5b26ade4907e704e7996d/ss_2edc3f0eb351cbd69fa5b26ade4907e704e7996d.1920x1080.jpg?t=1794579708",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5015330/6fdf15d3de899e8c067949230b2a0439f0ee9c8b/ss_6fdf15d3de899e8c067949230b2a0439f0ee9c8b.1920x1080.jpg?t=1794579708",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5015330/0c73d9a7bccb74797847ba3ae6ad222d162878be/ss_0c73d9a7bccb74797847ba3ae6ad222d162878be.1920x1080.jpg?t=1794579708",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5015330/1f4efa218394dc59966fb28f5b2453a039ac9966/ss_1f4efa218394dc59966fb28f5b2453a039ac9966.1920x1080.jpg?t=1794579708",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5015330/bd32355c8479c2310bb9f092bc5834ceefaa28fb/ss_bd32355c8479c2310bb9f092bc5834ceefaa28fb.1920x1080.jpg?t=1794579708",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5015330/c0f7ea9e701c66656e052779ea8c4528db2b9809/ss_c0f7ea9e701c66656e052779ea8c4528db2b9809.1920x1080.jpg?t=1794579708",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5015330/43b9225ebf484153a8c82e8cdf7930f47f687dee/ss_43b9225ebf484153a8c82e8cdf7930f47f687dee.1920x1080.jpg?t=1794579708",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5015330/3cc78cd826eac905185be609bc8426b3837893f1/ss_3cc78cd826eac905185be609bc8426b3837893f1.1920x1080.jpg?t=1794579708",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5015330/3755aaede2787ce0fbe2de26642cfdf100f770a3/ss_3755aaede2787ce0fbe2de26642cfdf100f770a3.1920x1080.jpg?t=1794579708",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5015330/e2d309027529ae81cbb9c90d1ce1a94c8681ef17/ss_e2d309027529ae81cbb9c90d1ce1a94c8681ef17.1920x1080.jpg?t=1794579708",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5015330/f00f96f2b84240634fb5533432221cfea61435ee/ss_f00f96f2b84240634fb5533432221cfea61435ee.1920x1080.jpg?t=1794579708"
+    ],
+    "trailers": [
+      {
+        "name": "Death Row Trailer",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/5015330/1907709074/759d3ee8867004743ff771a917649414f6d9e7f6/1791321630/dash_h264.mpd?t=1791322518",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257449359/0ffa2a2bbb53feaf348419d769306c6b48af06e4/movie_600x337.jpg?t=1791322518"
+      }
+    ]
+  },
+  "genres": [
+    "Casual",
+    "Indie",
+    "Early Access"
+  ],
+  "tags": {},
+  "runtime": {
+    "steamspy": null,
+    "reviewer_playtime_proxy": null
+  }
+}

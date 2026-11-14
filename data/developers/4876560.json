@@ -1,0 +1,29 @@
+{
+  "steam_id": 4876560,
+  "title": "Cowboy!Duel!",
+  "developers": [
+    "ZeyranIndividual"
+  ],
+  "publishers": [
+    "ZeyranIndividual"
+  ],
+  "self_published": true,
+  "contact": {
+    "support_email": "zrlong20010119@gmail.com",
+    "support_url": null,
+    "website": null
+  },
+  "links": [],
+  "catalog": {
+    "developer: ZeyranIndividual": [
+      {
+        "steam_id": 4876560,
+        "title": "Cowboy!Duel!",
+        "release_date": "Nov 12, 2026",
+        "full_price_usd": 2.39,
+        "review_count": null,
+        "review_score_desc": null
+      }
+    ]
+  }
+}

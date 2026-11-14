@@ -1,0 +1,54 @@
+{
+  "steam_id": 5073710,
+  "title": "Inkturn",
+  "release_date": "Nov 13, 2026",
+  "developers": [
+    "Lucent Trace"
+  ],
+  "publishers": [
+    "Lucent Trace"
+  ],
+  "contact": {
+    "support_email": "support@lucenttrace.com",
+    "support_url": null,
+    "website": "https://lucenttrace.com/inkturn"
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 299,
+    "final_price_usd_cents": 239,
+    "discount_percent": 20,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "A compact puzzle game about guiding two inkfish one at a time to collect every star. Each star switches control to the other. Think ahead and leave the right trail. It blocks one inkfish but helps the other.",
+    "about": "<p class=\"bb_paragraph\" ><strong>Inkturn is a puzzle game about coordinating two inkfish to collect every star.</strong></p><p class=\"bb_paragraph\" >Only one inkfish moves at a time. Collecting a star switches control to the other.</p><p class=\"bb_paragraph\" >Each inkfish leaves a trail of its own color. Only the other inkfish can cross it.</p><p class=\"bb_paragraph\" >The key is to think ahead and leave the right trail.</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline crossorigin=\"anonymous\" poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5073710/extras/52be1f11ad0dbdb6db027a0371039f3e.poster.avif?t=1794571294\" width=500 height=500 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5073710/extras/52be1f11ad0dbdb6db027a0371039f3e.mp4?t=1794571294\" type=\"video/mp4\"></video></span></p><h2 class=\"bb_tag\" >Features</h2><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" >42 handcrafted puzzles across 5 chapters.</p></li><li><p class=\"bb_paragraph\" >Complete 3 Required puzzles plus any 3 Choice puzzles in each chapter to progress.</p></li><li><p class=\"bb_paragraph\" >Enjoy a calm, deep-sea atmosphere with no time limits and unlimited undo.</p></li></ul>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5073710/7bdb88b2048cbc906d76686ef3f28909064e328e/header.jpg?t=1794571294",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5073710/535fc94749eb74d5d30d55c34d9f6b00aaf224b6/ss_535fc94749eb74d5d30d55c34d9f6b00aaf224b6.1920x1080.jpg?t=1794571294",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5073710/3b8fc80984525114ab2f4ee58bee40226aa3d6d4/ss_3b8fc80984525114ab2f4ee58bee40226aa3d6d4.1920x1080.jpg?t=1794571294",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5073710/ba32293ed9351ec8526064c6ab22de0333f2e723/ss_ba32293ed9351ec8526064c6ab22de0333f2e723.1920x1080.jpg?t=1794571294",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5073710/3cc466b2fe3caecc7bf6c17ca30a8cc12abd2218/ss_3cc466b2fe3caecc7bf6c17ca30a8cc12abd2218.1920x1080.jpg?t=1794571294",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5073710/58b923a22d93042841451065f30c8e49cd9a3387/ss_58b923a22d93042841451065f30c8e49cd9a3387.1920x1080.jpg?t=1794571294",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5073710/f2914e7446a8615ede517d566dfbb207f37cdb89/ss_f2914e7446a8615ede517d566dfbb207f37cdb89.1920x1080.jpg?t=1794571294"
+    ],
+    "trailers": [
+      {
+        "name": "Gameplay Trailer",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/5073710/219426746/0e7f9b2eed98352cbf0a491e1920c0f2101ba64d/1793821500/dash_h264.mpd?t=1794571213",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257411473/6539cce711e58fb1edaf3dbdbc6be1853dded3d4/movie_600x337.jpg?t=1794571213"
+      }
+    ]
+  },
+  "genres": [
+    "Casual",
+    "Indie"
+  ],
+  "tags": {},
+  "runtime": {
+    "steamspy": null,
+    "reviewer_playtime_proxy": null
+  }
+}

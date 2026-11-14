@@ -1,0 +1,37 @@
+{
+  "steam_id": 5483650,
+  "title": "The Perfect Part",
+  "developers": [
+    "UX Productions AB"
+  ],
+  "publishers": [
+    "UX Productions AB"
+  ],
+  "self_published": true,
+  "contact": {
+    "support_email": "support@uxproductions.se",
+    "support_url": "https://uxproductions.se/",
+    "website": "https://uxproductions.se/games"
+  },
+  "links": [],
+  "catalog": {
+    "developer: UX Productions AB": [
+      {
+        "steam_id": 5483650,
+        "title": "The Perfect Part",
+        "release_date": "Nov 6, 2026",
+        "full_price_usd": 4.99,
+        "review_count": null,
+        "review_score_desc": null
+      },
+      {
+        "steam_id": 4367790,
+        "title": "The Perfect Robot",
+        "release_date": "Oct 29, 2026",
+        "full_price_usd": 4.99,
+        "review_count": null,
+        "review_score_desc": null
+      }
+    ]
+  }
+}

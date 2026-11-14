@@ -1,0 +1,58 @@
+{
+  "steam_id": 4759420,
+  "title": "Brick Mayhem",
+  "release_date": "Nov 13, 2026",
+  "developers": [
+    "Tetrapunk Design"
+  ],
+  "publishers": [
+    "Tetrapunk Design"
+  ],
+  "contact": {
+    "support_email": "tetrapunk.design@gmail.com",
+    "support_url": "tetrapunk.design@gmail.com",
+    "website": null
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 299,
+    "final_price_usd_cents": 269,
+    "discount_percent": 10,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "A physics-based autobattler where tiny plastic warriors battle across fully destructible fortresses. Customize your army, unleash explosive sieges, and enjoy chaotic brick-filled destruction.",
+    "about": "<p class=\"bb_paragraph\" >Brick Mayhem is a chaotic physics-based autobattler where tiny plastic warriors clash in spectacular battles and reduce entire fortresses to rubble.</p><p class=\"bb_paragraph\" >Customize your minifigs, assemble your army, and watch as explosions blast through walls, towers collapse, and bricks fly across the battlefield.</p><p class=\"bb_paragraph\" >Every battle is packed with unpredictable physics, over-the-top destruction, and armies of fearless little warriors fighting for glory.</p><p class=\"bb_paragraph\" >Features</p><p class=\"bb_paragraph\" >• Physics-based autobattler gameplay</p><p class=\"bb_paragraph\" >• Fully destructible brick fortresses</p><p class=\"bb_paragraph\" >• Explosive siege battles</p><p class=\"bb_paragraph\" >• Customizable minifigs</p><p class=\"bb_paragraph\" >• Large-scale army clashes</p><p class=\"bb_paragraph\" >• Stylized plastic-inspired visuals</p><p class=\"bb_paragraph\" >• Lighthearted and humorous atmosphere</p>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4759420/e45b21adce2471e4ec14b641e1ac329d17073c6d/header.jpg?t=1794583099",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4759420/a0a70f56bbf2412c3ab1c2611f870aea194be86e/ss_a0a70f56bbf2412c3ab1c2611f870aea194be86e.1920x1080.jpg?t=1794583099",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4759420/97a95b03f56cff1e58723502661f35f269cb97f4/ss_97a95b03f56cff1e58723502661f35f269cb97f4.1920x1080.jpg?t=1794583099",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4759420/12d730ffe7721499eaf896ac0827e50d1f320403/ss_12d730ffe7721499eaf896ac0827e50d1f320403.1920x1080.jpg?t=1794583099",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4759420/3afbc67cd22e69744939ab1ef61a4da99f401372/ss_3afbc67cd22e69744939ab1ef61a4da99f401372.1920x1080.jpg?t=1794583099",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4759420/8ab96950d1cea1c9f162c8621eed4d64e0c0258d/ss_8ab96950d1cea1c9f162c8621eed4d64e0c0258d.1920x1080.jpg?t=1794583099",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4759420/d59a8e198e3023a2c45e929e812a304ec724d344/ss_d59a8e198e3023a2c45e929e812a304ec724d344.1920x1080.jpg?t=1794583099"
+    ],
+    "trailers": [
+      {
+        "name": "Friday the 13th — Let the Mayhem Begin!",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/4759420/665457684/f120ebff8ba016d6455b99b72f341f903e87fb3c/1794152688/dash_h264.mpd?t=1794153513",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257497677/b6c2db7c6acd736c4c5fc9fc79417caf9c8abb85/movie_600x337.jpg?t=1794153513"
+      },
+      {
+        "name": "Brick Mayhem",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/4759420/1036430709/1c917cb955cf8331ddd33aec666a2e17f96aab8a/1791994057/dash_h264.mpd?t=1791995372",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257339501/bd4a3ab9dfc85a86420d3404cf5d71e50e9ef91c/movie_600x337.jpg?t=1791995372"
+      }
+    ]
+  },
+  "genres": [
+    "Strategy"
+  ],
+  "tags": {},
+  "runtime": {
+    "steamspy": null,
+    "reviewer_playtime_proxy": null
+  }
+}

@@ -1,0 +1,20 @@
+{
+ "appid": 5369070,
+ "all_reviews": {
+  "desc": "1 user reviews",
+  "count": null
+ },
+ "fetched": "2026-11-13",
+ "reviews": [
+  {
+   "recommended": true,
+   "hours": "0.1 hrs on record",
+   "text": "Very addictive, and opening the suitcases is so relaxing. Definitely recommend it!"
+  },
+  {
+   "recommended": true,
+   "hours": "1.5 hrs on record",
+   "text": "Posted: November 13"
+  }
+ ]
+}

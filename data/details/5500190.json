@@ -1,0 +1,55 @@
+{
+  "steam_id": 5500190,
+  "title": "GrassCutting",
+  "release_date": "Nov 12, 2026",
+  "developers": [
+    "Leeeeo"
+  ],
+  "publishers": [
+    "Leeeeo"
+  ],
+  "contact": {
+    "support_email": "Synchr1c@icloud.com",
+    "support_url": null,
+    "website": null
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 299,
+    "final_price_usd_cents": 269,
+    "discount_percent": 10,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "Take a breather after an intense gaming session. Choose your mowing tool, roam varied terrain, and clear wild plants in satisfying swaths. Upgrade, collect Golden Grass, use a time-stop ability, and try different weapons on a fresh, randomly generated map each run—all at your own pace.",
+    "about": "<h2 class=\"bb_tag\" ><strong>Mow the</strong> <strong>whole meadow yours</strong></h2><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" >Sweep through thick grass with a variety of mowing tools.</p></li><li><p class=\"bb_paragraph\" >Explore, collect, and gradually clear the wilds.</p></li></ul><h2 class=\"bb_tag\" ><strong>A new meadow every run</strong></h2><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" >Every run begins with a fresh map.</p></li><li><p class=\"bb_paragraph\" >Wander through connected grasslands, ponds, forests, and camps.</p></li><li><p class=\"bb_paragraph\" >Choose your own route and clear as much as you like.</p></li></ul><h2 class=\"bb_tag\" ><strong>Find your way to mow</strong></h2><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" >Build your setup with upgrades during each run.</p></li><li><p class=\"bb_paragraph\" >Unlock new gear and cosmetic looks as you play, then head out again, discovering how each weapon changes your feeling.</p></li></ul><h2 class=\"bb_tag\" ><strong>Explore at your own pace</strong></h2><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" >No countdowns. No rush.</p></li><li><p class=\"bb_paragraph\" >Use time-stop ability.</p></li><li><p class=\"bb_paragraph\" >Roam freely, discover new places, collect keepsakes, and enjoy the satisfaction of watching the grass grow neatly trimmed.</p></li></ul>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5500190/549158ab1b6bfdc9414de4898a73d20550cae549/header.jpg?t=1794540213",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5500190/a6bfb90606e9d33510a55efd2c7a0a5d4ae62cbe/ss_a6bfb90606e9d33510a55efd2c7a0a5d4ae62cbe.1920x1080.jpg?t=1794540213",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5500190/246906fa0a85d54faafaea03149d324eb6f48ed0/ss_246906fa0a85d54faafaea03149d324eb6f48ed0.1920x1080.jpg?t=1794540213",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5500190/651c50a069ca6227200176013e21621085b6530c/ss_651c50a069ca6227200176013e21621085b6530c.1920x1080.jpg?t=1794540213",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5500190/12512f53d72ba29a53e89f88334c73efc6a48a95/ss_12512f53d72ba29a53e89f88334c73efc6a48a95.1920x1080.jpg?t=1794540213",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5500190/992177313620f567ea8868081be0b93d5e6cced9/ss_992177313620f567ea8868081be0b93d5e6cced9.1920x1080.jpg?t=1794540213",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5500190/3ea610eb86a4536a336d4a07a8dd2d07ec9b528d/ss_3ea610eb86a4536a336d4a07a8dd2d07ec9b528d.1920x1080.jpg?t=1794540213",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5500190/e3d02be5aa61ab549bb48920530cd692fba22e87/ss_e3d02be5aa61ab549bb48920530cd692fba22e87.1920x1080.jpg?t=1794540213"
+    ],
+    "trailers": [
+      {
+        "name": "GrassCutting - Gameplay Trailer",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/5500190/35414263/7b0dddb73c25861ad3d9f540dda424b70aa1e4ec/1793240419/dash_h264.mpd?t=1793241495",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257481809/ad47af686453e0397d204fb2725b23ef2d1ea7f1/movie_600x337.jpg?t=1793241495"
+      }
+    ]
+  },
+  "genres": [
+    "Casual",
+    "Indie"
+  ],
+  "tags": {},
+  "runtime": {
+    "steamspy": null,
+    "reviewer_playtime_proxy": null
+  }
+}

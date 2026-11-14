@@ -1,0 +1,54 @@
+{
+  "steam_id": 4774510,
+  "title": "Scared Numbers",
+  "release_date": "Nov 6, 2026",
+  "developers": [
+    "vsaik"
+  ],
+  "publishers": [
+    "vsaik"
+  ],
+  "contact": {
+    "support_email": "contact@vsaik.com",
+    "support_url": "https://vsaik.com/",
+    "website": null
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 299,
+    "final_price_usd_cents": 299,
+    "discount_percent": 0,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "They have survival instincts. They have anxiety. They are terrified of your cursor. Hunt them down, exploit their herd mentality, and feed them into the shredder. It's mission-critical math in a world where nothing matters.",
+    "about": "<h2 class=\"bb_tag\" ><strong>WELCOME TO THE SYSTEM.</strong></h2><p class=\"bb_paragraph\" >The mandate is simple: stabilize the numerical streams and prepare them for final dissolution. Do not question the process. The process is absolute.</p><p class=\"bb_paragraph\" >The numbers have developed an unauthorized survival instinct. They perceive your cursor as a systemic threat and will actively scramble to evade your command. Insubordination cannot be tolerated.</p><p class=\"bb_paragraph\" >You cannot force them; you must corner them. Leverage the &quot;Social Cohesion&quot; mechanic — when numbers gather into compliant groups, their panic subsides, making them easy to sweep into the sequence. Satisfy the machine's strict procedural requirements to maintain systemic rhythm. Failure to meet the quota results in immediate corporate restructuring.</p><h2 class=\"bb_tag\" ><strong>Core Features</strong></h2><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" ><strong>Numerical Anxiety &amp; Instability</strong></p><p class=\"bb_paragraph\" >These aren't lifeless digits. Every number possesses a &quot;personal safety bubble.&quot; The moment your cursor breaches their comfort zone, they panic and scurry away. You aren't just solving equations; you are stabilizing volatile data that actively tries to slip through your fingers.</p></li><li><p class=\"bb_paragraph\" ><strong>Social Cohesion</strong></p><p class=\"bb_paragraph\" >Isolated numbers are flighty and unpredictable. However, there is strength in numbers. When specific mathematical groups huddle together, they gain &quot;Social Confidence.&quot; Use the Synergy Indicator to identify these brave little clusters — once they feel secure in their groups, they lower their guard, making them easy to capture.</p></li><li><p class=\"bb_paragraph\" ><strong>Beyond the Sum</strong></p><p class=\"bb_paragraph\" >A total is just the beginning. Some folders want an exact count, some want ascending order, some reject repeats. Others run on formulas — where the same pair of numbers can fail or succeed depending on which one you pick first. Read the folder. The sum is rarely the whole story.</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4774510/extras/fef77a4583c1cf440522d8a48a9c4633.poster.avif?t=1793994712\" width=1170 height=234 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4774510/extras/fef77a4583c1cf440522d8a48a9c4633.webm?t=1793994712\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4774510/extras/fef77a4583c1cf440522d8a48a9c4633.mp4?t=1793994712\" type=\"video/mp4\"></video></span></p></li></ul><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" ><strong>Tune the Static</strong></p><p class=\"bb_paragraph\" >Play it clean, or let the system rot. Three visual intensity levels — from a crisp, distraction-free feed to a flickering, degraded CRT haze — let you dial in exactly how much chaos surrounds the math. Underneath it all, the sound never changes: paper shuffles, folders snap shut, clicks confirm every move, and somewhere a shredder hums beneath an ambient score that's calm and tense in equal measure.</p></li><li><p class=\"bb_paragraph\" ><strong>Scaling Volatility</strong></p><p class=\"bb_paragraph\" >Each level adds more folders, more conditions, more ways to fail. A sum becomes a sequence. A sequence becomes a set of rules stacked on top of each other. The numbers stay small. The math never gets harder. Managing the chaos does.</p></li></ul><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><i>Music Credits: Music used under CC BY 4.0 — Crow Shade.</i></p><p class=\"bb_paragraph\" ><i>Scared Numbers uses the Unreal® Engine. Unreal® is a trademark or registered trademark of Epic Games, Inc. in the United States of America and elsewhere. Unreal® Engine, Copyright 1998–2026, Epic Games, Inc. All rights reserved.</i></p>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4774510/c924c59fabe00b028d762d4195895ab912d0a2ee/header.jpg?t=1793994712",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4774510/d11a1612b61ce91f6e573e054102fcb26c3f9810/ss_d11a1612b61ce91f6e573e054102fcb26c3f9810.1920x1080.jpg?t=1793994712",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4774510/c74b2dce0b9ad406acead280e24387a2be18a1b2/ss_c74b2dce0b9ad406acead280e24387a2be18a1b2.1920x1080.jpg?t=1793994712",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4774510/3a985be015ddb7f6facfa3fd0ad71a62b49d6371/ss_3a985be015ddb7f6facfa3fd0ad71a62b49d6371.1920x1080.jpg?t=1793994712",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4774510/b2c6e1b976fe1fbf5361bb576a7edce2b920c8ff/ss_b2c6e1b976fe1fbf5361bb576a7edce2b920c8ff.1920x1080.jpg?t=1793994712",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4774510/2e07c5708fd256451db2b1b22a2e7be261f89a4a/ss_2e07c5708fd256451db2b1b22a2e7be261f89a4a.1920x1080.jpg?t=1793994712",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4774510/56feda7abd32c3a3516875caf97157e28bf2f481/ss_56feda7abd32c3a3516875caf97157e28bf2f481.1920x1080.jpg?t=1793994712"
+    ],
+    "trailers": [
+      {
+        "name": "ScaredNumbersTrailer",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/4774510/294705716/75e0c8fb32562929d5c609c6bacd0db124d9ae98/1780078632/dash_h264.mpd?t=1780761988",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257345610/c2354094c7815f6c0f18e611dc62d1927991ed1c/movie_600x337.jpg?t=1780761988"
+      }
+    ]
+  },
+  "genres": [
+    "Casual",
+    "Indie"
+  ],
+  "tags": {},
+  "runtime": {
+    "steamspy": null,
+    "reviewer_playtime_proxy": null
+  }
+}

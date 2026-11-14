@@ -1,0 +1,29 @@
+{
+  "steam_id": 3167930,
+  "title": "Mimania",
+  "developers": [
+    "MuxGames"
+  ],
+  "publishers": [
+    "MuxGames"
+  ],
+  "self_published": true,
+  "contact": {
+    "support_email": "muxgamesmh@gmail.com",
+    "support_url": null,
+    "website": null
+  },
+  "links": [],
+  "catalog": {
+    "developer: MuxGames": [
+      {
+        "steam_id": 3167930,
+        "title": "Mimania",
+        "release_date": "Nov 13, 2026",
+        "full_price_usd": 3.99,
+        "review_count": null,
+        "review_score_desc": null
+      }
+    ]
+  }
+}

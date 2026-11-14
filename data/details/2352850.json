@@ -1,0 +1,64 @@
+{
+  "steam_id": 2352850,
+  "title": "Rogue Jungle",
+  "release_date": "Oct 30, 2026",
+  "developers": [
+    "Zoroarts"
+  ],
+  "publishers": [
+    "Zoroarts"
+  ],
+  "contact": {
+    "support_email": "zorodev18@gmail.com",
+    "support_url": null,
+    "website": "https://zoroarts.com/RogueJungle/"
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 99,
+    "final_price_usd_cents": 69,
+    "discount_percent": 30,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "Fight your way through a procedurally generated jungle, merge powerful weapon cards into crazy builds and defeat enemy hordes and epic bosses. Open Booster Packs to unlock new Characters, Weapons and Items.",
+    "about": "<p class=\"bb_paragraph\" ><strong><u>Merge Weapon Cards and Create Crazy Builds!</u></strong></p><p class=\"bb_paragraph\" >Fight your way through a procedurally generated jungle and collect powerful weapon cards. Merge  weapon cards to discover dozens of unique weapon fusions and create an overpowered build every run! Merging a weapon with the Ghost, brings it back to life for example: Bow + Ghost = Bow Skeleton Army</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2352850/extras/69f2fe3dfddcc3bdc165bca4d52d262e.poster.avif?t=1793547464\" width=500 height=280 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2352850/extras/69f2fe3dfddcc3bdc165bca4d52d262e.webm?t=1793547464\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2352850/extras/69f2fe3dfddcc3bdc165bca4d52d262e.mp4?t=1793547464\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><strong><u>Every Run ends in total CHAOS!</u></strong></p><p class=\"bb_paragraph\" >Discover 64 unique weapon cards, from piercing trees and ghostly companions to fireballs, ice shards and many more. Experiment with endless combinations and craft your own insane synergies!</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2352850/extras/95b5befce0fc63aa1b7e0e8922ba84a6.poster.avif?t=1793547464\" width=500 height=280 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2352850/extras/95b5befce0fc63aa1b7e0e8922ba84a6.webm?t=1793547464\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2352850/extras/95b5befce0fc63aa1b7e0e8922ba84a6.mp4?t=1793547464\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><strong><u>Defeat mighty Bosses!</u></strong></p><p class=\"bb_paragraph\" >Each run lasts around 15–20 minutes and ends with an epic boss battle. Learn deadly attack patterns, dodge through the bullet hell, and hope that your build is strong enough to survive!</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2352850/extras/c73e127bc5bfe553f8aac2d2ffdf0a01.poster.avif?t=1793547464\" width=500 height=280 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2352850/extras/c73e127bc5bfe553f8aac2d2ffdf0a01.webm?t=1793547464\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2352850/extras/c73e127bc5bfe553f8aac2d2ffdf0a01.mp4?t=1793547464\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><strong><u>Open Booster Packs to unlock new Cards, Characters &amp; Items!</u></strong></p><p class=\"bb_paragraph\" >Collect gold during your runs and spend it on booster packs back in the home menu. Unlock new weapon cards, playable characters, and powerful items that expand your options for future runs.</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2352850/extras/941ca141e83d89a7c7c68a2ac38f73a9.poster.avif?t=1793547464\" width=500 height=280 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2352850/extras/941ca141e83d89a7c7c68a2ac38f73a9.webm?t=1793547464\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2352850/extras/941ca141e83d89a7c7c68a2ac38f73a9.mp4?t=1793547464\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><strong><u>A few words from the Developer:</u></strong></p><p class=\"bb_paragraph\" >Hey! I'm Mateo, the 24-year-old solo developer behind Rogue Jungle.</p><p class=\"bb_paragraph\" >I've always loved Roguelites like <i>The Binding of Isaac</i>, <i>Enter the Gungeon</i>, or <i>Vampire Survivors</i>, and Rogue Jungle is my attempt at creating a game that captures the same feeling of discovering crazy synergies and becoming ridiculously overpowered.</p><p class=\"bb_paragraph\" >Developing this game has been an incredible challenge. From balancing dozens of weapon combinations to creating a procedural dungeon generation system and designing meaningful synergies between cards, characters, and items, every part has been a passion project!</p><p class=\"bb_paragraph\" >It's my first roguelite, so it won't be perfect - but I truly hope you'll enjoy playing Rogue Jungle as much as I enjoyed creating it. Thank you!</p>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2352850/ac69a2f9cd3fce7bb85b2b9bb305e927da9f20ab/header.jpg?t=1793547464",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2352850/c4d0d0e928f8ef9479ff86952b0f58aff21caeb4/ss_c4d0d0e928f8ef9479ff86952b0f58aff21caeb4.1920x1080.jpg?t=1793547464",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2352850/d8d19a14dc5e79b5b383c1cdf365e4902e22480b/ss_d8d19a14dc5e79b5b383c1cdf365e4902e22480b.1920x1080.jpg?t=1793547464",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2352850/867ba51301cd3f91a1d8bb8e7f16d9d24f341aac/ss_867ba51301cd3f91a1d8bb8e7f16d9d24f341aac.1920x1080.jpg?t=1793547464",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2352850/c9175403c72f61b2d6d0cceaf58f1048ad624784/ss_c9175403c72f61b2d6d0cceaf58f1048ad624784.1920x1080.jpg?t=1793547464",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2352850/b6cb49a8dcc5aba9d66c064af8bfc86e6b3c0642/ss_b6cb49a8dcc5aba9d66c064af8bfc86e6b3c0642.1920x1080.jpg?t=1793547464",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2352850/d1e46988d09086a718cf30da3a0f3469e4b56810/ss_d1e46988d09086a718cf30da3a0f3469e4b56810.1920x1080.jpg?t=1793547464",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2352850/5957f9929fb418546b7ef30595f44a6e5335261c/ss_5957f9929fb418546b7ef30595f44a6e5335261c.1920x1080.jpg?t=1793547464",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2352850/346bdb35dfde54b2b4113af34ba5a4f0b3fed6ab/ss_346bdb35dfde54b2b4113af34ba5a4f0b3fed6ab.1920x1080.jpg?t=1793547464",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2352850/075c3aa3670d348f7e596ea8dc08afe329997878/ss_075c3aa3670d348f7e596ea8dc08afe329997878.1920x1080.jpg?t=1793547464",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2352850/b0c58a5d51539201f90a7194b3227456ca4486f7/ss_b0c58a5d51539201f90a7194b3227456ca4486f7.1920x1080.jpg?t=1793547464",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2352850/d5d20ad8bff2d51a0b1b0dd39835b2beac3a20b9/ss_d5d20ad8bff2d51a0b1b0dd39835b2beac3a20b9.1920x1080.jpg?t=1793547464",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2352850/128d9e18e5881e75aa385b47d4158cd89bfb23a6/ss_128d9e18e5881e75aa385b47d4158cd89bfb23a6.1920x1080.jpg?t=1793547464",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2352850/bb4b100e9747289366bd66ab93acb24411b8fc36/ss_bb4b100e9747289366bd66ab93acb24411b8fc36.1920x1080.jpg?t=1793547464",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2352850/6cbf738b4875bd9cf7f76118f904754b395597ae/ss_6cbf738b4875bd9cf7f76118f904754b395597ae.1920x1080.jpg?t=1793547464",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2352850/3540dac4fc57379b9a2c1b7fbb12299de146f9ae/ss_3540dac4fc57379b9a2c1b7fbb12299de146f9ae.1920x1080.jpg?t=1793547464"
+    ],
+    "trailers": [
+      {
+        "name": "Rogue Jungle - Official Launch Trailer",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/2352850/1342579476/983f19f163c61991577cb8e75e03758d10e8f465/1793401972/dash_h264.mpd?t=1793402841",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257396784/c19c7a8bc1c297814129a97acd434cdf1d90a17c/movie_600x337.jpg?t=1793402841"
+      }
+    ]
+  },
+  "genres": [
+    "Action",
+    "Adventure",
+    "Indie"
+  ],
+  "tags": {},
+  "runtime": {
+    "steamspy": null,
+    "reviewer_playtime_proxy": null
+  }
+}

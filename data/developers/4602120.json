@@ -1,0 +1,29 @@
+{
+  "steam_id": 4602120,
+  "title": "500 FINGER FILLET",
+  "developers": [
+    "DEADBODY Games"
+  ],
+  "publishers": [
+    "DEADBODY Games"
+  ],
+  "self_published": true,
+  "contact": {
+    "support_email": "heatherflowersbusiness@gmail.com",
+    "support_url": null,
+    "website": null
+  },
+  "links": [],
+  "catalog": {
+    "developer: DEADBODY Games": [
+      {
+        "steam_id": 4602120,
+        "title": "500 FINGER FILLET",
+        "release_date": "Nov 12, 2026",
+        "full_price_usd": 4.99,
+        "review_count": 77,
+        "review_score_desc": "Very Positive"
+      }
+    ]
+  }
+}

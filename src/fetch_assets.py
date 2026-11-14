@@ -22,12 +22,14 @@ import time
 import urllib.error
 import urllib.request
 import xml.etree.ElementTree as ET
+from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 from videos import REPO_ROOT, video_dir
 
 UA = "Mozilla/5.0"
 NS = {"d": "urn:mpeg:dash:schema:mpd:2011"}
+SEGMENT_WORKERS = 8
 
 
 def get(url, retries=4):
@@ -54,7 +56,8 @@ def iso_seconds(s):  # "PT51.3S" / "PT1M2.5S"
     return h * 3600 + mi * 60 + se
 
 
-def fetch_dash(mpd_url, out):
+def fetch_dash(mpd_url, out, max_height=None, quiet=False):
+    """Best video (no taller than max_height, if given) + best audio from a DASH manifest into out."""
     base = mpd_url.split("?")[0].rsplit("/", 1)[0] + "/"
     mpd = ET.fromstring(get(mpd_url))
     total = iso_seconds(mpd.get("mediaPresentationDuration"))
@@ -64,7 +67,10 @@ def fetch_dash(mpd_url, out):
             aset = mpd.find(f".//d:AdaptationSet[@contentType='{kind}']", NS)
             if aset is None:
                 continue
-            rep = max(aset.findall("d:Representation", NS), key=lambda r: int(r.get("bandwidth", 0)))
+            reps = aset.findall("d:Representation", NS)
+            if max_height and kind == "video":
+                reps = [r for r in reps if int(r.get("height", 0)) <= max_height] or reps
+            rep = max(reps, key=lambda r: int(r.get("bandwidth", 0)))
             tpl = rep.find("d:SegmentTemplate", NS)
             if tpl is None:  # (Elements with no children are falsy, so no `or` here)
                 tpl = aset.find("d:SegmentTemplate", NS)
@@ -72,13 +78,18 @@ def fetch_dash(mpd_url, out):
             count = math.ceil(total / (int(tpl.get("duration")) / int(tpl.get("timescale"))))
             name = lambda t: base + t.replace("$RepresentationID$", rid)
             path = Path(tmp) / f"{kind}.mp4"
-            with open(path, "wb") as f:
-                f.write(get(name(tpl.get("initialization"))))
-                for n in range(start, start + count):
-                    media = re.sub(r"\$Number%0(\d+)d\$", lambda m: str(n).zfill(int(m.group(1))), tpl.get("media"))
-                    f.write(get(name(media.replace("$Number$", str(n)))))
-                    print(f"\r  {kind} {n - start + 1}/{count}", end="", file=sys.stderr)
-            print(file=sys.stderr)
+            urls = [name(tpl.get("initialization"))]
+            for n in range(start, start + count):
+                media = re.sub(r"\$Number%0(\d+)d\$", lambda m: str(n).zfill(int(m.group(1))), tpl.get("media"))
+                urls.append(name(media.replace("$Number$", str(n))))
+            # Segments come off the CDN in parallel; map() keeps them in order.
+            with open(path, "wb") as f, ThreadPoolExecutor(SEGMENT_WORKERS) as pool:
+                for i, chunk in enumerate(pool.map(get, urls)):
+                    f.write(chunk)
+                    if not quiet:
+                        print(f"\r  {kind} {i}/{count}", end="", file=sys.stderr)
+            if not quiet:
+                print(file=sys.stderr)
             tracks.append(path)
         args = ["ffmpeg", "-hide_banner", "-loglevel", "error", "-y"]
         for t in tracks:

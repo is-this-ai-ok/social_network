@@ -1,0 +1,15 @@
+{
+ "appid": 5401670,
+ "all_reviews": {
+  "desc": null,
+  "count": null
+ },
+ "fetched": "2026-11-13",
+ "reviews": [
+  {
+   "recommended": true,
+   "hours": "1.4 hrs on record",
+   "text": "The main task involves placing toys into gift boxes. Empty boxes arrive on a conveyor belt, accompanied by a clipboard indicating what needs to go inside. The instructions are sometimes provided through an exact image, making identification easier, while other times only a written description is given. Each box also comes with a tag indicating whether the child has been good or bad. Good children receive their requested gift, while bad children get a piece of coal instead. Several boxes appear on the conveyor belt at once, and pressing the switch requires all of them to be completed correctly. Fortunately, mistakes are not punishing, as incorrect gifts simply fly out of the boxes and the conveyor belt stops moving. There are over 500 toys available, offering a surprisingly large variety. However, many are essentially duplicates with different color variations, which is a problem because there are no color accessibility options. Matching the correct color is essential, as even the right toy type will be rejected if its color does not match the instructions exactly. The workplace consists of several small rooms where toys are stored. Some are neatly arranged on shelves, but most are scattered across the floor. For those who enjoy keeping things organized, toys can be picked up and placed on shelves. This not only makes finding the required items easier but also prevents them from being accidentally kicked around while moving through the rooms. Every completed gift rewards a ticket, which can be spent on upgrades from a vending machine. Unfortunately, upgrades are unlocked in a fixed order, with no option to choose between them, and most are rather underwhelming. Apart from the running ability, each upgrade either increases the carrying capacity by one item or reduces the bell's cooldown. The latter feels particularly pointless, as the bell only rings when a gift is still missing a toy."
+  }
+ ]
+}

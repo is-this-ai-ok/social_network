@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Group game picks</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+:root{--bg:#f6f6f4;--card:#fff;--ink:#1d1d1f;--mute:#6e6e73;--line:#e2e2e0;
+--yes:#d8f3dc;--yesI:#1b5e20;--mid:#fff1c2;--midI:#7a5b00;--pass:#fde0e0;--passI:#9b1c1c}
+*{box-sizing:border-box}body{margin:0;font:14px/1.4 -apple-system,BlinkMacSystemFont,"SF Pro Text",sans-serif;background:var(--bg);color:var(--ink)}
+header{padding:20px 24px 8px;display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+h1{font-size:20px;margin:0 12px 0 0}
+button,select.sort{font:inherit;padding:6px 12px;border:1px solid var(--line);background:var(--card);border-radius:8px;cursor:pointer}
+button:hover{border-color:#999}
+.wrap{padding:8px 24px 40px;overflow-x:auto}
+table{border-collapse:separate;border-spacing:0;table-layout:fixed;width:max-content;background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+th,td{padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top;text-align:left}
+th{background:#fafaf9;font-size:12px;text-transform:uppercase;letter-spacing:.04em;color:var(--mute);position:sticky;top:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+td{overflow-wrap:anywhere}
+.rz{position:absolute;top:0;right:0;width:8px;height:100%;cursor:col-resize;user-select:none}
+.rz:hover,.rz.on{background:#c7d2fe}
+.colmenu{position:relative}
+.colmenu .menu{display:none;position:absolute;top:110%;left:0;z-index:10;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:8px 10px;box-shadow:0 6px 20px rgba(0,0,0,.08);min-width:170px}
+.colmenu.open .menu{display:block}
+.menu label{display:flex;gap:8px;align-items:center;padding:3px 0;cursor:pointer;white-space:nowrap}
+.menu hr{border:none;border-top:1px solid var(--line);margin:6px 0}
+tr:last-child td{border-bottom:none}
+.pricecell{white-space:nowrap}.pricecell .price{margin-left:0;display:block}
+.tagcell .chips{margin-top:0}
+.title a{font-weight:600;color:inherit;text-decoration:none}.title a:hover{text-decoration:underline}
+.price{font-variant-numeric:tabular-nums;font-weight:600;margin-left:6px}
+.sale{color:var(--mute);font-weight:400;font-size:12px}
+.sale s{margin-right:4px}
+.note{color:var(--mute);font-size:12px;margin:4px 0}
+.chips{display:flex;flex-wrap:wrap;gap:4px;margin-top:4px}
+.chip{font-size:11px;padding:1px 7px;border-radius:999px;background:#f0f0ee;color:#444}
+.chip.genre{background:#e7eefc;color:#1f3f7a}
+td.vote{transition:background .15s}
+td.vote select{width:100%;font:inherit;font-weight:600;padding:5px 6px;border:1px solid var(--line);border-radius:6px;background:#fff}
+td.vote input{width:100%;margin-top:6px;font:inherit;font-size:12px;padding:4px 6px;border:1px solid transparent;border-radius:6px;background:transparent}
+td.vote input:focus,td.vote input:hover{border-color:var(--line);background:#fff;outline:none}
+td.yes{background:var(--yes)}td.yes select{color:var(--yesI)}
+td.mid{background:var(--mid)}td.mid select{color:var(--midI)}
+td.pass{background:var(--pass)}td.pass select{color:var(--passI)}
+td.score{font-variant-numeric:tabular-nums;font-weight:700;font-size:16px;text-align:center}
+td.score small{display:block;font-weight:400;font-size:11px;color:var(--mute)}
+.legend{color:var(--mute);font-size:12px}
+.roulette{margin:8px 24px 4px;padding:16px 20px;background:var(--card);border:1px solid var(--line);border-radius:12px;display:flex;gap:28px;align-items:center;flex-wrap:wrap}
+.wheelbox{position:relative;width:360px;height:360px;flex:none}
+.wheelbox canvas{width:360px;height:360px}
+.pointer{position:absolute;left:50%;top:-6px;transform:translateX(-50%);width:0;height:0;border-left:13px solid transparent;border-right:13px solid transparent;border-top:24px solid var(--ink);filter:drop-shadow(0 1px 1px rgba(0,0,0,.3))}
+.rctl{display:flex;flex-direction:column;gap:12px;min-width:260px;max-width:420px}
+.rctl h2{font-size:16px;margin:0}
+.rctl input[type=number]{font:inherit;width:64px;padding:5px 8px;border:1px solid var(--line);border-radius:6px}
+#spin{font-size:16px;font-weight:600;padding:10px 24px;background:var(--ink);color:#fff;border-color:var(--ink);align-self:flex-start}
+#spin:disabled{opacity:.4;cursor:default}
+#winner{font-size:20px;font-weight:700;min-height:28px}
+#eligible{color:var(--mute);font-size:12px}
+th.sortable{cursor:pointer}th.sortable:hover{color:var(--ink)}th .arrow{margin-left:4px;color:var(--ink)}
+</style></head><body>
+<header>
+<h1>Group game picks</h1>
+<div class="colmenu" id="colmenu"><button id="colbtn">Columns ▾</button><div class="menu" id="menu"></div></div>
+<button id="export">Export JSON</button>
+<button id="import">Import JSON</button>
+<button id="reset">Clear votes</button>
+<span class="legend">Yes = 2, Mid = 1, Pass = 0. Votes and layout save in this browser. Click Score or Price to sort. Drag a header edge to resize (double-click to reset). Prices: Steam US, fetched 2026-10-28.</span>
+<input type="file" id="file" accept="application/json" hidden>
+<style id="hidecss"></style>
+</header>
+<section class="roulette">
+<div class="wheelbox"><canvas id="wheel" width="720" height="720"></canvas><div class="pointer"></div></div>
+<div class="rctl">
+<h2>Roulette</h2>
+<label>Games with score ≥ <input type="number" id="minscore" min="0" max="8" step="1"> enter the wheel</label>
+<button id="spin">Spin</button>
+<div id="winner"></div>
+<div id="eligible"></div>
+</div>
+</section>
+<div class="wrap"><table id="tbl"><colgroup id="cols"></colgroup><thead><tr id="head"></tr></thead><tbody id="body"></tbody></table></div>
+<script>
+const PEOPLE=["David","Eugine","Miller","James"];
+const GAMES=[{"id": 3314580, "title": "Trash Day", "price": "$7.99", "full": "$7.99", "discount": 0, "genres": ["Action", "Adventure"], "tags": ["Multiplayer", "Co-op", "Funny", "Online Co-Op", "Adventure", "Physics"], "note": "", "steam": true}, {"id": 1966720, "title": "Lethal Company", "price": "$9.99", "full": "$9.99", "discount": 0, "genres": ["Action", "Adventure", "Indie", "Early Access"], "tags": ["Online Co-Op", "Horror", "First-Person", "Co-op", "Survival Horror", "Exploration"], "note": "", "steam": true}, {"id": 3241660, "title": "R.E.P.O.", "price": "$6.49", "full": "$9.99", "discount": 35, "genres": ["Action", "Early Access"], "tags": ["Horror", "Online Co-Op", "Multiplayer", "Comedy", "Co-op", "Physics"], "note": "", "steam": true}, {"id": 1227650, "title": "Bang-On Balls: Chronicles", "price": "$8.74", "full": "$24.99", "discount": 65, "genres": ["Action", "Adventure", "Casual", "Indie"], "tags": ["Combat", "Co-op", "Open World", "Local Co-Op", "Sandbox", "Singleplayer"], "note": "", "steam": true}, {"id": 4001890, "title": "How to Fish", "price": "$7.99", "full": "$7.99", "discount": 0, "genres": ["Action", "Casual", "Indie", "Simulation"], "tags": ["Multiplayer", "Online Co-Op", "Co-op", "Fishing", "Indie", "Shooter"], "note": "", "steam": true}, {"id": 728880, "title": "Overcooked! 2", "price": "$16.48", "full": "$48.49", "discount": 66, "genres": ["Action", "Casual", "Indie"], "tags": ["Multiplayer", "Online Co-Op", "Local Co-Op", "Co-op", "Casual", "Cooking"], "note": "Chaotic kitchen. You split up chopping, cooking, plating and washing while the levels shift under you.", "steam": true}, {"id": 648800, "title": "Raft", "price": "$19.99", "full": "$19.99", "discount": 0, "genres": ["Adventure", "Indie", "Simulation"], "tags": ["Survival", "Multiplayer", "Open World Survival Craft", "Co-op", "Crafting", "Open World"], "note": "Survive on a tiny raft at sea. Gather debris, fish, craft and expand it while exploring islands together.", "steam": true}, {"id": 1599600, "title": "PlateUp!", "price": "$19.99", "full": "$19.99", "discount": 0, "genres": ["Action", "Casual", "Indie", "Strategy"], "tags": ["Co-op", "Management", "Cooking", "Rogue-lite", "Building", "Local Co-Op"], "note": "Roguelite restaurant. You cook, serve and design the layout as a team across a run.", "steam": true}, {"id": 962130, "title": "Grounded", "price": "$39.99", "full": "$39.99", "discount": 0, "genres": ["Action", "Adventure"], "tags": ["Survival", "Multiplayer", "Co-op", "Open World Survival Craft", "Base-Building", "Crafting"], "note": "Shrunk to bug size in a backyard. Build a base, craft gear and fight insects together.", "steam": true}, {"id": 553850, "title": "HELLDIVERS™ 2", "price": "$39.99", "full": "$39.99", "discount": 0, "genres": ["Action"], "tags": ["Online Co-Op", "PvE", "Third-Person Shooter", "Multiplayer", "Action", "Shooter"], "note": "Squad shooter. Complete missions, call in strategic support, try not to friendly-fire each other.", "steam": true}, {"id": 976730, "title": "Halo: The Master Chief Collection", "price": "$39.99", "full": "$39.99", "discount": 0, "genres": ["Action"], "tags": ["Great Soundtrack", "FPS", "Classic", "Multiplayer", "Story Rich", "Sci-fi"], "note": "Campaign co-op. Fight through levels together with sci-fi weapons and vehicles.", "steam": true}, {"id": 2567870, "title": "Chained Together", "price": "$4.99", "full": "$4.99", "discount": 0, "genres": ["Adventure", "Casual", "Indie", "Simulation"], "tags": ["Co-op", "Adventure", "Casual", "Platformer", "Puzzle-Platformer", "Simulation"], "note": "Everyone is chained together climbing out of hell. One fall can drag the whole group down.", "steam": true}, {"id": 3949040, "title": "RV There Yet?", "price": "$7.99", "full": "$7.99", "discount": 0, "genres": ["Action", "Adventure", "Indie"], "tags": ["Multiplayer", "Co-op", "Funny", "Online Co-Op", "Adventure", "Driving"], "note": "Keep an RV moving across rough terrain. Split driving, repairs and getting past obstacles.", "steam": true}, {"id": 4069520, "title": "Super Battle Golf", "price": "$12.99", "full": "$12.99", "discount": 0, "genres": ["Casual", "Indie", "Sports"], "tags": ["Multiplayer", "Online Co-Op", "Co-op", "Sports", "Physics", "Comedy"], "note": "Everyone plays the course at once and uses items to sabotage each other. Competitive, not co-op.", "steam": true}, {"id": 548430, "title": "Deep Rock Galactic", "price": "$8.99", "full": "$29.99", "discount": 70, "genres": ["Action"], "tags": ["Dwarf", "Co-op", "PvE", "FPS", "Procedural Generation", "Class-Based"], "note": "Dwarves mine caves and fight alien bugs. Each person takes a class role; extract together.", "steam": true}, {"id": 1172620, "title": "Sea of Thieves: 2026 Edition", "price": "$39.99", "full": "$39.99", "discount": 0, "genres": ["Action", "Adventure"], "tags": ["Multiplayer", "Open World", "Adventure", "Pirates", "Co-op", "Online Co-Op"], "note": "Crew a pirate ship: steering, sails, cannons, lookout. Hunt treasure, fight other crews.", "steam": true}, {"id": 1478500, "title": "Big Walk", "price": "$19.99", "full": "$19.99", "discount": 0, "genres": ["Adventure"], "tags": ["Co-op Campaign", "Puzzle", "Exploration", "Open World", "Adventure", "Multiplayer"], "note": "Walking-and-talking co-op puzzle adventure. No combat or failure; proximity chat, gestures, walkie-talkies.", "steam": true}, {"id": 1913740, "title": "SUPER BOMBERMAN R 2", "price": "$49.99", "full": "$49.99", "discount": 0, "genres": ["Action", "Adventure", "Casual", "Massively Multiplayer", "RPG"], "tags": ["Action", "Battle Royale", "Exploration", "3D", "Anime", "Top-Down"], "note": "Maze battler. Last one standing wins. Also has team mode and asymmetric Castle mode.", "steam": true}, {"id": 2694490, "title": "Path of Exile 2", "price": "$29.99", "full": "$29.99", "discount": 0, "genres": ["Action", "Adventure", "Massively Multiplayer", "RPG", "Early Access"], "tags": ["Action RPG", "Hack and Slash", "RPG", "Souls-like", "MMORPG", "Dark Fantasy"], "note": "ARPG. Davo: free in December, enjoying it, but not sure it works as a group game.", "steam": true}, {"id": 1097150, "title": "Fall Guys", "price": "Free", "full": "Free (Epic)", "discount": 0, "genres": ["Action", "Casual", "Indie", "Massively Multiplayer", "Sports"], "tags": ["Multiplayer", "Party Game", "Battle Royale", "Family Friendly", "Massively Multiplayer", "Platformer"], "note": "Free to play with a squad mode. Not sold on Steam (Epic Games Store).", "steam": false}];
+const KEY="group-game-picks-v1";
+const POINTS={yes:2,mid:1,pass:0};
+let state=JSON.parse(localStorage.getItem(KEY)||"{}");
+const save=()=>localStorage.setItem(KEY,JSON.stringify(state));
+const cell=(id,p)=>(state[id]??={})[p]??={v:"",n:""};
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const priceNum=g=>g.price==="Free"?0:parseFloat(g.price.slice(1));
+function score(g){let s=0,n=0;for(const p of PEOPLE){const v=state[g.id]?.[p]?.v;if(v in POINTS){s+=POINTS[v];n++}}return{s,n}}
+const COLS=[{k:"game",l:"Game",w:260},{k:"price",l:"Price",w:110},{k:"tags",l:"Genre & Tags",w:260},
+  ...PEOPLE.map(p=>({k:p,l:p,w:150})),{k:"score",l:"Score",w:90}];
+const LKEY="group-game-picks-layout-v1";
+let layout=JSON.parse(localStorage.getItem(LKEY)||'{"w":{},"hidden":[]}');
+const saveLayout=()=>localStorage.setItem(LKEY,JSON.stringify(layout));
+const colW=c=>layout.w[c.k]??c.w;
+function applyLayout(){
+  document.getElementById("cols").innerHTML=COLS.map(c=>`<col style="width:${colW(c)}px">`).join("");
+  document.getElementById("hidecss").textContent=COLS.map((c,i)=>layout.hidden.includes(c.k)?`#tbl tr>:nth-child(${i+1}),#tbl col:nth-child(${i+1}){display:none}`:"").join("");
+  document.getElementById("menu").innerHTML=COLS.map(c=>`<label><input type="checkbox" data-k="${c.k}"${layout.hidden.includes(c.k)?"":" checked"}>${esc(c.l)}</label>`).join("")+
+    `<hr><button id="showall">Show all</button> <button id="resetw">Reset widths</button>`;
+}
+const SORTABLE={score:-1,price:1};
+layout.sort??={k:null,dir:0};
+function drawHead(){
+  document.getElementById("head").innerHTML=COLS.map((c,i)=>{
+    const on=layout.sort.k===c.k,arrow=on?`<span class="arrow">${layout.sort.dir>0?"▲":"▼"}</span>`:"";
+    return `<th title="${esc(c.l)}"${c.k in SORTABLE?` class="sortable" data-sort="${c.k}"`:""}>${esc(c.l)}${arrow}<div class="rz" data-i="${i}"></div></th>`}).join("");
+}
+drawHead();
+document.getElementById("head").addEventListener("click",e=>{
+  const th=e.target.closest("th.sortable");if(!th||e.target.classList.contains("rz"))return;
+  const k=th.dataset.sort,cur=layout.sort;
+  // first click: natural direction, second: reverse, third: back to list order
+  if(cur.k!==k)layout.sort={k,dir:SORTABLE[k]};
+  else if(cur.dir===SORTABLE[k])cur.dir=-cur.dir;
+  else layout.sort={k:null,dir:0};
+  saveLayout();drawHead();render()});
+document.getElementById("menu").addEventListener("change",e=>{
+  const k=e.target.dataset.k;layout.hidden=layout.hidden.filter(x=>x!==k);if(!e.target.checked)layout.hidden.push(k);saveLayout();applyLayout()});
+document.getElementById("menu").addEventListener("click",e=>{
+  if(e.target.id==="showall"){layout.hidden=[];saveLayout();applyLayout()}
+  if(e.target.id==="resetw"){layout.w={};saveLayout();applyLayout()}});
+document.getElementById("colbtn").onclick=e=>{e.stopPropagation();document.getElementById("colmenu").classList.toggle("open")};
+document.addEventListener("click",e=>{if(!e.target.closest("#colmenu"))document.getElementById("colmenu").classList.remove("open")});
+document.getElementById("head").addEventListener("mousedown",e=>{
+  if(!e.target.classList.contains("rz"))return;e.preventDefault();
+  const c=COLS[e.target.dataset.i],x0=e.clientX,w0=colW(c),h=e.target;h.classList.add("on");
+  const move=ev=>{layout.w[c.k]=Math.max(50,w0+ev.clientX-x0);document.querySelectorAll("#cols col")[e.target.dataset.i].style.width=layout.w[c.k]+"px"};
+  const up=()=>{h.classList.remove("on");removeEventListener("mousemove",move);removeEventListener("mouseup",up);saveLayout()};
+  addEventListener("mousemove",move);addEventListener("mouseup",up)});
+document.getElementById("head").addEventListener("dblclick",e=>{
+  if(!e.target.classList.contains("rz"))return;delete layout.w[COLS[e.target.dataset.i].k];saveLayout();applyLayout()});
+applyLayout();
+function render(){
+  const {k,dir}=layout.sort,list=[...GAMES];
+  if(k==="score")list.sort((a,b)=>dir*((score(a).s-score(b).s)||(score(a).n-score(b).n)));
+  if(k==="price")list.sort((a,b)=>dir*(priceNum(a)-priceNum(b)));
+  document.getElementById("body").innerHTML=list.map(g=>{
+    const price=g.discount?`<span class="price">${g.price}</span><span class="sale"><s>${g.full}</s>-${g.discount}%</span>`:`<span class="price">${g.price}</span>`;
+    const title=g.steam?`<a href="https://store.steampowered.com/app/${g.id}/" target="_blank">${esc(g.title)}</a>`:esc(g.title);
+    const votes=PEOPLE.map(p=>{const c=cell(g.id,p);return `<td class="vote ${c.v}" data-id="${g.id}" data-p="${p}">
+      <select><option value="">—</option>${["yes","mid","pass"].map(o=>`<option value="${o}"${c.v===o?" selected":""}>${o[0].toUpperCase()+o.slice(1)}</option>`).join("")}</select>
+      <input placeholder="note…" value="${esc(c.n)}"></td>`}).join("");
+    const {s,n}=score(g);
+    return `<tr><td class="game"><div class="title">${title}</div></td>
+      <td class="pricecell">${price}</td>
+      <td class="tagcell"><div class="chips">${g.genres.map(t=>`<span class="chip genre">${esc(t)}</span>`).join("")}${g.tags.map(t=>`<span class="chip">${esc(t)}</span>`).join("")}</div></td>
+      ${votes}<td class="score" data-score="${g.id}">${s}<small>${n}/${PEOPLE.length} voted</small></td></tr>`}).join("");
+}
+document.getElementById("body").addEventListener("input",e=>{
+  const td=e.target.closest("td.vote");if(!td)return;
+  const c=cell(td.dataset.id,td.dataset.p);
+  if(e.target.tagName==="SELECT"){c.v=e.target.value;td.className="vote "+c.v;
+    const g=GAMES.find(g=>g.id==td.dataset.id),{s,n}=score(g);
+    document.querySelector(`[data-score="${g.id}"]`).innerHTML=`${s}<small>${n}/${PEOPLE.length} voted</small>`;
+    if(layout.sort.k==="score")render();
+    drawWheel();}
+  else c.n=e.target.value;
+  save();
+});
+document.getElementById("reset").onclick=()=>{if(confirm("Clear all votes and notes?")){state={};save();render();drawWheel()}};
+document.getElementById("export").onclick=()=>{
+  const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([JSON.stringify(state,null,2)],{type:"application/json"}));
+  a.download="group-game-picks.json";a.click()};
+document.getElementById("import").onclick=()=>document.getElementById("file").click();
+document.getElementById("file").onchange=async e=>{const f=e.target.files[0];if(!f)return;state=JSON.parse(await f.text());save();render();drawWheel()};
+render();
+const SLICE_COLORS=["#4e79a7","#f28e2b","#59a14f","#e15759","#76b7b2","#edc948","#b07aa1","#ff9da7","#9c755f","#86bcb6"];
+const wheel=document.getElementById("wheel"),ctx=wheel.getContext("2d");
+const minInput=document.getElementById("minscore");
+minInput.value=layout.minScore??0;
+let angle=0,spinning=false,pool=[];
+const eligibleGames=()=>GAMES.filter(g=>score(g).s>=+minInput.value);
+function paint(){
+  const R=wheel.width/2,n=pool.length;
+  ctx.clearRect(0,0,wheel.width,wheel.height);
+  if(!n){
+    ctx.fillStyle="#f0f0ee";ctx.beginPath();ctx.arc(R,R,R-4,0,2*Math.PI);ctx.fill();
+    ctx.fillStyle="#6e6e73";ctx.font="600 30px -apple-system,sans-serif";ctx.textAlign="center";ctx.textBaseline="middle";
+    ctx.fillText("No games qualify",R,R);return;
+  }
+  const seg=2*Math.PI/n;
+  for(let i=0;i<n;i++){
+    // slice i starts at the top (-90°) and runs clockwise, rotated by angle
+    const a0=-Math.PI/2+angle+i*seg;
+    // keep the last slice from matching the first when the palette wraps
+    ctx.fillStyle=SLICE_COLORS[n>1&&i===n-1&&i%SLICE_COLORS.length===0?1:i%SLICE_COLORS.length];
+    ctx.beginPath();ctx.moveTo(R,R);ctx.arc(R,R,R-4,a0,a0+seg);ctx.closePath();ctx.fill();
+    ctx.strokeStyle="#fff";ctx.lineWidth=3;ctx.stroke();
+    ctx.save();ctx.translate(R,R);ctx.rotate(a0+seg/2);
+    ctx.fillStyle="#fff";ctx.textAlign="right";ctx.textBaseline="middle";
+    const fs=Math.max(14,Math.min(28,seg*R*0.45));ctx.font=`600 ${fs}px -apple-system,sans-serif`;
+    const full=pool[i].title.replace(/™/g,""),maxW=R*0.72;let t=full,k=full.length;
+    while(ctx.measureText(t).width>maxW&&k>1)t=full.slice(0,--k).trimEnd()+"…";
+    ctx.fillText(t,R-24,0);ctx.restore();
+  }
+  ctx.fillStyle="#fff";ctx.beginPath();ctx.arc(R,R,R*0.1,0,2*Math.PI);ctx.fill();
+  ctx.strokeStyle="#e2e2e0";ctx.lineWidth=3;ctx.stroke();
+}
+function drawWheel(){
+  if(spinning)return;
+  pool=eligibleGames();
+  document.getElementById("spin").disabled=pool.length===0;
+  document.getElementById("eligible").textContent=pool.length?`${pool.length} game${pool.length>1?"s":""} on the wheel: ${pool.map(g=>g.title).join(", ")}`:`No game has a score of ${minInput.value} or more yet.`;
+  paint();
+}
+minInput.addEventListener("input",()=>{layout.minScore=+minInput.value;saveLayout();document.getElementById("winner").textContent="";drawWheel()});
+document.getElementById("spin").onclick=()=>{
+  if(spinning||!pool.length)return;
+  spinning=true;document.getElementById("spin").disabled=true;document.getElementById("winner").textContent="Spinning…";
+  const n=pool.length,seg=2*Math.PI/n,win=Math.floor(Math.random()*n);
+  // land the pointer (top) somewhere inside the winning slice, not on its edge
+  const want=-(win+0.15+Math.random()*0.7)*seg,TAU=2*Math.PI;
+  const start=angle,delta=(((want-start)%TAU)+TAU)%TAU+TAU*(5+Math.floor(Math.random()*3));
+  const dur=5000,t0=performance.now();
+  const step=now=>{
+    const t=Math.min(1,(now-t0)/dur);angle=start+delta*(1-Math.pow(1-t,4));paint();
+    if(t<1)return requestAnimationFrame(step);
+    angle%=TAU;spinning=false;
+    document.getElementById("winner").textContent=`🎉 ${pool[win].title}`;
+    drawWheel();
+  };
+  requestAnimationFrame(step);
+};
+drawWheel();
+</script></body></html>

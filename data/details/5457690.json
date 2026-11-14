@@ -1,0 +1,59 @@
+{
+  "steam_id": 5457690,
+  "title": "Sea to Land",
+  "release_date": "Nov 13, 2026",
+  "developers": [
+    "EXP Games"
+  ],
+  "publishers": [
+    "EXP Games"
+  ],
+  "contact": {
+    "support_email": "minimoss@126.com",
+    "support_url": null,
+    "website": null
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 499,
+    "final_price_usd_cents": 399,
+    "discount_percent": 20,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "Turn over 1,000,000 m² of sea into dry land. Quarry stone and use it to build roads out to the islands. Reclaim more land around the islands to build new neighborhoods. Switch to the overhead view and send construction crews to work on different areas at the same time.",
+    "about": "<h2 class=\"bb_tag\" >Turn over 220,000 square meters of sea into land beneath your feet.</h2><br>A vast bay stretches before you. Eight islands lie scattered across the water. Your journey begins with a single stone thrown from the shore.<br><br>Sea to Land is a first-person land reclamation and building game. Quarry and throw stone yourself. Watch piles rise from the sea until you can step onto the ground you have just created. Extend paths into the distance, connect isolated islands, and expand the coast, bringing places that once seemed unreachable within walking distance.<br><br><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5457690/extras/bc7c3de7aabb40024dbc893983313559.poster.avif?t=1794589300\" width=1170 height=658 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5457690/extras/bc7c3de7aabb40024dbc893983313559.webm?t=1794589300\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5457690/extras/bc7c3de7aabb40024dbc893983313559.mp4?t=1794589300\" type=\"video/mp4\"></video></span><h2 class=\"bb_tag\" >From a single stone to the power to reshape a bay.</h2><br>At first, every patch of land takes effort. As you connect the islands, improve your quarrying and throwing abilities, unlock stronger equipment, and assemble construction crews to keep several worksites moving at once. Grow from a lone builder on the shore into the driving force behind a vast undertaking spanning the bay.<h2 class=\"bb_tag\" >Eight islands await the roads you will build.</h2><br>Follow the shallows or push through deeper water? Reach the next island or widen the coast around you? Switch to an overhead view to plan routes and assign projects, then return to ground level and work alongside your crews to turn those plans into solid land.<br><br><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5457690/extras/5ae2eb945b095015ea27abddd4b901b5.poster.avif?t=1794589300\" width=1170 height=658 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5457690/extras/5ae2eb945b095015ea27abddd4b901b5.webm?t=1794589300\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5457690/extras/5ae2eb945b095015ea27abddd4b901b5.mp4?t=1794589300\" type=\"video/mp4\"></video></span><h2 class=\"bb_tag\" >Look back at how far you have pushed the sea.</h2><br>Stones once lost beneath the waves become roads between islands. Shores once separated by water gradually join together. As you develop the islands, a town grows on the new land. Every step reveals another mark you have left on the world.<br><br><strong>Start with one stone. Take on an entire bay.</strong><br><br><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5457690/extras/d96d0efdbcbd802fd34ca570df3a892f.poster.avif?t=1794589300\" width=1170 height=658 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5457690/extras/d96d0efdbcbd802fd34ca570df3a892f.webm?t=1794589300\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5457690/extras/d96d0efdbcbd802fd34ca570df3a892f.mp4?t=1794589300\" type=\"video/mp4\"></video></span>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5457690/bfa7eb4619a893d35a78045cf0ed2c9de2faf64a/header.jpg?t=1794589300",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5457690/5e7f97620345e379923c015b0e7351692e7731c5/ss_5e7f97620345e379923c015b0e7351692e7731c5.1920x1080.jpg?t=1794589300",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5457690/bd02b0c1403c3ea8b7a3b343b0e9325724ad2ec6/ss_bd02b0c1403c3ea8b7a3b343b0e9325724ad2ec6.1920x1080.jpg?t=1794589300",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5457690/3542be740f5ede1531620af927baec97542c329d/ss_3542be740f5ede1531620af927baec97542c329d.1920x1080.jpg?t=1794589300",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5457690/64d67c168590d6c8ba21c55477cc6a6365af72bc/ss_64d67c168590d6c8ba21c55477cc6a6365af72bc.1920x1080.jpg?t=1794589300",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5457690/76964fc83b928c01903cf691c21baabf9e6a5aeb/ss_76964fc83b928c01903cf691c21baabf9e6a5aeb.1920x1080.jpg?t=1794589300",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5457690/72f799b95b191a14072a914e785ed2eb4d6e9eb1/ss_72f799b95b191a14072a914e785ed2eb4d6e9eb1.1920x1080.jpg?t=1794589300",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5457690/ea0328bff0335f1b7dcd7e23a6fb49a81b2b0576/ss_ea0328bff0335f1b7dcd7e23a6fb49a81b2b0576.1920x1080.jpg?t=1794589300",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5457690/0e326044bb8c90333663463ae01d319ca7b8aaa3/ss_0e326044bb8c90333663463ae01d319ca7b8aaa3.1920x1080.jpg?t=1794589300",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5457690/41e1ed305a759da16f3dfb5f0631b4e6bbdfa2e2/ss_41e1ed305a759da16f3dfb5f0631b4e6bbdfa2e2.1920x1080.jpg?t=1794589300",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5457690/2b1bc0124a05f52f701a22c426a39dae08a3de70/ss_2b1bc0124a05f52f701a22c426a39dae08a3de70.1920x1080.jpg?t=1794589300"
+    ],
+    "trailers": [
+      {
+        "name": "Sea to Land — Gameplay Trailer",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/5457690/1934370542/a4cfb8c210fb800926f845a03956dfe03b152730/1793285570/dash_h264.mpd?t=1793291124",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257484373/5e43f03745bc772bcfef1fc68a399f522e92bb9d/movie_600x337.jpg?t=1793291124"
+      }
+    ]
+  },
+  "genres": [
+    "Casual",
+    "Simulation",
+    "Strategy"
+  ],
+  "tags": {},
+  "runtime": {
+    "steamspy": null,
+    "reviewer_playtime_proxy": null
+  }
+}

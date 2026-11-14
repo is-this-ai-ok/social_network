@@ -69,7 +69,7 @@ RETRY_BACKOFF_SECONDS = 8
 MAX_RETRIES = 6
 RETRYABLE_STATUS_CODES = {429, 500, 502, 503, 504}
 
-ROW_RE = re.compile(r'<a href="https://store\.steampowered\.com/app/(\d+)/.*?</a>\s*(?=<a href|\Z)', re.S)
+ROW_RE = re.compile(r'<a href="https://store\.steampowered\.com/app/(\d+)/.*?</a>\s*(?=<a href|<!-- End List Items -->|\Z)', re.S)
 TITLE_RE = re.compile(r'<span class="title">([^<]+)</span>')
 TAGIDS_RE = re.compile(r'data-ds-tagids="(\[[^\]]*\])"')
 RELEASED_RE = re.compile(r'search_released responsive_secondrow">\s*([^<]+?)\s*</div>', re.S)

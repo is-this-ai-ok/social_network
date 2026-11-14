@@ -1,0 +1,55 @@
+{
+  "steam_id": 5365100,
+  "title": "LetterZ: The Paths of Letters",
+  "developers": [
+    "Hina"
+  ],
+  "publishers": [
+    "Dreamirl"
+  ],
+  "self_published": false,
+  "contact": {
+    "support_email": "contact@dreamirl.com",
+    "support_url": "https://dreamirl.com",
+    "website": null
+  },
+  "links": [],
+  "catalog": {
+    "developer: Hina": [
+      {
+        "steam_id": 5365100,
+        "title": "LetterZ: The Paths of Letters",
+        "release_date": "Nov 6, 2026",
+        "full_price_usd": 2.99,
+        "review_count": 10,
+        "review_score_desc": "Positive"
+      }
+    ],
+    "publisher: Dreamirl": [
+      {
+        "steam_id": 5365100,
+        "title": "LetterZ: The Paths of Letters",
+        "release_date": "Nov 6, 2026",
+        "full_price_usd": 2.99,
+        "review_count": 10,
+        "review_score_desc": "Positive"
+      },
+      {
+        "steam_id": 2717330,
+        "title": "Locked in a room while: Visiting an old Castle",
+        "release_date": "Jan 7, 2024",
+        "full_price_usd": 2.99,
+        "review_count": null,
+        "review_score_desc": null
+      },
+      {
+        "steam_id": 725100,
+        "title": "Exoblast",
+        "release_date": "Jan 31, 2022",
+        "full_price_usd": 0.0,
+        "review_count": 316,
+        "review_score_desc": "Mostly Positive"
+      }
+    ]
+  }
+}

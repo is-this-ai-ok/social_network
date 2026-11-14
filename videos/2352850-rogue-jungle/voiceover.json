@@ -1,0 +1,16 @@
+{
+  "source": "videos/2352850-rogue-jungle/voiceover.wav",
+  "trim": [
+    0.0,
+    8.448
+  ],
+  "tempo": 1.0,
+  "duration": 8.448,
+  "words": [],
+  "pauses": [
+    {
+      "start": 0.96,
+      "end": 1.23
+    }
+  ]
+}

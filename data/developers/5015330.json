@@ -1,0 +1,53 @@
+{
+  "steam_id": 5015330,
+  "title": "Death Row",
+  "developers": [
+    "Dynamic Dice"
+  ],
+  "publishers": [
+    "Dynamic Dice"
+  ],
+  "self_published": true,
+  "contact": {
+    "support_email": "dynamicdicegamestudio@gmail.com",
+    "support_url": "https://dynamicdice.games/",
+    "website": "https://dynamicdice.games/"
+  },
+  "links": [],
+  "catalog": {
+    "developer: Dynamic Dice": [
+      {
+        "steam_id": 5015330,
+        "title": "Death Row",
+        "release_date": "Nov 13, 2026",
+        "full_price_usd": 2.99,
+        "review_count": null,
+        "review_score_desc": null
+      },
+      {
+        "steam_id": 5113530,
+        "title": "Megastore Chaos",
+        "release_date": "Sep 18, 2026",
+        "full_price_usd": 4.99,
+        "review_count": 93,
+        "review_score_desc": "Mixed"
+      },
+      {
+        "steam_id": 3669600,
+        "title": "Service Please",
+        "release_date": "Mar 6, 2026",
+        "full_price_usd": 11.99,
+        "review_count": 99,
+        "review_score_desc": "Mostly Positive"
+      },
+      {
+        "steam_id": 4133110,
+        "title": "Service Please: First Dinner",
+        "release_date": "Jan 18, 2026",
+        "full_price_usd": 0.0,
+        "review_count": 51,
+        "review_score_desc": "Very Positive"
+      }
+    ]
+  }
+}

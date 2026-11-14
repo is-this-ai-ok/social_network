@@ -1,0 +1,29 @@
+{
+  "steam_id": 4774510,
+  "title": "Scared Numbers",
+  "developers": [
+    "vsaik"
+  ],
+  "publishers": [
+    "vsaik"
+  ],
+  "self_published": true,
+  "contact": {
+    "support_email": "contact@vsaik.com",
+    "support_url": "https://vsaik.com/",
+    "website": null
+  },
+  "links": [],
+  "catalog": {
+    "developer: vsaik": [
+      {
+        "steam_id": 4774510,
+        "title": "Scared Numbers",
+        "release_date": "Nov 6, 2026",
+        "full_price_usd": 2.99,
+        "review_count": null,
+        "review_score_desc": null
+      }
+    ]
+  }
+}

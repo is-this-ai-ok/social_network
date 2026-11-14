@@ -1,0 +1,56 @@
+{
+  "steam_id": 3167930,
+  "title": "Mimania",
+  "release_date": "Nov 13, 2026",
+  "developers": [
+    "MuxGames"
+  ],
+  "publishers": [
+    "MuxGames"
+  ],
+  "contact": {
+    "support_email": "muxgamesmh@gmail.com",
+    "support_url": null,
+    "website": null
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 399,
+    "final_price_usd_cents": 319,
+    "discount_percent": 20,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "A survival horror game where you have to find Mimics, who are disguised as different objects, with danger lurking around every corner. Explore 5 levels, each featuring unique monster behaviors.",
+    "about": "<p class=\"bb_paragraph\" ><strong>MIMANIA</strong> is a survival horror game where your goal is to find all the mimics hidden in different locations. These mimics are disguised as ordinary furniture, so keep your eyes open for any strange behaviour.</p><p class=\"bb_paragraph\" >Although you may appear to be alone in a location, <strong>DO NOT</strong> let your guard down.</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3167930/extras/e0b71d8e5f792a525c5b6a8890755631.poster.avif?t=1794582200\" width=480 height=270 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3167930/extras/e0b71d8e5f792a525c5b6a8890755631.webm?t=1794582200\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3167930/extras/e0b71d8e5f792a525c5b6a8890755631.mp4?t=1794582200\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3167930/extras/e3b28caca0b7facc2fe9d549621d8ce0.webp?t=1794582200\" width=256 height=38 /></span></p><p class=\"bb_paragraph\" >The camera has a very strong flash, so <strong>use </strong>it. It will be useful for defending against anything that lurks in the darkness. Even if it might only be temporary</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3167930/extras/2a90745359bda6120aa492d7ce94bd6a.poster.avif?t=1794582200\" width=480 height=270 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3167930/extras/2a90745359bda6120aa492d7ce94bd6a.webm?t=1794582200\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3167930/extras/2a90745359bda6120aa492d7ce94bd6a.mp4?t=1794582200\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3167930/extras/f1b74645bb3e6ed49e0acfb8a4142a9f.webp?t=1794582200\" width=400 height=37 /></span></p><p class=\"bb_paragraph\" >There are 5 Levels in the game. </p><p class=\"bb_paragraph\" >Each level has a unique enemy and a unique apartment.</p><p class=\"bb_paragraph\" >All the enemies have a different way to evade them, so be ready to adapt and learn in real time.</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3167930/extras/57f72a8eab81addc7420f7be093b2bc2.webp?t=1794582200\" width=400 height=47 /></span></p><p class=\"bb_paragraph\" ><strong>* Explore 5 unique levels</strong></p><p class=\"bb_paragraph\" >  </p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><strong>* A camera that takes pictures</strong></p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><strong>* Play hide and seek with small mimics</strong></p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><strong>* Time trial mode</strong></p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><strong>* Creepy sound design</strong></p>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3167930/5081c8ee4e1b804bfcb02df4d1ce6cadc122f4ed/header.jpg?t=1794582200",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3167930/728489ef0c0fbcc73844dd92db51503536773ee5/ss_728489ef0c0fbcc73844dd92db51503536773ee5.1920x1080.jpg?t=1794582200",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3167930/4f31b4e6594a4a4ce33e398b6be942375ed1eaf9/ss_4f31b4e6594a4a4ce33e398b6be942375ed1eaf9.1920x1080.jpg?t=1794582200",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3167930/a6c07e9e2973b7641187df5dcbf0000c8885bf08/ss_a6c07e9e2973b7641187df5dcbf0000c8885bf08.1920x1080.jpg?t=1794582200",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3167930/510025533f835cf1c5b711378fe06d13afce4a8c/ss_510025533f835cf1c5b711378fe06d13afce4a8c.1920x1080.jpg?t=1794582200",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3167930/e4be641f5f5b6283ea3656f62533f8ff4d8e3a22/ss_e4be641f5f5b6283ea3656f62533f8ff4d8e3a22.1920x1080.jpg?t=1794582200",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3167930/ad0f31eedaa69ecad882d8fd5282e75f52149dfd/ss_ad0f31eedaa69ecad882d8fd5282e75f52149dfd.1920x1080.jpg?t=1794582200",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3167930/6794bad372d2a788a8db638f69c474449909ab96/ss_6794bad372d2a788a8db638f69c474449909ab96.1920x1080.jpg?t=1794582200"
+    ],
+    "trailers": [
+      {
+        "name": "Official Trailer",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/3167930/333819476/4e4a9c9c914b9e90bf57ddc7530add1e29890ec5/1794360772/dash_h264.mpd?t=1794362333",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257501225/4fb8a193f78462e38be0dee059c30b259772f617/movie_600x337.jpg?t=1794362333"
+      }
+    ]
+  },
+  "genres": [
+    "Action",
+    "Adventure",
+    "Indie"
+  ],
+  "tags": {},
+  "runtime": {
+    "steamspy": null,
+    "reviewer_playtime_proxy": null
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "source": "videos/4452440-angler-s-lake/devintro.wav",
+  "trim": [
+    0.0,
+    9.876
+  ],
+  "tempo": 1.0,
+  "duration": 9.876,
+  "words": [],
+  "pauses": [
+    {
+      "start": 8.76,
+      "end": 9.7
+    }
+  ]
+}

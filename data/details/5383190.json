@@ -1,0 +1,57 @@
+{
+  "steam_id": 5383190,
+  "title": "Car Parkour 4 Together",
+  "release_date": "Nov 12, 2026",
+  "developers": [
+    "cnsgames"
+  ],
+  "publishers": [
+    "cnsgames"
+  ],
+  "contact": {
+    "support_email": "cihansteamgames@gmail.com",
+    "support_url": null,
+    "website": null
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 199,
+    "final_price_usd_cents": 59,
+    "discount_percent": 70,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "Team up with up to 3 players and tackle parkour courses in a town swallowed by water! Take on the Sunken Bloom and Drowned Wastes maps, overcome obstacles, create chaos with your cars, and choose between collision-free or collision-enabled gameplay with the Immunity feature!",
+    "about": "<h2 class=\"bb_tag\" >Car Parkour 4 Together</h2><br>Get ready for a brand-new Car Parkour Together adventure in a town swallowed by water!<br><br>Jump into your cars with your friends, navigate the ruins of a sunken town, overcome challenging obstacles, and make your way to the finish line. This time, you're entering a world shaped by rising waters, changing courses, and the remains of a forgotten disaster.<h2 class=\"bb_tag\" >Play With Up to 3 Players</h2><br>Car Parkour 4 Together can be played with <strong>up to 3 players</strong>.<br><br>Team up with your friends to complete the courses, or turn every obstacle into complete chaos. Maneuver through tight spaces, overcome obstacles, and work together to reach the finish line.<h2 class=\"bb_tag\" >Two Different Maps</h2><br>Car Parkour 4 Together features two playable maps. Each map represents a different period of time following the same disaster, offering its own atmosphere and unique challenges.<br><br>[h3]Sunken Bloom[/h3]<br><br><i>A town swallowed by water, not too long after the disaster...</i><br><br><strong>Sunken Bloom</strong> is a vibrant map where life still continues among the flooded streets. Greenery has taken over the town, surrounding the remains of buildings and pathways with a lively atmosphere.<br><br>Explore the flooded roads, drive through overgrown areas, and take on a variety of unique parkour courses.<br><br>[h3]Drowned Wastes[/h3]<br><br><i>Years have passed.</i><br><br>The water has risen even further, and the town has changed completely.<br><br><strong>Drowned Wastes</strong> shows the same area many years after the disaster. The courses have changed, trees have fallen sideways, more of the town has disappeared beneath the water, and dark clouds now cover the sky.<br><br>Explore a world transformed by time and take on a completely different set of parkour challenges.<h2 class=\"bb_tag\" >Immunity Feature</h2><br>When creating a server, you can enable or disable the <strong>Immunity</strong> feature.<br><br><ul class=\"bb_ul\"><li><strong>Immunity ON:</strong> Vehicles can pass through each other, allowing players to drive without physically colliding with one another.<br></li><li><strong>Immunity OFF:</strong> Vehicles can physically collide with each other, allowing players to block, crash into, and interfere with one another.</li></ul><br>Choose how you want to play.<h2 class=\"bb_tag\" >Parkour, Chaos &amp; Fun</h2><br>Every course brings a different challenge.<br><br>Control your vehicle through narrow roads, changing routes, dangerous passages, and a variety of obstacles. While playing with your friends, things can go wrong at any moment.<br><br>One player might fall off the course, another might get stuck on an obstacle, or all three of you might lose control at the same time.<br><br><strong>In Car Parkour 4 Together, it's not just about reaching the finish line — it's about how you get there.</strong><h2 class=\"bb_tag\" >Discover the Remains of the Disaster</h2><br>Experience two different versions of the same world.<br><br>From the vibrant and overgrown atmosphere of <strong>Sunken Bloom</strong> to the dark and devastated landscape of <strong>Drowned Wastes</strong>, discover how the sunken town has changed over time.<br><br><strong>Gather your friends, play together with up to 3 players, and dive into the parkour courses of a town lost beneath the water!</strong><h2 class=\"bb_tag\" >Welcome to Car Parkour 4 Together.</h2>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5383190/f9c789227e8288587c0bb5a10f9dd8c29b3bf4f5/header.jpg?t=1794476250",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5383190/35a73dfe7a61b946bc63fbc73deb8b4e34103af6/ss_35a73dfe7a61b946bc63fbc73deb8b4e34103af6.1920x1080.jpg?t=1794476250",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5383190/8d2c9f8d30b4a4bfccbfa304cc2ea24f38092aa0/ss_8d2c9f8d30b4a4bfccbfa304cc2ea24f38092aa0.1920x1080.jpg?t=1794476250",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5383190/06e5a7acfa7ccdaf1384c9836a0082bdf630d27f/ss_06e5a7acfa7ccdaf1384c9836a0082bdf630d27f.1920x1080.jpg?t=1794476250",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5383190/01b2004514c156a6e0cd80e36d9a7664ada50eac/ss_01b2004514c156a6e0cd80e36d9a7664ada50eac.1920x1080.jpg?t=1794476250",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5383190/0959a7d5b00bdac5013fc9d6971a4445b755e4a0/ss_0959a7d5b00bdac5013fc9d6971a4445b755e4a0.1920x1080.jpg?t=1794476250",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5383190/e2776a9379308940f6ae3d7c539a4858a2980084/ss_e2776a9379308940f6ae3d7c539a4858a2980084.1920x1080.jpg?t=1794476250",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5383190/b3968cb7b5f2ddbfc7c9ff970606cb68c585a0d9/ss_b3968cb7b5f2ddbfc7c9ff970606cb68c585a0d9.1920x1080.jpg?t=1794476250"
+    ],
+    "trailers": [
+      {
+        "name": "Trailer",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/5383190/51051118/0dc6c9759c9883dcf92477f4d1e91cac32357467/1791637571/dash_h264.mpd?t=1791637899",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257455710/c5f60992cffcd6985138b06137f424bafc0619c7/movie_600x337.jpg?t=1791637899"
+      }
+    ]
+  },
+  "genres": [
+    "Adventure",
+    "Casual",
+    "Indie",
+    "Racing"
+  ],
+  "tags": {},
+  "runtime": {
+    "steamspy": null,
+    "reviewer_playtime_proxy": null
+  }
+}

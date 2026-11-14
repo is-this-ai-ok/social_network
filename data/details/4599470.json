@@ -1,0 +1,64 @@
+{
+  "steam_id": 4599470,
+  "title": "Lost Media Agency",
+  "release_date": "Nov 6, 2026",
+  "developers": [
+    "Artur Latkovsky"
+  ],
+  "publishers": [
+    "Artur Latkovsky"
+  ],
+  "contact": {
+    "support_email": "aarchijslgame@gmail.com",
+    "support_url": null,
+    "website": null
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 499,
+    "final_price_usd_cents": 499,
+    "discount_percent": 0,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "A found footage horror game where you need to piece together a timeline in chronological order of a Kaiju incident that occurred.",
+    "about": "<p class=\"bb_paragraph\" >You work in a secret government facility tasked with covering up mysterious incidents from around the world. This time, you’ve received fragmented found footage recovered from multiple devices linked to an incident in a small town in Latvia.</p><p class=\"bb_paragraph\" >Your job is to reconstruct the timeline and arrange the footage in the correct chronological order to report on the Kaiju incident to your superiors. </p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4599470/extras/fc55a3f95a61ba87ea51de04aeb1b56b.poster.avif?t=1794495097\" width=616 height=180 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4599470/extras/fc55a3f95a61ba87ea51de04aeb1b56b.webm?t=1794495097\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4599470/extras/fc55a3f95a61ba87ea51de04aeb1b56b.mp4?t=1794495097\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" ><strong>Main Features:</strong></p><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" >Analyze, rewind, and piece together lost media to uncover the truth behind the incident.</p></li><li><p class=\"bb_paragraph\" >Deduce the correct chronological order using subtle clues hidden within the footage.</p></li><li><p class=\"bb_paragraph\" >Immerse yourself in a retro PC interface designed to pull you deeper into the mystery.</p></li><li><p class=\"bb_paragraph\" >Explore your unsettling office environment.</p></li><li><p class=\"bb_paragraph\" >Approximately 1 hour of gameplay—depending on your deduction skills.</p></li></ul><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4599470/extras/662fbb1412ac59d0a8216037e9c8fb17.poster.avif?t=1794495097\" width=616 height=180 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4599470/extras/662fbb1412ac59d0a8216037e9c8fb17.webm?t=1794495097\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4599470/extras/662fbb1412ac59d0a8216037e9c8fb17.mp4?t=1794495097\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" >Inspired by found footage films, this game largely reflects the experience of those genres.</p><p class=\"bb_paragraph\" >And remember: while you sort through the footage… your boss is always watching.</p><p class=\"bb_paragraph\" ></p>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4599470/8d013ea19a2c7f2a3b2f2cb3c41d95b4e3443ec2/header.jpg?t=1794495097",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4599470/45b4e2c6f69990c5ba753f2cf5011b567a9b5dd3/ss_45b4e2c6f69990c5ba753f2cf5011b567a9b5dd3.1920x1080.jpg?t=1794495097",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4599470/b7bf1d6c6dd963340935f46b8d72ac73839b17cf/ss_b7bf1d6c6dd963340935f46b8d72ac73839b17cf.1920x1080.jpg?t=1794495097",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4599470/0f19f51e83e0c547835f0d49574f3a9e3fb43a89/ss_0f19f51e83e0c547835f0d49574f3a9e3fb43a89.1920x1080.jpg?t=1794495097",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4599470/b5511e530bb919b906385392ce33cf2a90a23c62/ss_b5511e530bb919b906385392ce33cf2a90a23c62.1920x1080.jpg?t=1794495097",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4599470/c8b4e5d70ad8e45a623f5926a00c2124969a28fb/ss_c8b4e5d70ad8e45a623f5926a00c2124969a28fb.1920x1080.jpg?t=1794495097",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4599470/f6472e8694da850aa825182c2d7eb61ba7a9a769/ss_f6472e8694da850aa825182c2d7eb61ba7a9a769.1920x1080.jpg?t=1794495097",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4599470/d33d1d17d4b9331fbdcecd2829344141898ccb59/ss_d33d1d17d4b9331fbdcecd2829344141898ccb59.1920x1080.jpg?t=1794495097"
+    ],
+    "trailers": [
+      {
+        "name": "Release date reveal ",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/4599470/594829722/ab6e01c1765b756465083d25a28351c95dd0c71f/1791977976/dash_h264.mpd?t=1791978210",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257460833/750a7d9453e2e2022bef1696ebf0a85be8ab399c/movie_600x337.jpg?t=1791978210"
+      },
+      {
+        "name": "Cinematic trailer",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/4599470/1672948588/a07fd31e51ee9fefc62c3b1c0f26af8fb79e8924/1775842975/dash_h264.mpd?t=1775843103",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257317663/df509d1df658c2cc1508021a6e2161abad54649d/movie_600x337.jpg?t=1775843103"
+      },
+      {
+        "name": "Reveal Trailer",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/4599470/1097434995/f5da6ef753f1fb998d79efbe8734e5c413855b87/1775549960/dash_h264.mpd?t=1775741397",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257315574/a7133eb71e116bf7bf6924153a45a531f122fad3/movie_600x337.jpg?t=1775741397"
+      }
+    ]
+  },
+  "genres": [
+    "Indie"
+  ],
+  "tags": {},
+  "runtime": {
+    "steamspy": null,
+    "reviewer_playtime_proxy": null
+  }
+}

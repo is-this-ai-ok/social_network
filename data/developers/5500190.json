@@ -1,0 +1,29 @@
+{
+  "steam_id": 5500190,
+  "title": "GrassCutting",
+  "developers": [
+    "Leeeeo"
+  ],
+  "publishers": [
+    "Leeeeo"
+  ],
+  "self_published": true,
+  "contact": {
+    "support_email": "Synchr1c@icloud.com",
+    "support_url": null,
+    "website": null
+  },
+  "links": [],
+  "catalog": {
+    "developer: Leeeeo": [
+      {
+        "steam_id": 5500190,
+        "title": "GrassCutting",
+        "release_date": "Nov 12, 2026",
+        "full_price_usd": 2.99,
+        "review_count": null,
+        "review_score_desc": null
+      }
+    ]
+  }
+}

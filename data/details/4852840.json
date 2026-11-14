@@ -1,0 +1,56 @@
+{
+  "steam_id": 4852840,
+  "title": "Boltz",
+  "release_date": "Nov 11, 2026",
+  "developers": [
+    "Mindlabor"
+  ],
+  "publishers": [
+    "Mindlabor"
+  ],
+  "contact": {
+    "support_email": "chisenoa@mindlabor.dev",
+    "support_url": "https://mindlabor.dev/",
+    "website": "https://mindlabor.dev/boltz"
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 199,
+    "final_price_usd_cents": 159,
+    "discount_percent": 20,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "Boltz is a minimalist logic puzzle where you try to remove all the target bolts and nuts on the screen. It offers a rich puzzle experience thanks to new mechanics added approximately every 10 levels.",
+    "about": "<strong>Boltz</strong> is a minimalist logic puzzle where you try to remove all the target bolts and nuts on the screen. It offers a rich puzzle experience thanks to new mechanics added approximately every 10 levels.<h2 class=\"bb_tag\" >Gameplay:</h2><ul class=\"bb_ul\"><ul class=\"bb_ul\"><li>Discover the game on your own, no tutorials!<br></li><li>Activate the nuts and detach them from the bolts<br></li><li>Break the nuts<br></li><li>Sometimes you'll have to think a bit</li></ul></ul><br><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4852840/extras/cc3f2a27813206741f3167092a82806e.poster.avif?t=1794418273\" width=1170 height=658 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4852840/extras/cc3f2a27813206741f3167092a82806e.webm?t=1794418273\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4852840/extras/cc3f2a27813206741f3167092a82806e.mp4?t=1794418273\" type=\"video/mp4\"></video></span><h2 class=\"bb_tag\" >Features:</h2><ul class=\"bb_ul\"><ul class=\"bb_ul\"><li>40 levels (from simple to insufferably difficult)<br></li><li>4 unique mechanics<br></li><li>New mechanics introduced every 10 levels<br></li><li>Unlimited undo<br></li><li>No text<br></li><li>Minimalist interface<br></li><li>Simple, relaxing, peaceful puzzle experience<br></li><li>Smooth animations for a fluid experience<br></li><li>Full gamepad support<br></li><li>Steam Achievements<br></li><li>Steam Cloud</li></ul></ul><h2 class=\"bb_tag\" >Music and UI Sound Design by Emre Akdeniz &lt;3<br>Gameplay Sound Design by Görkem Yılmaz &lt;3</h2>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4852840/b72b90ece5e679536052d4542fb118910c2bf721/header.jpg?t=1794418273",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4852840/b94d442da2bb87f412200d4e8f7c1859a30b66ea/ss_b94d442da2bb87f412200d4e8f7c1859a30b66ea.1920x1080.jpg?t=1794418273",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4852840/04fb5eb7b343b840570baf27baed609bc94bb11e/ss_04fb5eb7b343b840570baf27baed609bc94bb11e.1920x1080.jpg?t=1794418273",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4852840/cbc895f07e76a074a69515dcd987ca57d65d95d5/ss_cbc895f07e76a074a69515dcd987ca57d65d95d5.1920x1080.jpg?t=1794418273",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4852840/8e34d338858d80dd93fccca9a1df2de48a3af635/ss_8e34d338858d80dd93fccca9a1df2de48a3af635.1920x1080.jpg?t=1794418273",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4852840/76731528b17c09f312a2ae32318526e3a20068ed/ss_76731528b17c09f312a2ae32318526e3a20068ed.1920x1080.jpg?t=1794418273",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4852840/7bb2f798e393b87be0bdcc71bd0061ccd37d9ed0/ss_7bb2f798e393b87be0bdcc71bd0061ccd37d9ed0.1920x1080.jpg?t=1794418273",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4852840/3c9ae4ac91de6be017faba576fa463d74eb9d1df/ss_3c9ae4ac91de6be017faba576fa463d74eb9d1df.1920x1080.jpg?t=1794418273",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4852840/39a48aeed72df9a14cc89e039ed8447f2bf4bf90/ss_39a48aeed72df9a14cc89e039ed8447f2bf4bf90.1920x1080.jpg?t=1794418273"
+    ],
+    "trailers": [
+      {
+        "name": "Boltz Trailer",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/4852840/738712986/e1d0bc69e439ddd1ab4c596601bd7ca826057022/1789245406/dash_h264.mpd?t=1789245693",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257423611/848ce2d3a2e453866869ea44112aa30bc5d902ef/movie_600x337.jpg?t=1789245693"
+      }
+    ]
+  },
+  "genres": [
+    "Casual",
+    "Indie"
+  ],
+  "tags": {},
+  "runtime": {
+    "steamspy": null,
+    "reviewer_playtime_proxy": null
+  }
+}

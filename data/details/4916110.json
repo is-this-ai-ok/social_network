@@ -1,0 +1,56 @@
+{
+  "steam_id": 4916110,
+  "title": "Fractured",
+  "release_date": "Oct 28, 2026",
+  "developers": [
+    "Double Doors Games"
+  ],
+  "publishers": [
+    "Rubika Supinfogame"
+  ],
+  "contact": {
+    "support_email": "doubledoors.games@gmail.com",
+    "support_url": null,
+    "website": null
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 199,
+    "final_price_usd_cents": 199,
+    "discount_percent": 0,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "Explore the manor of the Montbury family, and dive into your past to understand your relationship with your dead brother. Manipulate your perception of reality and recreate forgotten memories in this narrative deduction game.",
+    "about": "<p class=\"bb_paragraph\" >In Fractured, you play as Charlie, the so-called disappointment of a wealthy family in the early 1900s. After the death of your sibling Arthur, you are left alone blaming him for all the pain you’ve suffered through. But through revisiting and recreating your shared memories, you make new associations and bring context to certain instances of your life, thus helping you reflect on what truly happened.</p><h2 class=\"bb_tag\" ><strong>Fractured Siblings</strong></h2><p class=\"bb_paragraph\" >Time and opportunity has divided you from your sibling. Stuck in your perception of reality, you struggle to see through your emotions and state the facts. But in recreating your memories, you begin to understand the reality of your past and uncover things you hadn’t thought of before.</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4916110/extras/87beb919f3a4249199d3c8e922debdb4.poster.avif?t=1793203204\" width=1170 height=658 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4916110/extras/87beb919f3a4249199d3c8e922debdb4.webm?t=1793203204\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4916110/extras/87beb919f3a4249199d3c8e922debdb4.mp4?t=1793203204\" type=\"video/mp4\"></video></span></p><h2 class=\"bb_tag\" ><strong>Set the scene</strong></h2><p class=\"bb_paragraph\" >To help you remember, you move things around in order to set the scene, just how it was in your memory. Now, in hindsight, you gain new knowledge and understanding of a situation you thought you knew.</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4916110/extras/f6f0edaf01b1564ad07593fe4721a79c.poster.avif?t=1793203204\" width=1170 height=658 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4916110/extras/f6f0edaf01b1564ad07593fe4721a79c.webm?t=1793203204\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4916110/extras/f6f0edaf01b1564ad07593fe4721a79c.mp4?t=1793203204\" type=\"video/mp4\"></video></span></p><h2 class=\"bb_tag\" ><strong>Journey through grief</strong></h2><p class=\"bb_paragraph\" >Emotions have clouded your judgement of your brother for most of your life. With him now gone, you question the moments that seemed clear to you. Did you really know how he was feeling? Or even why he supposedly hated you?</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4916110/extras/7b22042ed3e7dce68b0a179cd6b46b28.poster.avif?t=1793203204\" width=1170 height=658 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4916110/extras/7b22042ed3e7dce68b0a179cd6b46b28.webm?t=1793203204\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4916110/extras/7b22042ed3e7dce68b0a179cd6b46b28.mp4?t=1793203204\" type=\"video/mp4\"></video></span></p>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4916110/75fd4a42679a194fab62749c70ff363f75ef4eda/header.jpg?t=1793203204",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4916110/552742bfbb8bec13fb71b089acdd7b9cecd8b740/ss_552742bfbb8bec13fb71b089acdd7b9cecd8b740.1920x1080.jpg?t=1793203204",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4916110/a6e3b2e0d10dceb2afddef6d634fe9a034672bb8/ss_a6e3b2e0d10dceb2afddef6d634fe9a034672bb8.1920x1080.jpg?t=1793203204",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4916110/ac4a7178568d271616d0233494e917602a3848da/ss_ac4a7178568d271616d0233494e917602a3848da.1920x1080.jpg?t=1793203204",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4916110/c29834517f6c23ec68ef842286c72a9469ab1877/ss_c29834517f6c23ec68ef842286c72a9469ab1877.1920x1080.jpg?t=1793203204",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4916110/1070e70c4893d1d811e0c8ba987dfcb81da63830/ss_1070e70c4893d1d811e0c8ba987dfcb81da63830.1920x1080.jpg?t=1793203204",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4916110/ba3a9c5324af3a18380ea59319d1018cfe344767/ss_ba3a9c5324af3a18380ea59319d1018cfe344767.1920x1080.jpg?t=1793203204",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4916110/860f8f421e6dc91d3cfd85a50d3b948635fb22fd/ss_860f8f421e6dc91d3cfd85a50d3b948635fb22fd.1920x1080.jpg?t=1793203204",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4916110/2be8c104efffe3a964f868ca337a1093f09c8f7f/ss_2be8c104efffe3a964f868ca337a1093f09c8f7f.1920x1080.jpg?t=1793203204"
+    ],
+    "trailers": [
+      {
+        "name": "Fractured Trailer",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/4916110/1992579300/d6b60147ade10a58805d89d04a98b4a32a3dc008/1791446883/dash_h264.mpd?t=1791448365",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257443694/c881994e2294595e558151e9fd178151f77ec31c/movie_600x337.jpg?t=1791448365"
+      }
+    ]
+  },
+  "genres": [
+    "Casual",
+    "Indie"
+  ],
+  "tags": {},
+  "runtime": {
+    "steamspy": null,
+    "reviewer_playtime_proxy": null
+  }
+}

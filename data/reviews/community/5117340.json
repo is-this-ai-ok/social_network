@@ -1,0 +1,40 @@
+{
+ "appid": 5117340,
+ "all_reviews": {
+  "desc": "5 user reviews",
+  "count": null
+ },
+ "fetched": "2026-11-13",
+ "reviews": [
+  {
+   "recommended": true,
+   "hours": "1.7 hrs on record",
+   "text": "a cozy and charming little game 🐟🐟"
+  },
+  {
+   "recommended": true,
+   "hours": "1.3 hrs on record",
+   "text": "Good view + cozy and short"
+  },
+  {
+   "recommended": true,
+   "hours": "2.4 hrs on record",
+   "text": "++"
+  },
+  {
+   "recommended": true,
+   "hours": "2.7 hrs on record",
+   "text": "thank you grandfather now it's my shop"
+  },
+  {
+   "recommended": true,
+   "hours": "1.7 hrs on record",
+   "text": "Fun but super small game!"
+  },
+  {
+   "recommended": true,
+   "hours": "0.2 hrs on record",
+   "text": "有中文 有成就 没云存档"
+  }
+ ]
+}

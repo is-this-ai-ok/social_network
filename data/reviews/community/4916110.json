@@ -1,0 +1,25 @@
+{
+ "appid": 4916110,
+ "all_reviews": {
+  "desc": "3 user reviews",
+  "count": null
+ },
+ "fetched": "2026-11-06",
+ "reviews": [
+  {
+   "recommended": true,
+   "hours": "1.1 hrs on record",
+   "text": "Just finished the game in approximatively one hour. Interresting, not the game of the year, but original experience for 2€"
+  },
+  {
+   "recommended": true,
+   "hours": "2.8 hrs on record",
+   "text": "A simple puzzle game with a unique mechanic and great art direction. By exploring rooms of the manor you rebuild memories of the main character's recently passed brother. It's a short but interesting tale of hatred and guilt. Objectively: 8/10"
+  },
+  {
+   "recommended": true,
+   "hours": "0.7 hrs on record",
+   "text": "Jeu très agréable dans l'ensemble, même si un peu court, mais pour 2€ le jeu est très bien, approximativement 1 heure de jeu. je recommande 7/10"
+  }
+ ]
+}

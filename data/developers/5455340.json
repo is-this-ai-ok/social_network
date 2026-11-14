@@ -1,0 +1,37 @@
+{
+  "steam_id": 5455340,
+  "title": "Punch The Walls",
+  "developers": [
+    "BoomGames"
+  ],
+  "publishers": [
+    "BoomGames"
+  ],
+  "self_published": true,
+  "contact": {
+    "support_email": "hello@boomgames.co",
+    "support_url": null,
+    "website": null
+  },
+  "links": [],
+  "catalog": {
+    "developer: BoomGames": [
+      {
+        "steam_id": 5404460,
+        "title": "The Cozy Board Game Shop: Tidy Up",
+        "release_date": "Nov 12, 2026",
+        "full_price_usd": 3.99,
+        "review_count": 19,
+        "review_score_desc": "Mostly Positive"
+      },
+      {
+        "steam_id": 5455340,
+        "title": "Punch The Walls",
+        "release_date": "Nov 6, 2026",
+        "full_price_usd": 2.99,
+        "review_count": 279,
+        "review_score_desc": "Mostly Positive"
+      }
+    ]
+  }
+}

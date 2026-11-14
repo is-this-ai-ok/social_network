@@ -1,0 +1,57 @@
+{
+  "steam_id": 5369070,
+  "title": "Lost Luggage",
+  "release_date": "Nov 13, 2026",
+  "developers": [
+    "Massive Rex",
+    "Cuvan"
+  ],
+  "publishers": [
+    "Massive Rex"
+  ],
+  "contact": {
+    "support_email": "lostluggagesteam@gmail.com",
+    "support_url": null,
+    "website": null
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 399,
+    "final_price_usd_cents": 319,
+    "discount_percent": 20,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "Buy lost suitcases from flights around the world, crack them open and see what is inside: socks, cameras, gold bricks or a rubber duck. Sell every find on the baggage belt and grow your dusty garage into an automated luggage business.",
+    "about": "<h2 class=\"bb_tag\" >Every suitcase is a surprise</h2>Lost bags never find their owners. You buy them by the flight, unseen, and crack them open in your garage. Most hold socks and shampoo. Some hold a film camera, a stack of cash or a gold pocket watch.<br><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5369070/extras/f56532d366530161ed80790cb06c57c2.poster.avif?t=1794589392\" width=1170 height=438 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5369070/extras/f56532d366530161ed80790cb06c57c2.webm?t=1794589392\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5369070/extras/f56532d366530161ed80790cb06c57c2.mp4?t=1794589392\" type=\"video/mp4\"></video></span><h2 class=\"bb_tag\" >Buy, crack, sell</h2>Book a flight on the old terminal and the cases roll in. Hit the weak spot to break the lock faster, throw your finds on the sell belt and scoop up the cash.<br><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5369070/extras/8aa0122c86402fef4a0f20130d3cd5e4.poster.avif?t=1794589392\" width=1170 height=438 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5369070/extras/8aa0122c86402fef4a0f20130d3cd5e4.webm?t=1794589392\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5369070/extras/8aa0122c86402fef4a0f20130d3cd5e4.mp4?t=1794589392\" type=\"video/mp4\"></video></span><h2 class=\"bb_tag\" >Bigger tools</h2>Start with a crowbar, then work up to a sledgehammer, a pressure washer, a breaching shotgun, blast putty, a flamethrower and a laser cutter. Not all luggage is luggage either: guitar cases, coffins, safes and fridges come down the line too.<br><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5369070/extras/12504ed43cd899424c6949e1b8470555.poster.avif?t=1794589392\" width=1170 height=438 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5369070/extras/12504ed43cd899424c6949e1b8470555.webm?t=1794589392\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5369070/extras/12504ed43cd899424c6949e1b8470555.mp4?t=1794589392\" type=\"video/mp4\"></video></span><h2 class=\"bb_tag\" >Some of it fights back</h2>Not every case wants to be opened. One hides a spring-loaded boxing glove, one leaks ink and swings a kraken arm at you, and one grows legs, bites and runs.<br><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5369070/extras/c45c323b297adaafeb361074a08e7906.poster.avif?t=1794589392\" width=1170 height=438 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5369070/extras/c45c323b297adaafeb361074a08e7906.webm?t=1794589392\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5369070/extras/c45c323b297adaafeb361074a08e7906.mp4?t=1794589392\" type=\"video/mp4\"></video></span><h2 class=\"bb_tag\" >Feeling lucky?</h2>Behind the strip curtain waits the gambling den. Bet your cash, or your finds, on the roulette wheel and the slot machines.<br><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5369070/extras/3fabd8682e9813ddc475d7dec6f7760d.poster.avif?t=1794589392\" width=1170 height=438 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5369070/extras/3fabd8682e9813ddc475d7dec6f7760d.webm?t=1794589392\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5369070/extras/3fabd8682e9813ddc475d7dec6f7760d.mp4?t=1794589392\" type=\"video/mp4\"></video></span><h2 class=\"bb_tag\" >A garage that runs itself</h2>Spend your earnings on the Garage Planner. Machines feed, open and empty the cases for you while you hunt for the rare finds.<br><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5369070/extras/3bcb209d7df0df78461badffa826afb6.poster.avif?t=1794589392\" width=1170 height=438 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5369070/extras/3bcb209d7df0df78461badffa826afb6.webm?t=1794589392\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5369070/extras/3bcb209d7df0df78461badffa826afb6.mp4?t=1794589392\" type=\"video/mp4\"></video></span>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5369070/4b03d46dafbc766961da42b64ac89059fddfc6f4/header.jpg?t=1794589392",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5369070/75139d9b22e5bfc6a5086bfedcc01ece9f631311/ss_75139d9b22e5bfc6a5086bfedcc01ece9f631311.1920x1080.jpg?t=1794589392",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5369070/8e9e0bf769b79f0a2c0e95944c543b82a4114f61/ss_8e9e0bf769b79f0a2c0e95944c543b82a4114f61.1920x1080.jpg?t=1794589392",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5369070/95cfaf783274602a86e6b2a4ce32852a9661999d/ss_95cfaf783274602a86e6b2a4ce32852a9661999d.1920x1080.jpg?t=1794589392",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5369070/c6fc1fac2f8612e1daedfc5fd72476087968f18d/ss_c6fc1fac2f8612e1daedfc5fd72476087968f18d.1920x1080.jpg?t=1794589392",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5369070/088b77c1e396d0cfcbf963f52b51f2a10c213427/ss_088b77c1e396d0cfcbf963f52b51f2a10c213427.1920x1080.jpg?t=1794589392",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5369070/e78256d05c312da2c4540dd860faf88dc7433c1c/ss_e78256d05c312da2c4540dd860faf88dc7433c1c.1920x1080.jpg?t=1794589392",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5369070/17049a8ec64855a8211dd025c7ce94a3b61c05ff/ss_17049a8ec64855a8211dd025c7ce94a3b61c05ff.1920x1080.jpg?t=1794589392"
+    ],
+    "trailers": [
+      {
+        "name": "Gameplay Trailer",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/5369070/1544629492/0a7822025181c6baeeace09a3e5562fe3aba9257/1793034495/dash_h264.mpd?t=1793035297",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257457863/e6c736cf8f65c9baa1ec350ca0cfc42cca15fef6/movie_600x337.jpg?t=1793035297"
+      }
+    ]
+  },
+  "genres": [
+    "Casual",
+    "Indie",
+    "Simulation"
+  ],
+  "tags": {},
+  "runtime": {
+    "steamspy": null,
+    "reviewer_playtime_proxy": null
+  }
+}

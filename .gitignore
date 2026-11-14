@@ -1,14 +1,15 @@
-# Rendered video output (too large for git; produced by src/render_video.js; older renders are .mov)
+# Video files: renders (src/render_video.js; older renders are .mov), Steam trailers and their
+# variants (re-downloadable with src/fetch_assets.py), and source clips. Too large for git.
 *.mov
-videos/*/[0-9]*.mp4
+videos/**/*.mp4
 
 # Voiceovers: the original recordings (WAV) and their trimmed/raw .m4a copies. The creator keeps
 # these locally; a fresh clone can't re-render a video without them.
 videos/**/*.wav
 videos/**/*.m4a
 
-# Steam trailers (re-downloadable with src/fetch_assets.py)
-videos/*/trailer.mp4
+# Trailer triage downloads + their appdetails cache (re-created by src/trailer_app.py)
+data/trailers/
 
 # macOS
 .DS_Store

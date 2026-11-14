@@ -1,0 +1,29 @@
+{
+  "steam_id": 3837450,
+  "title": "Wizzy the Wood",
+  "developers": [
+    "Lukasz Cnota"
+  ],
+  "publishers": [
+    "Lukasz Cnota"
+  ],
+  "self_published": true,
+  "contact": {
+    "support_email": "contact@cnotagames.com",
+    "support_url": "https://wizzythewood.lovable.app/support",
+    "website": "https://wizzythewood.lovable.app"
+  },
+  "links": [],
+  "catalog": {
+    "developer: Lukasz Cnota": [
+      {
+        "steam_id": 3837450,
+        "title": "Wizzy the Wood",
+        "release_date": "Nov 12, 2026",
+        "full_price_usd": 4.99,
+        "review_count": null,
+        "review_score_desc": null
+      }
+    ]
+  }
+}

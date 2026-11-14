@@ -1,0 +1,53 @@
+{
+  "steam_id": 5117340,
+  "title": "Old Man's Sushi",
+  "developers": [
+    "Kekik in the Bag"
+  ],
+  "publishers": [
+    "Kekik in the Bag"
+  ],
+  "self_published": true,
+  "contact": {
+    "support_email": "kekikinthebag@gmail.com",
+    "support_url": null,
+    "website": null
+  },
+  "links": [],
+  "catalog": {
+    "developer: Kekik in the Bag": [
+      {
+        "steam_id": 5117340,
+        "title": "Old Man's Sushi",
+        "release_date": "Nov 4, 2026",
+        "full_price_usd": 2.0,
+        "review_count": null,
+        "review_score_desc": null
+      },
+      {
+        "steam_id": 4590400,
+        "title": "Raccoon Packer: A Cozy Puzzle Game",
+        "release_date": "Jun 23, 2026",
+        "full_price_usd": 3.99,
+        "review_count": 14,
+        "review_score_desc": "Positive"
+      },
+      {
+        "steam_id": 4241300,
+        "title": "Scrub Dudes",
+        "release_date": "Mar 14, 2026",
+        "full_price_usd": 2.99,
+        "review_count": 16,
+        "review_score_desc": "Positive"
+      },
+      {
+        "steam_id": 3666490,
+        "title": "Raccoon Cocoon: A Cozy Puzzle Game",
+        "release_date": "Nov 5, 2025",
+        "full_price_usd": 4.99,
+        "review_count": 61,
+        "review_score_desc": "Very Positive"
+      }
+    ]
+  }
+}

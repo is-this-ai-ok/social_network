@@ -1,0 +1,213 @@
+{
+  "steam_id": 5450150,
+  "title": "Wildacre: Farm Life Simulator",
+  "developers": [
+    "Rokito Games"
+  ],
+  "publishers": [
+    "Rokito Games"
+  ],
+  "self_published": true,
+  "contact": {
+    "support_email": "rokitogame@gmail.com",
+    "support_url": null,
+    "website": null
+  },
+  "links": [],
+  "catalog": {
+    "developer: Rokito Games": [
+      {
+        "steam_id": 5518560,
+        "title": "Knuckleball: Free Kick Football",
+        "release_date": "Nov 13, 2026",
+        "full_price_usd": 2.99,
+        "review_count": null,
+        "review_score_desc": null
+      },
+      {
+        "steam_id": 5475030,
+        "title": "Wrestle Bounce Online",
+        "release_date": "Nov 12, 2026",
+        "full_price_usd": 2.99,
+        "review_count": null,
+        "review_score_desc": null
+      },
+      {
+        "steam_id": 5450150,
+        "title": "Wildacre: Farm Life Simulator",
+        "release_date": "Nov 5, 2026",
+        "full_price_usd": 2.99,
+        "review_count": 12,
+        "review_score_desc": "Mostly Positive"
+      },
+      {
+        "steam_id": 5429690,
+        "title": "Chess Online: Grandmaster's Table",
+        "release_date": "Oct 30, 2026",
+        "full_price_usd": 2.99,
+        "review_count": null,
+        "review_score_desc": null
+      },
+      {
+        "steam_id": 5269790,
+        "title": "Flappy Wings Multiplayer",
+        "release_date": "Oct 6, 2026",
+        "full_price_usd": 0.99,
+        "review_count": null,
+        "review_score_desc": null
+      },
+      {
+        "steam_id": 4122210,
+        "title": "Mini Heroes: Squad Online",
+        "release_date": "Nov 9, 2025",
+        "full_price_usd": 0.99,
+        "review_count": 10,
+        "review_score_desc": "Positive"
+      },
+      {
+        "steam_id": 4050510,
+        "title": "Bubble Hook Mania",
+        "release_date": "Nov 6, 2025",
+        "full_price_usd": 0.99,
+        "review_count": null,
+        "review_score_desc": null
+      },
+      {
+        "steam_id": 3382610,
+        "title": "Gold Miner: Return to Glory",
+        "release_date": "Nov 6, 2025",
+        "full_price_usd": 0.99,
+        "review_count": 19,
+        "review_score_desc": "Positive"
+      },
+      {
+        "steam_id": 2630900,
+        "title": "Neon City Climbing Simulator",
+        "release_date": "Oct 19, 2023",
+        "full_price_usd": 0.99,
+        "review_count": null,
+        "review_score_desc": null
+      },
+      {
+        "steam_id": 2613250,
+        "title": "Multiplayer Drone Simulator",
+        "release_date": "Oct 5, 2023",
+        "full_price_usd": 0.99,
+        "review_count": null,
+        "review_score_desc": null
+      },
+      {
+        "steam_id": 2598970,
+        "title": "Fastest Cars Traffic Racer",
+        "release_date": "Sep 27, 2023",
+        "full_price_usd": 0.99,
+        "review_count": 41,
+        "review_score_desc": "Positive"
+      },
+      {
+        "steam_id": 2588230,
+        "title": "Real Drift Multiplayer 2",
+        "release_date": "Sep 19, 2023",
+        "full_price_usd": 0.99,
+        "review_count": 12,
+        "review_score_desc": "Positive"
+      },
+      {
+        "steam_id": 2565180,
+        "title": "Sniper Wild West Shooting Simulator",
+        "release_date": "Sep 5, 2023",
+        "full_price_usd": 0.99,
+        "review_count": 14,
+        "review_score_desc": "Mixed"
+      },
+      {
+        "steam_id": 2559280,
+        "title": "Drift Cars Zombie Crusher",
+        "release_date": "Aug 30, 2023",
+        "full_price_usd": 0.99,
+        "review_count": null,
+        "review_score_desc": null
+      },
+      {
+        "steam_id": 2549720,
+        "title": "Burger Restaurant Simulator",
+        "release_date": "Aug 23, 2023",
+        "full_price_usd": 0.99,
+        "review_count": 12,
+        "review_score_desc": "Positive"
+      },
+      {
+        "steam_id": 2544480,
+        "title": "Extreme Bus Driver Simulator",
+        "release_date": "Aug 18, 2023",
+        "full_price_usd": 0.99,
+        "review_count": 28,
+        "review_score_desc": "Mixed"
+      },
+      {
+        "steam_id": 2537960,
+        "title": "Dirt Bicycle Rider Simulator",
+        "release_date": "Aug 15, 2023",
+        "full_price_usd": 0.99,
+        "review_count": null,
+        "review_score_desc": null
+      },
+      {
+        "steam_id": 2534860,
+        "title": "Real Motocross Driving Simulator",
+        "release_date": "Aug 14, 2023",
+        "full_price_usd": 0.99,
+        "review_count": 12,
+        "review_score_desc": "Mostly Negative"
+      },
+      {
+        "steam_id": 2526390,
+        "title": "Police Car Escape Simulator",
+        "release_date": "Aug 4, 2023",
+        "full_price_usd": 0.99,
+        "review_count": null,
+        "review_score_desc": null
+      },
+      {
+        "steam_id": 2514430,
+        "title": "School Bus Driving Simulator",
+        "release_date": "Aug 2, 2023",
+        "full_price_usd": 0.99,
+        "review_count": 28,
+        "review_score_desc": "Mixed"
+      },
+      {
+        "steam_id": 2477070,
+        "title": "Garbage Truck Driving Simulator",
+        "release_date": "Jul 13, 2023",
+        "full_price_usd": 0.99,
+        "review_count": 14,
+        "review_score_desc": "Mixed"
+      },
+      {
+        "steam_id": 2479930,
+        "title": "Police Car SUV Simulator",
+        "release_date": "Jul 13, 2023",
+        "full_price_usd": 0.99,
+        "review_count": 12,
+        "review_score_desc": "Mostly Negative"
+      },
+      {
+        "steam_id": 2481890,
+        "title": "Real Drift Multiplayer",
+        "release_date": "Jul 13, 2023",
+        "full_price_usd": 0.99,
+        "review_count": 37,
+        "review_score_desc": "Mixed"
+      },
+      {
+        "steam_id": 2478500,
+        "title": "City Car Parking Simulator",
+        "release_date": "Jul 11, 2023",
+        "full_price_usd": 0.99,
+        "review_count": 17,
+        "review_score_desc": "Mixed"
+      }
+    ]
+  }
+}

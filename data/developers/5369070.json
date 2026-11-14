@@ -1,0 +1,64 @@
+{
+  "steam_id": 5369070,
+  "title": "Lost Luggage",
+  "developers": [
+    "Massive Rex",
+    "Cuvan"
+  ],
+  "publishers": [
+    "Massive Rex"
+  ],
+  "self_published": false,
+  "contact": {
+    "support_email": "lostluggagesteam@gmail.com",
+    "support_url": null,
+    "website": null
+  },
+  "links": [],
+  "catalog": {
+    "developer: Massive Rex": [
+      {
+        "steam_id": 5369070,
+        "title": "Lost Luggage",
+        "release_date": "Nov 13, 2026",
+        "full_price_usd": 3.99,
+        "review_count": null,
+        "review_score_desc": null
+      },
+      {
+        "steam_id": 3543890,
+        "title": "Boat Together",
+        "release_date": "Nov 15, 2025",
+        "full_price_usd": 4.99,
+        "review_count": 391,
+        "review_score_desc": "Mostly Positive"
+      }
+    ],
+    "developer: Cuvan": [
+      {
+        "steam_id": 5369070,
+        "title": "Lost Luggage",
+        "release_date": "Nov 13, 2026",
+        "full_price_usd": 3.99,
+        "review_count": null,
+        "review_score_desc": null
+      },
+      {
+        "steam_id": 5168130,
+        "title": "Hit or Die",
+        "release_date": "Nov 12, 2026",
+        "full_price_usd": 2.99,
+        "review_count": null,
+        "review_score_desc": null
+      },
+      {
+        "steam_id": 3434550,
+        "title": "Pogo With Friends",
+        "release_date": "May 1, 2026",
+        "full_price_usd": 3.99,
+        "review_count": 32,
+        "review_score_desc": "Positive"
+      }
+    ]
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "steam_id": 3646020,
+  "title": "Ultimate Drummer",
+  "release_date": "Apr 22, 2026",
+  "developers": [
+    "Cool 3D World"
+  ],
+  "publishers": [
+    "Cool 3D World"
+  ],
+  "contact": {
+    "support_email": "cool3dworld@gmail.com",
+    "support_url": "cool3dworld.com",
+    "website": null
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 599,
+    "final_price_usd_cents": 425,
+    "discount_percent": 29,
+    "is_full_price_under_5": false
+  },
+  "description": {
+    "short": "Ultimate Drummer is an action-platformer where you play as a lone drummer on a sacred quest to restore harmony to a fractured world. Use a fully playable step-sequencer drum kit to reshape reality, awaken lost musicians, and bring music back to life.",
+    "about": "<p class=\"bb_paragraph\" >Ultimate Drummer is an action-platformer DRPG where you play as a lone drummer on a sacred quest to restore harmony to a fractured world. Use a fully playable step-sequencer drum kit to reshape reality, awaken lost musicians, and bring music back to life.</p><p class=\"bb_paragraph\" ></p><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" ><strong>Narrative-driven progression</strong>: unfold the mythos of the music Gods and restore harmony through ritual, rhythm, platforming, and combat. 2-3 hours of gameplay. </p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3646020/extras/7e75322e7c2c49d26c236e2c06bc05bf.poster.avif?t=1782390627\" width=540 height=360 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3646020/extras/7e75322e7c2c49d26c236e2c06bc05bf.webm?t=1782390627\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3646020/extras/7e75322e7c2c49d26c236e2c06bc05bf.mp4?t=1782390627\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" ></p></li><li><p class=\"bb_paragraph\" ><strong>Fully playable step-sequencer drum kit</strong>: create rhythms freely and shape the world through tempo and timing.</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3646020/extras/595bf4da9591a36dbe5d6baed22b8def.poster.avif?t=1782390627\" width=540 height=360 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3646020/extras/595bf4da9591a36dbe5d6baed22b8def.webm?t=1782390627\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3646020/extras/595bf4da9591a36dbe5d6baed22b8def.mp4?t=1782390627\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" ></p></li><li><p class=\"bb_paragraph\" ><strong>Deep character customization</strong>: create your own drummer with a robust character creator, and find clothing pieces to evolve your look throughout the journey.</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3646020/extras/c58d3b07e72bb3439e23dc49f794be32.poster.avif?t=1782390627\" width=540 height=360 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3646020/extras/c58d3b07e72bb3439e23dc49f794be32.webm?t=1782390627\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3646020/extras/c58d3b07e72bb3439e23dc49f794be32.mp4?t=1782390627\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" ></p></li><li><p class=\"bb_paragraph\" ><strong>Open-ended musical sandbox</strong>: Sequence up to 6 musicians simultaneously to create your own masterful compositions, with animations synced to your every note.</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3646020/extras/69701794c413a0509c2a903d8c0e8f2c.poster.avif?t=1782390627\" width=540 height=360 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3646020/extras/69701794c413a0509c2a903d8c0e8f2c.webm?t=1782390627\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3646020/extras/69701794c413a0509c2a903d8c0e8f2c.mp4?t=1782390627\" type=\"video/mp4\"></video></span></p></li></ul>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3646020/54ed4cae5da81e1ab137e3bdc70ae80e60c1fcd9/header.jpg?t=1782390627",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3646020/89800d40fb745cbfd3c96e0daeaa2cddf8ee729b/ss_89800d40fb745cbfd3c96e0daeaa2cddf8ee729b.1920x1080.jpg?t=1782390627",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3646020/17a0b7b3540efc30ff415b9ebb442bb35be793d0/ss_17a0b7b3540efc30ff415b9ebb442bb35be793d0.1920x1080.jpg?t=1782390627",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3646020/9561c58f1bb4bdd4d334488f4f3045a807ca9cda/ss_9561c58f1bb4bdd4d334488f4f3045a807ca9cda.1920x1080.jpg?t=1782390627",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3646020/f27f3aad722872150b1f7e7718ebe9a0ca687d76/ss_f27f3aad722872150b1f7e7718ebe9a0ca687d76.1920x1080.jpg?t=1782390627",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3646020/161e60c5a4b45b0dc6206bd26111589dbdc74967/ss_161e60c5a4b45b0dc6206bd26111589dbdc74967.1920x1080.jpg?t=1782390627",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3646020/35b51e09bc0276250185cfd6e310ddd56aecf7f4/ss_35b51e09bc0276250185cfd6e310ddd56aecf7f4.1920x1080.jpg?t=1782390627",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3646020/581bd03d83dda85f82884dfe5e9bea668de1c22d/ss_581bd03d83dda85f82884dfe5e9bea668de1c22d.1920x1080.jpg?t=1782390627",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3646020/0325f2d0b6835ec550152a63312d3b2c1c91180a/ss_0325f2d0b6835ec550152a63312d3b2c1c91180a.1920x1080.jpg?t=1782390627"
+    ],
+    "trailers": [
+      {
+        "name": "Ultimate Drummer Launch Trailer",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/3646020/878929735/97ad36eddb783f5bcbfa38d5b3fb07ae6338cd10/1774813798/dash_h264.mpd?t=1774814317",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257311085/aaec0344deac74d8d0169cefeb76483a63512bc4/movie_600x337.jpg?t=1774814317"
+      },
+      {
+        "name": "Ultimate Drummer Trailer",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/3646020/193842340/aca2cd264ffdf6fffd67a6b177cf9770aaa3cd39/1756416676/dash_h264.mpd?t=1758297069",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257190403/83b98a5c4a10eb86d4e98b8bfff8fc5f053c445d/movie_600x337.jpg?t=1758297069"
+      }
+    ]
+  },
+  "genres": [
+    "Action",
+    "Adventure",
+    "RPG"
+  ],
+  "tags": {},
+  "runtime": {
+    "steamspy": null,
+    "reviewer_playtime_proxy": null
+  }
+}

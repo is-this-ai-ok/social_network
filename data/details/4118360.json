@@ -1,0 +1,60 @@
+{
+  "steam_id": 4118360,
+  "title": "100 Kingdom Cats",
+  "release_date": "Nov 13, 2026",
+  "developers": [
+    "100 Cozy Games",
+    "Cats"
+  ],
+  "publishers": [
+    "100 Cozy Games",
+    "Cats"
+  ],
+  "contact": {
+    "support_email": "100cozygames@gmail.com",
+    "support_url": null,
+    "website": null
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 199,
+    "final_price_usd_cents": 179,
+    "discount_percent": 10,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "🐾 Join the cutest adventure in themed locations full of cats! 😻 Explore the charming hand-drawn artwork of special places and try to find 100 adorable cats hidden throughout the game. 🐈🕵️‍♂️ Can you find them all? 🕵️‍♂️🐈",
+    "about": "<table><tr><th><h2 class=\"bb_tag\" >🐾 WELCOME TO ANOTHER ONE OF 100 CATS SERIES GAME 🐈</h2>Join the cutest adventure in the world full of cats! Explore the charming hand-drawn artwork of special themed locations as you embark on a quest to find 100 adorable cats hidden throughout the game.<br>Test your attention and observation skills in this cozy and delightful hidden object game. <br>Each cat is more charming than the last, and every discovery brings a smile to your face.<h2 class=\"bb_tag\" >🐈🕵️‍♂️ Can you find them all? 🕵️‍♂️🐈</h2><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4118360/extras/600x200.png?t=1794582648\" /></span><h2 class=\"bb_tag\" >Key Features</h2></th></tr></table><ul class=\"bb_ul\"><li>🎮 1 Level<br></li><li>🐈 100 Hidden Cats<br></li><li>🎵 Awesome Soundtrack<br></li><li>🎨 High Quality Resolution Artworks<br></li><li>🌗 Brightness Settings<br></li><li>💾 Progress Saves<br></li><li>🔍 Zoom<br></li><li>😺 Real Meow Sounds!<br></li><li>💥 Combo Counter!<br></li><li>💡 Tips<br></li><li>🌐 No Text</li></ul>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4118360/263d5e443be9610c16e484b7a3143cf503b2b213/header.jpg?t=1794582648",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4118360/d90519e4e59f7365ebc61265ec486e0b900b0c85/ss_d90519e4e59f7365ebc61265ec486e0b900b0c85.1920x1080.jpg?t=1794582648",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4118360/6d4456390f6ca0a5ec9321487080948eeda22376/ss_6d4456390f6ca0a5ec9321487080948eeda22376.1920x1080.jpg?t=1794582648",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4118360/a2c97accb9b3be7bcc4b50e837ff1e315b8d17bd/ss_a2c97accb9b3be7bcc4b50e837ff1e315b8d17bd.1920x1080.jpg?t=1794582648",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4118360/0a807286ac3e02b726a536adcbcfff0fe84585d9/ss_0a807286ac3e02b726a536adcbcfff0fe84585d9.1920x1080.jpg?t=1794582648",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4118360/cad61207d63fabc3b2762e1f546d6de3dbe31165/ss_cad61207d63fabc3b2762e1f546d6de3dbe31165.1920x1080.jpg?t=1794582648",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4118360/bc936a6ce002dd641cf7224c2d5133cf23b5410c/ss_bc936a6ce002dd641cf7224c2d5133cf23b5410c.1920x1080.jpg?t=1794582648",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4118360/b778ecfebe521d81e89788e3a3280f1b6a6223a4/ss_b778ecfebe521d81e89788e3a3280f1b6a6223a4.1920x1080.jpg?t=1794582648",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4118360/5746308c8ec7a52d7b1471027494e1b096164dab/ss_5746308c8ec7a52d7b1471027494e1b096164dab.1920x1080.jpg?t=1794582648",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4118360/539df7e1c005b8f2c91f8dfd85d822f659ad2eaf/ss_539df7e1c005b8f2c91f8dfd85d822f659ad2eaf.1920x1080.jpg?t=1794582648",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4118360/a9838aaaf5f930e65c12c23aa40ba9a9b4e1b903/ss_a9838aaaf5f930e65c12c23aa40ba9a9b4e1b903.1920x1080.jpg?t=1794582648"
+    ],
+    "trailers": [
+      {
+        "name": "Gameplay",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/4118360/6085313/696b7866893325813c692f058ad294cd1c2ebe9a/1766225136/dash_h264.mpd?t=1766292225",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257225012/a0765e3f808badb7a3bcc1da712b25c19fc2ada1/movie_600x337.jpg?t=1766292225"
+      }
+    ]
+  },
+  "genres": [
+    "Casual",
+    "Indie"
+  ],
+  "tags": {},
+  "runtime": {
+    "steamspy": null,
+    "reviewer_playtime_proxy": null
+  }
+}

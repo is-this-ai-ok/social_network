@@ -1,0 +1,71 @@
+{
+  "steam_id": 5229450,
+  "title": "Hammer these nails!",
+  "developers": [
+    "PIPAPOU"
+  ],
+  "publishers": [
+    "Coduck Studio"
+  ],
+  "self_published": false,
+  "contact": {
+    "support_email": "support@coduckstudio.com",
+    "support_url": "https://coduckstudio.com/",
+    "website": "https://linktr.ee/CoduckStudio"
+  },
+  "links": [],
+  "catalog": {
+    "developer: PIPAPOU": [
+      {
+        "steam_id": 5229450,
+        "title": "Hammer these nails!",
+        "release_date": "Nov 4, 2026",
+        "full_price_usd": 3.99,
+        "review_count": 44,
+        "review_score_desc": "Positive"
+      },
+      {
+        "steam_id": 3811840,
+        "title": "Simultree",
+        "release_date": "Apr 15, 2026",
+        "full_price_usd": 6.99,
+        "review_count": 148,
+        "review_score_desc": "Very Positive"
+      },
+      {
+        "steam_id": 2785570,
+        "title": "Arrogue",
+        "release_date": "Jan 27, 2025",
+        "full_price_usd": 11.99,
+        "review_count": 69,
+        "review_score_desc": "Mostly Positive"
+      }
+    ],
+    "publisher: Coduck Studio": [
+      {
+        "steam_id": 5229450,
+        "title": "Hammer these nails!",
+        "release_date": "Nov 4, 2026",
+        "full_price_usd": 3.99,
+        "review_count": 44,
+        "review_score_desc": "Positive"
+      },
+      {
+        "steam_id": 3811840,
+        "title": "Simultree",
+        "release_date": "Apr 15, 2026",
+        "full_price_usd": 6.99,
+        "review_count": 148,
+        "review_score_desc": "Very Positive"
+      },
+      {
+        "steam_id": 2785570,
+        "title": "Arrogue",
+        "release_date": "Jan 27, 2025",
+        "full_price_usd": 11.99,
+        "review_count": 69,
+        "review_score_desc": "Mostly Positive"
+      }
+    ]
+  }
+}

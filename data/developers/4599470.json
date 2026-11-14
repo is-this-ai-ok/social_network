@@ -1,0 +1,77 @@
+{
+  "steam_id": 4599470,
+  "title": "Lost Media Agency",
+  "developers": [
+    "Artur Latkovsky"
+  ],
+  "publishers": [
+    "Artur Latkovsky"
+  ],
+  "self_published": true,
+  "contact": {
+    "support_email": "aarchijslgame@gmail.com",
+    "support_url": null,
+    "website": null
+  },
+  "links": [],
+  "catalog": {
+    "developer: Artur Latkovsky": [
+      {
+        "steam_id": 4599470,
+        "title": "Lost Media Agency",
+        "release_date": "Nov 6, 2026",
+        "full_price_usd": 4.99,
+        "review_count": null,
+        "review_score_desc": null
+      },
+      {
+        "steam_id": 5375400,
+        "title": "Orange Braincell",
+        "release_date": "Oct 29, 2026",
+        "full_price_usd": 0.0,
+        "review_count": 15,
+        "review_score_desc": "Positive"
+      },
+      {
+        "steam_id": 4255490,
+        "title": "Idle Cats Dungeon",
+        "release_date": "Mar 9, 2026",
+        "full_price_usd": 0.0,
+        "review_count": 57,
+        "review_score_desc": "Mixed"
+      },
+      {
+        "steam_id": 4108540,
+        "title": "Demon Stick",
+        "release_date": "Mar 3, 2026",
+        "full_price_usd": 6.99,
+        "review_count": null,
+        "review_score_desc": null
+      },
+      {
+        "steam_id": 4053380,
+        "title": "Sunday School",
+        "release_date": "Oct 20, 2025",
+        "full_price_usd": 0.0,
+        "review_count": 34,
+        "review_score_desc": "Mixed"
+      },
+      {
+        "steam_id": 3690890,
+        "title": "Odd Dorable",
+        "release_date": "Sep 3, 2025",
+        "full_price_usd": 4.99,
+        "review_count": 65,
+        "review_score_desc": "Very Positive"
+      },
+      {
+        "steam_id": 3576980,
+        "title": "encrypted_nightmares",
+        "release_date": "Apr 15, 2025",
+        "full_price_usd": 2.99,
+        "review_count": 29,
+        "review_score_desc": "Mixed"
+      }
+    ]
+  }
+}

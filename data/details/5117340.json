@@ -1,0 +1,58 @@
+{
+  "steam_id": 5117340,
+  "title": "Old Man's Sushi",
+  "release_date": "Nov 4, 2026",
+  "developers": [
+    "Kekik in the Bag"
+  ],
+  "publishers": [
+    "Kekik in the Bag"
+  ],
+  "contact": {
+    "support_email": "kekikinthebag@gmail.com",
+    "support_url": null,
+    "website": null
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 200,
+    "final_price_usd_cents": 180,
+    "discount_percent": 10,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "No free handouts, earn your legacy! Grandpa wants to leave his sushi shop to you, but he doubts you're ready. Catch fresh fish, roll delicious sushi, collect antiques, and clear Grandpa's To-Do List to prove your worth!",
+    "about": "<p class=\"bb_paragraph\" style=\"text-align: center\"><span class=\"bb_img_ctn\"><picture><source srcset=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5117340/extras/3ff00831a3dd9c80b535cd00c707595d.webp?t=1793815191\"><img src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5117340/extras/3ff00831a3dd9c80b535cd00c707595d.poster.avif?t=1793815191\" class=\"bb_img\" width=320 height=180 /></picture></span></p><p class=\"bb_paragraph\" >Set sail in your boat as Barbossa the Fisherman to earn your grandpa’s legacy! Catch fish in a small cove, make sushi, and complete your grandpa’s To-Do List to prove yourself to him!</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5117340/extras/ae2d6dacfa698faa39321e9ebd695e33.poster.avif?t=1793815191\" width=1170 height=498 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5117340/extras/ae2d6dacfa698faa39321e9ebd695e33.webm?t=1793815191\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5117340/extras/ae2d6dacfa698faa39321e9ebd695e33.mp4?t=1793815191\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" ></p><h2 class=\"bb_tag\" ><strong>Catch Fish!</strong></h2><p class=\"bb_paragraph\" >Catch fish with your hook, then decide whether to sell them directly or turn them into sushi to earn money. Upgrade your hook to catch bigger fish and become a more experienced fisherman.</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5117340/extras/673b37a2e9cf9ce08b87a11d4bfec4f6.poster.avif?t=1793815191\" width=1170 height=498 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5117340/extras/673b37a2e9cf9ce08b87a11d4bfec4f6.webm?t=1793815191\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5117340/extras/673b37a2e9cf9ce08b87a11d4bfec4f6.mp4?t=1793815191\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" ></p><h2 class=\"bb_tag\" ><strong>Explore the Cove!</strong></h2><p class=\"bb_paragraph\" >Explore a small cove featuring useful shops, locals looking for a helping hand, and fresh fish. Enjoy the pixel art scenery as you wander around the bay.</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5117340/extras/53a1c19f1ac36a65d1172a62ff33f1dc.poster.avif?t=1793815191\" width=1170 height=498 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5117340/extras/53a1c19f1ac36a65d1172a62ff33f1dc.webm?t=1793815191\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5117340/extras/53a1c19f1ac36a65d1172a62ff33f1dc.mp4?t=1793815191\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" ></p><h2 class=\"bb_tag\" ><strong>Earn the Legacy!</strong></h2><p class=\"bb_paragraph\" >Grandpa gave you a bunch of tasks to complete. Finish them all and show him just how talented of a fisherman you are!</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5117340/extras/07757ed1a13abb431e670bd61bf1ef2b.poster.avif?t=1793815191\" width=1170 height=498 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5117340/extras/07757ed1a13abb431e670bd61bf1ef2b.webm?t=1793815191\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5117340/extras/07757ed1a13abb431e670bd61bf1ef2b.mp4?t=1793815191\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" ></p><h2 class=\"bb_tag\" ><strong>What Old Man's Sushi Offers:</strong></h2><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" >A calm and cozy experience in a pixel art setting.</p></li><li><p class=\"bb_paragraph\" >A short adventure.</p></li><li><p class=\"bb_paragraph\" >Simple, easy-to-learn gameplay.</p></li><li><p class=\"bb_paragraph\" >Catch fish!</p></li><li><p class=\"bb_paragraph\" >Upgrade your gear!</p></li><li><p class=\"bb_paragraph\" >Make sushi!</p></li><li><p class=\"bb_paragraph\" >Find antiques!</p></li></ul><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5117340/extras/c47e62501caf41b859938c5755aacf7f.poster.avif?t=1793815191\" width=1170 height=498 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5117340/extras/c47e62501caf41b859938c5755aacf7f.webm?t=1793815191\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5117340/extras/c47e62501caf41b859938c5755aacf7f.mp4?t=1793815191\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" style=\"text-align: center\"></p>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5117340/42330931ecfb19b7ea92b5467731670c6d0daa96/header.jpg?t=1793815191",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5117340/2f5be78aa6ea3b367aa3534cd90b213af0571d4c/ss_2f5be78aa6ea3b367aa3534cd90b213af0571d4c.1920x1080.jpg?t=1793815191",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5117340/bbdbf72e8f10904476a96955ce23c1aa70c1f545/ss_bbdbf72e8f10904476a96955ce23c1aa70c1f545.1920x1080.jpg?t=1793815191",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5117340/5b2af31c7ec18f6ab08eee94c8363cf272ce2f3d/ss_5b2af31c7ec18f6ab08eee94c8363cf272ce2f3d.1920x1080.jpg?t=1793815191",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5117340/013c3fb6a12780167149318c0641c9e863613e50/ss_013c3fb6a12780167149318c0641c9e863613e50.1920x1080.jpg?t=1793815191",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5117340/2c8dea9b03053ba54cfc01b86bafec37cb73576c/ss_2c8dea9b03053ba54cfc01b86bafec37cb73576c.1920x1080.jpg?t=1793815191",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5117340/df826b9c9186fb0f19d00a3b7d7b09376b075211/ss_df826b9c9186fb0f19d00a3b7d7b09376b075211.1920x1080.jpg?t=1793815191",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5117340/dc939bb3d01ac1f54d67cbf2db80d6161112b6d4/ss_dc939bb3d01ac1f54d67cbf2db80d6161112b6d4.1920x1080.jpg?t=1793815191",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5117340/e94914a22ba001239fc67d8812d8c983cb25b70b/ss_e94914a22ba001239fc67d8812d8c983cb25b70b.1920x1080.jpg?t=1793815191",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5117340/66c51f09c720eab5b5c5c13dfe37f7f216df6ddc/ss_66c51f09c720eab5b5c5c13dfe37f7f216df6ddc.1920x1080.jpg?t=1793815191",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5117340/b04289911c6ffd48ee3cc718a916d60ebf4fcaa1/ss_b04289911c6ffd48ee3cc718a916d60ebf4fcaa1.1920x1080.jpg?t=1793815191"
+    ],
+    "trailers": [
+      {
+        "name": "Old Man's Sushi Trailer",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/5117340/265079554/aae330ae66943ead3717e0ca2137d0f3a65b54cb/1790284205/dash_h264.mpd?t=1791284368",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257434297/0a8dc2ad8f9398de23b4289ffb32c4664e7cde3e/movie_600x337.jpg?t=1791284368"
+      }
+    ]
+  },
+  "genres": [
+    "Casual",
+    "Indie"
+  ],
+  "tags": {},
+  "runtime": {
+    "steamspy": null,
+    "reviewer_playtime_proxy": null
+  }
+}

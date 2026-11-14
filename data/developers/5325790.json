@@ -1,0 +1,29 @@
+{
+  "steam_id": 5325790,
+  "title": "Don't Blow UP!",
+  "developers": [
+    "Banned Games"
+  ],
+  "publishers": [
+    "Banned Games"
+  ],
+  "self_published": true,
+  "contact": {
+    "support_email": "bannedgamesinfo@gmail.com",
+    "support_url": null,
+    "website": null
+  },
+  "links": [],
+  "catalog": {
+    "developer: Banned Games": [
+      {
+        "steam_id": 5325790,
+        "title": "Don't Blow UP!",
+        "release_date": "Nov 13, 2026",
+        "full_price_usd": 2.99,
+        "review_count": null,
+        "review_score_desc": null
+      }
+    ]
+  }
+}

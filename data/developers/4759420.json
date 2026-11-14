@@ -1,0 +1,37 @@
+{
+  "steam_id": 4759420,
+  "title": "Brick Mayhem",
+  "developers": [
+    "Tetrapunk Design"
+  ],
+  "publishers": [
+    "Tetrapunk Design"
+  ],
+  "self_published": true,
+  "contact": {
+    "support_email": "tetrapunk.design@gmail.com",
+    "support_url": "tetrapunk.design@gmail.com",
+    "website": null
+  },
+  "links": [],
+  "catalog": {
+    "developer: Tetrapunk Design": [
+      {
+        "steam_id": 4759420,
+        "title": "Brick Mayhem",
+        "release_date": "Nov 13, 2026",
+        "full_price_usd": 2.99,
+        "review_count": null,
+        "review_score_desc": null
+      },
+      {
+        "steam_id": 3005260,
+        "title": "Squares of Hell",
+        "release_date": "Apr 1, 2026",
+        "full_price_usd": 14.99,
+        "review_count": null,
+        "review_score_desc": null
+      }
+    ]
+  }
+}

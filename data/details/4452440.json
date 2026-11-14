@@ -1,0 +1,55 @@
+{
+  "steam_id": 4452440,
+  "title": "Angler's Lake",
+  "release_date": "Nov 12, 2026",
+  "developers": [
+    "Great Oak Games"
+  ],
+  "publishers": [
+    "Loopr Partners"
+  ],
+  "contact": {
+    "support_email": "contact@greatoak.gg",
+    "support_url": "https://greatoak.gg/",
+    "website": "https://greatoak.gg/our-games/"
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 499,
+    "final_price_usd_cents": 399,
+    "discount_percent": 20,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "Cast a line and unwind in this cozy fishing game. Catch common, rare, and epic fish, upgrade your gear, and enjoy short, relaxing sessions across a beautiful lake.",
+    "about": "<p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4452440/extras/ac259da9f7c0b65ebbf11757a0b91260.poster.avif?t=1794497996\" width=1026 height=484 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4452440/extras/ac259da9f7c0b65ebbf11757a0b91260.webm?t=1794497996\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4452440/extras/ac259da9f7c0b65ebbf11757a0b91260.mp4?t=1794497996\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" >Angler's Lake is a casual, cozy fishing game. Relax as you catch common, rare and epic fish through the stunning views of the lake. The game features short game sessions that reward you with in-game tokens you can use to upgrade your gear and participate in fun, low-stakes seasonal events and competitions.</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4452440/extras/a851e36665939f110ed9d7c147b13281.poster.avif?t=1794497996\" width=1170 height=440 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4452440/extras/a851e36665939f110ed9d7c147b13281.webm?t=1794497996\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4452440/extras/a851e36665939f110ed9d7c147b13281.mp4?t=1794497996\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><strong>FEATURES</strong></p><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" >Easy mechanics that are fun to master. Start fishing right away! The more you do, the more you will be able to hone your skills and master the art of the hook.</p></li><li><p class=\"bb_paragraph\" >Upgradeable gear.</p></li><li><p class=\"bb_paragraph\" >Fishing sessions that respect your time. Short and stress free.</p></li><li><p class=\"bb_paragraph\" >Calm atmosphere accompanied by stunning visuals. Relax through the lake and take in its beautiful greenery and clean water.</p></li><li><p class=\"bb_paragraph\" >Online rankings, tournaments and seasonal events. Join in by playing the game! The top 5 players of each event ranking get unique in-game trophies.</p></li><li><p class=\"bb_paragraph\" >Lots of fish!</p></li></ul><p class=\"bb_paragraph\" > <br>See you at Angler's Lake!</p>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4452440/67d3ddf179dc8b59b1bf3776788e4922bfaf6bb1/header.jpg?t=1794497996",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4452440/039ccff73e997323019c4337bdf73c00ae75b498/ss_039ccff73e997323019c4337bdf73c00ae75b498.1920x1080.jpg?t=1794497996",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4452440/7b9df96a4fbe264922edbe50a3833c10ca4085c2/ss_7b9df96a4fbe264922edbe50a3833c10ca4085c2.1920x1080.jpg?t=1794497996",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4452440/b80795351ae72f1fd61693280915bda640b6ddb9/ss_b80795351ae72f1fd61693280915bda640b6ddb9.1920x1080.jpg?t=1794497996",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4452440/cac08b97648c0aaa099e1a15627edce19937cb38/ss_cac08b97648c0aaa099e1a15627edce19937cb38.1920x1080.jpg?t=1794497996",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4452440/32f0a9697e59f99a97c65bf838c54769451e4200/ss_32f0a9697e59f99a97c65bf838c54769451e4200.1920x1080.jpg?t=1794497996",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4452440/c7bed76f8b41efc03f935bc45c687b01910a8ac3/ss_c7bed76f8b41efc03f935bc45c687b01910a8ac3.1920x1080.jpg?t=1794497996"
+    ],
+    "trailers": [
+      {
+        "name": "Release Day Trailer",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/4452440/1802426256/c0bf5d32403071e2d2f1befa9933838c2953b73e/1794342591/dash_h264.mpd?t=1794343198",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257500946/e835863e99e5a26b6d41359e5401153a5b32215f/movie_600x337.jpg?t=1794343198"
+      }
+    ]
+  },
+  "genres": [
+    "Casual",
+    "Indie",
+    "Sports"
+  ],
+  "tags": {},
+  "runtime": {
+    "steamspy": null,
+    "reviewer_playtime_proxy": null
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "steam_id": 5208780,
+  "title": "Find The Box",
+  "developers": [
+    "Taco Games"
+  ],
+  "publishers": [
+    "Taco Games"
+  ],
+  "self_published": true,
+  "contact": {
+    "support_email": "tacoinccontact@gmail.com",
+    "support_url": "https://www.tacoinc.info/",
+    "website": null
+  },
+  "links": [],
+  "catalog": {
+    "developer: Taco Games": [
+      {
+        "steam_id": 5208780,
+        "title": "Find The Box",
+        "release_date": "Nov 4, 2026",
+        "full_price_usd": 2.99,
+        "review_count": null,
+        "review_score_desc": null
+      }
+    ]
+  }
+}

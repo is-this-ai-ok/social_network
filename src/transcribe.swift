@@ -2,7 +2,7 @@
 //
 // Usage: swift src/transcribe.swift <audio file>
 // Prints one word per line: "<start> <duration> <word>", in seconds on the file's own timeline.
-// For recordings with no embedded Voice Memos transcript (e.g. an edited .wav); see the format1 skill.
+// For recordings with no embedded Voice Memos transcript (e.g. an edited .wav); see the games-under-five skill (which uses whisper-cli for word times instead).
 // If the SDK is newer than the Swift compiler, point SDKROOT at an older SDK, e.g.
 //   SDKROOT=/Library/Developer/CommandLineTools/SDKs/MacOSX26.5.sdk swift src/transcribe.swift <file>
 import AVFoundation

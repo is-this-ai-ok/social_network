@@ -1,0 +1,47 @@
+{
+  "steam_id": 5455960,
+  "title": "Round and Round Inc.",
+  "developers": [
+    "Murbong"
+  ],
+  "publishers": [
+    "GoldWorks"
+  ],
+  "self_published": false,
+  "contact": {
+    "support_email": "wc100620@goldworks.net",
+    "support_url": "https://goldworks.net",
+    "website": null
+  },
+  "links": [],
+  "catalog": {
+    "developer: Murbong": [
+      {
+        "steam_id": 5455960,
+        "title": "Round and Round Inc.",
+        "release_date": "Nov 12, 2026",
+        "full_price_usd": 4.99,
+        "review_count": 20,
+        "review_score_desc": "Mixed"
+      }
+    ],
+    "publisher: GoldWorks": [
+      {
+        "steam_id": 5455960,
+        "title": "Round and Round Inc.",
+        "release_date": "Nov 12, 2026",
+        "full_price_usd": 4.99,
+        "review_count": 20,
+        "review_score_desc": "Mixed"
+      },
+      {
+        "steam_id": 3070310,
+        "title": "Tiny Fishing Club",
+        "release_date": "Oct 26, 2026",
+        "full_price_usd": 3.99,
+        "review_count": 21,
+        "review_score_desc": "Positive"
+      }
+    ]
+  }
+}

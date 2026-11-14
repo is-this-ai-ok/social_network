@@ -1,0 +1,1257 @@
+{
+  "steam_id": 4118360,
+  "title": "100 Kingdom Cats",
+  "developers": [
+    "100 Cozy Games",
+    "Cats"
+  ],
+  "publishers": [
+    "100 Cozy Games",
+    "Cats"
+  ],
+  "self_published": true,
+  "contact": {
+    "support_email": "100cozygames@gmail.com",
+    "support_url": null,
+    "website": null
+  },
+  "links": [],
+  "catalog": {
+    "developer: 100 Cozy Games": [
+      {
+        "steam_id": 4118360,
+        "title": "100 Kingdom Cats",
+        "release_date": "Nov 13, 2026",
+        "full_price_usd": 1.99,
+        "review_count": null,
+        "review_score_desc": null
+      },
+      {
+        "steam_id": 4118430,
+        "title": "100 Cafe Cats",
+        "release_date": "Nov 5, 2026",
+        "full_price_usd": 1.99,
+        "review_count": null,
+        "review_score_desc": null
+      },
+      {
+        "steam_id": 4118400,
+        "title": "100 Casino Cats",
+        "release_date": "Oct 30, 2026",
+        "full_price_usd": 1.99,
+        "review_count": null,
+        "review_score_desc": null
+      },
+      {
+        "steam_id": 4118330,
+        "title": "100 Moon Base Cats",
+        "release_date": "Oct 16, 2026",
+        "full_price_usd": 1.99,
+        "review_count": null,
+        "review_score_desc": null
+      },
+      {
+        "steam_id": 5221540,
+        "title": "Emojix",
+        "release_date": "Oct 1, 2026",
+        "full_price_usd": 4.99,
+        "review_count": 15,
+        "review_score_desc": "Positive"
+      },
+      {
+        "steam_id": 4118440,
+        "title": "100 Artroom Cats",
+        "release_date": "Sep 25, 2026",
+        "full_price_usd": 1.99,
+        "review_count": null,
+        "review_score_desc": null
+      },
+      {
+        "steam_id": 4118420,
+        "title": "100 Goldmine Cats",
+        "release_date": "Sep 18, 2026",
+        "full_price_usd": 1.99,
+        "review_count": null,
+        "review_score_desc": null
+      },
+      {
+        "steam_id": 4118370,
+        "title": "100 Tavern Cats",
+        "release_date": "Sep 11, 2026",
+        "full_price_usd": 1.99,
+        "review_count": 11,
+        "review_score_desc": "Mostly Positive"
+      },
+      {
+        "steam_id": 4516160,
+        "title": "100 Panda Cats",
+        "release_date": "Sep 4, 2026",
+        "full_price_usd": 1.99,
+        "review_count": null,
+        "review_score_desc": null
+      },
+      {
+        "steam_id": 4383050,
+        "title": "100 Mushroom Cats",
+        "release_date": "Aug 28, 2026",
+        "full_price_usd": 1.99,
+        "review_count": null,
+        "review_score_desc": null
+      },
+      {
+        "steam_id": 4310720,
+        "title": "100 Goblin Cats",
+        "release_date": "Aug 19, 2026",
+        "full_price_usd": 1.99,
+        "review_count": 11,
+        "review_score_desc": "Positive"
+      },
+      {
+        "steam_id": 4326430,
+        "title": "100 Mystic Cats",
+        "release_date": "Aug 9, 2026",
+        "full_price_usd": 1.99,
+        "review_count": 10,
+        "review_score_desc": "Positive"
+      },
+      {
+        "steam_id": 4310670,
+        "title": "100 Toy Cats",
+        "release_date": "Aug 6, 2026",
+        "full_price_usd": 1.99,
+        "review_count": null,
+        "review_score_desc": null
+      },
+      {
+        "steam_id": 4383070,
+        "title": "100 Undersea Cats",
+        "release_date": "Aug 1, 2026",
+        "full_price_usd": 1.99,
+        "review_count": null,
+        "review_score_desc": null
+      },
+      {
+        "steam_id": 4383080,
+        "title": "100 Dragon Cats",
+        "release_date": "Jul 25, 2026",
+        "full_price_usd": 1.99,
+        "review_count": null,
+        "review_score_desc": null
+      },
+      {
+        "steam_id": 4516150,
+        "title": "100 Swamp Cats",
+        "release_date": "Jul 19, 2026",
+        "full_price_usd": 1.99,
+        "review_count": null,
+        "review_score_desc": null
+      },
+      {
+        "steam_id": 4324600,
+        "title": "100 Pet Cats",
+        "release_date": "Jul 10, 2026",
+        "full_price_usd": 1.99,
+        "review_count": 10,
+        "review_score_desc": "Positive"
+      },
+      {
+        "steam_id": 4310730,
+        "title": "100 Summer Cats",
+        "release_date": "Jul 3, 2026",
+        "full_price_usd": 1.99,
+        "review_count": null,
+        "review_score_desc": null
+      },
+      {
+        "steam_id": 4324610,
+        "title": "100 Madagascar Cats",
+        "release_date": "Jun 19, 2026",
+        "full_price_usd": 1.99,
+        "review_count": 16,
+        "review_score_desc": "Positive"
+      },
+      {
+        "steam_id": 4014340,
+        "title": "100 Railway Cats",
+        "release_date": "Jun 12, 2026",
+        "full_price_usd": 1.99,
+        "review_count": 16,
+        "review_score_desc": "Positive"
+      },
+      {
+        "steam_id": 4516180,
+        "title": "100 Sherwood Cats",
+        "release_date": "Jun 8, 2026",
+        "full_price_usd": 1.99,
+        "review_count": 14,
+        "review_score_desc": "Positive"
+      },
+      {
+        "steam_id": 4310660,
+        "title": "100 Music Cats",
+        "release_date": "May 30, 2026",
+        "full_price_usd": 1.99,
+        "review_count": 18,
+        "review_score_desc": "Positive"
+      },
+      {
+        "steam_id": 4324630,
+        "title": "100 Nature Cats",
+        "release_date": "May 27, 2026",
+        "full_price_usd": 1.99,
+        "review_count": 10,
+        "review_score_desc": "Positive"
+      },
+      {
+        "steam_id": 4324620,
+        "title": "100 Factory Cats",
+        "release_date": "May 17, 2026",
+        "full_price_usd": 1.99,
+        "review_count": 13,
+        "review_score_desc": "Positive"
+      },
+      {
+        "steam_id": 4383060,
+        "title": "100 Marshmallow Cats",
+        "release_date": "May 10, 2026",
+        "full_price_usd": 1.99,
+        "review_count": 16,
+        "review_score_desc": "Positive"
+      },
+      {
+        "steam_id": 4383040,
+        "title": "100 Archeology Cats",
+        "release_date": "May 7, 2026",
+        "full_price_usd": 1.99,
+        "review_count": 20,
+        "review_score_desc": "Positive"
+      },
+      {
+        "steam_id": 4310700,
+        "title": "100 Tiki Cats",
+        "release_date": "Apr 27, 2026",
+        "full_price_usd": 1.99,
+        "review_count": 16,
+        "review_score_desc": "Positive"
+      },
+      {
+        "steam_id": 4324590,
+        "title": "100 School Cats",
+        "release_date": "Apr 22, 2026",
+        "full_price_usd": 1.99,
+        "review_count": 17,
+        "review_score_desc": "Positive"
+      },
+      {
+        "steam_id": 4118340,
+        "title": "100 Olympic Cats",
+        "release_date": "Apr 14, 2026",
+        "full_price_usd": 1.99,
+        "review_count": 16,
+        "review_score_desc": "Positive"
+      },
+      {
+        "steam_id": 4310710,
+        "title": "100 Snack Cats",
+        "release_date": "Apr 10, 2026",
+        "full_price_usd": 1.99,
+        "review_count": 16,
+        "review_score_desc": "Positive"
+      },
+      {
+        "steam_id": 3789630,
+        "title": "100 Hong Kong Cats",
+        "release_date": "Apr 6, 2026",
+        "full_price_usd": 1.99,
+        "review_count": 20,
+        "review_score_desc": "Positive"
+      },
+      {
+        "steam_id": 4118410,
+        "title": "100 StarPaws Cats",
+        "release_date": "Apr 1, 2026",
+        "full_price_usd": 1.99,
+        "review_count": 23,
+        "review_score_desc": "Positive"
+      },
+      {
+        "steam_id": 4014290,
+        "title": "100 Blacksmith Cats",
+        "release_date": "Mar 16, 2026",
+        "full_price_usd": 1.99,
+        "review_count": 21,
+        "review_score_desc": "Positive"
+      },
+      {
+        "steam_id": 4014280,
+        "title": "100 Underworld Cats",
+        "release_date": "Mar 9, 2026",
+        "full_price_usd": 1.99,
+        "review_count": 22,
+        "review_score_desc": "Positive"
+      },
+      {
+        "steam_id": 3789660,
+        "title": "100 Candy Cats",
+        "release_date": "Mar 2, 2026",
+        "full_price_usd": 1.99,
+        "review_count": 26,
+        "review_score_desc": "Positive"
+      },
+      {
+        "steam_id": 3789640,
+        "title": "100 Demon Cats",
+        "release_date": "Feb 9, 2026",
+        "full_price_usd": 1.99,
+        "review_count": 26,
+        "review_score_desc": "Positive"
+      },
+      {
+        "steam_id": 3789680,
+        "title": "100 Camp Cats",
+        "release_date": "Feb 2, 2026",
+        "full_price_usd": 1.99,
+        "review_count": 23,
+        "review_score_desc": "Positive"
+      },
+      {
+        "steam_id": 3789650,
+        "title": "100 Vampire Cats",
+        "release_date": "Jan 25, 2026",
+        "full_price_usd": 1.99,
+        "review_count": 31,
+        "review_score_desc": "Positive"
+      },
+      {
+        "steam_id": 3495000,
+        "title": "100 Los Angeles Cats",
+        "release_date": "Jan 5, 2026",
+        "full_price_usd": 1.99,
+        "review_count": 35,
+        "review_score_desc": "Mostly Positive"
+      },
+      {
+        "steam_id": 3789580,
+        "title": "100 Ruin Cats",
+        "release_date": "Dec 22, 2025",
+        "full_price_usd": 1.99,
+        "review_count": 31,
+        "review_score_desc": "Positive"
+      },
+      {
+        "steam_id": 4212340,
+        "title": "100 Radioactive Cats",
+        "release_date": "Dec 14, 2025",
+        "full_price_usd": 0.0,
+        "review_count": 453,
+        "review_score_desc": "Very Positive"
+      },
+      {
+        "steam_id": 3789670,
+        "title": "100 Witch Cats",
+        "release_date": "Oct 30, 2025",
+        "full_price_usd": 1.99,
+        "review_count": 37,
+        "review_score_desc": "Positive"
+      },
+      {
+        "steam_id": 3141090,
+        "title": "100 Thailand Cats",
+        "release_date": "Oct 26, 2025",
+        "full_price_usd": 1.99,
+        "review_count": 31,
+        "review_score_desc": "Positive"
+      },
+      {
+        "steam_id": 3495040,
+        "title": "100 Dubai Cats",
+        "release_date": "Oct 19, 2025",
+        "full_price_usd": 1.99,
+        "review_count": 33,
+        "review_score_desc": "Positive"
+      },
+      {
+        "steam_id": 3495030,
+        "title": "100 Cyprus Cats",
+        "release_date": "Oct 12, 2025",
+        "full_price_usd": 1.99,
+        "review_count": 37,
+        "review_score_desc": "Positive"
+      },
+      {
+        "steam_id": 3141070,
+        "title": "100 Indonesia Cats",
+        "release_date": "Oct 5, 2025",
+        "full_price_usd": 1.99,
+        "review_count": 34,
+        "review_score_desc": "Positive"
+      },
+      {
+        "steam_id": 3495020,
+        "title": "100 Africa Cats",
+        "release_date": "Oct 1, 2025",
+        "full_price_usd": 1.99,
+        "review_count": 33,
+        "review_score_desc": "Positive"
+      },
+      {
+        "steam_id": 3466460,
+        "title": "100 Singapore Cats",
+        "release_date": "Sep 28, 2025",
+        "full_price_usd": 1.99,
+        "review_count": 32,
+        "review_score_desc": "Positive"
+      },
+      {
+        "steam_id": 3445520,
+        "title": "100 Sri Lanka Cats",
+        "release_date": "Sep 14, 2025",
+        "full_price_usd": 1.99,
+        "review_count": 33,
+        "review_score_desc": "Positive"
+      },
+      {
+        "steam_id": 3466420,
+        "title": "100 Miami Cats",
+        "release_date": "Aug 31, 2025",
+        "full_price_usd": 1.99,
+        "review_count": 42,
+        "review_score_desc": "Mostly Positive"
+      },
+      {
+        "steam_id": 3466450,
+        "title": "100 India Cats",
+        "release_date": "Aug 24, 2025",
+        "full_price_usd": 1.99,
+        "review_count": 31,
+        "review_score_desc": "Positive"
+      },
+      {
+        "steam_id": 3141140,
+        "title": "100 Sea Cats",
+        "release_date": "Aug 17, 2025",
+        "full_price_usd": 1.99,
+        "review_count": 46,
+        "review_score_desc": "Positive"
+      },
+      {
+        "steam_id": 3466440,
+        "title": "100 Greece Cats",
+        "release_date": "Aug 10, 2025",
+        "full_price_usd": 1.99,
+        "review_count": 49,
+        "review_score_desc": "Positive"
+      },
+      {
+        "steam_id": 3466430,
+        "title": "100 Berlin Cats",
+        "release_date": "Jul 29, 2025",
+        "full_price_usd": 1.99,
+        "review_count": 58,
+        "review_score_desc": "Very Positive"
+      },
+      {
+        "steam_id": 3495050,
+        "title": "100 Zombie Cats",
+        "release_date": "Jul 24, 2025",
+        "full_price_usd": 1.99,
+        "review_count": 46,
+        "review_score_desc": "Positive"
+      },
+      {
+        "steam_id": 3141120,
+        "title": "100 China Cats",
+        "release_date": "Jul 13, 2025",
+        "full_price_usd": 1.99,
+        "review_count": 51,
+        "review_score_desc": "Very Positive"
+      },
+      {
+        "steam_id": 3141130,
+        "title": "100 Italy Cats",
+        "release_date": "Jun 22, 2025",
+        "full_price_usd": 1.99,
+        "review_count": 58,
+        "review_score_desc": "Very Positive"
+      },
+      {
+        "steam_id": 3141080,
+        "title": "100 Fantasy Cats",
+        "release_date": "Jun 8, 2025",
+        "full_price_usd": 1.99,
+        "review_count": 96,
+        "review_score_desc": "Very Positive"
+      },
+      {
+        "steam_id": 2954460,
+        "title": "100 Crime Cats",
+        "release_date": "Jun 1, 2025",
+        "full_price_usd": 1.99,
+        "review_count": 111,
+        "review_score_desc": "Very Positive"
+      },
+      {
+        "steam_id": 2954560,
+        "title": "100 Forest Cats",
+        "release_date": "May 18, 2025",
+        "full_price_usd": 1.99,
+        "review_count": 101,
+        "review_score_desc": "Very Positive"
+      },
+      {
+        "steam_id": 3051050,
+        "title": "100 Aztec Cats",
+        "release_date": "May 4, 2025",
+        "full_price_usd": 1.99,
+        "review_count": 114,
+        "review_score_desc": "Very Positive"
+      },
+      {
+        "steam_id": 3017380,
+        "title": "100 Egypt Cats",
+        "release_date": "Apr 17, 2025",
+        "full_price_usd": 1.99,
+        "review_count": 129,
+        "review_score_desc": "Very Positive"
+      },
+      {
+        "steam_id": 2827560,
+        "title": "100 Romantic Cats",
+        "release_date": "Feb 13, 2025",
+        "full_price_usd": 0.0,
+        "review_count": 1208,
+        "review_score_desc": "Overwhelmingly Positive"
+      },
+      {
+        "steam_id": 2932930,
+        "title": "100 Korea Cats",
+        "release_date": "Dec 15, 2024",
+        "full_price_usd": 0.0,
+        "review_count": 1182,
+        "review_score_desc": "Overwhelmingly Positive"
+      },
+      {
+        "steam_id": 3340750,
+        "title": "100 New Year Cats",
+        "release_date": "Dec 5, 2024",
+        "full_price_usd": 0.0,
+        "review_count": 1121,
+        "review_score_desc": "Overwhelmingly Positive"
+      },
+      {
+        "steam_id": 3037060,
+        "title": "100 Waiting Cats",
+        "release_date": "Oct 6, 2024",
+        "full_price_usd": 0.0,
+        "review_count": 861,
+        "review_score_desc": "Overwhelmingly Positive"
+      },
+      {
+        "steam_id": 2854290,
+        "title": "100 Space Cats",
+        "release_date": "Jun 16, 2024",
+        "full_price_usd": 0.0,
+        "review_count": 1341,
+        "review_score_desc": "Mostly Positive"
+      },
+      {
+        "steam_id": 2845270,
+        "title": "100 Aliens Cats",
+        "release_date": "Jun 9, 2024",
+        "full_price_usd": 0.0,
+        "review_count": 866,
+        "review_score_desc": "Very Positive"
+      },
+      {
+        "steam_id": 2977660,
+        "title": "Cats",
+        "release_date": "May 21, 2024",
+        "full_price_usd": 0.0,
+        "review_count": 1345,
+        "review_score_desc": "Mostly Positive"
+      },
+      {
+        "steam_id": 2845250,
+        "title": "100 Istanbul Cats",
+        "release_date": "May 17, 2024",
+        "full_price_usd": 0.0,
+        "review_count": 800,
+        "review_score_desc": "Very Positive"
+      },
+      {
+        "steam_id": 2881230,
+        "title": "100 Funny Cats",
+        "release_date": "Apr 1, 2024",
+        "full_price_usd": 0.0,
+        "review_count": 1739,
+        "review_score_desc": "Overwhelmingly Positive"
+      },
+      {
+        "steam_id": 2845260,
+        "title": "100 March Cats",
+        "release_date": "Mar 6, 2024",
+        "full_price_usd": 0.0,
+        "review_count": 1722,
+        "review_score_desc": "Overwhelmingly Positive"
+      },
+      {
+        "steam_id": 2803000,
+        "title": "100 Dino Cats",
+        "release_date": "Feb 26, 2024",
+        "full_price_usd": 0.0,
+        "review_count": 829,
+        "review_score_desc": "Overwhelmingly Positive"
+      },
+      {
+        "steam_id": 2803010,
+        "title": "100 Robo Cats",
+        "release_date": "Feb 26, 2024",
+        "full_price_usd": 0.0,
+        "review_count": 1166,
+        "review_score_desc": "Very Positive"
+      },
+      {
+        "steam_id": 2776810,
+        "title": "100 Ninja Cats",
+        "release_date": "Feb 12, 2024",
+        "full_price_usd": 0.0,
+        "review_count": 981,
+        "review_score_desc": "Overwhelmingly Positive"
+      },
+      {
+        "steam_id": 2667970,
+        "title": "100 Asian Cats",
+        "release_date": "Dec 17, 2023",
+        "full_price_usd": 0.0,
+        "review_count": 3468,
+        "review_score_desc": "Overwhelmingly Positive"
+      }
+    ],
+    "developer: Cats": [
+      {
+        "steam_id": 4118360,
+        "title": "100 Kingdom Cats",
+        "release_date": "Nov 13, 2026",
+        "full_price_usd": 1.99,
+        "review_count": null,
+        "review_score_desc": null
+      },
+      {
+        "steam_id": 4118430,
+        "title": "100 Cafe Cats",
+        "release_date": "Nov 5, 2026",
+        "full_price_usd": 1.99,
+        "review_count": null,
+        "review_score_desc": null
+      },
+      {
+        "steam_id": 4118400,
+        "title": "100 Casino Cats",
+        "release_date": "Oct 30, 2026",
+        "full_price_usd": 1.99,
+        "review_count": null,
+        "review_score_desc": null
+      },
+      {
+        "steam_id": 4118330,
+        "title": "100 Moon Base Cats",
+        "release_date": "Oct 16, 2026",
+        "full_price_usd": 1.99,
+        "review_count": null,
+        "review_score_desc": null
+      },
+      {
+        "steam_id": 5221540,
+        "title": "Emojix",
+        "release_date": "Oct 1, 2026",
+        "full_price_usd": 4.99,
+        "review_count": 15,
+        "review_score_desc": "Positive"
+      },
+      {
+        "steam_id": 4118440,
+        "title": "100 Artroom Cats",
+        "release_date": "Sep 25, 2026",
+        "full_price_usd": 1.99,
+        "review_count": null,
+        "review_score_desc": null
+      },
+      {
+        "steam_id": 4118420,
+        "title": "100 Goldmine Cats",
+        "release_date": "Sep 18, 2026",
+        "full_price_usd": 1.99,
+        "review_count": null,
+        "review_score_desc": null
+      },
+      {
+        "steam_id": 4118370,
+        "title": "100 Tavern Cats",
+        "release_date": "Sep 11, 2026",
+        "full_price_usd": 1.99,
+        "review_count": 11,
+        "review_score_desc": "Mostly Positive"
+      },
+      {
+        "steam_id": 4516160,
+        "title": "100 Panda Cats",
+        "release_date": "Sep 4, 2026",
+        "full_price_usd": 1.99,
+        "review_count": null,
+        "review_score_desc": null
+      },
+      {
+        "steam_id": 4383050,
+        "title": "100 Mushroom Cats",
+        "release_date": "Aug 28, 2026",
+        "full_price_usd": 1.99,
+        "review_count": null,
+        "review_score_desc": null
+      },
+      {
+        "steam_id": 4310720,
+        "title": "100 Goblin Cats",
+        "release_date": "Aug 19, 2026",
+        "full_price_usd": 1.99,
+        "review_count": 11,
+        "review_score_desc": "Positive"
+      },
+      {
+        "steam_id": 4326430,
+        "title": "100 Mystic Cats",
+        "release_date": "Aug 9, 2026",
+        "full_price_usd": 1.99,
+        "review_count": 10,
+        "review_score_desc": "Positive"
+      },
+      {
+        "steam_id": 4310670,
+        "title": "100 Toy Cats",
+        "release_date": "Aug 6, 2026",
+        "full_price_usd": 1.99,
+        "review_count": null,
+        "review_score_desc": null
+      },
+      {
+        "steam_id": 4383070,
+        "title": "100 Undersea Cats",
+        "release_date": "Aug 1, 2026",
+        "full_price_usd": 1.99,
+        "review_count": null,
+        "review_score_desc": null
+      },
+      {
+        "steam_id": 4383080,
+        "title": "100 Dragon Cats",
+        "release_date": "Jul 25, 2026",
+        "full_price_usd": 1.99,
+        "review_count": null,
+        "review_score_desc": null
+      },
+      {
+        "steam_id": 4516150,
+        "title": "100 Swamp Cats",
+        "release_date": "Jul 19, 2026",
+        "full_price_usd": 1.99,
+        "review_count": null,
+        "review_score_desc": null
+      },
+      {
+        "steam_id": 4324600,
+        "title": "100 Pet Cats",
+        "release_date": "Jul 10, 2026",
+        "full_price_usd": 1.99,
+        "review_count": 10,
+        "review_score_desc": "Positive"
+      },
+      {
+        "steam_id": 4310730,
+        "title": "100 Summer Cats",
+        "release_date": "Jul 3, 2026",
+        "full_price_usd": 1.99,
+        "review_count": null,
+        "review_score_desc": null
+      },
+      {
+        "steam_id": 4324610,
+        "title": "100 Madagascar Cats",
+        "release_date": "Jun 19, 2026",
+        "full_price_usd": 1.99,
+        "review_count": 16,
+        "review_score_desc": "Positive"
+      },
+      {
+        "steam_id": 4014340,
+        "title": "100 Railway Cats",
+        "release_date": "Jun 12, 2026",
+        "full_price_usd": 1.99,
+        "review_count": 16,
+        "review_score_desc": "Positive"
+      },
+      {
+        "steam_id": 4516180,
+        "title": "100 Sherwood Cats",
+        "release_date": "Jun 8, 2026",
+        "full_price_usd": 1.99,
+        "review_count": 14,
+        "review_score_desc": "Positive"
+      },
+      {
+        "steam_id": 4310660,
+        "title": "100 Music Cats",
+        "release_date": "May 30, 2026",
+        "full_price_usd": 1.99,
+        "review_count": 18,
+        "review_score_desc": "Positive"
+      },
+      {
+        "steam_id": 4324630,
+        "title": "100 Nature Cats",
+        "release_date": "May 27, 2026",
+        "full_price_usd": 1.99,
+        "review_count": 10,
+        "review_score_desc": "Positive"
+      },
+      {
+        "steam_id": 4324620,
+        "title": "100 Factory Cats",
+        "release_date": "May 17, 2026",
+        "full_price_usd": 1.99,
+        "review_count": 13,
+        "review_score_desc": "Positive"
+      },
+      {
+        "steam_id": 4383060,
+        "title": "100 Marshmallow Cats",
+        "release_date": "May 10, 2026",
+        "full_price_usd": 1.99,
+        "review_count": 16,
+        "review_score_desc": "Positive"
+      },
+      {
+        "steam_id": 4383040,
+        "title": "100 Archeology Cats",
+        "release_date": "May 7, 2026",
+        "full_price_usd": 1.99,
+        "review_count": 20,
+        "review_score_desc": "Positive"
+      },
+      {
+        "steam_id": 4310700,
+        "title": "100 Tiki Cats",
+        "release_date": "Apr 27, 2026",
+        "full_price_usd": 1.99,
+        "review_count": 16,
+        "review_score_desc": "Positive"
+      },
+      {
+        "steam_id": 4324590,
+        "title": "100 School Cats",
+        "release_date": "Apr 22, 2026",
+        "full_price_usd": 1.99,
+        "review_count": 17,
+        "review_score_desc": "Positive"
+      },
+      {
+        "steam_id": 4118340,
+        "title": "100 Olympic Cats",
+        "release_date": "Apr 14, 2026",
+        "full_price_usd": 1.99,
+        "review_count": 16,
+        "review_score_desc": "Positive"
+      },
+      {
+        "steam_id": 4310710,
+        "title": "100 Snack Cats",
+        "release_date": "Apr 10, 2026",
+        "full_price_usd": 1.99,
+        "review_count": 16,
+        "review_score_desc": "Positive"
+      },
+      {
+        "steam_id": 3789630,
+        "title": "100 Hong Kong Cats",
+        "release_date": "Apr 6, 2026",
+        "full_price_usd": 1.99,
+        "review_count": 20,
+        "review_score_desc": "Positive"
+      },
+      {
+        "steam_id": 4118410,
+        "title": "100 StarPaws Cats",
+        "release_date": "Apr 1, 2026",
+        "full_price_usd": 1.99,
+        "review_count": 23,
+        "review_score_desc": "Positive"
+      },
+      {
+        "steam_id": 4014290,
+        "title": "100 Blacksmith Cats",
+        "release_date": "Mar 16, 2026",
+        "full_price_usd": 1.99,
+        "review_count": 21,
+        "review_score_desc": "Positive"
+      },
+      {
+        "steam_id": 4014280,
+        "title": "100 Underworld Cats",
+        "release_date": "Mar 9, 2026",
+        "full_price_usd": 1.99,
+        "review_count": 22,
+        "review_score_desc": "Positive"
+      },
+      {
+        "steam_id": 3789660,
+        "title": "100 Candy Cats",
+        "release_date": "Mar 2, 2026",
+        "full_price_usd": 1.99,
+        "review_count": 26,
+        "review_score_desc": "Positive"
+      },
+      {
+        "steam_id": 3789640,
+        "title": "100 Demon Cats",
+        "release_date": "Feb 9, 2026",
+        "full_price_usd": 1.99,
+        "review_count": 26,
+        "review_score_desc": "Positive"
+      },
+      {
+        "steam_id": 3789680,
+        "title": "100 Camp Cats",
+        "release_date": "Feb 2, 2026",
+        "full_price_usd": 1.99,
+        "review_count": 23,
+        "review_score_desc": "Positive"
+      },
+      {
+        "steam_id": 3789650,
+        "title": "100 Vampire Cats",
+        "release_date": "Jan 25, 2026",
+        "full_price_usd": 1.99,
+        "review_count": 31,
+        "review_score_desc": "Positive"
+      },
+      {
+        "steam_id": 3495000,
+        "title": "100 Los Angeles Cats",
+        "release_date": "Jan 5, 2026",
+        "full_price_usd": 1.99,
+        "review_count": 35,
+        "review_score_desc": "Mostly Positive"
+      },
+      {
+        "steam_id": 3789580,
+        "title": "100 Ruin Cats",
+        "release_date": "Dec 22, 2025",
+        "full_price_usd": 1.99,
+        "review_count": 31,
+        "review_score_desc": "Positive"
+      },
+      {
+        "steam_id": 4212340,
+        "title": "100 Radioactive Cats",
+        "release_date": "Dec 14, 2025",
+        "full_price_usd": 0.0,
+        "review_count": 453,
+        "review_score_desc": "Very Positive"
+      },
+      {
+        "steam_id": 3789670,
+        "title": "100 Witch Cats",
+        "release_date": "Oct 30, 2025",
+        "full_price_usd": 1.99,
+        "review_count": 37,
+        "review_score_desc": "Positive"
+      },
+      {
+        "steam_id": 3141090,
+        "title": "100 Thailand Cats",
+        "release_date": "Oct 26, 2025",
+        "full_price_usd": 1.99,
+        "review_count": 31,
+        "review_score_desc": "Positive"
+      },
+      {
+        "steam_id": 3495040,
+        "title": "100 Dubai Cats",
+        "release_date": "Oct 19, 2025",
+        "full_price_usd": 1.99,
+        "review_count": 33,
+        "review_score_desc": "Positive"
+      },
+      {
+        "steam_id": 3495030,
+        "title": "100 Cyprus Cats",
+        "release_date": "Oct 12, 2025",
+        "full_price_usd": 1.99,
+        "review_count": 37,
+        "review_score_desc": "Positive"
+      },
+      {
+        "steam_id": 3141070,
+        "title": "100 Indonesia Cats",
+        "release_date": "Oct 5, 2025",
+        "full_price_usd": 1.99,
+        "review_count": 34,
+        "review_score_desc": "Positive"
+      },
+      {
+        "steam_id": 3495020,
+        "title": "100 Africa Cats",
+        "release_date": "Oct 1, 2025",
+        "full_price_usd": 1.99,
+        "review_count": 33,
+        "review_score_desc": "Positive"
+      },
+      {
+        "steam_id": 3466460,
+        "title": "100 Singapore Cats",
+        "release_date": "Sep 28, 2025",
+        "full_price_usd": 1.99,
+        "review_count": 32,
+        "review_score_desc": "Positive"
+      },
+      {
+        "steam_id": 3445520,
+        "title": "100 Sri Lanka Cats",
+        "release_date": "Sep 14, 2025",
+        "full_price_usd": 1.99,
+        "review_count": 33,
+        "review_score_desc": "Positive"
+      },
+      {
+        "steam_id": 3466420,
+        "title": "100 Miami Cats",
+        "release_date": "Aug 31, 2025",
+        "full_price_usd": 1.99,
+        "review_count": 42,
+        "review_score_desc": "Mostly Positive"
+      },
+      {
+        "steam_id": 3466450,
+        "title": "100 India Cats",
+        "release_date": "Aug 24, 2025",
+        "full_price_usd": 1.99,
+        "review_count": 31,
+        "review_score_desc": "Positive"
+      },
+      {
+        "steam_id": 3141140,
+        "title": "100 Sea Cats",
+        "release_date": "Aug 17, 2025",
+        "full_price_usd": 1.99,
+        "review_count": 46,
+        "review_score_desc": "Positive"
+      },
+      {
+        "steam_id": 3466440,
+        "title": "100 Greece Cats",
+        "release_date": "Aug 10, 2025",
+        "full_price_usd": 1.99,
+        "review_count": 49,
+        "review_score_desc": "Positive"
+      },
+      {
+        "steam_id": 3466430,
+        "title": "100 Berlin Cats",
+        "release_date": "Jul 29, 2025",
+        "full_price_usd": 1.99,
+        "review_count": 58,
+        "review_score_desc": "Very Positive"
+      },
+      {
+        "steam_id": 3495050,
+        "title": "100 Zombie Cats",
+        "release_date": "Jul 24, 2025",
+        "full_price_usd": 1.99,
+        "review_count": 46,
+        "review_score_desc": "Positive"
+      },
+      {
+        "steam_id": 3141120,
+        "title": "100 China Cats",
+        "release_date": "Jul 13, 2025",
+        "full_price_usd": 1.99,
+        "review_count": 51,
+        "review_score_desc": "Very Positive"
+      },
+      {
+        "steam_id": 3141130,
+        "title": "100 Italy Cats",
+        "release_date": "Jun 22, 2025",
+        "full_price_usd": 1.99,
+        "review_count": 58,
+        "review_score_desc": "Very Positive"
+      },
+      {
+        "steam_id": 3141080,
+        "title": "100 Fantasy Cats",
+        "release_date": "Jun 8, 2025",
+        "full_price_usd": 1.99,
+        "review_count": 96,
+        "review_score_desc": "Very Positive"
+      },
+      {
+        "steam_id": 2954460,
+        "title": "100 Crime Cats",
+        "release_date": "Jun 1, 2025",
+        "full_price_usd": 1.99,
+        "review_count": 111,
+        "review_score_desc": "Very Positive"
+      },
+      {
+        "steam_id": 2954560,
+        "title": "100 Forest Cats",
+        "release_date": "May 18, 2025",
+        "full_price_usd": 1.99,
+        "review_count": 101,
+        "review_score_desc": "Very Positive"
+      },
+      {
+        "steam_id": 3051050,
+        "title": "100 Aztec Cats",
+        "release_date": "May 4, 2025",
+        "full_price_usd": 1.99,
+        "review_count": 114,
+        "review_score_desc": "Very Positive"
+      },
+      {
+        "steam_id": 3017380,
+        "title": "100 Egypt Cats",
+        "release_date": "Apr 17, 2025",
+        "full_price_usd": 1.99,
+        "review_count": 129,
+        "review_score_desc": "Very Positive"
+      },
+      {
+        "steam_id": 2827560,
+        "title": "100 Romantic Cats",
+        "release_date": "Feb 13, 2025",
+        "full_price_usd": 0.0,
+        "review_count": 1208,
+        "review_score_desc": "Overwhelmingly Positive"
+      },
+      {
+        "steam_id": 2932930,
+        "title": "100 Korea Cats",
+        "release_date": "Dec 15, 2024",
+        "full_price_usd": 0.0,
+        "review_count": 1182,
+        "review_score_desc": "Overwhelmingly Positive"
+      },
+      {
+        "steam_id": 3340750,
+        "title": "100 New Year Cats",
+        "release_date": "Dec 5, 2024",
+        "full_price_usd": 0.0,
+        "review_count": 1121,
+        "review_score_desc": "Overwhelmingly Positive"
+      },
+      {
+        "steam_id": 3037060,
+        "title": "100 Waiting Cats",
+        "release_date": "Oct 6, 2024",
+        "full_price_usd": 0.0,
+        "review_count": 861,
+        "review_score_desc": "Overwhelmingly Positive"
+      },
+      {
+        "steam_id": 2854290,
+        "title": "100 Space Cats",
+        "release_date": "Jun 16, 2024",
+        "full_price_usd": 0.0,
+        "review_count": 1341,
+        "review_score_desc": "Mostly Positive"
+      },
+      {
+        "steam_id": 2845270,
+        "title": "100 Aliens Cats",
+        "release_date": "Jun 9, 2024",
+        "full_price_usd": 0.0,
+        "review_count": 866,
+        "review_score_desc": "Very Positive"
+      },
+      {
+        "steam_id": 2977660,
+        "title": "Cats",
+        "release_date": "May 21, 2024",
+        "full_price_usd": 0.0,
+        "review_count": 1345,
+        "review_score_desc": "Mostly Positive"
+      },
+      {
+        "steam_id": 2845250,
+        "title": "100 Istanbul Cats",
+        "release_date": "May 17, 2024",
+        "full_price_usd": 0.0,
+        "review_count": 800,
+        "review_score_desc": "Very Positive"
+      },
+      {
+        "steam_id": 2881230,
+        "title": "100 Funny Cats",
+        "release_date": "Apr 1, 2024",
+        "full_price_usd": 0.0,
+        "review_count": 1739,
+        "review_score_desc": "Overwhelmingly Positive"
+      },
+      {
+        "steam_id": 2845260,
+        "title": "100 March Cats",
+        "release_date": "Mar 6, 2024",
+        "full_price_usd": 0.0,
+        "review_count": 1722,
+        "review_score_desc": "Overwhelmingly Positive"
+      },
+      {
+        "steam_id": 2803000,
+        "title": "100 Dino Cats",
+        "release_date": "Feb 26, 2024",
+        "full_price_usd": 0.0,
+        "review_count": 829,
+        "review_score_desc": "Overwhelmingly Positive"
+      },
+      {
+        "steam_id": 2803010,
+        "title": "100 Robo Cats",
+        "release_date": "Feb 26, 2024",
+        "full_price_usd": 0.0,
+        "review_count": 1166,
+        "review_score_desc": "Very Positive"
+      },
+      {
+        "steam_id": 2776810,
+        "title": "100 Ninja Cats",
+        "release_date": "Feb 12, 2024",
+        "full_price_usd": 0.0,
+        "review_count": 981,
+        "review_score_desc": "Overwhelmingly Positive"
+      },
+      {
+        "steam_id": 2743080,
+        "title": "100 Capitalist Cats",
+        "release_date": "Jan 21, 2024",
+        "full_price_usd": 0.0,
+        "review_count": 1587,
+        "review_score_desc": "Overwhelmingly Positive"
+      },
+      {
+        "steam_id": 2667970,
+        "title": "100 Asian Cats",
+        "release_date": "Dec 17, 2023",
+        "full_price_usd": 0.0,
+        "review_count": 3468,
+        "review_score_desc": "Overwhelmingly Positive"
+      },
+      {
+        "steam_id": 2687190,
+        "title": "100 Christmas Cats",
+        "release_date": "Dec 1, 2023",
+        "full_price_usd": 0.0,
+        "review_count": 1536,
+        "review_score_desc": "Very Positive"
+      }
+    ]
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "steam_id": 4852840,
+  "title": "Boltz",
+  "developers": [
+    "Mindlabor"
+  ],
+  "publishers": [
+    "Mindlabor"
+  ],
+  "self_published": true,
+  "contact": {
+    "support_email": "chisenoa@mindlabor.dev",
+    "support_url": "https://mindlabor.dev/",
+    "website": "https://mindlabor.dev/boltz"
+  },
+  "links": [],
+  "catalog": {
+    "developer: Mindlabor": [
+      {
+        "steam_id": 4852840,
+        "title": "Boltz",
+        "release_date": "Nov 11, 2026",
+        "full_price_usd": 1.99,
+        "review_count": 14,
+        "review_score_desc": "Positive"
+      },
+      {
+        "steam_id": 2682270,
+        "title": "Pight",
+        "release_date": "Aug 8, 2026",
+        "full_price_usd": 4.98,
+        "review_count": 65,
+        "review_score_desc": "Very Positive"
+      },
+      {
+        "steam_id": 4017520,
+        "title": "Netoo",
+        "release_date": "Mar 3, 2026",
+        "full_price_usd": 0.0,
+        "review_count": 84,
+        "review_score_desc": "Very Positive"
+      },
+      {
+        "steam_id": 2244630,
+        "title": "Lovux",
+        "release_date": "Jul 7, 2023",
+        "full_price_usd": 4.98,
+        "review_count": 90,
+        "review_score_desc": "Very Positive"
+      },
+      {
+        "steam_id": 2066950,
+        "title": "Quadrata",
+        "release_date": "Oct 10, 2022",
+        "full_price_usd": 4.98,
+        "review_count": 98,
+        "review_score_desc": "Very Positive"
+      }
+    ]
+  }
+}
