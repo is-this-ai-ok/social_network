@@ -26,3 +26,8 @@ node_modules/
 # Editors
 .vscode/
 .idea/
+
+# API credentials (Google OAuth client secret, saved tokens). Never commit.
+secrets/
+client_secret*.json
+token*.json
