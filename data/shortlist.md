@@ -102,3 +102,115 @@ From the trailer triage yes-marks: the "worth a look" games (real reviews plus a
 - The game: a quick-draw Western duel. Load the revolver, steady your breathing, and fire. Play friends or challenge "legendary cowboys".
 - 2 of the 3 sampled reviews are in Chinese, all positive ("the art style is good, it captures a cowboy duel"). The English one calls it limited but unique, with great art and music.
 - Nothing about the person turned up.
+
+# Ready for video (Nov 25, 2026)
+
+The 16 games marked "ready" in the trailer app's review view. Reviews are the store page's All Reviews row (`data/reviews/community/`). DuckDuckGo blocked every search this round, so the developer facts come from Steam (store pages, announcements, forums, profiles), YouTube, GitHub and (second pass, once allowlisted) itch.io and X display names, with sources linked. No LinkedIn profile was linked from any of these developers' pages, and nothing from press. "Guess" marks an inference, not something the developer states.
+
+| # | Game | Price | Reviews | Developer | Country | Solo / team | Real name |
+|---|---|---|---|---|---|---|---|
+| 1 | Punch The Walls (5455340) | $2.99 | Very Positive (676) | BoomGames | Turkey, Istanbul | unclear ("small team") | Burak Kesepara |
+| 2 | Round and Round Inc. (5455960) | $4.99 | Mostly Positive (103) | Murbong Studio, pub. GoldWorks | South Korea (guess) | studio, size unknown | not found |
+| 3 | My Dirty Little Lake (5375170) | $4.99 | Very Positive (89) | Modern Daedalus Studio | Brazil | solo | Richard (first name) |
+| 4 | Kick (3760370) | $4.99 | Very Positive (71) | nospacelost, pub. Shoreline Games | not found | solo | Peter (first name) |
+| 5 | At Once, My Lord! (5100770) | $4.99 | Mostly Positive (21) | Who Makes Games | Spain | small team | Héctor Toro ("Narehop") |
+| 6 | Inkturn (5073710) | $2.99 | Positive (14) | Lucent Trace | China (guess) | solo | not found |
+| 7 | Witnesses (5304140) | $2.98 | Positive (14) | Unexpected Cucumbers, pub. Gamesforfarm | Russia (strong guess) | unknown | not found |
+| 8 | Golfcremental (4901780) | $2.99 | 9 user reviews | Phillip Hubbard | USA | solo | Phillip Hubbard |
+| 9 | Scared Numbers (4774510) | $2.99 | 3 user reviews | vsaik | Ukraine | unclear ("our team") | Viktor Siriak (Steam profile) |
+| 10 | Cube Fold (4748960) | $2.99 | 3 user reviews | Giorgi Gogeishvili | Georgia (guess) | solo (likely) | Giorgi Gogeishvili |
+| 11 | MOST ARE MINE (5447490) | $4.99 | 2 user reviews (Early Access) | caffeineZombie | South Korea (guess) | solo | not found |
+| 12 | SCRAPBOX (4548830) | $2.00 | 1 user review | HFM Games ("How Fast Make"), pub. Kolotilov Games | Russia (GitHub org says UAE) | team, at least 2 | Aleksei Kolotilov and "Kostyak" |
+| 13 | Block Garden (766270) | $2.99 | 1 user review | michael486 | Canada, Toronto | solo (likely) | Michael Le |
+| 14 | Ballpeak (5462420) | $2.99 | 1 user review | RawiGames | not found | not found | not found |
+| 15 | PET HUMAN (5438370) | $1.99 | 1 user review | Qapps | Iraq (guess) | solo (likely) | not found |
+| 16 | GrassCutting (5500190) | $2.99 | none yet | Leeeeo | China (weak guess) | not found | not found |
+
+## The people behind them
+
+### 1. Punch The Walls: BoomGames (Burak Kesepara)
+- Istanbul. The dev's GitHub [kesepara](https://github.com/kesepara) lists "Istanbul", company "Boom Games", bio "#FullTimeDeveloper"; the same handle has the developer badge on the [Steam forum](https://steamcommunity.com/app/5455340/discussions/0/569303380162364917/).
+- Shipped two Very Positive games 6 days apart: Punch The Walls (Nov 6) and The Cozy Board Game Shop: Tidy Up (Nov 12, Very Positive 137). Brick Together, a 5-player co-op builder, is due Jan 15, 2027. Cozy Board Game Shop posts are signed "Burak from Boom Games"; Punch The Walls posts say "a small team".
+- AI disclosure: some 2D art and 3D models made with AI tools, then edited.
+- **Controversy:** negative reviews call it an "AI ripoff" of Escape the Walls (Pandorio Games, due Dec 3). Two more wall-punching games exist, so it looks like a trend more than one clear original.
+- Big YouTube pickup: Fox Clicks Again 390K views, LuckyLemon 329K. **"Fun Under Five" covered it too (43K views), which looks like a competing format.** ([video](https://www.youtube.com/watch?v=NY6iMPb2-38))
+
+### 2. Round and Round Inc.: Murbong Studio
+- Posts signed "Hi, this is Murbong Studio" ([news](https://store.steampowered.com/news/app/5455960)). Korea is a guess: a GitHub user [murbong](https://github.com/murbong) lists "Korea, Seoul", but nothing ties it to the game.
+- Second pass: the studio's own YouTube channel [@murbongstudio](https://www.youtube.com/@murbongstudio/about) has a Korean description, which strengthens the Korea guess. The publisher GoldWorks calls itself an "indie studio making small, polished games"; whether it's the same people is unknown.
+- Technical showpiece: crowd cap raised from 200k to 1M. Patched to 1.3.1 in two weeks, including a free side story.
+- AI disclosure: music, logo, game text and translations made with generative AI. One review calls them "game prompters".
+- Went viral: GrayStillPlays 578K views, Idle Cub 681K. Main complaint: about an hour to finish a branch.
+
+### 3. My Dirty Little Lake: Modern Daedalus Studio ("Richard")
+- Their first game. Posts are signed "Richard, Modern Daedalus Studio" ([news](https://store.steampowered.com/news/app/5375170)).
+- Brazil: the dev's Steam account shows a Brazil flag, launch was announced at "8:00am GMT-3", and one of the musicians, Loobas, is the drummer of the Brazilian band Terno Rei ([thread](https://steamcommunity.com/app/5375170/discussions/0/573805072991127201/)).
+- Second pass, confirmed: "I'm a dev from Brazil" in his own itch comment ([itch profile](https://itch.io/profile/moderndaedalus)).
+- Two jam games before this, both coded with Claude Code: **Semi-Secret Wars** (Claude & Codex Coding Jam 2026; "Claude Code used on coding overall… Art by myself", [itch](https://moderndaedalus.itch.io/semi-secret-wars)) and **Strait Across**, a bridge builder with water physics (#29 of 121 in AI Browser Game Jam 4, [itch](https://itch.io/jam/ai-jam-4/rate/4854257)). He says he's working "with a dedicated team" to bring Strait Across to Steam. Made in Godot; the itch demo's AI disclosure is "AI Assisted, Graphics".
+- Went from prototype to Steam page in under 3 months ([YouTube](https://www.youtube.com/watch?v=I8emwLBvj-8)). 1,000+ wishlists before launch, Next Fest demo in October.
+
+### 4. Kick: nospacelost ("Peter")
+- In his own words ([Kick news](https://store.steampowered.com/news/app/3760370)): "I'm Peter (nospacelost)", building Kick "on my own for the past couple of years".
+- Started as a Destiny fan artist on Instagram (bought an iPad in 2020). In 2023 he bought a PC "mostly to mess around with Unreal Engine" when he "didn't feel excited about where my career was heading".
+- No programming background: built almost entirely in Unreal Blueprints. The 2D character in a 3D world is because he "still can't animate a 3D character".
+- First game. Publisher Shoreline Games has a strong list (Onirism, Very Positive 1,394).
+
+### 5. At Once, My Lord!: Who Makes Games (Héctor Toro, "Narehop")
+- Second pass: the person behind it is **Héctor Toro**, Spain. The Who Makes Games Steam group's only member is "Narehop" ([group](https://steamcommunity.com/groups/whomakesgames/members)); [narehop.itch.io](https://narehop.itch.io/at-once-my-lord) (as "Notokapixel") hosts the game and credits his jam games "A game by Hector Toro"; his X [@NareHop](https://x.com/narehop) shows "Héctor Toro".
+- A professional illustrator and animator ("Soy ilustrador y animador profesional") with a Spanish YouTube channel of about 98K subscribers and 7.9M views since 2011 ([@narehop](https://www.youtube.com/@narehop/about)). He appeared in elRubiusOMG's "Pokemon HEYEYEYEAH ft. Narehop" (33M views, [video](https://www.youtube.com/watch?v=jaC4wlFYfwc)).
+- Sells pixel art packs on itch (JOYQUEST RPG tilesets, Joyquest Builder). Jam games: Cubito McRadio & Dr. Isosceles (Ludum Dare 57, a LucasArts-style point and click, 4.8 from 39 ratings), Not Today (1-BIT JAM), Spark Protocol (B1T Jam). Regular collaborators DonutDroid (music) and Sergio Verde; whether they're on this game is unconfirmed.
+- "On behalf of the entire Who Makes Games team… a small indie team"; "this is our first game" (Steam announcements).
+- Two demos (Next Fest grew it from 15 to 23 minutes). Hotfix and public apology within 24 hours of launch. Some icons AI-generated then painted over.
+
+### 6. Inkturn: Lucent Trace
+- Solo: "Lucent Trace is an independent game studio. I'm currently making Inkturn" ([YouTube](https://www.youtube.com/@LucentTrace)). Steam account and channel are both new (2026).
+- China is a guess: fluent Chinese replies on the forum, a Bilibili link on the store page, Chinese as the only extra language.
+- Second pass: Inkturn grew out of one of three free Godot browser prototypes he put on itch in 2026 (Lattice Weave, Ember Chambers, Spark Relay). He let players try them, then "decided to expand Spark Relay into Inkturn", "my first commercial game" ([devlog](https://lucenttrace.itch.io/spark-relay/devlog/1668774/spark-relay-has-grown-into-inkturn-free-steam-demo-available)). Prototypes disclosed as "AI Assisted: Code, Sounds".
+- **10 of 11 sampled reviews are in Chinese**, so the skip-Chinese-dominant-reviews rule applies (creator's call).
+
+### 7. Witnesses: Unexpected Cucumbers / Gamesforfarm
+- Nothing is public about Unexpected Cucumbers. One Russian review says it started as a game-jam project.
+- The publisher, Gamesforfarm, is a Russian Steam key store (RU payment methods, "from 1 ruble") that also publishes about 38 games, many Russian meme titles ([group](https://steamcommunity.com/groups/gamesforfarm)). The forum replies come from a Gamesforfarm admin, not the devs.
+
+### 8. Golfcremental: Phillip Hubbard
+- US (his YouTube channel's country). Solo, first-person patch notes. itch.io: [phdphillip](https://phdphillip.itch.io/golfcremental).
+- On itch since 2017 ("I make games that are sometimes almost decent"). GMTK Game Jam entries in 2023 (A Henchman's Journey) and 2024 (The Man Built To Scale Walls), cancelled prototypes including CHOLF, a joke golf game, plus asset packs. Works in Unity. Golfcremental on itch says "No generative AI was used".
+- Six Steam games since 2023, mostly horror and clickers: Teeth Cutter (Mostly Positive 15), Paper Pusher (free, Positive 39), Clicker Conquest (Mixed 16), Victoriam, Parallel Paths.
+- Markets through his own Shorts: a Teeth Cutter short has 830K views ([short](https://www.youtube.com/shorts/qZ4D0UbkBlk)).
+- Golfcremental is at 9 reviews, all positive. His patch notes say it's one review short of the 10 Steam needs before it shows the game to more players.
+
+### 9. Scared Numbers: vsaik (Viktor Siriak)
+- Ukraine: featured at the Ukrainian Games Festival 2026 ([news](https://store.steampowered.com/news/app/4774510)); "our team manually reviewed the Ukrainian translation".
+- The developer-badged replier's Steam profile gives the real name Viktor Siriak ([profile](https://steamcommunity.com/profiles/76561198748183792)). Whether he's solo or the lead is unconfirmed.
+- A Severance-style office satire. To a "you copied Severance" comment he replied: "any coincidences are coincidental". Human-made apart from AI UI translation.
+
+### 10. Cube Fold: Giorgi Gogeishvili
+- First game, under his own name. Georgia is a guess (Georgian is the only extra language; Georgian surname).
+- Demo out since August. The one negative review cites bugs and near-duplicate levels.
+
+### 11. MOST ARE MINE: caffeineZombie
+- Solo, stated repeatedly: "I'm developing this game on my own" (launch post). Early Access since Nov 17.
+- Korea is a guess from the Korean YouTube bio: "A caffeine addict makes games. Sometimes... no, almost always, bugs too." ([channel](https://www.youtube.com/channel/UCKFU4GV35167Hv4QOkioxNQ/about))
+- You play the horde in a reversed survivors-like; optimised from thousands to tens of thousands of undead. Next project teased: Flicker Survivor.
+- AI disclosure: Suno title music, AI icon/logo/some store art, GPT/Claude translations; in-game 3D is procedural.
+- Not the Japanese circle also named Caffeine zombie.
+
+### 12. SCRAPBOX: HFM Games ("How Fast Make")
+- Second pass: at least two people, both on their own YouTube channels in Russia. **Aleksei Kolotilov** ("I make games, shoot videos and share interesting moments from my life", 57K subscribers, [about](https://www.youtube.com/user/alekseikolotilov/about)) and **"Kostyak"** ("HFM Kostyak", 25.6K subscribers, now building Sergeant Simulator, where you command soldiers with your voice, [about](https://www.youtube.com/user/DeliriumBone/about)). Their 2019 devblogs list both as the studio's contacts ([studio tour](https://www.youtube.com/watch?v=IoVEH0u060c)). The publisher "Kolotilov Games" shares the surname, so it's most likely their own label (inference).
+- On YouTube since 2012, making games since 2015 ([channel](https://www.youtube.com/@HFMgames), 517 subscribers on Nov 25; an earlier note of 101K was wrong; Russian bio). Their GitHub org lists the UAE.
+- Made **Hand Simulator** (2017, Very Positive 9,856) and FPV Kamikaze Drone (Very Positive 2,498), plus a long list of $2–3 games with mixed results.
+- SCRAPBOX is their first with an outside publisher (Kolotilov Games, no other games).
+
+### 13. Block Garden: michael486 (Michael Le)
+- Toronto, Canada. His own 2017 bio: "Been developing mobile games for as long as I can remember, even on Windows Mobile and Windows CE devices. Worked in the game industry, did some freelance, now I'm back creating indie games." ([Lynk](https://chandler.itch.io/lynkgame), an iOS game from 2017.) Long-time Shacknews game jammer: ShackSwarm placed #2 overall in 2017. A free Block Garden web build is on [itch](https://chandler.itch.io/block-garden-web-build), "No generative AI was used". His public GitHub [chandler55](https://github.com/chandler55) signs commits "Michael Le" with the same email as the Steam contact.
+- GitHub has "jelly-blocks" for PC/iPhone plus a Flash version from around 2010, with the same sticky-same-colour-blocks mechanic. The Steam appid is from about 2018. So it's an idea he's had for over 15 years (inference).
+
+### 14. Ballpeak: RawiGames
+- Nothing public. Their other game, Reclaim Home (free, Mostly Positive 10), was published by Persis Play. No socials or website.
+
+### 15. PET HUMAN: Qapps
+- Nothing confirmed. Support email "gamesuppurtiraq", Arabic UI and dialogue, so Iraq is a guess.
+- Heavy AI disclosure (sprites, art, music, dialogue). The trailer ran as a paid promo on an Arabic game-dev channel.
+
+### 16. GrassCutting: Leeeeo
+- Nothing public, and no reviews yet. (The Steam user "Leeeeo" is an unrelated person.)

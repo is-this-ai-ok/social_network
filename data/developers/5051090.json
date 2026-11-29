@@ -1,0 +1,53 @@
+{
+  "steam_id": 5051090,
+  "title": "The Cozy Funemployment",
+  "developers": [
+    "BeetleGame"
+  ],
+  "publishers": [
+    "BeetleGame"
+  ],
+  "self_published": true,
+  "contact": {
+    "support_email": "BeetleGame@mail.ru",
+    "support_url": null,
+    "website": null
+  },
+  "links": [],
+  "catalog": {
+    "developer: BeetleGame": [
+      {
+        "steam_id": 5051090,
+        "title": "The Cozy Funemployment",
+        "release_date": "Nov 18, 2026",
+        "full_price_usd": 2.99,
+        "review_count": 322,
+        "review_score_desc": "Very Positive"
+      },
+      {
+        "steam_id": 3672920,
+        "title": "Not My Hand",
+        "release_date": "May 2, 2026",
+        "full_price_usd": 6.99,
+        "review_count": 34,
+        "review_score_desc": "Positive"
+      },
+      {
+        "steam_id": 3765100,
+        "title": "Rotten Crop",
+        "release_date": "Jun 28, 2025",
+        "full_price_usd": 3.99,
+        "review_count": 22,
+        "review_score_desc": "Mixed"
+      },
+      {
+        "steam_id": 3547580,
+        "title": "Hollowglass",
+        "release_date": "Mar 14, 2025",
+        "full_price_usd": 4.99,
+        "review_count": 34,
+        "review_score_desc": "Mostly Positive"
+      }
+    ]
+  }
+}

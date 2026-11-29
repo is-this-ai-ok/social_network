@@ -1,0 +1,61 @@
+{
+  "steam_id": 4349140,
+  "title": "Traveloot",
+  "developers": [
+    "Fluffy Lotus"
+  ],
+  "publishers": [
+    "Fluffy Lotus"
+  ],
+  "self_published": true,
+  "contact": {
+    "support_email": null,
+    "support_url": "https://fluffy-lotus.itch.io/",
+    "website": null
+  },
+  "links": [],
+  "catalog": {
+    "developer: Fluffy Lotus": [
+      {
+        "steam_id": 4349140,
+        "title": "Traveloot",
+        "release_date": "Nov 17, 2026",
+        "full_price_usd": 3.99,
+        "review_count": 111,
+        "review_score_desc": "Very Positive"
+      },
+      {
+        "steam_id": 3343160,
+        "title": "Fill Up The Hole",
+        "release_date": "Jul 17, 2025",
+        "full_price_usd": 2.99,
+        "review_count": 1189,
+        "review_score_desc": "Very Positive"
+      },
+      {
+        "steam_id": 2386800,
+        "title": "Space Order Mine",
+        "release_date": "Jul 15, 2024",
+        "full_price_usd": 5.99,
+        "review_count": 36,
+        "review_score_desc": "Mostly Positive"
+      },
+      {
+        "steam_id": 1677020,
+        "title": "Magirune 2",
+        "release_date": "Jan 11, 2023",
+        "full_price_usd": 4.99,
+        "review_count": 36,
+        "review_score_desc": "Positive"
+      },
+      {
+        "steam_id": 1333940,
+        "title": "Magirune",
+        "release_date": "Jun 17, 2020",
+        "full_price_usd": 0.0,
+        "review_count": 34,
+        "review_score_desc": "Positive"
+      }
+    ]
+  }
+}

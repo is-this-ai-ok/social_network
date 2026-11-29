@@ -1,0 +1,77 @@
+{
+  "steam_id": 4349140,
+  "title": "Traveloot",
+  "release_date": "Nov 17, 2026",
+  "developers": [
+    "Fluffy Lotus"
+  ],
+  "publishers": [
+    "Fluffy Lotus"
+  ],
+  "contact": {
+    "support_email": null,
+    "support_url": "https://fluffy-lotus.itch.io/",
+    "website": null
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 399,
+    "final_price_usd_cents": 399,
+    "discount_percent": 0,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "Traveloot is a run-based incremental game where you guide a growing team of adventurers across islands. Gather resources, fight enemies, unlock branching skill tree, and find new party members to join your team. Play solo or with a friend in local co-op.",
+    "about": "<p class=\"bb_paragraph\" >Traveloot is a run-based incremental game focused on exploration, team building, and upgrades. Embark on a journey solo or with a friend across distinct islands.</p><h2 class=\"bb_tag\" >Journey</h2><p class=\"bb_paragraph\" >Travel across four distinct islands, each with its own biome, enemies, and resources. Guide your team with the cursor, attacking enemies and collecting resources as they travel automatically.</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4349140/extras/d1a4e71bb6ab0ac394d67c42a731e633.poster.avif?t=1795547001\" width=960 height=540 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4349140/extras/d1a4e71bb6ab0ac394d67c42a731e633.webm?t=1795547001\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4349140/extras/d1a4e71bb6ab0ac394d67c42a731e633.mp4?t=1795547001\" type=\"video/mp4\"></video></span></p><h2 class=\"bb_tag\" >Upgrade</h2><p class=\"bb_paragraph\" >Progress through a branching upgrade tree that shapes how you play. Unlock new abilities, enhance your team members, and upgrade your skills.</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4349140/extras/91df1a02c2efdf7a07a7b81893ccf18c.poster.avif?t=1795547001\" width=960 height=540 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4349140/extras/91df1a02c2efdf7a07a7b81893ccf18c.webm?t=1795547001\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4349140/extras/91df1a02c2efdf7a07a7b81893ccf18c.mp4?t=1795547001\" type=\"video/mp4\"></video></span></p><h2 class=\"bb_tag\" >Team</h2><p class=\"bb_paragraph\" >During your journey, you’ll encounter adventurers who can join your team. Each one brings unique abilities, and you’ll have to choose who to bring on your next run.</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4349140/extras/ea509a011ae991325ba49a55ce828ef2.poster.avif?t=1795547001\" width=960 height=540 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4349140/extras/ea509a011ae991325ba49a55ce828ef2.webm?t=1795547001\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4349140/extras/ea509a011ae991325ba49a55ce828ef2.mp4?t=1795547001\" type=\"video/mp4\"></video></span></p><h2 class=\"bb_tag\" >Solo or Co-op</h2><p class=\"bb_paragraph\" >Play solo or with a friend in local couch co-op. Work together to gather resources, fight enemies, and progress through upgrades as a team.</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4349140/extras/5a44e336aeeb356d93dcb15e3bb03ad0.poster.avif?t=1795547001\" width=960 height=540 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4349140/extras/5a44e336aeeb356d93dcb15e3bb03ad0.webm?t=1795547001\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4349140/extras/5a44e336aeeb356d93dcb15e3bb03ad0.mp4?t=1795547001\" type=\"video/mp4\"></video></span> </p><h2 class=\"bb_tag\" >Features</h2><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" >4 unique islands to explore</p></li><li><p class=\"bb_paragraph\" >8 recruitable adventurers</p></li><li><p class=\"bb_paragraph\" >Branching upgrade tree</p></li><li><p class=\"bb_paragraph\" >Run-based incremental progression</p></li><li><p class=\"bb_paragraph\" >Single-player and couch co-op</p></li><li><p class=\"bb_paragraph\" >Controller and mouse support</p></li></ul><p class=\"bb_paragraph\" ></p>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4349140/c368f085e22c192683c2adfd956da2fb38fa67a4/header.jpg?t=1795547001",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4349140/4c0f28519e766f48e2353d72c62d9797ec69d790/ss_4c0f28519e766f48e2353d72c62d9797ec69d790.1920x1080.jpg?t=1795547001",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4349140/1766bd84d64b16dc83325e4b6f48e1dcff0c964e/ss_1766bd84d64b16dc83325e4b6f48e1dcff0c964e.1920x1080.jpg?t=1795547001",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4349140/1ef68f3214778594308f14aa8c6de935212d311a/ss_1ef68f3214778594308f14aa8c6de935212d311a.1920x1080.jpg?t=1795547001",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4349140/26e9e6c3f22ea7fade5a4a604bb34b8764b33bbf/ss_26e9e6c3f22ea7fade5a4a604bb34b8764b33bbf.1920x1080.jpg?t=1795547001",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4349140/268bf36762e72557d56f2c5b7e83afadc4986386/ss_268bf36762e72557d56f2c5b7e83afadc4986386.1920x1080.jpg?t=1795547001",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4349140/1233a9e3eccf141f207b3ac2dc630a711d4a7ba7/ss_1233a9e3eccf141f207b3ac2dc630a711d4a7ba7.1920x1080.jpg?t=1795547001",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4349140/473185984ac9ef93a3ec479b9e68c2efac02e164/ss_473185984ac9ef93a3ec479b9e68c2efac02e164.1920x1080.jpg?t=1795547001"
+    ],
+    "trailers": [
+      {
+        "name": "Trailer",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/4349140/1107991336/c0b48fa14cdf7c0ccf1be0f50ed0862061465817/1784549806/dash_h264.mpd?t=1784550022",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257380962/fea72305abfc4c6d812818cec95cb6c865e4c0a6/movie_600x337.jpg?t=1784550022"
+      }
+    ]
+  },
+  "genres": [
+    "Casual",
+    "Indie",
+    "Strategy"
+  ],
+  "tags": {
+    "Incremental": 227,
+    "Strategy": 221,
+    "Resource Management": 218,
+    "Exploration": 215,
+    "On-Rails Shooter": 210,
+    "Side Scroller": 204,
+    "Casual": 202,
+    "Top-Down Shooter": 198,
+    "Arcade": 194,
+    "PvE": 188,
+    "Local Co-Op": 184,
+    "Idler": 172,
+    "Relaxing": 161,
+    "Shooter": 153,
+    "Auto Battler": 150,
+    "2D": 147,
+    "Top-Down": 135,
+    "Controller": 131,
+    "Linear": 113,
+    "Co-op": 102
+  },
+  "runtime": {
+    "steamspy": null,
+    "reviewer_playtime_proxy": null
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "steam_id": 5482350,
+  "title": "Touhou Chess",
+  "developers": [
+    "Grandmaster Cirno"
+  ],
+  "publishers": [
+    "月影工房",
+    "FIVE DUCK GAMES"
+  ],
+  "self_published": false,
+  "contact": {
+    "support_email": "teamtouhouboard@gmail.com",
+    "support_url": null,
+    "website": null
+  },
+  "links": [],
+  "catalog": {
+    "developer: Grandmaster Cirno": [
+      {
+        "steam_id": 5482350,
+        "title": "Touhou Chess",
+        "release_date": "Nov 16, 2026",
+        "full_price_usd": 2.99,
+        "review_count": 212,
+        "review_score_desc": "Very Positive"
+      }
+    ],
+    "publisher: 月影工房": [
+      {
+        "steam_id": 5482350,
+        "title": "Touhou Chess",
+        "release_date": "Nov 16, 2026",
+        "full_price_usd": 2.99,
+        "review_count": 212,
+        "review_score_desc": "Very Positive"
+      },
+      {
+        "steam_id": 4971300,
+        "title": "Touhou Smash",
+        "release_date": "Nov 1, 2026",
+        "full_price_usd": 3.99,
+        "review_count": 35,
+        "review_score_desc": "Mostly Positive"
+      },
+      {
+        "steam_id": 5000310,
+        "title": "ESCAPE FROM TOUHOU",
+        "release_date": "Oct 26, 2026",
+        "full_price_usd": 3.99,
+        "review_count": 41,
+        "review_score_desc": "Mostly Positive"
+      },
+      {
+        "steam_id": 4486220,
+        "title": "Touhou Brawl",
+        "release_date": "Jul 30, 2026",
+        "full_price_usd": 11.99,
+        "review_count": 42,
+        "review_score_desc": "Mixed"
+      },
+      {
+        "steam_id": 4877890,
+        "title": "Touhou Russian Roulette",
+        "release_date": "Jul 11, 2026",
+        "full_price_usd": 2.99,
+        "review_count": 35,
+        "review_score_desc": "Positive"
+      },
+      {
+        "steam_id": 3813380,
+        "title": "Touhou Volleyball",
+        "release_date": "Jun 27, 2025",
+        "full_price_usd": 1.99,
+        "review_count": 45,
+        "review_score_desc": "Positive"
+      }
+    ],
+    "publisher: FIVE DUCK GAMES": [
+      {
+        "steam_id": 5482350,
+        "title": "Touhou Chess",
+        "release_date": "Nov 16, 2026",
+        "full_price_usd": 2.99,
+        "review_count": 211,
+        "review_score_desc": "Very Positive"
+      }
+    ]
+  }
+}

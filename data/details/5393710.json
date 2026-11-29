@@ -1,0 +1,54 @@
+{
+  "steam_id": 5393710,
+  "title": "Lingering Torment",
+  "release_date": "Nov 15, 2026",
+  "developers": [
+    "Pulse Blue"
+  ],
+  "publishers": [
+    "Pulse Blue"
+  ],
+  "contact": {
+    "support_email": "pulsiveblue@gmail.com",
+    "support_url": null,
+    "website": null
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 199,
+    "final_price_usd_cents": 199,
+    "discount_percent": 0,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "Explore an abandoned house with seemingly no exit, as you quickly uncover the terror that resides hidden beneath the walls...",
+    "about": "<p class=\"bb_paragraph\" >Use your old computer to find out more about your situation, while exploring the house, and uncovering its secrets.</p><p class=\"bb_paragraph\" >Clues to puzzles may be found in unexpected places, which can be solved by exploring the house thoroughly, but there is the possibility that you're not alone.</p><p class=\"bb_paragraph\" >As you look for the exit, you may find rooms where there shouldn't be, or interconnected passages otherwise hidden.</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >-A handmade puppet was created for the game and animated using stop motion.</p><p class=\"bb_paragraph\" >-System and save menus can be interacted with in the in-game computer.</p><p class=\"bb_paragraph\" >-Puzzle solving by putting together clues and navigating the building.</p><p class=\"bb_paragraph\" >-Piece the story together as you go.</p>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5393710/d716ce412f108224d693471e14d06542463745a2/header.jpg?t=1795122854",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5393710/205bdfdf95597f846ab1d1ccd7ca7bdd40050b2e/ss_205bdfdf95597f846ab1d1ccd7ca7bdd40050b2e.1920x1080.jpg?t=1795122854",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5393710/7e5ca3eb6b26992cc3ec4a6f7c049db7d9bed022/ss_7e5ca3eb6b26992cc3ec4a6f7c049db7d9bed022.1920x1080.jpg?t=1795122854",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5393710/0cb09fb2146898a83faa5787f95faea21676594d/ss_0cb09fb2146898a83faa5787f95faea21676594d.1920x1080.jpg?t=1795122854",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5393710/41d3bbd435f807c702743d3828b75d33cecf607b/ss_41d3bbd435f807c702743d3828b75d33cecf607b.1920x1080.jpg?t=1795122854",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5393710/a8fec19c09747267c35da3da356a482ee512bdc1/ss_a8fec19c09747267c35da3da356a482ee512bdc1.1920x1080.jpg?t=1795122854",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5393710/3dd914ea848a3da6fa6cecb85c5b1d637abfd31e/ss_3dd914ea848a3da6fa6cecb85c5b1d637abfd31e.1920x1080.jpg?t=1795122854",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5393710/9dbe58469e8b017504bf66df99aa48867d3ea389/ss_9dbe58469e8b017504bf66df99aa48867d3ea389.1920x1080.jpg?t=1795122854"
+    ],
+    "trailers": [
+      {
+        "name": "trailer",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/5393710/425279500/b458b9787a78f4b4ff631ec54f3f7e404dfaf576/1795046367/dash_h264.mpd?t=1795046538",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257504027/9a7f2bac4208c49815ff01cf94c1ab2705d7bcee/movie_600x337.jpg?t=1795046538"
+      }
+    ]
+  },
+  "genres": [
+    "Adventure"
+  ],
+  "tags": {},
+  "runtime": {
+    "steamspy": null,
+    "reviewer_playtime_proxy": null
+  }
+}

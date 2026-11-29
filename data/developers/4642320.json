@@ -1,0 +1,47 @@
+{
+  "steam_id": 4642320,
+  "title": "Dig! Dig! Dino!",
+  "developers": [
+    "Dom2D ",
+    "Fáyer"
+  ],
+  "publishers": [
+    "Fáyer"
+  ],
+  "self_published": false,
+  "contact": {
+    "support_email": "hello@fayer.dev",
+    "support_url": "https://fayer.dev/",
+    "website": null
+  },
+  "links": [],
+  "catalog": {
+    "developer: Dom2D ": [],
+    "developer: Fáyer": [
+      {
+        "steam_id": 4642320,
+        "title": "Dig! Dig! Dino!",
+        "release_date": "Nov 18, 2026",
+        "full_price_usd": 4.99,
+        "review_count": 41,
+        "review_score_desc": "Positive"
+      },
+      {
+        "steam_id": 3655610,
+        "title": "PancitoMerge",
+        "release_date": "Dec 9, 2025",
+        "full_price_usd": 7.99,
+        "review_count": 183,
+        "review_score_desc": "Very Positive"
+      },
+      {
+        "steam_id": 2366970,
+        "title": "Arco",
+        "release_date": "Aug 15, 2024",
+        "full_price_usd": 19.99,
+        "review_count": 1659,
+        "review_score_desc": "Overwhelmingly Positive"
+      }
+    ]
+  }
+}

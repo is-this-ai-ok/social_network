@@ -1,0 +1,29 @@
+{
+  "steam_id": 5318160,
+  "title": "Cable Management Simulator",
+  "developers": [
+    "Coldspire Studios"
+  ],
+  "publishers": [
+    "Coldspire Studios"
+  ],
+  "self_published": true,
+  "contact": {
+    "support_email": "coldspire@proton.me",
+    "support_url": null,
+    "website": null
+  },
+  "links": [],
+  "catalog": {
+    "developer: Coldspire Studios": [
+      {
+        "steam_id": 5318160,
+        "title": "Cable Management Simulator",
+        "release_date": "Nov 17, 2026",
+        "full_price_usd": 4.99,
+        "review_count": 29,
+        "review_score_desc": "Positive"
+      }
+    ]
+  }
+}

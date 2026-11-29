@@ -1,0 +1,304 @@
+{
+  "steam_id": 4730100,
+  "title": "Lizard Slayer",
+  "developers": [
+    "Gamesforfarm",
+    "Obscure Endeavor"
+  ],
+  "publishers": [
+    "Gamesforfarm"
+  ],
+  "self_published": false,
+  "contact": {
+    "support_email": "ivan.zilagodin@rambler.ru",
+    "support_url": null,
+    "website": "https://gamesforfarm.com"
+  },
+  "links": [],
+  "catalog": {
+    "developer: Gamesforfarm": [
+      {
+        "steam_id": 4730100,
+        "title": "Lizard Slayer",
+        "release_date": "Nov 20, 2026",
+        "full_price_usd": 2.99,
+        "review_count": 24,
+        "review_score_desc": "Positive"
+      },
+      {
+        "steam_id": 5122330,
+        "title": "Console Space",
+        "release_date": "Oct 24, 2026",
+        "full_price_usd": 0.99,
+        "review_count": 10,
+        "review_score_desc": "Positive"
+      },
+      {
+        "steam_id": 4701030,
+        "title": "Console Kingdom",
+        "release_date": "Sep 16, 2026",
+        "full_price_usd": 0.99,
+        "review_count": 15,
+        "review_score_desc": "Positive"
+      },
+      {
+        "steam_id": 4932460,
+        "title": "Earth Simulator",
+        "release_date": "Aug 20, 2026",
+        "full_price_usd": 5.98,
+        "review_count": 346,
+        "review_score_desc": "Very Positive"
+      },
+      {
+        "steam_id": 4565780,
+        "title": "COSMIC WARFRONT",
+        "release_date": "Apr 29, 2026",
+        "full_price_usd": 1.99,
+        "review_count": 10,
+        "review_score_desc": "Positive"
+      },
+      {
+        "steam_id": 4400190,
+        "title": "KILLGUN",
+        "release_date": "Apr 21, 2026",
+        "full_price_usd": 8.98,
+        "review_count": 68,
+        "review_score_desc": "Mixed"
+      },
+      {
+        "steam_id": 4516460,
+        "title": "Miser King gamesforfarm",
+        "release_date": "Apr 17, 2026",
+        "full_price_usd": 0.99,
+        "review_count": 12,
+        "review_score_desc": "Positive"
+      },
+      {
+        "steam_id": 4474870,
+        "title": "Puss in Box",
+        "release_date": "Mar 31, 2026",
+        "full_price_usd": 0.99,
+        "review_count": 33,
+        "review_score_desc": "Positive"
+      },
+      {
+        "steam_id": 4266700,
+        "title": "Age of Memology",
+        "release_date": "Feb 25, 2026",
+        "full_price_usd": 0.99,
+        "review_count": 36,
+        "review_score_desc": "Positive"
+      },
+      {
+        "steam_id": 4348920,
+        "title": "MEME EXAM 2025",
+        "release_date": "Feb 18, 2026",
+        "full_price_usd": 0.99,
+        "review_count": 160,
+        "review_score_desc": "Very Positive"
+      },
+      {
+        "steam_id": 4227580,
+        "title": "Field Pong: Gamesforfarm",
+        "release_date": "Dec 18, 2025",
+        "full_price_usd": 0.99,
+        "review_count": 11,
+        "review_score_desc": "Positive"
+      },
+      {
+        "steam_id": 4123890,
+        "title": "Pallet Jack Racing",
+        "release_date": "Dec 14, 2025",
+        "full_price_usd": 0.99,
+        "review_count": 56,
+        "review_score_desc": "Very Positive"
+      },
+      {
+        "steam_id": 4088000,
+        "title": "MEMOLOGY: Absurd racing",
+        "release_date": "Nov 8, 2025",
+        "full_price_usd": 0.99,
+        "review_count": 58,
+        "review_score_desc": "Very Positive"
+      },
+      {
+        "steam_id": 4078030,
+        "title": "EVERY MORNING MY ALARM CLOCK KILLS ME",
+        "release_date": "Nov 1, 2025",
+        "full_price_usd": 0.99,
+        "review_count": 45,
+        "review_score_desc": "Mostly Positive"
+      },
+      {
+        "steam_id": 3964050,
+        "title": "Midnight's Curse",
+        "release_date": "Sep 20, 2025",
+        "full_price_usd": 0.99,
+        "review_count": 32,
+        "review_score_desc": "Mostly Positive"
+      },
+      {
+        "steam_id": 3852580,
+        "title": "MEMOLOGY: ITALIAN MEME WAR",
+        "release_date": "Sep 13, 2025",
+        "full_price_usd": 0.99,
+        "review_count": 45,
+        "review_score_desc": "Positive"
+      },
+      {
+        "steam_id": 3603940,
+        "title": "Soviet Survival",
+        "release_date": "Aug 7, 2025",
+        "full_price_usd": 8.98,
+        "review_count": 72,
+        "review_score_desc": "Mostly Positive"
+      },
+      {
+        "steam_id": 3862920,
+        "title": "Dont Jump: Gamesforfarm",
+        "release_date": "Aug 3, 2025",
+        "full_price_usd": 0.99,
+        "review_count": 21,
+        "review_score_desc": "Positive"
+      },
+      {
+        "steam_id": 3724870,
+        "title": "MEMOLOGY: ITALIAN BRAINROT",
+        "release_date": "Jul 11, 2025",
+        "full_price_usd": 0.99,
+        "review_count": 151,
+        "review_score_desc": "Very Positive"
+      },
+      {
+        "steam_id": 3731350,
+        "title": "MEMOLOGY: ESCAPE OF MEMES",
+        "release_date": "Jun 7, 2025",
+        "full_price_usd": 0.99,
+        "review_count": 34,
+        "review_score_desc": "Positive"
+      },
+      {
+        "steam_id": 2067020,
+        "title": "Polygeddon",
+        "release_date": "Apr 17, 2025",
+        "full_price_usd": 2.99,
+        "review_count": 66,
+        "review_score_desc": "Mostly Negative"
+      },
+      {
+        "steam_id": 3343850,
+        "title": "Only Down: Gravitation Up",
+        "release_date": "Apr 15, 2025",
+        "full_price_usd": 0.99,
+        "review_count": 33,
+        "review_score_desc": "Positive"
+      },
+      {
+        "steam_id": 3107930,
+        "title": "MEMOLOGY 2: OLD TIMES",
+        "release_date": "Mar 3, 2025",
+        "full_price_usd": 0.99,
+        "review_count": 534,
+        "review_score_desc": "Overwhelmingly Positive"
+      },
+      {
+        "steam_id": 3343840,
+        "title": "Dino running from a FURRY: GAMESFORFARM",
+        "release_date": "Dec 15, 2024",
+        "full_price_usd": 2.99,
+        "review_count": 26,
+        "review_score_desc": "Positive"
+      },
+      {
+        "steam_id": 3108010,
+        "title": "MEMOLOGY: War of Memes",
+        "release_date": "Nov 14, 2024",
+        "full_price_usd": 0.99,
+        "review_count": 52,
+        "review_score_desc": "Mostly Positive"
+      },
+      {
+        "steam_id": 3108000,
+        "title": "Only Trump: Up To Presidents!",
+        "release_date": "Oct 18, 2024",
+        "full_price_usd": 9.98,
+        "review_count": 39,
+        "review_score_desc": "Mixed"
+      },
+      {
+        "steam_id": 2629330,
+        "title": "MEMOLOGY: GOYDA",
+        "release_date": "May 15, 2024",
+        "full_price_usd": 1.99,
+        "review_count": 1881,
+        "review_score_desc": "Very Positive"
+      },
+      {
+        "steam_id": 2629340,
+        "title": "Dungeon Bar: Gachi Puzzles",
+        "release_date": "Nov 1, 2023",
+        "full_price_usd": 0.99,
+        "review_count": 59,
+        "review_score_desc": "Very Positive"
+      },
+      {
+        "steam_id": 1885640,
+        "title": "Warehouse Simulator: Forklift Driver",
+        "release_date": "Feb 11, 2023",
+        "full_price_usd": 10.99,
+        "review_count": 43,
+        "review_score_desc": "Mixed"
+      },
+      {
+        "steam_id": 1838560,
+        "title": "The Defaloon",
+        "release_date": "Dec 29, 2021",
+        "full_price_usd": 9.99,
+        "review_count": 13,
+        "review_score_desc": "Mixed"
+      },
+      {
+        "steam_id": 1524400,
+        "title": "Ragdoll: Fall Simulator",
+        "release_date": "Jul 23, 2021",
+        "full_price_usd": 14.98,
+        "review_count": 82,
+        "review_score_desc": "Mostly Positive"
+      },
+      {
+        "steam_id": 1676200,
+        "title": "Underwater",
+        "release_date": "Jul 13, 2021",
+        "full_price_usd": 9.99,
+        "review_count": 62,
+        "review_score_desc": "Mostly Positive"
+      },
+      {
+        "steam_id": 1470730,
+        "title": "Russian Reality",
+        "release_date": "Dec 11, 2020",
+        "full_price_usd": 10.99,
+        "review_count": 15,
+        "review_score_desc": "Mixed"
+      },
+      {
+        "steam_id": 978470,
+        "title": "Clicker: Glad Valakas",
+        "release_date": "Nov 26, 2018",
+        "full_price_usd": 0.99,
+        "review_count": 166,
+        "review_score_desc": "Mostly Positive"
+      }
+    ],
+    "developer: Obscure Endeavor": [
+      {
+        "steam_id": 4730100,
+        "title": "Lizard Slayer",
+        "release_date": "Nov 20, 2026",
+        "full_price_usd": 2.99,
+        "review_count": 24,
+        "review_score_desc": "Positive"
+      }
+    ]
+  }
+}

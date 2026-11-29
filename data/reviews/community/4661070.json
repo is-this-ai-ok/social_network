@@ -1,0 +1,40 @@
+{
+ "appid": 4661070,
+ "all_reviews": {
+  "desc": "Very Positive",
+  "count": 377
+ },
+ "fetched": "2026-11-24",
+ "reviews": [
+  {
+   "recommended": true,
+   "hours": "8.6 hrs on record",
+   "text": "Posted: November 16"
+  },
+  {
+   "recommended": true,
+   "hours": "1.0 hrs on record",
+   "text": "Posted: November 15"
+  },
+  {
+   "recommended": true,
+   "hours": "0.2 hrs on record",
+   "text": "Posted: November 13"
+  },
+  {
+   "recommended": true,
+   "hours": "2.4 hrs on record",
+   "text": "Posted: November 14"
+  },
+  {
+   "recommended": true,
+   "hours": "0.8 hrs on record",
+   "text": "Posted: November 24"
+  },
+  {
+   "recommended": true,
+   "hours": "2.4 hrs on record",
+   "text": "Posted: November 23"
+  }
+ ]
+}

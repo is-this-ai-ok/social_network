@@ -1,0 +1,37 @@
+{
+  "steam_id": 2121910,
+  "title": "Bunny Eureka",
+  "developers": [
+    "Li Min"
+  ],
+  "publishers": [
+    "Li Min"
+  ],
+  "self_published": true,
+  "contact": {
+    "support_email": "BunnyPigGame@gmail.com",
+    "support_url": null,
+    "website": null
+  },
+  "links": [],
+  "catalog": {
+    "developer: Li Min": [
+      {
+        "steam_id": 2121910,
+        "title": "Bunny Eureka",
+        "release_date": "Nov 18, 2026",
+        "full_price_usd": 3.99,
+        "review_count": 31,
+        "review_score_desc": "Positive"
+      },
+      {
+        "steam_id": 2581030,
+        "title": "The Adventures of Bunny and Pig",
+        "release_date": "Apr 22, 2025",
+        "full_price_usd": 1.99,
+        "review_count": 22,
+        "review_score_desc": "Positive"
+      }
+    ]
+  }
+}

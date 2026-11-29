@@ -1,0 +1,40 @@
+{
+ "appid": 5379530,
+ "all_reviews": {
+  "desc": "Positive",
+  "count": 24
+ },
+ "fetched": "2026-11-24",
+ "reviews": [
+  {
+   "recommended": false,
+   "hours": "0.9 hrs on record",
+   "text": "Posted: November 18"
+  },
+  {
+   "recommended": false,
+   "hours": "21.5 hrs on record",
+   "text": "Posted: November 24"
+  },
+  {
+   "recommended": false,
+   "hours": "127.1 hrs on record",
+   "text": "Posted: November 15"
+  },
+  {
+   "recommended": true,
+   "hours": "132.7 hrs on record",
+   "text": "Posted: November 21"
+  },
+  {
+   "recommended": true,
+   "hours": "3.9 hrs on record",
+   "text": "Posted: November 17"
+  },
+  {
+   "recommended": true,
+   "hours": "35.1 hrs on record",
+   "text": "Posted: November 20"
+  }
+ ]
+}

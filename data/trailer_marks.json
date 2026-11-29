@@ -174,8 +174,8 @@
     "trailers": {
       "257484373": {
         "name": "Sea to Land — Gameplay Trailer",
-        "mark": "yes",
-        "marked_at": "2026-11-13T10:41:41"
+        "mark": "no",
+        "marked_at": "2026-11-25T13:01:17"
       }
     }
   },
@@ -339,8 +339,8 @@
     "trailers": {
       "257225012": {
         "name": "Gameplay",
-        "mark": "yes",
-        "marked_at": "2026-11-13T10:49:05"
+        "mark": "no",
+        "marked_at": "2026-11-25T13:03:20"
       }
     }
   },
@@ -544,8 +544,8 @@
     "trailers": {
       "257411473": {
         "name": "Gameplay Trailer",
-        "mark": "yes",
-        "marked_at": "2026-11-13T10:55:33"
+        "mark": "ready",
+        "marked_at": "2026-11-25T13:04:36"
       }
     }
   },
@@ -944,8 +944,8 @@
     "trailers": {
       "257481809": {
         "name": "GrassCutting - Gameplay Trailer",
-        "mark": "yes",
-        "marked_at": "2026-11-13T11:08:07"
+        "mark": "ready",
+        "marked_at": "2026-11-25T13:01:06"
       }
     }
   },
@@ -1414,8 +1414,8 @@
     "trailers": {
       "257464467": {
         "name": "Gameplay Trailer",
-        "mark": "yes",
-        "marked_at": "2026-11-13T11:16:34"
+        "mark": "ready",
+        "marked_at": "2026-11-25T13:04:07"
       }
     }
   },
@@ -1994,8 +1994,8 @@
     "trailers": {
       "257482564": {
         "name": "Tavern Aftermath Trailer",
-        "mark": "yes",
-        "marked_at": "2026-11-13T11:28:06"
+        "mark": "no",
+        "marked_at": "2026-11-25T13:04:43"
       }
     }
   },
@@ -4119,8 +4119,8 @@
     "trailers": {
       "257345610": {
         "name": "ScaredNumbersTrailer",
-        "mark": "yes",
-        "marked_at": "2026-11-13T11:55:41"
+        "mark": "ready",
+        "marked_at": "2026-11-25T13:01:04"
       }
     }
   },
@@ -4234,13 +4234,13 @@
     "trailers": {
       "257485210": {
         "name": "Trailer",
-        "mark": "yes",
-        "marked_at": "2026-11-13T11:57:55"
+        "mark": "ready",
+        "marked_at": "2026-11-25T13:03:47"
       },
       "257473104": {
         "name": "Gameplay",
-        "mark": "yes",
-        "marked_at": "2026-11-13T11:59:22"
+        "mark": "ready",
+        "marked_at": "2026-11-25T13:06:12"
       }
     }
   },
@@ -4589,8 +4589,8 @@
     "trailers": {
       "257459025": {
         "name": "PET HUMAN — Introduction",
-        "mark": "yes",
-        "marked_at": "2026-11-13T12:02:46"
+        "mark": "ready",
+        "marked_at": "2026-11-25T13:05:15"
       }
     }
   },
@@ -5391,6 +5391,11 @@
         "name": "Extended Gameplay Showcase",
         "mark": "no",
         "marked_at": "2026-11-13T12:14:41"
+      },
+      "257396737": {
+        "name": "Demo Gameplay Trailer",
+        "mark": "no",
+        "marked_at": "2026-11-24T13:19:54"
       }
     }
   },
@@ -5451,6 +5456,11 @@
         "name": "Idle Swimmers Full Gameplay Trailer",
         "mark": "no",
         "marked_at": "2026-11-13T12:16:31"
+      },
+      "257345287": {
+        "name": "Idle Swimmers Demo Trailer",
+        "mark": "no",
+        "marked_at": "2026-11-24T13:32:09"
       }
     }
   },
@@ -5481,6 +5491,11 @@
         "name": "Cold Rails Release Trailer",
         "mark": "no",
         "marked_at": "2026-11-13T12:14:41"
+      },
+      "257281256": {
+        "name": "Cold Rails Demo Trailer",
+        "mark": "no",
+        "marked_at": "2026-11-24T13:19:35"
       }
     }
   },
@@ -5561,6 +5576,2161 @@
         "name": "Gameplay Trailer",
         "mark": "no",
         "marked_at": "2026-11-13T12:16:41"
+      }
+    }
+  },
+  "5191760": {
+    "title": "Black Hole Simulator",
+    "trailers": {
+      "257435382": {
+        "name": "Black Hole Simulator - Official Trailer",
+        "mark": "no",
+        "marked_at": "2026-11-24T13:18:45"
+      }
+    }
+  },
+  "2486910": {
+    "title": "COSMIC HOLES Junior",
+    "trailers": {
+      "257000281": {
+        "name": "COSMIC HOLES Junior",
+        "mark": "no",
+        "marked_at": "2026-11-24T13:19:11"
+      }
+    }
+  },
+  "4135530": {
+    "title": "Among Paws",
+    "trailers": {
+      "257499670": {
+        "name": "Gameplay Trailer",
+        "mark": "no",
+        "marked_at": "2026-11-24T13:19:18"
+      }
+    }
+  },
+  "5478590": {
+    "title": "First Person Basketball",
+    "trailers": {
+      "257470832": {
+        "name": "Gameplay Trailer",
+        "mark": "no",
+        "marked_at": "2026-11-24T13:19:46"
+      }
+    }
+  },
+  "5471190": {
+    "title": "Ragnarok - Rise of the Nine Realms",
+    "trailers": {
+      "257470301": {
+        "name": "Gameplay Trailer",
+        "mark": "no",
+        "marked_at": "2026-11-24T13:19:59"
+      }
+    }
+  },
+  "5364130": {
+    "title": "Benidorm Cruiser Order",
+    "trailers": {
+      "257513816": {
+        "name": "Update 1.0.9 — More mischief on board",
+        "mark": "no",
+        "marked_at": "2026-11-24T13:20:04"
+      },
+      "257485693": {
+        "name": "Gameplay Trailer",
+        "mark": "no",
+        "marked_at": "2026-11-24T13:20:07"
+      },
+      "257481584": {
+        "name": "Benidorm Cruiser Order — Gameplay Trailer",
+        "mark": "no",
+        "marked_at": "2026-11-24T13:20:08"
+      }
+    }
+  },
+  "5057090": {
+    "title": "Cartoon Crime",
+    "trailers": {
+      "257475906": {
+        "name": "Gameplay",
+        "mark": "no",
+        "marked_at": "2026-11-24T13:20:16"
+      }
+    }
+  },
+  "5269140": {
+    "title": "Help, My Capybaras Escaped!",
+    "trailers": {
+      "257464477": {
+        "name": "Help, My Capybaras Escaped Trailer",
+        "mark": "no",
+        "marked_at": "2026-11-24T13:20:18"
+      }
+    }
+  },
+  "5243610": {
+    "title": "BugPot",
+    "trailers": {
+      "257494440": {
+        "name": "BugPot - Release Trailer",
+        "mark": "no",
+        "marked_at": "2026-11-24T13:20:38"
+      }
+    }
+  },
+  "4157620": {
+    "title": "Shades of Fear - North Loop",
+    "trailers": {
+      "257481669": {
+        "name": "Shades of Fear - North Loop Trailer",
+        "mark": "no",
+        "marked_at": "2026-11-24T13:20:56"
+      }
+    }
+  },
+  "5129220": {
+    "title": "Undertone",
+    "trailers": {
+      "257407005": {
+        "name": "底色1",
+        "mark": "no",
+        "marked_at": "2026-11-24T13:21:05"
+      }
+    }
+  },
+  "5334410": {
+    "title": "Adverse Reaction",
+    "trailers": {
+      "257483351": {
+        "name": "Adverse Reaction Gameplay Trailer",
+        "mark": "no",
+        "marked_at": "2026-11-24T13:21:13"
+      }
+    }
+  },
+  "4927030": {
+    "title": "Last Buzz",
+    "trailers": {
+      "257511048": {
+        "name": "Early Acess Launch Trailer",
+        "mark": "no",
+        "marked_at": "2026-11-24T13:21:27"
+      },
+      "257477093": {
+        "name": "New Level Teaser",
+        "mark": "no",
+        "marked_at": "2026-11-24T13:23:21"
+      }
+    }
+  },
+  "4764040": {
+    "title": "Hive Fall",
+    "trailers": {
+      "257352149": {
+        "name": "Hive Fall Trailer",
+        "mark": "no",
+        "marked_at": "2026-11-24T13:21:28"
+      }
+    }
+  },
+  "4255520": {
+    "title": "Presentfall: Santa Defense",
+    "trailers": {
+      "257254265": {
+        "name": "Presentfall - Full Release Trailer",
+        "mark": "no",
+        "marked_at": "2026-11-24T13:21:33"
+      }
+    }
+  },
+  "5495980": {
+    "title": "The Traitor's Anvil",
+    "trailers": {
+      "257475437": {
+        "name": "TheTraitorsAnvil Trailer",
+        "mark": "no",
+        "marked_at": "2026-11-24T13:22:11"
+      }
+    }
+  },
+  "4971410": {
+    "title": "Tankii",
+    "trailers": {
+      "257484773": {
+        "name": "Tankii Trailer",
+        "mark": "no",
+        "marked_at": "2026-11-24T13:22:12"
+      }
+    }
+  },
+  "5043900": {
+    "title": "Arbeitszeitbetrug - Das Spiel",
+    "trailers": {
+      "257405544": {
+        "name": "AZB Trailer",
+        "mark": "no",
+        "marked_at": "2026-11-24T13:22:22"
+      }
+    }
+  },
+  "5340870": {
+    "title": "Underbloom",
+    "trailers": {
+      "257438563": {
+        "name": "Underbloom Trailer",
+        "mark": "yes",
+        "marked_at": "2026-11-24T13:22:51"
+      }
+    }
+  },
+  "5423090": {
+    "title": "The Magician: Tidy Up the Magic Decks!",
+    "trailers": {
+      "257455211": {
+        "name": "Gameplaytrailer",
+        "mark": "no",
+        "marked_at": "2026-11-24T13:22:54"
+      }
+    }
+  },
+  "5318160": {
+    "title": "Cable Management Simulator",
+    "trailers": {
+      "257453168": {
+        "name": "Cable Management Simulator",
+        "mark": "no",
+        "marked_at": "2026-11-24T13:23:18"
+      }
+    }
+  },
+  "5447550": {
+    "title": "Rip It Together",
+    "trailers": {
+      "257461211": {
+        "name": "Early Access Trailer",
+        "mark": "no",
+        "marked_at": "2026-11-24T13:23:24"
+      }
+    }
+  },
+  "5012130": {
+    "title": "Pill & Chill",
+    "trailers": {
+      "257396923": {
+        "name": "Gameplay Trailer",
+        "mark": "no",
+        "marked_at": "2026-11-24T13:23:28"
+      }
+    }
+  },
+  "4653390": {
+    "title": "Deep Space Miner",
+    "trailers": {
+      "257497617": {
+        "name": "Deep Space Miner",
+        "mark": "yes",
+        "marked_at": "2026-11-24T13:24:12"
+      }
+    }
+  },
+  "5411150": {
+    "title": "Sort Memes Together",
+    "trailers": {
+      "257452159": {
+        "name": "Official Trailer",
+        "mark": "no",
+        "marked_at": "2026-11-24T13:24:17"
+      }
+    }
+  },
+  "5509420": {
+    "title": "앨로이스 택틱스(ALOES Tactics)",
+    "trailers": {
+      "257479083": {
+        "name": "aloes tactics trailer",
+        "mark": "no",
+        "marked_at": "2026-11-24T13:24:19"
+      }
+    }
+  },
+  "766270": {
+    "title": "Block Garden",
+    "trailers": {
+      "257473732": {
+        "name": "Block Garden Trailer",
+        "mark": "ready",
+        "marked_at": "2026-11-25T13:04:21"
+      }
+    }
+  },
+  "5503840": {
+    "title": "Iron & Instinct",
+    "trailers": {
+      "257485081": {
+        "name": "Iron & Instinct Trailer",
+        "mark": "no",
+        "marked_at": "2026-11-24T13:25:01"
+      }
+    }
+  },
+  "4349140": {
+    "title": "Traveloot",
+    "trailers": {
+      "257380962": {
+        "name": "Trailer",
+        "mark": "yes",
+        "marked_at": "2026-11-24T13:25:35"
+      }
+    }
+  },
+  "5519480": {
+    "title": "Wreck and Repeat",
+    "trailers": {
+      "257498389": {
+        "name": "Pre Launch Trailer",
+        "mark": "yes",
+        "marked_at": "2026-11-24T13:26:04"
+      }
+    }
+  },
+  "4963640": {
+    "title": "Bad Pig House",
+    "trailers": {
+      "257413546": {
+        "name": "English gameplay trailer",
+        "mark": "yes",
+        "marked_at": "2026-11-24T13:27:02"
+      }
+    }
+  },
+  "5202050": {
+    "title": "Collabulator",
+    "trailers": {
+      "257508783": {
+        "name": "Release Trailer",
+        "mark": "no",
+        "marked_at": "2026-11-24T13:27:25"
+      }
+    }
+  },
+  "5497660": {
+    "title": "Desktop Goblins",
+    "trailers": {
+      "257492202": {
+        "name": "teaser",
+        "mark": "no",
+        "marked_at": "2026-11-24T13:27:27"
+      },
+      "257487964": {
+        "name": "teaser",
+        "mark": "no",
+        "marked_at": "2026-11-24T13:27:38"
+      },
+      "257475838": {
+        "name": "Trailer",
+        "mark": "no",
+        "marked_at": "2026-11-24T13:32:06"
+      }
+    }
+  },
+  "5349950": {
+    "title": "Croc 2 Classic",
+    "trailers": {
+      "257461766": {
+        "name": "Croc 2 Classic",
+        "mark": "no",
+        "marked_at": "2026-11-24T13:27:35"
+      }
+    }
+  },
+  "5226010": {
+    "title": "Croc Legend of the Gobbos Classic",
+    "trailers": {
+      "257445188": {
+        "name": "Croc Legend of the Gobbos Classic Gameplay",
+        "mark": "no",
+        "marked_at": "2026-11-24T13:27:37"
+      }
+    }
+  },
+  "5371210": {
+    "title": "Little Angler",
+    "trailers": {
+      "257446400": {
+        "name": "Little Angler ",
+        "mark": "no",
+        "marked_at": "2026-11-24T13:27:39"
+      }
+    }
+  },
+  "5181860": {
+    "title": "TOMIDER",
+    "trailers": {
+      "257472852": {
+        "name": "TOMIDER - Official Trailer",
+        "mark": "no",
+        "marked_at": "2026-11-24T13:27:46"
+      }
+    }
+  },
+  "4901780": {
+    "title": "Golfcremental",
+    "trailers": {
+      "257366703": {
+        "name": "Trailer",
+        "mark": "ready",
+        "marked_at": "2026-11-25T13:01:49"
+      }
+    }
+  },
+  "5134390": {
+    "title": "The Song Must Go On",
+    "trailers": {
+      "257517115": {
+        "name": "The Song Must Go On Trailer Early Access",
+        "mark": "yes",
+        "marked_at": "2026-11-24T13:29:15"
+      }
+    }
+  },
+  "5447490": {
+    "title": "MOST ARE MINE",
+    "trailers": {
+      "257513582": {
+        "name": "Gameplay Trailer",
+        "mark": "ready",
+        "marked_at": "2026-11-25T13:06:02"
+      },
+      "257466910": {
+        "name": "Trailer 30s",
+        "mark": "ready",
+        "marked_at": "2026-11-25T13:04:52"
+      },
+      "257466912": {
+        "name": "Trailer 60s",
+        "mark": "ready",
+        "marked_at": "2026-11-25T13:00:39"
+      }
+    }
+  },
+  "5421540": {
+    "title": "Not This Again",
+    "trailers": {
+      "257467546": {
+        "name": "NotThisAgain",
+        "mark": "no",
+        "marked_at": "2026-11-24T13:30:16"
+      }
+    }
+  },
+  "4974880": {
+    "title": "Castle Crew",
+    "trailers": {
+      "257510155": {
+        "name": "MainTrailer",
+        "mark": "no",
+        "marked_at": "2026-11-24T13:30:37"
+      },
+      "257398533": {
+        "name": "CastleCrewTrailer",
+        "mark": "no",
+        "marked_at": "2026-11-24T13:32:05"
+      }
+    }
+  },
+  "4958910": {
+    "title": "Breakfast Shop Legend",
+    "trailers": {
+      "257381126": {
+        "name": "Breakfast Shop Legend Demo",
+        "mark": "no",
+        "marked_at": "2026-11-24T13:30:47"
+      }
+    }
+  },
+  "4872680": {
+    "title": "Pressure Points",
+    "trailers": {
+      "257504012": {
+        "name": "game",
+        "mark": "no",
+        "marked_at": "2026-11-24T13:31:03"
+      }
+    }
+  },
+  "3157420": {
+    "title": "Wild Haven",
+    "trailers": {
+      "257293704": {
+        "name": "Demo Trailer",
+        "mark": "no",
+        "marked_at": "2026-11-24T13:31:16"
+      },
+      "257119734": {
+        "name": "Announcement Trailer",
+        "mark": "no",
+        "marked_at": "2026-11-24T13:32:10"
+      }
+    }
+  },
+  "5334370": {
+    "title": "Serpent Chain",
+    "trailers": {
+      "257458713": {
+        "name": "Launch Trailer",
+        "mark": "no",
+        "marked_at": "2026-11-24T13:32:04"
+      },
+      "257508866": {
+        "name": "Custom Music Tutorial",
+        "mark": "no",
+        "marked_at": "2026-11-24T13:32:29"
+      }
+    }
+  },
+  "4688870": {
+    "title": "Purrfect Bliss",
+    "trailers": {
+      "257422024": {
+        "name": "Official Trailer",
+        "mark": "no",
+        "marked_at": "2026-11-24T13:32:16"
+      }
+    }
+  },
+  "5531490": {
+    "title": "Clean vs. Dirty!",
+    "trailers": {
+      "257496912": {
+        "name": "Clean vs. Dirty - Showcase",
+        "mark": "no",
+        "marked_at": "2026-11-24T13:32:27"
+      }
+    }
+  },
+  "5106660": {
+    "title": "Save Ruika! — Looping with a Losing Heroine",
+    "trailers": {
+      "257399317": {
+        "name": "trailer_ruika",
+        "mark": "no",
+        "marked_at": "2026-11-24T13:32:34"
+      },
+      "257473559": {
+        "name": "play movie",
+        "mark": "no",
+        "marked_at": "2026-11-24T13:34:23"
+      }
+    }
+  },
+  "5537920": {
+    "title": "101 Dogs Hidden in Kuala Lumpur",
+    "trailers": {
+      "257489321": {
+        "name": "TRAILER - 101 Dogs Hidden in Kuala Lumpur - PLAY NOW!",
+        "mark": "no",
+        "marked_at": "2026-11-24T13:32:36"
+      }
+    }
+  },
+  "5280100": {
+    "title": "Mad Dvizhuha: Benzovoz",
+    "trailers": {
+      "257430026": {
+        "name": "Announcement Trailer",
+        "mark": "no",
+        "marked_at": "2026-11-24T13:33:05"
+      }
+    }
+  },
+  "4903470": {
+    "title": "Butaro's Overtime Office",
+    "trailers": {
+      "257439362": {
+        "name": "Butaro's Overtime Office Trailer",
+        "mark": "no",
+        "marked_at": "2026-11-24T13:33:22"
+      }
+    }
+  },
+  "4748960": {
+    "title": "Cube Fold",
+    "trailers": {
+      "257346656": {
+        "name": "Cube Fold",
+        "mark": "ready",
+        "marked_at": "2026-11-25T13:03:14"
+      }
+    }
+  },
+  "4405080": {
+    "title": "Island Idle RPG: Build and Conquer",
+    "trailers": {
+      "257437859": {
+        "name": "Trailer",
+        "mark": "no",
+        "marked_at": "2026-11-24T13:34:03"
+      }
+    }
+  },
+  "5445740": {
+    "title": "Where Lanterns Lead",
+    "trailers": {
+      "257488497": {
+        "name": "Gameplay Trailer",
+        "mark": "no",
+        "marked_at": "2026-11-24T13:34:04"
+      }
+    }
+  },
+  "5106420": {
+    "title": "Leverage Real Estate Simulator",
+    "trailers": {
+      "257429244": {
+        "name": "Intro",
+        "mark": "no",
+        "marked_at": "2026-11-24T13:34:14"
+      }
+    }
+  },
+  "4918810": {
+    "title": "Pinata Smash: Incremental Circus",
+    "trailers": {
+      "257510285": {
+        "name": "Pinata Smash: Incremental Circus Trailer",
+        "mark": "no",
+        "marked_at": "2026-11-24T13:34:22"
+      }
+    }
+  },
+  "5533700": {
+    "title": "Three Kingdoms: Survivors",
+    "trailers": {
+      "257485672": {
+        "name": "三国群雄：幸存者 玩法演示",
+        "mark": "no",
+        "marked_at": "2026-11-24T13:34:23"
+      }
+    }
+  },
+  "5304140": {
+    "title": "Witnesses",
+    "trailers": {
+      "257448510": {
+        "name": "Witnesses eng",
+        "mark": "ready",
+        "marked_at": "2026-11-25T13:04:28"
+      }
+    }
+  },
+  "5339560": {
+    "title": "AMIDA Q",
+    "trailers": {
+      "257484041": {
+        "name": "AMIDA Q Trailer",
+        "mark": "no",
+        "marked_at": "2026-11-24T13:35:12"
+      },
+      "257484146": {
+        "name": "ゲームプレイ：メインモード",
+        "mark": "no",
+        "marked_at": "2026-11-24T13:37:40"
+      },
+      "257487221": {
+        "name": "Gameplay: Edit Mode",
+        "mark": "no",
+        "marked_at": "2026-11-24T13:46:00"
+      }
+    }
+  },
+  "5176420": {
+    "title": "One Million Gallons",
+    "trailers": {
+      "257484656": {
+        "name": "Gameplay Trailer",
+        "mark": "yes",
+        "marked_at": "2026-11-24T13:35:48"
+      }
+    }
+  },
+  "4933680": {
+    "title": "No One Owns the Light",
+    "trailers": {
+      "257495071": {
+        "name": "Official Trailer",
+        "mark": "yes",
+        "marked_at": "2026-11-24T13:36:11"
+      },
+      "257460998": {
+        "name": "Launch Trailer",
+        "mark": "no",
+        "marked_at": "2026-11-24T13:37:55"
+      }
+    }
+  },
+  "4786900": {
+    "title": "SVISTOPLYASKA",
+    "trailers": {
+      "257471525": {
+        "name": "SV_TR",
+        "mark": "yes",
+        "marked_at": "2026-11-24T13:36:27"
+      }
+    }
+  },
+  "5489550": {
+    "title": "Xiqiao Chronicles",
+    "trailers": {
+      "257491333": {
+        "name": "Xiqiao Chronicles | English Gameplay 1.0.1",
+        "mark": "no",
+        "marked_at": "2026-11-24T13:36:29"
+      },
+      "257509887": {
+        "name": "Xiqiao Chronicles | Official Animation",
+        "mark": "no",
+        "marked_at": "2026-11-24T13:44:22"
+      }
+    }
+  },
+  "2889210": {
+    "title": "Zippy the Circle",
+    "trailers": {
+      "257449291": {
+        "name": "Gameplay Video 1",
+        "mark": "no",
+        "marked_at": "2026-11-24T13:36:30"
+      },
+      "257449294": {
+        "name": "Gameplay Video 2",
+        "mark": "no",
+        "marked_at": "2026-11-24T13:44:53"
+      }
+    }
+  },
+  "5037400": {
+    "title": "BALLRENA",
+    "trailers": {
+      "257418057": {
+        "name": "Official Trailer",
+        "mark": "no",
+        "marked_at": "2026-11-24T13:37:03"
+      }
+    }
+  },
+  "5078760": {
+    "title": "Uncosy",
+    "trailers": {
+      "257430140": {
+        "name": "Demo Trailer",
+        "mark": "no",
+        "marked_at": "2026-11-24T13:37:34"
+      },
+      "257401303": {
+        "name": "Announcement Trailer",
+        "mark": "no",
+        "marked_at": "2026-11-24T13:45:58"
+      }
+    }
+  },
+  "3506150": {
+    "title": "Booty Battler",
+    "trailers": {
+      "257277943": {
+        "name": "Trailer",
+        "mark": "no",
+        "marked_at": "2026-11-24T13:37:39"
+      }
+    }
+  },
+  "4832280": {
+    "title": "Kern",
+    "trailers": {
+      "257478690": {
+        "name": "Gameplay",
+        "mark": "no",
+        "marked_at": "2026-11-24T13:37:46"
+      }
+    }
+  },
+  "5482350": {
+    "title": "Touhou Chess",
+    "trailers": {
+      "257471907": {
+        "name": "TOUHOU CHESS Gameplay Trailer",
+        "mark": "no",
+        "marked_at": "2026-11-24T13:37:48"
+      }
+    }
+  },
+  "2780700": {
+    "title": "Hidden Cats in Spooky Carnival",
+    "trailers": {
+      "257474710": {
+        "name": "Hidden Cats in Spooky Carnival Trailer",
+        "mark": "no",
+        "marked_at": "2026-11-24T13:37:59"
+      }
+    }
+  },
+  "4557840": {
+    "title": "Lots of Axos",
+    "trailers": {
+      "257483471": {
+        "name": "gameplay",
+        "mark": "no",
+        "marked_at": "2026-11-24T13:44:20"
+      }
+    }
+  },
+  "5498410": {
+    "title": "Visual Novel",
+    "trailers": {
+      "257505569": {
+        "name": "Visual Novel",
+        "mark": "no",
+        "marked_at": "2026-11-24T13:44:32"
+      }
+    }
+  },
+  "5100770": {
+    "title": "At Once, My Lord!",
+    "trailers": {
+      "257407134": {
+        "name": "At once, My Lord! - Wishlist NOW!",
+        "mark": "ready",
+        "marked_at": "2026-11-25T13:06:15"
+      }
+    }
+  },
+  "5448080": {
+    "title": "Don't Fall",
+    "trailers": {
+      "257475140": {
+        "name": "Official Gameplay Trailer",
+        "mark": "no",
+        "marked_at": "2026-11-24T13:45:56"
+      }
+    }
+  },
+  "4593380": {
+    "title": "Ikemen Big Bang: A Dating Game About Potentially Hot Guys",
+    "trailers": {
+      "257456386": {
+        "name": "製品版トレーラー20261011",
+        "mark": "no",
+        "marked_at": "2026-11-24T13:45:59"
+      },
+      "257333242": {
+        "name": "トレーラー20260508",
+        "mark": "no",
+        "marked_at": "2026-11-24T13:48:48"
+      }
+    }
+  },
+  "4304980": {
+    "title": "Drilling",
+    "trailers": {
+      "257261619": {
+        "name": "Drilling Trailer",
+        "mark": "no",
+        "marked_at": "2026-11-24T13:47:07"
+      }
+    }
+  },
+  "5030320": {
+    "title": "TBS: TASK BAR SURVIVOR",
+    "trailers": {
+      "257447987": {
+        "name": "TaskBarSurvivor",
+        "mark": "no",
+        "marked_at": "2026-11-24T13:47:11"
+      }
+    }
+  },
+  "4622190": {
+    "title": "Hack 42: Typing Incremental",
+    "trailers": {
+      "257348821": {
+        "name": "Gameplay Trailer",
+        "mark": "no",
+        "marked_at": "2026-11-24T13:47:47"
+      }
+    }
+  },
+  "5085470": {
+    "title": "F Of X",
+    "trailers": {
+      "257409536": {
+        "name": "Gameplay",
+        "mark": "no",
+        "marked_at": "2026-11-24T13:47:53"
+      }
+    }
+  },
+  "5390630": {
+    "title": "Can You Candle it?",
+    "trailers": {
+      "257509093": {
+        "name": "Launch Trailer",
+        "mark": "no",
+        "marked_at": "2026-11-24T13:47:55"
+      }
+    }
+  },
+  "4303400": {
+    "title": "Bun G Bop",
+    "trailers": {
+      "257508913": {
+        "name": "Bun-G Bop Release Trailer",
+        "mark": "no",
+        "marked_at": "2026-11-24T13:47:57"
+      },
+      "257310785": {
+        "name": "Bun-G-Bop Announce Trailer",
+        "mark": "no",
+        "marked_at": "2026-11-24T13:49:01"
+      }
+    }
+  },
+  "5036970": {
+    "title": "AFKTower",
+    "trailers": {
+      "257402845": {
+        "name": "AFKTower",
+        "mark": "no",
+        "marked_at": "2026-11-24T13:47:58"
+      }
+    }
+  },
+  "4775430": {
+    "title": "Night of the Idle Horde",
+    "trailers": {
+      "257432661": {
+        "name": "Night of the Idle Horde Announce Trailer",
+        "mark": "no",
+        "marked_at": "2026-11-24T13:48:33"
+      }
+    }
+  },
+  "5466980": {
+    "title": "Stealing Christmas",
+    "trailers": {
+      "257507684": {
+        "name": "Game Trailer",
+        "mark": "no",
+        "marked_at": "2026-11-24T13:48:47"
+      }
+    }
+  },
+  "4924270": {
+    "title": "FATE PACK",
+    "trailers": {
+      "257491684": {
+        "name": "FATE PACK ",
+        "mark": "no",
+        "marked_at": "2026-11-24T13:48:49"
+      }
+    }
+  },
+  "5118550": {
+    "title": "The Demon Lord's Maid Cafe",
+    "trailers": {
+      "257400261": {
+        "name": "The Demon Lord's Maid Cafe Gameplay Trailer",
+        "mark": "no",
+        "marked_at": "2026-11-24T13:48:50"
+      }
+    }
+  },
+  "4779990": {
+    "title": "The Greedy Knight",
+    "trailers": {
+      "257422281": {
+        "name": "The Greedy Knight Gameplay Trailer",
+        "mark": "no",
+        "marked_at": "2026-11-24T13:48:54"
+      }
+    }
+  },
+  "4390480": {
+    "title": "Highland Haven",
+    "trailers": {
+      "257330129": {
+        "name": "Highland Haven Announcement Trailer",
+        "mark": "no",
+        "marked_at": "2026-11-24T13:48:55"
+      }
+    }
+  },
+  "5125790": {
+    "title": "Puzzles Are Better Together",
+    "trailers": {
+      "257401466": {
+        "name": "Teaser",
+        "mark": "no",
+        "marked_at": "2026-11-24T13:49:00"
+      }
+    }
+  },
+  "5314120": {
+    "title": "Seashell Hoarder: Tidy Up",
+    "trailers": {
+      "257431758": {
+        "name": "Seashell Hoarder Trailer",
+        "mark": "no",
+        "marked_at": "2026-11-24T13:49:03"
+      }
+    }
+  },
+  "5501280": {
+    "title": "Bold Hole",
+    "trailers": {
+      "257476576": {
+        "name": "Bold Hole — Gameplay Trailer",
+        "mark": "no",
+        "marked_at": "2026-11-24T13:49:13"
+      }
+    }
+  },
+  "5503640": {
+    "title": "Apartment 3502 | 3502号室",
+    "trailers": {
+      "257486698": {
+        "name": "TRAILER",
+        "mark": "no",
+        "marked_at": "2026-11-24T13:49:15"
+      }
+    }
+  },
+  "4170680": {
+    "title": "Survidle Knight",
+    "trailers": {
+      "257465722": {
+        "name": "Release Date Trailer",
+        "mark": "no",
+        "marked_at": "2026-11-24T13:49:17"
+      }
+    }
+  },
+  "5336080": {
+    "title": "Gacha Chaos Tidy Up Together",
+    "trailers": {
+      "257436102": {
+        "name": "Game Trailer",
+        "mark": "no",
+        "marked_at": "2026-11-24T13:49:19"
+      },
+      "257507549": {
+        "name": "Co-op Trailer",
+        "mark": "no",
+        "marked_at": "2026-11-24T13:49:45"
+      }
+    }
+  },
+  "5413680": {
+    "title": "Sort Coins Together",
+    "trailers": {
+      "257456820": {
+        "name": "Gameplay Trailer",
+        "mark": "no",
+        "marked_at": "2026-11-24T13:49:21"
+      }
+    }
+  },
+  "4921030": {
+    "title": "Splimbo City",
+    "trailers": {
+      "257369806": {
+        "name": "Splimbo City - Early Access Trailer",
+        "mark": "no",
+        "marked_at": "2026-11-24T13:49:44"
+      }
+    }
+  },
+  "4635950": {
+    "title": "Turbo Turkey: Feathered Frenzy!",
+    "trailers": {
+      "257320844": {
+        "name": "Teaser Trailer",
+        "mark": "no",
+        "marked_at": "2026-11-24T13:49:54"
+      }
+    }
+  },
+  "4626060": {
+    "title": "Cosmic Carl",
+    "trailers": {
+      "257327690": {
+        "name": "Cosmic Carl Trailer",
+        "mark": "no",
+        "marked_at": "2026-11-24T13:50:07"
+      }
+    }
+  },
+  "4162090": {
+    "title": "DragonFire: Defense",
+    "trailers": {
+      "257493194": {
+        "name": "Trailer",
+        "mark": "no",
+        "marked_at": "2026-11-24T13:50:51"
+      },
+      "257497047": {
+        "name": "Gameplay",
+        "mark": "no",
+        "marked_at": "2026-11-24T13:53:14"
+      }
+    }
+  },
+  "2349110": {
+    "title": "Lunar Wardens",
+    "trailers": {
+      "257466945": {
+        "name": "demo trailer",
+        "mark": "no",
+        "marked_at": "2026-11-24T13:50:56"
+      }
+    }
+  },
+  "5524260": {
+    "title": "Lucky Grid",
+    "trailers": {
+      "257483843": {
+        "name": "Lucky Grid - Trailer",
+        "mark": "no",
+        "marked_at": "2026-11-24T13:50:57"
+      },
+      "257483844": {
+        "name": "Lucky Grid - Gameplay",
+        "mark": "no",
+        "marked_at": "2026-11-25T13:00:45"
+      }
+    }
+  },
+  "5342450": {
+    "title": "VPet Sort Together: Cozy Tidy Up",
+    "trailers": {
+      "257446916": {
+        "name": "NewTrailer",
+        "mark": "no",
+        "marked_at": "2026-11-24T13:50:59"
+      },
+      "257508672": {
+        "name": "T3",
+        "mark": "no",
+        "marked_at": "2026-11-24T13:54:07"
+      },
+      "257440399": {
+        "name": "Main",
+        "mark": "no",
+        "marked_at": "2026-11-24T13:54:38"
+      }
+    }
+  },
+  "3760370": {
+    "title": "Kick",
+    "trailers": {
+      "257490306": {
+        "name": "Launch",
+        "mark": "ready",
+        "marked_at": "2026-11-25T13:01:19"
+      }
+    }
+  },
+  "5007910": {
+    "title": "VANTHRA RESONANCE",
+    "trailers": {
+      "257500961": {
+        "name": "Trailer 1",
+        "mark": "no",
+        "marked_at": "2026-11-24T13:52:11"
+      }
+    }
+  },
+  "5439200": {
+    "title": "Firewheels Tidy Up Sort Together",
+    "trailers": {
+      "257459754": {
+        "name": "Gameplay Trailer",
+        "mark": "no",
+        "marked_at": "2026-11-24T13:52:13"
+      },
+      "257507545": {
+        "name": "Co-op Trailer",
+        "mark": "no",
+        "marked_at": "2026-11-24T13:54:11"
+      }
+    }
+  },
+  "2266010": {
+    "title": "The Reacher",
+    "trailers": {
+      "256934042": {
+        "name": "Trailer",
+        "mark": "no",
+        "marked_at": "2026-11-25T13:05:35"
+      }
+    }
+  },
+  "4862210": {
+    "title": "Spearfish",
+    "trailers": {
+      "257360674": {
+        "name": "Gameplay Trailer",
+        "mark": "yes",
+        "marked_at": "2026-11-24T13:53:08"
+      }
+    }
+  },
+  "5438450": {
+    "title": "VIDEO GAMES: NEON EDITION",
+    "trailers": {
+      "257459045": {
+        "name": "Gameplay",
+        "mark": "no",
+        "marked_at": "2026-11-24T13:53:09"
+      }
+    }
+  },
+  "3669160": {
+    "title": "Tool Land",
+    "trailers": {
+      "257285257": {
+        "name": "PV",
+        "mark": "no",
+        "marked_at": "2026-11-24T13:53:16"
+      }
+    }
+  },
+  "4809260": {
+    "title": "Train Goes Choo Choo",
+    "trailers": {
+      "257479304": {
+        "name": "Release Trailer",
+        "mark": "no",
+        "marked_at": "2026-11-24T13:53:45"
+      }
+    }
+  },
+  "5375170": {
+    "title": "My Dirty Little Lake",
+    "trailers": {
+      "257445570": {
+        "name": "Gameplay Trailer",
+        "mark": "ready",
+        "marked_at": "2026-11-25T13:03:02"
+      }
+    }
+  },
+  "3447670": {
+    "title": "Block King Demands Red Squares",
+    "trailers": {
+      "257484302": {
+        "name": "Block King Gameplay Trailer",
+        "mark": "no",
+        "marked_at": "2026-11-24T13:54:09"
+      }
+    }
+  },
+  "5451700": {
+    "title": "We Are Surrounded",
+    "trailers": {
+      "257463006": {
+        "name": "We Are Surrounded - Gameplay Trailer",
+        "mark": "no",
+        "marked_at": "2026-11-24T13:54:10"
+      }
+    }
+  },
+  "4451040": {
+    "title": "Corridor 13",
+    "trailers": {
+      "257380029": {
+        "name": "Demo Release Trailer",
+        "mark": "no",
+        "marked_at": "2026-11-24T13:54:13"
+      }
+    }
+  },
+  "5287810": {
+    "title": "Advancing Legion",
+    "trailers": {
+      "257436120": {
+        "name": "Game Introduction",
+        "mark": "no",
+        "marked_at": "2026-11-24T13:54:16"
+      }
+    }
+  },
+  "5358610": {
+    "title": "Desktop Cozy Cat Tree",
+    "trailers": {
+      "257450122": {
+        "name": "Desktop Cozy Cat Tree – Trailer",
+        "mark": "no",
+        "marked_at": "2026-11-24T13:54:17"
+      }
+    }
+  },
+  "5484320": {
+    "title": "FOG",
+    "trailers": {
+      "257475670": {
+        "name": "基础演示",
+        "mark": "no",
+        "marked_at": "2026-11-24T13:54:19"
+      }
+    }
+  },
+  "4574120": {
+    "title": "Civilization Idle",
+    "trailers": {
+      "257459072": {
+        "name": "Civilization Idle evolution",
+        "mark": "no",
+        "marked_at": "2026-11-24T13:54:34"
+      }
+    }
+  },
+  "5441840": {
+    "title": "执笔人 The Inkwright",
+    "trailers": {
+      "257459865": {
+        "name": "执笔人",
+        "mark": "no",
+        "marked_at": "2026-11-24T13:54:35"
+      }
+    }
+  },
+  "5500200": {
+    "title": "Dicekin: Monster Tamer",
+    "trailers": {
+      "257477345": {
+        "name": "Gameplay | Dicekin: Monster Tamer",
+        "mark": "no",
+        "marked_at": "2026-11-24T13:54:39"
+      }
+    }
+  },
+  "5393710": {
+    "title": "Lingering Torment",
+    "trailers": {
+      "257504027": {
+        "name": "trailer",
+        "mark": "no",
+        "marked_at": "2026-11-24T13:54:45"
+      }
+    }
+  },
+  "5482530": {
+    "title": "Shai & Shatta",
+    "trailers": {
+      "257471873": {
+        "name": "Official Trailer",
+        "mark": "no",
+        "marked_at": "2026-11-24T13:55:09"
+      }
+    }
+  },
+  "5426350": {
+    "title": "Berry Busy Tidy Up!",
+    "trailers": {
+      "257498078": {
+        "name": "Launch Trailer",
+        "mark": "no",
+        "marked_at": "2026-11-24T13:55:10"
+      }
+    }
+  },
+  "5379530": {
+    "title": "Desktop Maidens",
+    "trailers": {
+      "257507928": {
+        "name": "Desktop Maidens - English",
+        "mark": "no",
+        "marked_at": "2026-11-24T13:55:11"
+      }
+    }
+  },
+  "4669190": {
+    "title": "Chroma Jump",
+    "trailers": {
+      "257405837": {
+        "name": "Chroma Jump",
+        "mark": "no",
+        "marked_at": "2026-11-24T13:55:13"
+      }
+    }
+  },
+  "2816970": {
+    "title": "Glowgrove",
+    "trailers": {
+      "257444625": {
+        "name": "Glowgrove Trailer",
+        "mark": "no",
+        "marked_at": "2026-11-24T13:55:14"
+      }
+    }
+  },
+  "5420510": {
+    "title": "When Ren Ran",
+    "trailers": {
+      "257478022": {
+        "name": "When_Ren_Ran_Trailer_Eng",
+        "mark": "no",
+        "marked_at": "2026-11-24T13:55:15"
+      }
+    }
+  },
+  "5404940": {
+    "title": "Road Riot",
+    "trailers": {
+      "257475742": {
+        "name": "Road Riot 2026 Gameplay Trailer",
+        "mark": "no",
+        "marked_at": "2026-11-24T13:55:18"
+      }
+    }
+  },
+  "5341700": {
+    "title": "CrackBound",
+    "trailers": {
+      "257481192": {
+        "name": "c",
+        "mark": "no",
+        "marked_at": "2026-11-24T13:55:44"
+      }
+    }
+  },
+  "5267840": {
+    "title": "Starlit Solitaire",
+    "trailers": {
+      "257454560": {
+        "name": "Starlit Solitaire Trailer",
+        "mark": "no",
+        "marked_at": "2026-11-24T13:55:46"
+      }
+    }
+  },
+  "1698910": {
+    "title": "Hardcore Trivia",
+    "trailers": {
+      "256891404": {
+        "name": "General Knowledge",
+        "mark": "no",
+        "marked_at": "2026-11-24T13:55:48"
+      },
+      "256891392": {
+        "name": "Caribbean Trivia",
+        "mark": "no",
+        "marked_at": "2026-11-24T13:55:49"
+      },
+      "256891398": {
+        "name": "Trailer Galaxy Quiz",
+        "mark": "no",
+        "marked_at": "2026-11-24T14:06:41"
+      }
+    }
+  },
+  "2430710": {
+    "title": "Operator: Observation",
+    "trailers": {
+      "257463022": {
+        "name": "Operator: Observation Early Access Trailer",
+        "mark": "no",
+        "marked_at": "2026-11-24T13:56:14"
+      }
+    }
+  },
+  "5402450": {
+    "title": "Outbreak Checkpoint",
+    "trailers": {
+      "257469435": {
+        "name": "gameplaynew",
+        "mark": "no",
+        "marked_at": "2026-11-24T13:56:22"
+      }
+    }
+  },
+  "4783310": {
+    "title": "Re:collect",
+    "trailers": {
+      "257353754": {
+        "name": "trailer",
+        "mark": "no",
+        "marked_at": "2026-11-24T13:56:26"
+      }
+    }
+  },
+  "5462420": {
+    "title": "Ballpeak",
+    "trailers": {
+      "257468687": {
+        "name": "Ballpeak - Main Trailer",
+        "mark": "ready",
+        "marked_at": "2026-11-25T13:04:15"
+      }
+    }
+  },
+  "2402620": {
+    "title": "World Guesser",
+    "trailers": {
+      "256952901": {
+        "name": "World Guesser Gameplay",
+        "mark": "no",
+        "marked_at": "2026-11-24T14:04:25"
+      }
+    }
+  },
+  "5450860": {
+    "title": "How Many Tickets Does It Take To Win The Lottery?",
+    "trailers": {
+      "257468023": {
+        "name": "Gameplay",
+        "mark": "no",
+        "marked_at": "2026-11-24T14:04:28"
+      }
+    }
+  },
+  "2677970": {
+    "title": "Intergalactic Defenders",
+    "trailers": {
+      "257089570": {
+        "name": "Intergalactic Defenders",
+        "mark": "no",
+        "marked_at": "2026-11-24T14:04:31"
+      }
+    }
+  },
+  "4950060": {
+    "title": "Bid Wars",
+    "trailers": {
+      "257418657": {
+        "name": "Bid Wars Trailer",
+        "mark": "no",
+        "marked_at": "2026-11-24T14:04:38"
+      }
+    }
+  },
+  "5319020": {
+    "title": "Art Shop: Tidy Up!",
+    "trailers": {
+      "257466374": {
+        "name": "Gameplay Trailer - Art Shop: Tidy Up!",
+        "mark": "no",
+        "marked_at": "2026-11-24T14:04:38"
+      },
+      "257456032": {
+        "name": "Launch Trailer - Art Shop: Tidy Up",
+        "mark": "no",
+        "marked_at": "2026-11-24T14:06:40"
+      }
+    }
+  },
+  "3963450": {
+    "title": "TopiaLand",
+    "trailers": {
+      "257396608": {
+        "name": "Trailer",
+        "mark": "no",
+        "marked_at": "2026-11-24T14:04:48"
+      }
+    }
+  },
+  "3929240": {
+    "title": "NEH",
+    "trailers": {
+      "257257095": {
+        "name": "NEH - trailer",
+        "mark": "no",
+        "marked_at": "2026-11-24T14:05:14"
+      }
+    }
+  },
+  "4841590": {
+    "title": "Dungebra",
+    "trailers": {
+      "257355862": {
+        "name": "Dungebra - Official Trailer",
+        "mark": "no",
+        "marked_at": "2026-11-24T14:05:15"
+      }
+    }
+  },
+  "4627220": {
+    "title": "Untold Memories: Grandma's House",
+    "trailers": {
+      "257437532": {
+        "name": "UM:Grandma's House Gameplay 2",
+        "mark": "no",
+        "marked_at": "2026-11-24T14:05:18"
+      },
+      "257319750": {
+        "name": "UM:Grandma's House Trailer",
+        "mark": "no",
+        "marked_at": "2026-11-24T14:07:35"
+      }
+    }
+  },
+  "5159330": {
+    "title": "YoYo Blade",
+    "trailers": {
+      "257412981": {
+        "name": "Official Trailer",
+        "mark": "yes",
+        "marked_at": "2026-11-24T14:06:06"
+      }
+    }
+  },
+  "5443350": {
+    "title": "Chisel Me This",
+    "trailers": {
+      "257489684": {
+        "name": "Chisel Me This Better Trailer",
+        "mark": "no",
+        "marked_at": "2026-11-24T14:06:14"
+      },
+      "257501482": {
+        "name": "Chisel Me This First Trailer",
+        "mark": "no",
+        "marked_at": "2026-11-24T14:08:33"
+      }
+    }
+  },
+  "4348060": {
+    "title": "Drive With Friends",
+    "trailers": {
+      "257506745": {
+        "name": "V3",
+        "mark": "no",
+        "marked_at": "2026-11-24T14:06:16"
+      },
+      "257436382": {
+        "name": "Drive With Friends - Official Trailer",
+        "mark": "no",
+        "marked_at": "2026-11-24T14:08:34"
+      },
+      "257276667": {
+        "name": "Trailer",
+        "mark": "no",
+        "marked_at": "2026-11-24T14:15:25"
+      }
+    }
+  },
+  "4964810": {
+    "title": "Minerooms",
+    "trailers": {
+      "257490453": {
+        "name": "Gameplay",
+        "mark": "no",
+        "marked_at": "2026-11-24T14:06:39"
+      }
+    }
+  },
+  "3855570": {
+    "title": "Dice Roller Incremental",
+    "trailers": {
+      "257218364": {
+        "name": "Dice Roller Incremental Demo Trailer",
+        "mark": "no",
+        "marked_at": "2026-11-24T14:06:43"
+      }
+    }
+  },
+  "3552240": {
+    "title": "LEGRADA",
+    "trailers": {
+      "257479910": {
+        "name": "LEGRADA - GAME TRAILER",
+        "mark": "no",
+        "marked_at": "2026-11-24T14:06:58"
+      }
+    }
+  },
+  "4268090": {
+    "title": "Drop That Pen",
+    "trailers": {
+      "257497622": {
+        "name": "Trailer Drop that Pen",
+        "mark": "no",
+        "marked_at": "2026-11-24T14:07:17"
+      }
+    }
+  },
+  "5160550": {
+    "title": "Astral Phase",
+    "trailers": {
+      "257406185": {
+        "name": "1",
+        "mark": "no",
+        "marked_at": "2026-11-24T14:07:28"
+      }
+    }
+  },
+  "5329860": {
+    "title": "Overtime : Development Hell",
+    "trailers": {
+      "257486366": {
+        "name": "Trailer",
+        "mark": "no",
+        "marked_at": "2026-11-24T14:07:57"
+      },
+      "257463873": {
+        "name": "Teaser Trailer",
+        "mark": "no",
+        "marked_at": "2026-11-24T14:15:22"
+      }
+    }
+  },
+  "4700000": {
+    "title": "Pichhal Peri",
+    "trailers": {
+      "257466534": {
+        "name": "PichhalPeriTrailer",
+        "mark": "no",
+        "marked_at": "2026-11-24T14:08:30"
+      },
+      "257337414": {
+        "name": "Official Teaser ",
+        "mark": "no",
+        "marked_at": "2026-11-24T14:15:23"
+      }
+    }
+  },
+  "5247600": {
+    "title": "YourTenderCatgirl",
+    "trailers": {
+      "257453754": {
+        "name": "YourTenderCatgirl",
+        "mark": "no",
+        "marked_at": "2026-11-24T14:08:33"
+      },
+      "257455644": {
+        "name": "YourTenderCatgirl_2",
+        "mark": "no",
+        "marked_at": "2026-11-24T14:15:24"
+      }
+    }
+  },
+  "5452550": {
+    "title": "Glorybound",
+    "trailers": {
+      "257469125": {
+        "name": "Glorybound – Gameplay Trailer",
+        "mark": "no",
+        "marked_at": "2026-11-24T14:08:36"
+      }
+    }
+  },
+  "2692520": {
+    "title": "Project BLACKNODE",
+    "trailers": {
+      "257486870": {
+        "name": " Project BLACKNODE - Official Gameplay Trailer",
+        "mark": "no",
+        "marked_at": "2026-11-24T14:08:37"
+      },
+      "257517584": {
+        "name": "Good flight - Short Gameplay",
+        "mark": "no",
+        "marked_at": "2026-11-24T14:15:27"
+      },
+      "257500949": {
+        "name": "Full Trust - Short Gameplay",
+        "mark": "no",
+        "marked_at": "2026-11-24T14:15:27"
+      }
+    }
+  },
+  "5081980": {
+    "title": "HEXFORGE",
+    "trailers": {
+      "257419293": {
+        "name": "HEXFORGE Trailer",
+        "mark": "no",
+        "marked_at": "2026-11-24T14:08:38"
+      }
+    }
+  },
+  "4641930": {
+    "title": "DeadWeight: A Lullaby",
+    "trailers": {
+      "257343713": {
+        "name": "DeadWeight A Lullaby Announcement Trailer",
+        "mark": "no",
+        "marked_at": "2026-11-24T14:15:16"
+      }
+    }
+  },
+  "2408840": {
+    "title": "Alchedoom",
+    "trailers": {
+      "257484162": {
+        "name": "Alchedoom - Gameplay Trailer",
+        "mark": "no",
+        "marked_at": "2026-11-24T14:15:21"
+      }
+    }
+  },
+  "5011760": {
+    "title": "CHUM Fishing",
+    "trailers": {
+      "257409152": {
+        "name": "",
+        "mark": "no",
+        "marked_at": "2026-11-24T14:16:19"
+      }
+    }
+  },
+  "4951770": {
+    "title": "Door Code",
+    "trailers": {
+      "257411862": {
+        "name": "紹介動画",
+        "mark": "no",
+        "marked_at": "2026-11-24T14:16:21"
+      },
+      "257390317": {
+        "name": "ゲームプレイ動画",
+        "mark": "no",
+        "marked_at": "2026-11-24T14:16:32"
+      }
+    }
+  },
+  "5440720": {
+    "title": "Her Next Chapter",
+    "trailers": {
+      "257459804": {
+        "name": "How to play",
+        "mark": "no",
+        "marked_at": "2026-11-24T14:16:22"
+      }
+    }
+  },
+  "4632250": {
+    "title": "Lastrip",
+    "trailers": {
+      "257445798": {
+        "name": "Lastrip Gameplay Trailer",
+        "mark": "no",
+        "marked_at": "2026-11-24T14:16:23"
+      }
+    }
+  },
+  "2946130": {
+    "title": "Meowstro",
+    "trailers": {
+      "257498403": {
+        "name": "Launch Trailer",
+        "mark": "no",
+        "marked_at": "2026-11-24T14:16:24"
+      }
+    }
+  },
+  "5366410": {
+    "title": "Hold On! Let Me Level Up!",
+    "trailers": {
+      "257506535": {
+        "name": "搶先體驗宣傳片",
+        "mark": "no",
+        "marked_at": "2026-11-24T14:16:26"
+      },
+      "257461310": {
+        "name": "宣傳片",
+        "mark": "no",
+        "marked_at": "2026-11-24T14:17:07"
+      }
+    }
+  },
+  "5488980": {
+    "title": "Ravenford: The Last Raven Warden",
+    "trailers": {
+      "257475639": {
+        "name": "Ravenford The Last Raven Warden Trailer",
+        "mark": "no",
+        "marked_at": "2026-11-24T14:16:27"
+      }
+    }
+  },
+  "5317080": {
+    "title": "Race on Stream!",
+    "trailers": {
+      "257449814": {
+        "name": "Gameplay",
+        "mark": "no",
+        "marked_at": "2026-11-24T14:16:31"
+      }
+    }
+  },
+  "5193390": {
+    "title": "Flush Draw",
+    "trailers": {
+      "257425234": {
+        "name": "Trailer_FinalDraft",
+        "mark": "no",
+        "marked_at": "2026-11-24T14:16:33"
+      }
+    }
+  },
+  "5178010": {
+    "title": "Endless Battle: Idle & Build",
+    "trailers": {
+      "257448918": {
+        "name": "Video",
+        "mark": "no",
+        "marked_at": "2026-11-24T14:16:34"
+      }
+    }
+  },
+  "2054440": {
+    "title": "The Intruder",
+    "trailers": {
+      "257484642": {
+        "name": "Play_Trailer",
+        "mark": "no",
+        "marked_at": "2026-11-24T14:16:39"
+      },
+      "256941877": {
+        "name": "Trailer",
+        "mark": "no",
+        "marked_at": "2026-11-24T14:18:03"
+      }
+    }
+  },
+  "5388060": {
+    "title": "VectorForce",
+    "trailers": {
+      "257475637": {
+        "name": "Early Access Trailer",
+        "mark": "no",
+        "marked_at": "2026-11-24T14:17:05"
+      }
+    }
+  },
+  "5409100": {
+    "title": "The 12 Chambers of Darkness",
+    "trailers": {
+      "257505618": {
+        "name": "action",
+        "mark": "no",
+        "marked_at": "2026-11-24T14:17:05"
+      },
+      "257451425": {
+        "name": "First Trailer",
+        "mark": "no",
+        "marked_at": "2026-11-24T14:18:48"
+      }
+    }
+  },
+  "5302700": {
+    "title": "Sort and Stack!",
+    "trailers": {
+      "257504272": {
+        "name": "gameplay",
+        "mark": "no",
+        "marked_at": "2026-11-24T14:17:06"
+      }
+    }
+  },
+  "4175050": {
+    "title": "No One to See – Pinebark Camp",
+    "trailers": {
+      "257490674": {
+        "name": "Official Trailer",
+        "mark": "no",
+        "marked_at": "2026-11-24T14:17:20"
+      }
+    }
+  },
+  "5465790": {
+    "title": "Gold Idle",
+    "trailers": {
+      "257506545": {
+        "name": "Gold Idle - Gameplay Preview",
+        "mark": "no",
+        "marked_at": "2026-11-24T14:17:21"
+      }
+    }
+  },
+  "4562770": {
+    "title": "Cosmo Piercers",
+    "trailers": {
+      "257456502": {
+        "name": "cosmo piercers trailer",
+        "mark": "no",
+        "marked_at": "2026-11-24T14:17:26"
+      }
+    }
+  },
+  "5365570": {
+    "title": "MATE, This Place is a MESS!",
+    "trailers": {
+      "257446287": {
+        "name": "Mate_Trailer_1",
+        "mark": "no",
+        "marked_at": "2026-11-24T14:17:28"
+      }
+    }
+  },
+  "5134380": {
+    "title": "The Hundred Days",
+    "trailers": {
+      "257453316": {
+        "name": "The Hundred Days Trailer",
+        "mark": "no",
+        "marked_at": "2026-11-24T14:18:01"
+      }
+    }
+  },
+  "5357020": {
+    "title": "The Hollow Servant",
+    "trailers": {
+      "257440387": {
+        "name": "The Hollow Servant — Official Trailer",
+        "mark": "no",
+        "marked_at": "2026-11-24T14:18:39"
+      }
+    }
+  },
+  "5220770": {
+    "title": "Clandestined: Fade to Gray",
+    "trailers": {
+      "257473290": {
+        "name": "Game Trailer",
+        "mark": "no",
+        "marked_at": "2026-11-25T13:06:08"
+      }
+    }
+  },
+  "5517040": {
+    "title": "Job Application Simulator",
+    "trailers": {
+      "257482702": {
+        "name": "Job Application Simulator",
+        "mark": "no",
+        "marked_at": "2026-11-24T14:41:25"
+      }
+    }
+  },
+  "5519360": {
+    "title": "Roger Running Tree Wages War Against God",
+    "trailers": {
+      "257483219": {
+        "name": "The Dawn of True Gaming",
+        "mark": "no",
+        "marked_at": "2026-11-24T14:41:37"
+      }
+    }
+  },
+  "4487360": {
+    "title": "Spinova",
+    "trailers": {
+      "257495856": {
+        "name": "Spinova Gameplay Trailer",
+        "mark": "no",
+        "marked_at": "2026-11-24T14:41:39"
+      }
+    }
+  },
+  "5326850": {
+    "title": "Music Empire Tycoon",
+    "trailers": {
+      "257476573": {
+        "name": "Trailer",
+        "mark": "no",
+        "marked_at": "2026-11-24T14:41:42"
+      }
+    }
+  },
+  "4959060": {
+    "title": "Legacy Miner",
+    "trailers": {
+      "257485159": {
+        "name": "Legacy Miner Trailer",
+        "mark": "no",
+        "marked_at": "2026-11-24T14:41:47"
+      }
+    }
+  },
+  "5219780": {
+    "title": "The Miner's Routine",
+    "trailers": {
+      "257427433": {
+        "name": "Gameplay",
+        "mark": "no",
+        "marked_at": "2026-11-24T14:41:48"
+      }
+    }
+  },
+  "5481420": {
+    "title": "Spirit Tide",
+    "trailers": {
+      "257471644": {
+        "name": "🎣 Spirit Tide | Release Trailer",
+        "mark": "no",
+        "marked_at": "2026-11-24T14:41:56"
+      }
+    }
+  },
+  "4643840": {
+    "title": "Hacker Cats",
+    "trailers": {
+      "257394520": {
+        "name": "Gameplay trailer",
+        "mark": "no",
+        "marked_at": "2026-11-24T14:41:58"
+      }
+    }
+  },
+  "4777330": {
+    "title": "Link Cameras",
+    "trailers": {
+      "257344379": {
+        "name": "Release trailer",
+        "mark": "no",
+        "marked_at": "2026-11-24T14:42:01"
+      }
+    }
+  },
+  "4926160": {
+    "title": "Dice Sort Together: Arcane Hall",
+    "trailers": {
+      "257440337": {
+        "name": "MainTrailer",
+        "mark": "no",
+        "marked_at": "2026-11-24T14:42:03"
+      }
+    }
+  },
+  "5327390": {
+    "title": "Retro Chaos: Together Tidy Up",
+    "trailers": {
+      "257482826": {
+        "name": "v2",
+        "mark": "no",
+        "marked_at": "2026-11-24T14:42:04"
+      }
+    }
+  },
+  "4548830": {
+    "title": "SCRAPBOX ",
+    "trailers": {
+      "257434630": {
+        "name": "SCRAPBOX - Gameplay Trailer",
+        "mark": "ready",
+        "marked_at": "2026-11-25T13:05:22"
+      }
+    }
+  },
+  "5190490": {
+    "title": "One More Floor",
+    "trailers": {
+      "257411306": {
+        "name": "Launch Trailer",
+        "mark": "no",
+        "marked_at": "2026-11-24T14:42:59"
       }
     }
   }

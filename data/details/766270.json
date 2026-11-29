@@ -1,0 +1,54 @@
+{
+  "steam_id": 766270,
+  "title": "Block Garden",
+  "release_date": "Nov 17, 2026",
+  "developers": [
+    "michael486"
+  ],
+  "publishers": [
+    "michael486"
+  ],
+  "contact": {
+    "support_email": "michaelle+michael486@gmail.com",
+    "support_url": null,
+    "website": null
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 299,
+    "final_price_usd_cents": 299,
+    "discount_percent": 0,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "A 3D puzzle game about bringing jelly blocks together. Blocks of the same color stick when they touch, and once they're stuck they move as one piece. Push them around small islands with a cat until each color is joined up.",
+    "about": "<p class=\"bb_paragraph\" >Block Garden is a small puzzle game about pushing jelly blocks around little islands.</p><p class=\"bb_paragraph\" >Blocks of the same color stick together when they touch. Once they’re stuck, they move as one piece. Join up every color to finish a level.</p><h2 class=\"bb_tag\" >Features</h2><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" >70 hand-made puzzles</p></li><li><p class=\"bb_paragraph\" >Unlimited undo and instant restart</p></li><li><p class=\"bb_paragraph\" >No timers and no move limits</p></li><li><p class=\"bb_paragraph\" >Keyboard or controller, and it works on Steam Deck</p></li><li><p class=\"bb_paragraph\" >Steam Cloud saves and achievements</p></li></ul>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/766270/7badd4afdbdb4e9aa3bdbe15c661bcb535bb0c1b/header.jpg?t=1794935173",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/766270/6c0444cac43fdff85294fde81fa81d57d5f27d6f/ss_6c0444cac43fdff85294fde81fa81d57d5f27d6f.1920x1080.jpg?t=1794935173",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/766270/4c9fe81df2efe411386dfd0bfc6b29a06086289a/ss_4c9fe81df2efe411386dfd0bfc6b29a06086289a.1920x1080.jpg?t=1794935173",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/766270/f9dd56ee05de8520a2404ca38409b0dcb10e8b19/ss_f9dd56ee05de8520a2404ca38409b0dcb10e8b19.1920x1080.jpg?t=1794935173",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/766270/f70efbdf4bbf1ef5d2de3d9c0af57407bebd14e5/ss_f70efbdf4bbf1ef5d2de3d9c0af57407bebd14e5.1920x1080.jpg?t=1794935173",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/766270/aad4d60aa81e4384f41c80a45b220aa9ed412afe/ss_aad4d60aa81e4384f41c80a45b220aa9ed412afe.1920x1080.jpg?t=1794935173",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/766270/4f1a57efd599512041f3712ee9f820ed046937d8/ss_4f1a57efd599512041f3712ee9f820ed046937d8.1920x1080.jpg?t=1794935173"
+    ],
+    "trailers": [
+      {
+        "name": "Block Garden Trailer",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/766270/932129704/8a3e62eca1e229f4874cdc734b3f3cf152fa268a/1794869574/dash_h264.mpd?t=1794869836",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257473732/3feb0696aa583eba305f77efccc482638a902a9c/movie_600x337.jpg?t=1794869836"
+      }
+    ]
+  },
+  "genres": [
+    "Casual",
+    "Indie"
+  ],
+  "tags": {},
+  "runtime": {
+    "steamspy": null,
+    "reviewer_playtime_proxy": null
+  }
+}

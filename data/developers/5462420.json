@@ -1,0 +1,37 @@
+{
+  "steam_id": 5462420,
+  "title": "Ballpeak",
+  "developers": [
+    "RawiGames"
+  ],
+  "publishers": [
+    "RawiGames"
+  ],
+  "self_published": true,
+  "contact": {
+    "support_email": "ebimas2025@gmail.com",
+    "support_url": null,
+    "website": null
+  },
+  "links": [],
+  "catalog": {
+    "developer: RawiGames": [
+      {
+        "steam_id": 5462420,
+        "title": "Ballpeak",
+        "release_date": "Nov 15, 2026",
+        "full_price_usd": 2.99,
+        "review_count": null,
+        "review_score_desc": null
+      },
+      {
+        "steam_id": 5405810,
+        "title": "Reclaim Home",
+        "release_date": "Oct 29, 2026",
+        "full_price_usd": 0.0,
+        "review_count": 10,
+        "review_score_desc": "Mostly Positive"
+      }
+    ]
+  }
+}

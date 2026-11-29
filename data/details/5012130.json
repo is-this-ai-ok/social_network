@@ -1,0 +1,59 @@
+{
+  "steam_id": 5012130,
+  "title": "Pill & Chill",
+  "release_date": "Nov 17, 2026",
+  "developers": [
+    "Quantum Vial Games"
+  ],
+  "publishers": [
+    "Quantum Vial Games"
+  ],
+  "contact": {
+    "support_email": "support@quantumvialgames.com",
+    "support_url": null,
+    "website": "https://www.quantumvialgames.com/pill-and-chill"
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 499,
+    "final_price_usd_cents": 424,
+    "discount_percent": 15,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "Sort a tabletop full of colorful pills with a counting spatula. Pill &amp; Chill is a relaxing, physics-based organizing game with no pressure, and lots of satisfying little sounds.",
+    "about": "<p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5012130/extras/9ec9b8fa3691e65d9b0d5b078e2547b6.poster.avif?t=1794938503\" width=1170 height=658 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5012130/extras/9ec9b8fa3691e65d9b0d5b078e2547b6.webm?t=1794938503\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5012130/extras/9ec9b8fa3691e65d9b0d5b078e2547b6.mp4?t=1794938503\" type=\"video/mp4\"></video></span></p><h2 class=\"bb_tag\" ><strong>【Synopsis】</strong></h2><p class=\"bb_paragraph\" >Somehow, all the pills got mixed together.</p><p class=\"bb_paragraph\" >Pick up your counting spatula and start sorting. Separate the colors and shapes, sweep matching pills across the table, and guide each one into the right square.</p><p class=\"bb_paragraph\" >Every pill reacts to the others. They roll, bump, pile up, settle, and occasionally slip away just when you thought you had them. Move them one at a time, or clear a whole group with a careful sweep.</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5012130/extras/3551cc9e0b51bd4e395449f1ce30e78a.poster.avif?t=1794938503\" width=1170 height=658 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5012130/extras/3551cc9e0b51bd4e395449f1ce30e78a.webm?t=1794938503\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5012130/extras/3551cc9e0b51bd4e395449f1ce30e78a.mp4?t=1794938503\" type=\"video/mp4\"></video></span></p><h2 class=\"bb_tag\" ><strong>【Small Sounds, Satisfying Sorts】</strong></h2><p class=\"bb_paragraph\" >There is no time limit and no score. An optional stopwatch lets you track your time and personal best. If the pile gets messier before it gets neater, that is fine. The level is finished when every pill is where it belongs.</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >The sound is part of the experience. Pills tap against one another, scrape softly across the table, and make a clean little chime when sorted correctly. Enjoy the in-game music or use your own.</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5012130/extras/5059d84ab24bc09535f7f8000a2701fc.poster.avif?t=1794938503\" width=1170 height=658 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5012130/extras/5059d84ab24bc09535f7f8000a2701fc.webm?t=1794938503\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5012130/extras/5059d84ab24bc09535f7f8000a2701fc.mp4?t=1794938503\" type=\"video/mp4\"></video></span></p><h2 class=\"bb_tag\" ><strong>【Key Features】</strong></h2><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" >Relaxed pill sorting with no time limit</p></li><li><p class=\"bb_paragraph\" >Physics-driven pills in different colors and shapes</p></li><li><p class=\"bb_paragraph\" >Large piles and different sorting layouts</p></li><li><p class=\"bb_paragraph\" >Detailed, ASMR-inspired movement and sorting sounds</p></li><li><p class=\"bb_paragraph\" >Mouse, keyboard, and controller support</p></li></ul>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5012130/f5cbe971137b2e07e932f9876fb8a0882a27ada7/header.jpg?t=1794938503",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5012130/f89fa81d4eee46ea17892d77d581811e5dd15f81/ss_f89fa81d4eee46ea17892d77d581811e5dd15f81.1920x1080.jpg?t=1794938503",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5012130/75c6d11434d6fa5727c8931806f9570609f2d6af/ss_75c6d11434d6fa5727c8931806f9570609f2d6af.1920x1080.jpg?t=1794938503",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5012130/2ece191aaf62e632fdc68cc7e32b6fbe22f3d721/ss_2ece191aaf62e632fdc68cc7e32b6fbe22f3d721.1920x1080.jpg?t=1794938503",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5012130/5c984906e75e770f6b5b94f3acdb3a3bb21e7305/ss_5c984906e75e770f6b5b94f3acdb3a3bb21e7305.1920x1080.jpg?t=1794938503",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5012130/d95bc88732ffe6914019180184f3d87f8090c324/ss_d95bc88732ffe6914019180184f3d87f8090c324.1920x1080.jpg?t=1794938503",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5012130/4c582634e46bc9312f3c24b25de9dba425b375cf/ss_4c582634e46bc9312f3c24b25de9dba425b375cf.1920x1080.jpg?t=1794938503",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5012130/9e6624fff3a93b1c8c9886c405268e25267cc1ca/ss_9e6624fff3a93b1c8c9886c405268e25267cc1ca.1920x1080.jpg?t=1794938503",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5012130/c5a5eaca6bc4b1f721b4e35511ff265bde00b188/ss_c5a5eaca6bc4b1f721b4e35511ff265bde00b188.1920x1080.jpg?t=1794938503",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5012130/3053fd66300ea19cc1d8d5132a5871aef8b279ea/ss_3053fd66300ea19cc1d8d5132a5871aef8b279ea.1920x1080.jpg?t=1794938503",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5012130/704eb58ed8cf696d73a26e21f6ede2cc51113010/ss_704eb58ed8cf696d73a26e21f6ede2cc51113010.1920x1080.jpg?t=1794938503"
+    ],
+    "trailers": [
+      {
+        "name": "Gameplay Trailer",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/5012130/1734111505/54c489b3a3fb0afd37f380203c8dfd1c160f26ed/1786497744/dash_h264.mpd?t=1786933416",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257396923/bf5e7901db3f548d4b892d93063caf021607881a/movie_600x337.jpg?t=1786933416"
+      }
+    ]
+  },
+  "genres": [
+    "Casual",
+    "Indie",
+    "Simulation"
+  ],
+  "tags": {},
+  "runtime": {
+    "steamspy": null,
+    "reviewer_playtime_proxy": null
+  }
+}

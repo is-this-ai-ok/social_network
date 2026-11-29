@@ -1,0 +1,29 @@
+{
+  "steam_id": 5340870,
+  "title": "Underbloom",
+  "developers": [
+    "Creamhouse"
+  ],
+  "publishers": [
+    "Creamhouse"
+  ],
+  "self_published": true,
+  "contact": {
+    "support_email": "creamhousegaming@gmail.com",
+    "support_url": null,
+    "website": null
+  },
+  "links": [],
+  "catalog": {
+    "developer: Creamhouse": [
+      {
+        "steam_id": 5340870,
+        "title": "Underbloom",
+        "release_date": "Nov 17, 2026",
+        "full_price_usd": 2.99,
+        "review_count": 95,
+        "review_score_desc": "Very Positive"
+      }
+    ]
+  }
+}

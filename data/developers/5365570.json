@@ -1,0 +1,40 @@
+{
+  "steam_id": 5365570,
+  "title": "MATE, This Place is a MESS!",
+  "developers": [
+    "Nappa Studio",
+    "Unicornio"
+  ],
+  "publishers": [
+    "Nappa Studio"
+  ],
+  "self_published": false,
+  "contact": {
+    "support_email": "nappagamestudio@gmail.com",
+    "support_url": "https://www.instagram.com/nappa_studio/",
+    "website": null
+  },
+  "links": [],
+  "catalog": {
+    "developer: Nappa Studio": [
+      {
+        "steam_id": 5365570,
+        "title": "MATE, This Place is a MESS!",
+        "release_date": "Nov 13, 2026",
+        "full_price_usd": 4.99,
+        "review_count": 239,
+        "review_score_desc": "Very Positive"
+      }
+    ],
+    "developer: Unicornio": [
+      {
+        "steam_id": 5365570,
+        "title": "MATE, This Place is a MESS!",
+        "release_date": "Nov 13, 2026",
+        "full_price_usd": 4.99,
+        "review_count": 241,
+        "review_score_desc": "Very Positive"
+      }
+    ]
+  }
+}

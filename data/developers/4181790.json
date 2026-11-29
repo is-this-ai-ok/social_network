@@ -1,0 +1,62 @@
+{
+  "steam_id": 4181790,
+  "title": "Broken Horror Anthology",
+  "developers": [
+    "SHIKAMI",
+    "EpicSUS",
+    "Basement Tapes",
+    "Neuron Activation Games"
+  ],
+  "publishers": [
+    "SHIKAMI"
+  ],
+  "self_published": false,
+  "contact": {
+    "support_email": "shikami.games@gmail.com",
+    "support_url": null,
+    "website": null
+  },
+  "links": [],
+  "catalog": {
+    "developer: SHIKAMI": [
+      {
+        "steam_id": 4181790,
+        "title": "Broken Horror Anthology",
+        "release_date": "Nov 12, 2026",
+        "full_price_usd": 5.0,
+        "review_count": 24,
+        "review_score_desc": "Positive"
+      }
+    ],
+    "developer: EpicSUS": [
+      {
+        "steam_id": 4181790,
+        "title": "Broken Horror Anthology",
+        "release_date": "Nov 12, 2026",
+        "full_price_usd": 5.0,
+        "review_count": 24,
+        "review_score_desc": "Positive"
+      }
+    ],
+    "developer: Basement Tapes": [
+      {
+        "steam_id": 4181790,
+        "title": "Broken Horror Anthology",
+        "release_date": "Nov 12, 2026",
+        "full_price_usd": 5.0,
+        "review_count": 24,
+        "review_score_desc": "Positive"
+      }
+    ],
+    "developer: Neuron Activation Games": [
+      {
+        "steam_id": 4181790,
+        "title": "Broken Horror Anthology",
+        "release_date": "Nov 12, 2026",
+        "full_price_usd": 5.0,
+        "review_count": 24,
+        "review_score_desc": "Positive"
+      }
+    ]
+  }
+}

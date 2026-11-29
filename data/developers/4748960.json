@@ -1,0 +1,29 @@
+{
+  "steam_id": 4748960,
+  "title": "Cube Fold",
+  "developers": [
+    "Giorgi Gogeishvili"
+  ],
+  "publishers": [
+    "Giorgi Gogeishvili"
+  ],
+  "self_published": true,
+  "contact": {
+    "support_email": "gio.gogeishvili@gmail.com",
+    "support_url": null,
+    "website": null
+  },
+  "links": [],
+  "catalog": {
+    "developer: Giorgi Gogeishvili": [
+      {
+        "steam_id": 4748960,
+        "title": "Cube Fold",
+        "release_date": "Nov 17, 2026",
+        "full_price_usd": 2.99,
+        "review_count": null,
+        "review_score_desc": null
+      }
+    ]
+  }
+}

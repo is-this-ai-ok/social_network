@@ -1,0 +1,105 @@
+{
+ "appid": 5100770,
+ "all_reviews": {
+  "desc": "Mostly Positive",
+  "count": 21
+ },
+ "fetched": "2026-11-25",
+ "reviews": [
+  {
+   "recommended": false,
+   "hours": "2.0 hrs on record",
+   "text": "I dont like leaving negative reviews. Upgrades and progression: The upgrades feel weak overall. After beating the first area, I expected new mechanics to unlock, like minions that collect items for you. Instead, the goblin just takes all of your money for no reason, which was really disappointing. Achievements don't work: You cannot earn any achievements right now. Looking at the game's Player.log file, the developer shipped the build without configuring the Steam App ID (Oh My Lord Steam: Steam no se inicia: falta configurar Steam App Id en Resources/OhMyLordSteamSettings). Because Steamworks fails to initialise on launch, achievements are impossible to unlock until they patch it. Resolution bug locks you out of settings: Changing the resolution in-game can push the UI completely off-screen with no timer to revert it. Because the game saves a custom resolution index straight to the Windows Registry that overrides Steam launch options, the settings button becomes unreachable. The only way to fix it is to manually open regedit and delete the developer's registry folder. Collectibles: You get nothing for finding all of the collectibles. There is an ability to locate the dolls, which only gives you money, and there aren't even any achievements tied to collecting them (even if achievements worked). There are also coin collectibles that give you money, yet they have no counter in the UI and can't be tracked with the finder ability at all. Visuals and level issues: A lot of objects in the levels are noticeably floating in mid-air, and the textures look like blatant Unity asset store copy-pastes. Worse, body parts and dolls frequently spawn clipped inside other objects or completely outside the playable area."
+  },
+  {
+   "recommended": false,
+   "hours": "1.7 hrs on record",
+   "text": "I'm sorry, but this is just not good. Even on low graphics, the game lags massively. The upgrades are minimally helpful, and there's trash hiding in places you can't see. The achievements also aren't working. Worst of all, \"muting\" the goblin just means you don't get the notification sound anymore, but the text will stop pop up on the bottom of the screen constantly. I like the concept, but the execution is not what it should be."
+  },
+  {
+   "recommended": true,
+   "hours": "7.0 hrs on record",
+   "text": "really needs a load game button. accidently hit new game instead of continue and all progress lost :("
+  },
+  {
+   "recommended": true,
+   "hours": "3.5 hrs on record",
+   "text": "Really enjoyed this one! Good rythim trough the whole game and the upgrades make it really funny tho, love the pet and also the goblin!"
+  },
+  {
+   "recommended": true,
+   "hours": "1.8 hrs on record",
+   "text": "Posted: November 17"
+  },
+  {
+   "recommended": false,
+   "hours": "4.4 hrs on record",
+   "text": "If you played the demo, that's essentially the whole game. There are only three more \"areas\" which are really just an expansion of the first area. You end up maxing out the skill tree early, and it's very basic. Do not recommend."
+  },
+  {
+   "recommended": true,
+   "hours": "2.9 hrs on record",
+   "text": "(THEY HAVE NOW FIXED THESE ISSUE) it is a fun game but there's few issues raging from big to small small one being few bits of terrain that's floating, and areas of the map that look like you aren't supposed to be here but having body parts in them, bigger issue is stuff being in the walls making it either awkward or impossible to grab unless you got the ability, biggest issue.. being apparently the achivments don't work.. i got almost 2 hours of play time in in the 4th area so.. why hasn't one single achiv popped?"
+  },
+  {
+   "recommended": true,
+   "hours": "40.0 hrs on record",
+   "text": "We're used to fighting battles, but rarely think about who cleans up afterwards. That's where At Once, My Lord! comes in! Its comedic take on the aftermath of war is refreshing, and Gobo the goblin's comments are genuinely hilarious. A fresh and hilarious take on war! 🔥"
+  },
+  {
+   "recommended": false,
+   "hours": "0.5 hrs on record",
+   "text": "I really wanted to like this game, but it quickly became apparent, that this would not be the case. The gameplay loop mainly consists of a tedious back and forth sprint. You're bombarded with sound effects and dialogue boxes until you eventually feel the need to disable your goblin companion. The abilities and upgrades start out fine, and then stagnate drastically. The AI disclaimer states it was used for generating in-game icons, which where then edited and painted over manually. However the icons still look blatantly generated with many of them being inconsistent and downright strange. I will sadly be applying for a refund."
+  },
+  {
+   "recommended": true,
+   "hours": "3.6 hrs on record",
+   "text": "Posted: November 19"
+  },
+  {
+   "recommended": true,
+   "hours": "2.9 hrs on record",
+   "text": "No sabía que recoger cadáveres desmembrados bajo la lluvia fuera tan relajante"
+  },
+  {
+   "recommended": true,
+   "hours": "3.1 hrs on record",
+   "text": "Un juego \"tidyup\" caradura de recoger los restos desvividos de una batalla entre goblins y humanos (o zombies?) mientras un goblin más vago que la chaqueta un guardia te mandonea sin pudor. Algunos flecos hacen el principio un poco lento, pero es un juego ingenioso y adictivo con una mecánica fácil de aprender, y directo al grano para pasar un rato entretenido. Lo mejor: + Cuando descubres las mejoras que te gustan consigue una sensación super satisfactoria al dejarlo todo bien limpito :D + Los perros son la caña, se encargan de los rincones dificiles. + El Aura magnética te salva la vida para llegar al 100% + Los saltos al final te hacen sentir como que vuelas y viene muy bien para otear trozos escondidos. + El goblin, aunque a veces dan ganas de matarlo, te hace compañía toda la aventura. + Mola ir descubriendo tu rotación para optimizar la limpieza cada segundo. Por poner algunas pegas: - Me hubiera gustado entender mejor las tooltips antes de subir las skillls, como que los perros comen cada vez más cantidad, pero en general el juego está bastante bien equilibrado una vez sabes qué hace cada cosa. - El hecho de necesitar el 100% en cada sala hace que tengas que tirar de la skill del imán para poder recoger esas dos o tres piezas casi invisibles escondidas entre las rocas, muchas veces 2 o 3 veces, por lo que te pegas varios minutos solo haciendo 3 clicks. - Se echa de menos un poco más de variedad de builds, ya que el arbol se antoja algo lineal, pero es correcto para un juego directo al grano. - También se echa de menos algún modo nuevo o new game + pero quizá no sea propio de las convenciones del género. En general un juego sinvergüenza, entretenido y directo al grano. Lo recomiendo para echarle un rato inmersionado y pasar una buena tarde. El goblin se merece que lo asen con ceboollas. xD"
+  },
+  {
+   "recommended": true,
+   "hours": "2.9 hrs on record",
+   "text": "great Games 3 hours to finish"
+  },
+  {
+   "recommended": true,
+   "hours": "0.4 hrs on record",
+   "text": "A very fun game, I have spent a very nice time with it, and I plan to play it way more."
+  },
+  {
+   "recommended": true,
+   "hours": "10.7 hrs on record",
+   "text": "I loved this game! It's very Zen. Throw body parts into a portal, that's all. More of a clean up game then a sorting game. You have a dragon dog to help and crazy good power upgrades that make it easy and relatively quick. You also collect coins and voodoo dolls to earn more money. Word of caution: Spend all your money before you move to level 2...that goblin is a thief! I see lots of people complaining about achievements, although I will never understand the obsession with achievements that people seem to have here on Steam. Toward the end of the game, I was given a ton of achievements all at once, as if they had been added while I was offline. But me? I couldn't care less. I had fun and LOVED the ending!!"
+  },
+  {
+   "recommended": true,
+   "hours": "3.4 hrs on record",
+   "text": "I beat the game in an evening. I expected a twist at the end and wasn't disappointed. None of the achievements unlocked, even though I cleaned up, collected and unlocked everything. Aside from that glitch, I loved the game. Very squishy."
+  },
+  {
+   "recommended": true,
+   "hours": "1.3 hrs on record",
+   "text": "Nunca me hubiera imaginado ponerme a limpiar cadáveres y restos de batalla tras volver del trabajo y sentirme tan relajado al mismo tiempo junto a un pesao de compañero xD. Me ha enganchado el jodio, recomendadísimo 100%."
+  },
+  {
+   "recommended": true,
+   "hours": "4.1 hrs on record",
+   "text": "Desde que empiezas a recoger, y empiezas a ver zonas limpias, te engancha. Recomiendo 100%"
+  },
+  {
+   "recommended": true,
+   "hours": "0.2 hrs on record",
+   "text": "El juego da lo que promete, desbloqueo de habilidades mientras recoges \"trozos de humanidad\". Mola que sea child pero con un rollo diferente. PD: No recojo mi cuarto, pero recojo lo que me manda el bueno de Gobo. 10/10"
+  }
+ ]
+}

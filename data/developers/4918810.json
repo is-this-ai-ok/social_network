@@ -1,0 +1,29 @@
+{
+  "steam_id": 4918810,
+  "title": "Pinata Smash: Incremental Circus",
+  "developers": [
+    "Punk Func Games"
+  ],
+  "publishers": [
+    "Punk Func Games"
+  ],
+  "self_published": true,
+  "contact": {
+    "support_email": "contact@punkfuncgames.com",
+    "support_url": null,
+    "website": null
+  },
+  "links": [],
+  "catalog": {
+    "developer: Punk Func Games": [
+      {
+        "steam_id": 4918810,
+        "title": "Pinata Smash: Incremental Circus",
+        "release_date": "Nov 16, 2026",
+        "full_price_usd": 4.99,
+        "review_count": 114,
+        "review_score_desc": "Very Positive"
+      }
+    ]
+  }
+}

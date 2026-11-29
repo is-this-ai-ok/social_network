@@ -45,6 +45,8 @@
   <span><b>Space</b> pause</span>
   <span><b>R</b> restart</span>
   <span><b>S</b> Steam page</span>
+  <span><a href="/marks" target="marks">My marks</a></span>
+  <span><a href="/review">Review yes</a></span>
   <span class="status" id="status"></span>
 </footer>
 <script>
@@ -57,7 +59,7 @@ const replay = [];    // undone trailers to show again before the queue
 
 async function refresh() {
   const r = await (await fetch("/api/queue")).json();
-  $("counts").textContent = `${r.marked.yes} yes · ${r.marked.no} no · ${r.pending} ready`;
+  $("counts").textContent = `${r.marked.yes} yes · ${r.marked.no} no · ${r.marked.ready} for video · ${r.pending} downloaded`;
   $("status").textContent = r.downloader;
   return r.queue;
 }
@@ -82,8 +84,7 @@ function show(item) {
   $("title").textContent = item.title;
   const n = item.review_count;
   const reviews = item.review_score_desc ? `${item.review_score_desc} (${n})` : `${n} user review${n === 1 ? "" : "s"}`;
-  const which = item.trailer_count > 1 ? ` · trailer ${item.trailer_number} of ${item.trailer_count}` : "";
-  $("meta").textContent = `$${item.full_price_usd.toFixed(2)} · ${item.release_date} · ${reviews}${which}`;
+  $("meta").textContent = `$${item.full_price_usd.toFixed(2)} · ${item.release_date} · ${reviews}`;
   video.src = item.src;
   if (started) video.play().catch(() => {});
 }

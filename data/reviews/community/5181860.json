@@ -1,0 +1,50 @@
+{
+ "appid": 5181860,
+ "all_reviews": {
+  "desc": "Positive",
+  "count": 25
+ },
+ "fetched": "2026-11-24",
+ "reviews": [
+  {
+   "recommended": false,
+   "hours": "0.5 hrs on record",
+   "text": "Posted: November 17"
+  },
+  {
+   "recommended": true,
+   "hours": "2.0 hrs on record",
+   "text": "Posted: November 20"
+  },
+  {
+   "recommended": false,
+   "hours": "0.9 hrs on record",
+   "text": "Posted: November 22"
+  },
+  {
+   "recommended": true,
+   "hours": "3.0 hrs on record",
+   "text": "Posted: November 21"
+  },
+  {
+   "recommended": true,
+   "hours": "3.3 hrs on record",
+   "text": "Posted: November 23"
+  },
+  {
+   "recommended": true,
+   "hours": "1.2 hrs on record",
+   "text": "Posted: November 18"
+  },
+  {
+   "recommended": true,
+   "hours": "2.2 hrs on record",
+   "text": "Posted: November 19"
+  },
+  {
+   "recommended": true,
+   "hours": "2.8 hrs on record",
+   "text": "Posted: November 24"
+  }
+ ]
+}

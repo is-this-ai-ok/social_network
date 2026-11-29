@@ -1,0 +1,68 @@
+{
+  "steam_id": 3760370,
+  "title": "Kick",
+  "release_date": "Nov 3, 2026",
+  "developers": [
+    "nospacelost"
+  ],
+  "publishers": [
+    "Shoreline Games"
+  ],
+  "contact": {
+    "support_email": "hello@shorelinegames.com",
+    "support_url": null,
+    "website": null
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 499,
+    "final_price_usd_cents": 499,
+    "discount_percent": 0,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "Kick is a nostalgic tale of making your way to school, all the while honing your soccer skills throughout challenging levels packed with unique challenges. Do you have what it takes to Kick it?",
+    "about": "<p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3760370/extras/92e759831eb54190ef53137d58281403.poster.avif?t=1793728828\" width=1170 height=658 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3760370/extras/92e759831eb54190ef53137d58281403.webm?t=1793728828\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3760370/extras/92e759831eb54190ef53137d58281403.mp4?t=1793728828\" type=\"video/mp4\"></video></span><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3760370/extras/9faa5c125a2ccdc97d596fb9230f2e81.poster.avif?t=1793728828\" width=1170 height=658 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3760370/extras/9faa5c125a2ccdc97d596fb9230f2e81.webm?t=1793728828\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3760370/extras/9faa5c125a2ccdc97d596fb9230f2e81.mp4?t=1793728828\" type=\"video/mp4\"></video></span><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3760370/extras/9cbb71eacf331dc8ea5d85b64c5e761f.poster.avif?t=1793728828\" width=1170 height=658 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3760370/extras/9cbb71eacf331dc8ea5d85b64c5e761f.webm?t=1793728828\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3760370/extras/9cbb71eacf331dc8ea5d85b64c5e761f.mp4?t=1793728828\" type=\"video/mp4\"></video></span></p>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3760370/d5e0d563d85638e59c3f1c58b135782a1b43be20/header.jpg?t=1793728828",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3760370/9d00de878d874a45e035419a2a684a424e83d0ea/ss_9d00de878d874a45e035419a2a684a424e83d0ea.1920x1080.jpg?t=1793728828",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3760370/61708d46c9bd5df9037a4aa681a786927e1fc84e/ss_61708d46c9bd5df9037a4aa681a786927e1fc84e.1920x1080.jpg?t=1793728828",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3760370/411c2e0b931f342f1b169d298f4deb85c9f777e9/ss_411c2e0b931f342f1b169d298f4deb85c9f777e9.1920x1080.jpg?t=1793728828",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3760370/26eb33c93bddd02c9a0bf19a8173b3ac084e7be9/ss_26eb33c93bddd02c9a0bf19a8173b3ac084e7be9.1920x1080.jpg?t=1793728828",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3760370/ae461d93ca0000d2447ae2dce4c982eee9755488/ss_ae461d93ca0000d2447ae2dce4c982eee9755488.1920x1080.jpg?t=1793728828",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3760370/a9f060ad6bf696637a9f85ccbe9fbcf1cfc0a81f/ss_a9f060ad6bf696637a9f85ccbe9fbcf1cfc0a81f.1920x1080.jpg?t=1793728828",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3760370/c95611a0e1b87333a46d2defbe1eee02132a1f57/ss_c95611a0e1b87333a46d2defbe1eee02132a1f57.1920x1080.jpg?t=1793728828",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3760370/92cfcefa60f1b6c8e48a1272efa703c20db7c8f2/ss_92cfcefa60f1b6c8e48a1272efa703c20db7c8f2.1920x1080.jpg?t=1793728828",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3760370/a43b8c6a5383737d9d8d2b3bd3d58d2abafe47c4/ss_a43b8c6a5383737d9d8d2b3bd3d58d2abafe47c4.1920x1080.jpg?t=1793728828"
+    ],
+    "trailers": [
+      {
+        "name": "Launch",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/3760370/266112175/b8cefe4cf7449d143b0e5f2fbd56f89289d3c56a/1793726998/dash_h264.mpd?t=1793728676",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257490306/3ee7301866d1b99747839217d5a9a6d030d1d920/movie_600x337.jpg?t=1793728676"
+      },
+      {
+        "name": "Shoreline Partnership Announcement",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/3760370/702228189/062799669d0500ec59801256e4c3d6fc7ad73839/1776785353/dash_h264.mpd?t=1776841599",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257323608/9314d99b6b1fe503d7cba106ee4821a2da793435/movie_600x337.jpg?t=1776841599"
+      },
+      {
+        "name": "Kick",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/3760370/1418302280/a8a6f3cf4572926729fdc5f9e3ff5d2b811d75e8/1750384438/dash_h264.mpd?t=1748442082",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257147192/15efd7db2eff2907c93c3b9f81fea05e46315d62/movie_600x337.jpg?t=1748442082"
+      }
+    ]
+  },
+  "genres": [
+    "Adventure",
+    "Indie",
+    "Sports"
+  ],
+  "tags": {},
+  "runtime": {
+    "steamspy": null,
+    "reviewer_playtime_proxy": null
+  }
+}

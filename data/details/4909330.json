@@ -1,0 +1,55 @@
+{
+  "steam_id": 4909330,
+  "title": "Last Bake",
+  "release_date": "Nov 20, 2026",
+  "developers": [
+    "Peace_Studio",
+    "DonCorsaire"
+  ],
+  "publishers": [
+    "Peace_Studio"
+  ],
+  "contact": {
+    "support_email": "xren4ig@yandex.ru",
+    "support_url": null,
+    "website": null
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 499,
+    "final_price_usd_cents": 449,
+    "discount_percent": 10,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "You play as a young woman taking a temporary evening job at a bakery on New Year's Eve. Your task is to serve a variety of customers while trying to uncover why, instead of holiday cheer, this place is shrouded in darkness...",
+    "about": "<p class=\"bb_paragraph\" >In <strong>Last Bake</strong>, you play as a young woman taking a temporary evening job as a bakery clerk on New Year's Eve. A coffee machine, fresh hot pastries, and a handful of customers—what could possibly go wrong?</p><h2 class=\"bb_tag\" >STORY</h2><p class=\"bb_paragraph\" >On New Year's Eve, you take a temporary job at a local bakery while its owner and sole employee has to leave on urgent business. Keeping the place clean and serving the occasional customer seems like the perfect evening job. But as time passes, the once cozy bakery turns into your worst nightmare... Will this year's last bake be a successful one?</p><h2 class=\"bb_tag\" >GAMEPLAY</h2><p class=\"bb_paragraph\" >A walking simulator featuring simple order preparation mechanics. Brew coffee using the coffee machine, fry and serve donuts with the correct filling. Keep the bakery clean and tidy, restock supplies in the storage room, and refill the display shelves.</p><h2 class=\"bb_tag\" >FEATURES</h2><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" >Nice graphics</p></li><li><p class=\"bb_paragraph\" >Simple cooking mechanics</p></li><li><p class=\"bb_paragraph\" >New Year's atmosphere</p></li><li><p class=\"bb_paragraph\" >Customer reviews</p></li></ul><h2 class=\"bb_tag\" >Playtime</h2><p class=\"bb_paragraph\" >45–90 minutes</p><h2 class=\"bb_tag\" > </h2>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4909330/f483501aade6d0497ebd4e4a66e2b3d14089320b/header.jpg?t=1795194148",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4909330/f19254915c61c20a99ba949fa5f0dbfa353e6e60/ss_f19254915c61c20a99ba949fa5f0dbfa353e6e60.1920x1080.jpg?t=1795194148",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4909330/7f6ef96be28ccdb3f556d983eb7d0e9c307b1db5/ss_7f6ef96be28ccdb3f556d983eb7d0e9c307b1db5.1920x1080.jpg?t=1795194148",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4909330/703274efbfc475c6dd71d2a1500f079af920ba5b/ss_703274efbfc475c6dd71d2a1500f079af920ba5b.1920x1080.jpg?t=1795194148",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4909330/3178f17d6f013210c2cb83296f2a70ccb32236ad/ss_3178f17d6f013210c2cb83296f2a70ccb32236ad.1920x1080.jpg?t=1795194148",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4909330/3c616a5a2672cfacdffa510f5f6db664b1ce6943/ss_3c616a5a2672cfacdffa510f5f6db664b1ce6943.1920x1080.jpg?t=1795194148",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4909330/343cd8bc96df2de9b2a6add20d660b93f39d4fe2/ss_343cd8bc96df2de9b2a6add20d660b93f39d4fe2.1920x1080.jpg?t=1795194148",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4909330/43531d2ead5d0a5fea8b98f00801b09a0c1b6aaa/ss_43531d2ead5d0a5fea8b98f00801b09a0c1b6aaa.1920x1080.jpg?t=1795194148"
+    ],
+    "trailers": [
+      {
+        "name": "Trailer",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/4909330/417353110/caa9ff065c2cba2b0980bd7e4c8bdfe5db29cb05/1783101272/dash_h264.mpd?t=1793688095",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257370611/8a96fcbaaeb5ccfaa54c94a8dd08bbfded96f1bc/movie_600x337.jpg?t=1793688095"
+      }
+    ]
+  },
+  "genres": [
+    "Simulation"
+  ],
+  "tags": {},
+  "runtime": {
+    "steamspy": null,
+    "reviewer_playtime_proxy": null
+  }
+}

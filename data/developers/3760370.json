@@ -1,0 +1,79 @@
+{
+  "steam_id": 3760370,
+  "title": "Kick",
+  "developers": [
+    "nospacelost"
+  ],
+  "publishers": [
+    "Shoreline Games"
+  ],
+  "self_published": false,
+  "contact": {
+    "support_email": "hello@shorelinegames.com",
+    "support_url": null,
+    "website": null
+  },
+  "links": [],
+  "catalog": {
+    "developer: nospacelost": [
+      {
+        "steam_id": 3760370,
+        "title": "Kick",
+        "release_date": "Nov 3, 2026",
+        "full_price_usd": 4.99,
+        "review_count": 71,
+        "review_score_desc": "Very Positive"
+      }
+    ],
+    "publisher: Shoreline Games": [
+      {
+        "steam_id": 3760370,
+        "title": "Kick",
+        "release_date": "Nov 3, 2026",
+        "full_price_usd": 4.99,
+        "review_count": 71,
+        "review_score_desc": "Very Positive"
+      },
+      {
+        "steam_id": 3327120,
+        "title": "Dreadline Express",
+        "release_date": "Oct 16, 2026",
+        "full_price_usd": 12.99,
+        "review_count": 180,
+        "review_score_desc": "Very Positive"
+      },
+      {
+        "steam_id": 2704090,
+        "title": "Celestial Return",
+        "release_date": "Jul 14, 2026",
+        "full_price_usd": 14.99,
+        "review_count": 156,
+        "review_score_desc": "Very Positive"
+      },
+      {
+        "steam_id": 2059090,
+        "title": "Sanatorium - A Mental Asylum Simulator",
+        "release_date": "Nov 6, 2025",
+        "full_price_usd": 12.99,
+        "review_count": 210,
+        "review_score_desc": "Mixed"
+      },
+      {
+        "steam_id": 1057640,
+        "title": "Onirism",
+        "release_date": "Oct 23, 2025",
+        "full_price_usd": 17.99,
+        "review_count": 1394,
+        "review_score_desc": "Very Positive"
+      },
+      {
+        "steam_id": 1592490,
+        "title": "Bloodless",
+        "release_date": "Aug 29, 2024",
+        "full_price_usd": 14.99,
+        "review_count": 136,
+        "review_score_desc": "Very Positive"
+      }
+    ]
+  }
+}

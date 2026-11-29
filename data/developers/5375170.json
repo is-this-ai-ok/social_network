@@ -1,0 +1,29 @@
+{
+  "steam_id": 5375170,
+  "title": "My Dirty Little Lake",
+  "developers": [
+    "Modern Daedalus Studio"
+  ],
+  "publishers": [
+    "Modern Daedalus Studio"
+  ],
+  "self_published": true,
+  "contact": {
+    "support_email": "moderndaedalusstudio@gmail.com",
+    "support_url": null,
+    "website": null
+  },
+  "links": [],
+  "catalog": {
+    "developer: Modern Daedalus Studio": [
+      {
+        "steam_id": 5375170,
+        "title": "My Dirty Little Lake",
+        "release_date": "Nov 16, 2026",
+        "full_price_usd": 4.99,
+        "review_count": 89,
+        "review_score_desc": "Very Positive"
+      }
+    ]
+  }
+}

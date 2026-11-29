@@ -1,0 +1,29 @@
+{
+  "steam_id": 4778330,
+  "title": "Sardoinky",
+  "developers": [
+    "Red Slug Games"
+  ],
+  "publishers": [
+    "Red Slug Games"
+  ],
+  "self_published": true,
+  "contact": {
+    "support_email": "info@redsluggames.com",
+    "support_url": "https://redsluggames.com",
+    "website": "https://redsluggames.com"
+  },
+  "links": [],
+  "catalog": {
+    "developer: Red Slug Games": [
+      {
+        "steam_id": 4778330,
+        "title": "Sardoinky",
+        "release_date": "Nov 19, 2026",
+        "full_price_usd": 4.99,
+        "review_count": 113,
+        "review_score_desc": "Very Positive"
+      }
+    ]
+  }
+}

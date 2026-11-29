@@ -1,0 +1,56 @@
+{
+  "steam_id": 5340870,
+  "title": "Underbloom",
+  "release_date": "Nov 17, 2026",
+  "developers": [
+    "Creamhouse"
+  ],
+  "publishers": [
+    "Creamhouse"
+  ],
+  "contact": {
+    "support_email": "creamhousegaming@gmail.com",
+    "support_url": null,
+    "website": null
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 299,
+    "final_price_usd_cents": 179,
+    "discount_percent": 40,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "Under a forest that forgot how to grow, one small mushroom wakes up. Spread a glowing web through nine hidden worlds, meet their small, strange neighbours, and wake the Heartseed. A cozy incremental game with a real ending.",
+    "about": "<span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5340870/extras/e6bc9af592d8017e0d04367d893447d2.poster.avif?t=1794940251\" width=776 height=256 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5340870/extras/e6bc9af592d8017e0d04367d893447d2.webm?t=1794940251\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5340870/extras/e6bc9af592d8017e0d04367d893447d2.mp4?t=1794940251\" type=\"video/mp4\"></video></span><h2 class=\"bb_tag\" >A small glowing mushroom wakes up the forest</h2>The forest above is grey and still. Under it, one mushroom starts to glow. Click its cap, make spores, and grow a web of threads down into the dark.<br><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5340870/extras/789bc402ccc51fb2f79ba10c190c56c9.poster.avif?t=1794940251\" width=616 height=348 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5340870/extras/789bc402ccc51fb2f79ba10c190c56c9.webm?t=1794940251\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5340870/extras/789bc402ccc51fb2f79ba10c190c56c9.mp4?t=1794940251\" type=\"video/mp4\"></video></span><h2 class=\"bb_tag\" >Nine hidden worlds</h2>Dig from the soft Loam through the Rootways, the Clay Beds and the Glow Grotto, down to a drowned lake, a singing geode, the bones of something enormous, and the warm Ember Deep. At the very bottom, the Heartseed sleeps.<br><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5340870/extras/37d252984e8b8ad2f5bb4823e725f2a9.poster.avif?t=1794940251\" width=616 height=300 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5340870/extras/37d252984e8b8ad2f5bb4823e725f2a9.webm?t=1794940251\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5340870/extras/37d252984e8b8ad2f5bb4823e725f2a9.mp4?t=1794940251\" type=\"video/mp4\"></video></span><h2 class=\"bb_tag\" >Small, strange neighbours</h2>Earthworms, dung beetles, glowworms, cave newts, crystal snails and fire salamanders move in as your web reaches them. Each world adds a new resource and a new way to grow: fireflies to catch, pearl beds to harvest, a geode that sings louder the faster you click, old bones that remember, and a kiln that bakes Heartfire.<br><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5340870/extras/546a381f1165d167fa34063bebca1dc5.poster.avif?t=1794940251\" width=616 height=348 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5340870/extras/546a381f1165d167fa34063bebca1dc5.webm?t=1794940251\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5340870/extras/546a381f1165d167fa34063bebca1dc5.mp4?t=1794940251\" type=\"video/mp4\"></video></span><h2 class=\"bb_tag\" >Bring the forest back</h2>Revive seven trees, one by one, and watch the dead wood turn green, gold and red. Choose a gift at every cap level. Find 18 curios that the beetles dig up. Bramble, an old toad with a dry, warm humour, keeps you company.<br><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5340870/extras/8bda0fd77db5ce94807fadbed9794ae7.poster.avif?t=1794940251\" width=616 height=348 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5340870/extras/8bda0fd77db5ce94807fadbed9794ae7.webm?t=1794940251\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5340870/extras/8bda0fd77db5ce94807fadbed9794ae7.mp4?t=1794940251\" type=\"video/mp4\"></video></span><br><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5340870/extras/a696afb11a01fde03e12870d51e4715c.poster.avif?t=1794940251\" width=616 height=116 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5340870/extras/a696afb11a01fde03e12870d51e4715c.webm?t=1794940251\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5340870/extras/a696afb11a01fde03e12870d51e4715c.mp4?t=1794940251\" type=\"video/mp4\"></video></span><h2 class=\"bb_tag\" >A real ending</h2>Underbloom is a complete game. Your first forest takes about two to two and a half hours. When you wake the Heartseed, the dawn comes and the credits roll. Then you can keep playing, start again, or Replant.<br><br><ul class=\"bb_ul\"><li>Mouse, touch screen or gamepad (full Steam Deck controls).<br></li><li>After the ending, an optional Replant: four seasons, each with its own rules.<br></li><li>29 achievements.<br></li><li>Synth music made for each world, and a heartbeat that grows as you near the end.<br></li><li>In English, French, Spanish, Japanese, Korean, Russian and Simplified Chinese.<br></li><li>No ads, no microtransactions, no timers that ask for money.</li></ul><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5340870/extras/83103a3f1a5e8713d0204f63399da144.poster.avif?t=1794940251\" width=384 height=288 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5340870/extras/83103a3f1a5e8713d0204f63399da144.webm?t=1794940251\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5340870/extras/83103a3f1a5e8713d0204f63399da144.mp4?t=1794940251\" type=\"video/mp4\"></video></span>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5340870/fa63a0fdbf38c83c6482fc148073c806df6507e6/header.jpg?t=1794940251",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5340870/ed4adb698b7929bd8331db28d2bdacf677014340/ss_ed4adb698b7929bd8331db28d2bdacf677014340.1920x1080.jpg?t=1794940251",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5340870/7a4d57a6ed07a041fc2e09f62812a64263dbbca7/ss_7a4d57a6ed07a041fc2e09f62812a64263dbbca7.1920x1080.jpg?t=1794940251",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5340870/c285bf5652149f3fd58d20429d4bb17b096aea5b/ss_c285bf5652149f3fd58d20429d4bb17b096aea5b.1920x1080.jpg?t=1794940251",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5340870/9ccab8459304f460c7d5198634731efd372435af/ss_9ccab8459304f460c7d5198634731efd372435af.1920x1080.jpg?t=1794940251",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5340870/cff5c87bb2e7637d472706f49cd8203481890af4/ss_cff5c87bb2e7637d472706f49cd8203481890af4.1920x1080.jpg?t=1794940251",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5340870/5bd835dc0e9640b27e1a2f6688d8c9449b16c41d/ss_5bd835dc0e9640b27e1a2f6688d8c9449b16c41d.1920x1080.jpg?t=1794940251",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5340870/1ebf153590598706ea50d9bb5ffb4ab2406d46d7/ss_1ebf153590598706ea50d9bb5ffb4ab2406d46d7.1920x1080.jpg?t=1794940251"
+    ],
+    "trailers": [
+      {
+        "name": "Underbloom Trailer",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/5340870/979193352/8392bcf8aa765d02e585699734d96bb036a11019/1790602907/dash_h264.mpd?t=1792191773",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257438563/0e9e47db68e9a9f3274250921399352606996725/movie_600x337.jpg?t=1792191773"
+      }
+    ]
+  },
+  "genres": [
+    "Casual",
+    "Indie",
+    "Simulation"
+  ],
+  "tags": {},
+  "runtime": {
+    "steamspy": null,
+    "reviewer_playtime_proxy": null
+  }
+}

@@ -1,0 +1,25 @@
+{
+ "appid": 4748960,
+ "all_reviews": {
+  "desc": "3 user reviews",
+  "count": null
+ },
+ "fetched": "2026-11-25",
+ "reviews": [
+  {
+   "recommended": false,
+   "hours": "4.9 hrs on record",
+   "text": "I bought this game immediately after its release. But after playing for around 70min, several bugs and erroneous game design are found. Here I list a few: 1. Level 31 and 44 are almost the same, and the only difference is Level 31 allows 40 steps but Level 44 allows 35. 2. The middle red blocks of Level 46 are glitched. 3. Level 48, three spring blocks may violate the rule of jumping from one block to another. 4. Level 48 and 49, some spring blocks are not in blue color. 5. Level 49, when jumping, sometimes the box will fall into a normal block but cannot move any longer even there still remains many steps . This will also happen when restarting the level. Personally I think this game is interesting, but these bugs seriously damage the interests. If these bugs are not fixed recently I would ask for a refund."
+  },
+  {
+   "recommended": true,
+   "hours": "0.8 hrs on record",
+   "text": "Good puzzle gaem"
+  },
+  {
+   "recommended": true,
+   "hours": "0.9 hrs on record",
+   "text": "Fun puzzle game, lvl 13 and 20 were the hardest ones yet"
+  }
+ ]
+}

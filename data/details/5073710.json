@@ -16,8 +16,8 @@
   "price": {
     "currency": "USD",
     "initial_price_usd_cents": 299,
-    "final_price_usd_cents": 239,
-    "discount_percent": 20,
+    "final_price_usd_cents": 299,
+    "discount_percent": 0,
     "is_full_price_under_5": true
   },
   "description": {
@@ -46,7 +46,19 @@
     "Casual",
     "Indie"
   ],
-  "tags": {},
+  "tags": {
+    "Puzzle": 50,
+    "Casual": 45,
+    "Logic": 44,
+    "Grid-Based Movement": 41,
+    "Singleplayer": 38,
+    "Relaxing": 35,
+    "Minimalist": 29,
+    "Top-Down": 27,
+    "2D": 23,
+    "Colorful": 21,
+    "Indie": 20
+  },
   "runtime": {
     "steamspy": null,
     "reviewer_playtime_proxy": null

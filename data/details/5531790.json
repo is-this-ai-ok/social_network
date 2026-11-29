@@ -1,0 +1,57 @@
+{
+  "steam_id": 5531790,
+  "title": "Desert Cleaner",
+  "release_date": "Nov 20, 2026",
+  "developers": [
+    "Zaaif Games Studio"
+  ],
+  "publishers": [
+    "Zaaif Games Studio"
+  ],
+  "contact": {
+    "support_email": "zstgames95@gmail.com",
+    "support_url": null,
+    "website": null
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 499,
+    "final_price_usd_cents": 299,
+    "discount_percent": 40,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "Tidy up the oasis! Scoop the desert into your backpack, turn sand into gold and upgrade from a cotton glove to a full-blown sandstorm. Uncover a green oasis, hidden treasure and helpful robots, alone or with up to 3 friends in online co-op.",
+    "about": "<h2 class=\"bb_tag\" >Tidy up the oasis</h2>An old oasis lies buried under the desert. Grab your trusty cotton glove, fill your backpack with sand and haul it to the machine at the base. Every kilo turns into gold, and every bit of gold into a better way to clean.<br><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5531790/extras/24219a00a304e8310aef582534b6c274.poster.avif?t=1795528435\" width=1170 height=658 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5531790/extras/24219a00a304e8310aef582534b6c274.webm?t=1795528435\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5531790/extras/24219a00a304e8310aef582534b6c274.mp4?t=1795528435\" type=\"video/mp4\"></video></span><h2 class=\"bb_tag\" >From a glove to a sandstorm</h2><ul class=\"bb_ul\"><li>Eight tools: the glove, trowel, folding spade, shovel, vacuum, Turbo Vacuum, tornado and a full-blown sandstorm<br></li><li>A bigger backpack, a lucky scoop, sprint, stamina and a portal that sends your backpack's sand straight to the machine<br></li><li>Repair broken robots and buy new ones that dig for you</li></ul><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5531790/extras/1b3e1ebe7ba3c85ae8c457147be6d872.poster.avif?t=1795528435\" width=1170 height=658 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5531790/extras/1b3e1ebe7ba3c85ae8c457147be6d872.webm?t=1795528435\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5531790/extras/1b3e1ebe7ba3c85ae8c457147be6d872.mp4?t=1795528435\" type=\"video/mp4\"></video></span><h2 class=\"bb_tag\" >Watch it turn green</h2>Under the sand, grass and flowers come back. Dig up treasure chests and gems that push your upgrades past the shop's limits. When the whole desert is clean, step onto the sun in the plaza and see how fast you did it.<br><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5531790/extras/23c89f8ad6df3e1e1d8ff55529780cc5.poster.avif?t=1795528435\" width=1170 height=658 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5531790/extras/23c89f8ad6df3e1e1d8ff55529780cc5.webm?t=1795528435\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5531790/extras/23c89f8ad6df3e1e1d8ff55529780cc5.mp4?t=1795528435\" type=\"video/mp4\"></video></span><h2 class=\"bb_tag\" >Better together</h2>Play alone or with up to 3 friends in online co-op. Gold and upgrades are shared, and friends can drop in mid-run with a Steam invite.<br><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5531790/extras/dd2d68305d72fc34f1c0ba2d3a4dab68.poster.avif?t=1795528435\" width=1080 height=608 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5531790/extras/dd2d68305d72fc34f1c0ba2d3a4dab68.webm?t=1795528435\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5531790/extras/dd2d68305d72fc34f1c0ba2d3a4dab68.mp4?t=1795528435\" type=\"video/mp4\"></video></span><h2 class=\"bb_tag\" >Race the clock</h2>Every run is timed. Climb the Steam leaderboards, and finish fast to unlock New Game+ gadgets. What they are stays a secret until you earn them.<h2 class=\"bb_tag\" >At a glance</h2><ul class=\"bb_ul\"><li>Cozy first-person cleaning with sand you really dig into<br></li><li>28 Steam achievements<br></li><li>Leaderboards for regular and New Game+ runs, solo and co-op<br></li><li>Full controller support</li></ul>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5531790/aa2ef96404633e29ea54ee6790b7bbf6a98600c9/header.jpg?t=1795528435",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5531790/0b21e94b6901605f87f0f698005e4ea75aa62154/ss_0b21e94b6901605f87f0f698005e4ea75aa62154.1920x1080.jpg?t=1795528435",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5531790/9c96895b8af8ecc677a0e85d1803fd674129dbd6/ss_9c96895b8af8ecc677a0e85d1803fd674129dbd6.1920x1080.jpg?t=1795528435",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5531790/7b653cebba19c23aafc25702c70c2978b3c3a6b2/ss_7b653cebba19c23aafc25702c70c2978b3c3a6b2.1920x1080.jpg?t=1795528435",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5531790/b06e1990afa7a8b367f7900d6dda14eaaa929cf0/ss_b06e1990afa7a8b367f7900d6dda14eaaa929cf0.1920x1080.jpg?t=1795528435",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5531790/ffcc8d03e065d875a783e40e722bb196eec5ed5d/ss_ffcc8d03e065d875a783e40e722bb196eec5ed5d.1920x1080.jpg?t=1795528435",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5531790/1bd6e2725d07ce29eaa1fad1fe11d741c97384d6/ss_1bd6e2725d07ce29eaa1fad1fe11d741c97384d6.1920x1080.jpg?t=1795528435",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5531790/008f91a4d6a6b5118ed7d6246b340d218da3da21/ss_008f91a4d6a6b5118ed7d6246b340d218da3da21.1920x1080.jpg?t=1795528435",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5531790/763cda662a53cd620a11bc02b532045c9ad7513d/ss_763cda662a53cd620a11bc02b532045c9ad7513d.1920x1080.jpg?t=1795528435"
+    ],
+    "trailers": [
+      {
+        "name": "Gameplay Trailer",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/5531790/747647409/a0de22ce34e962dbe8c86b539a17cecbf85846fa/1793934684/dash_h264.mpd?t=1793935309",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257493005/5f6c7d2ba2bd732e70fd6a2e62730f564be97c9e/movie_600x337.jpg?t=1793935309"
+      }
+    ]
+  },
+  "genres": [
+    "Casual",
+    "Indie",
+    "Simulation"
+  ],
+  "tags": {},
+  "runtime": {
+    "steamspy": null,
+    "reviewer_playtime_proxy": null
+  }
+}

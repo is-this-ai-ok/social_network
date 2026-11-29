@@ -1,0 +1,100 @@
+{
+ "appid": 2682600,
+ "all_reviews": {
+  "desc": "Positive",
+  "count": 24
+ },
+ "fetched": "2026-11-24",
+ "reviews": [
+  {
+   "recommended": true,
+   "hours": "0.4 hrs on record",
+   "text": "Posted: September 16, 2024"
+  },
+  {
+   "recommended": true,
+   "hours": "9.3 hrs on record",
+   "text": "Posted: November 6, 2024"
+  },
+  {
+   "recommended": true,
+   "hours": "35.8 hrs on record",
+   "text": "Posted: November 16, 2024"
+  },
+  {
+   "recommended": true,
+   "hours": "2.3 hrs on record",
+   "text": "Posted: September 29, 2024"
+  },
+  {
+   "recommended": true,
+   "hours": "0.8 hrs on record",
+   "text": "Posted: September 20, 2024"
+  },
+  {
+   "recommended": true,
+   "hours": "1.9 hrs on record",
+   "text": "Posted: September 19, 2024"
+  },
+  {
+   "recommended": true,
+   "hours": "2.6 hrs on record",
+   "text": "Posted: September 24, 2024"
+  },
+  {
+   "recommended": true,
+   "hours": "2.5 hrs on record",
+   "text": "Posted: September 18, 2024"
+  },
+  {
+   "recommended": true,
+   "hours": "1.7 hrs on record",
+   "text": "Posted: October 2, 2024"
+  },
+  {
+   "recommended": true,
+   "hours": "6.7 hrs on record",
+   "text": "Posted: September 21, 2024"
+  },
+  {
+   "recommended": true,
+   "hours": "7.7 hrs on record",
+   "text": "Posted: February 25, 2025"
+  },
+  {
+   "recommended": false,
+   "hours": "1.2 hrs on record",
+   "text": "Posted: February 21, 2025"
+  },
+  {
+   "recommended": true,
+   "hours": "2.6 hrs on record",
+   "text": "Posted: January 4, 2025"
+  },
+  {
+   "recommended": true,
+   "hours": "12.9 hrs on record",
+   "text": "Posted: December 26, 2024"
+  },
+  {
+   "recommended": true,
+   "hours": "1.7 hrs on record",
+   "text": "Posted: December 1, 2024"
+  },
+  {
+   "recommended": true,
+   "hours": "1.3 hrs on record",
+   "text": "Posted: November 27, 2024"
+  },
+  {
+   "recommended": true,
+   "hours": "48.3 hrs on record",
+   "text": "Posted: October 29, 2024"
+  },
+  {
+   "recommended": true,
+   "hours": "14.4 hrs on record",
+   "text": "Posted: October 9, 2024"
+  }
+ ]
+}

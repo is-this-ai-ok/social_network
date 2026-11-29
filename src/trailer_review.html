@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Review yes trailers</title>
+<style>
+  * { box-sizing: border-box; }
+  html, body { margin: 0; height: 100%; background: #111; color: #eee; font: 15px/1.4 -apple-system, sans-serif; }
+  body { display: flex; flex-direction: column; }
+  header { display: flex; align-items: baseline; gap: 16px; padding: 12px 20px; }
+  header h1 { margin: 0; font-size: 22px; }
+  header .meta { color: #aaa; }
+  header .counts { margin-left: auto; color: #aaa; white-space: nowrap; }
+  main { flex: 1; min-height: 0; display: flex; align-items: center; justify-content: center; position: relative; }
+  video { max-width: 100%; max-height: 100%; background: #000; outline: none; cursor: pointer; }
+  #progress { position: absolute; left: 0; right: 0; bottom: 0; height: 4px; background: #333; }
+  #bar { height: 100%; width: 0; background: #66c0f4; }
+  #flash { position: absolute; font-size: 96px; font-weight: 700; opacity: 0; transition: opacity .35s; pointer-events: none; }
+  #flash.yes { color: #5c7e10; } #flash.no { color: #c0392b; } #flash.ready { color: #66c0f4; }
+  #empty, #start { position: absolute; text-align: center; color: #aaa; }
+  #start { cursor: pointer; font-size: 22px; color: #eee; background: #000a; inset: 0; display: flex; align-items: center; justify-content: center; }
+  #choices { display: flex; justify-content: center; gap: 14px; padding: 12px 20px 0; }
+  #choices button { font: inherit; font-size: 17px; font-weight: 600; padding: 8px 26px; border: 2px solid; border-radius: 6px; background: #1a1a1a; cursor: pointer; }
+  #choices button:disabled { opacity: .4; cursor: default; }
+  #choices .no { color: #e05545; } #choices .yes { color: #8bc34a; } #choices .ready { color: #66c0f4; }
+  #choices button:not(:disabled):hover { background: #2a2a2a; }
+  #choices kbd { font: inherit; font-size: 12px; font-weight: 400; opacity: .7; margin-left: 6px; }
+  footer { display: flex; gap: 22px; padding: 10px 20px; color: #888; font-size: 13px; }
+  footer b { color: #eee; }
+  footer .status { margin-left: auto; }
+  a { color: #66c0f4; }
+</style>
+</head>
+<body>
+<header>
+  <h1 id="title">Loading…</h1>
+  <span class="meta" id="meta"></span>
+  <span class="counts" id="counts"></span>
+</header>
+<main>
+  <video id="video" playsinline></video>
+  <div id="progress"><div id="bar"></div></div>
+  <div id="flash"></div>
+  <div id="empty" hidden>Every "yes" trailer has been reviewed. Reload to go round again.</div>
+  <div id="start">Click or press any key to start</div>
+</main>
+<div id="choices">
+  <button class="no" data-mark="no">No<kbd>N / ←</kbd></button>
+  <button class="yes" data-mark="yes">Yes<kbd>Y / →</kbd></button>
+  <button class="ready" data-mark="ready">Ready for Video<kbd>V / ↑</kbd></button>
+</div>
+<footer>
+  <span><b>U</b> undo</span>
+  <span><b>Space</b> pause</span>
+  <span><b>R</b> restart</span>
+  <span><b>S</b> Steam page</span>
+  <span><a href="/">Trailers</a></span>
+  <span><a href="/marks" target="marks">My marks</a></span>
+  <span class="status" id="status"></span>
+</footer>
+<script>
+const $ = id => document.getElementById(id);
+const video = $("video");
+let queue = [];       // "yes" trailers still to review, shuffled once per page load
+let current = null;   // the trailer on screen
+let started = false;  // browsers block autoplay with sound until the first click/keypress
+const history = [];   // reviewed trailers with the mark given, for undo
+const tally = { yes: 0, no: 0, ready: 0 };
+
+function shuffle(a) {
+  for (let i = a.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [a[i], a[j]] = [a[j], a[i]];
+  }
+  return a;
+}
+
+function counts() {
+  const left = queue.length + (current ? 1 : 0);
+  $("counts").textContent = `${left} left · ${tally.ready} ready · ${tally.yes} kept · ${tally.no} demoted`;
+}
+
+function show(item) {
+  current = item;
+  $("empty").hidden = !!item;
+  document.querySelectorAll("#choices button").forEach(b => (b.disabled = !item));
+  counts();
+  if (!item) {
+    $("title").textContent = "All reviewed";
+    $("meta").textContent = "";
+    video.removeAttribute("src");
+    video.load();
+    return;
+  }
+  $("title").textContent = item.title;
+  const n = item.review_count;
+  const reviews = item.review_score_desc ? `${item.review_score_desc} (${n})`
+    : n != null ? `${n} user review${n === 1 ? "" : "s"}` : "";
+  const price = item.full_price_usd != null ? `$${item.full_price_usd.toFixed(2)}` : "";
+  $("meta").textContent = [price, item.release_date, reviews].filter(Boolean).join(" · ");
+  video.src = item.src;
+  if (started) video.play().catch(() => {});
+}
+
+async function mark(value) {
+  if (!current) return;
+  const item = current;
+  current = null;
+  // "yes" is already the stored mark, so keeping it needs no save.
+  if (value !== "yes") {
+    await fetch("/api/mark", { method: "POST", body: JSON.stringify({ ...item, mark: value }) });
+  }
+  history.push({ item, value });
+  tally[value]++;
+  flash(value);
+  show(queue.shift() || null);
+}
+
+async function undo() {
+  const last = history.pop();
+  if (!last) return;
+  if (last.value !== "yes") {
+    $("status").textContent = "restoring the last trailer…";  // a demoted trailer is downloaded again
+    await fetch("/api/mark", { method: "POST", body: JSON.stringify({ ...last.item, mark: "yes" }) });
+    $("status").textContent = "";
+  }
+  tally[last.value]--;
+  if (current) queue.unshift(current);
+  current = null;
+  show(last.item);
+}
+
+function flash(value) {
+  const f = $("flash");
+  f.className = value;
+  f.textContent = value === "ready" ? "READY" : value.toUpperCase();
+  f.style.opacity = 1;
+  setTimeout(() => (f.style.opacity = 0), 300);
+}
+
+function start() {
+  if (started) return;
+  started = true;
+  $("start").remove();
+  if (current) video.play().catch(() => {});
+}
+
+$("start").addEventListener("click", start);
+document.querySelectorAll("#choices button").forEach(b => b.addEventListener("click", () => {
+  start();
+  mark(b.dataset.mark);
+}));
+video.addEventListener("click", () => (video.paused ? video.play() : video.pause()));
+video.addEventListener("timeupdate", () => {
+  $("bar").style.width = video.duration ? `${(100 * video.currentTime) / video.duration}%` : "0";
+});
+document.addEventListener("keydown", e => {
+  if (e.metaKey || e.ctrlKey || e.altKey) return;
+  if (!started) { start(); e.preventDefault(); return; }
+  const k = e.key.toLowerCase();
+  if (k === "y" || k === "arrowright") mark("yes");
+  else if (k === "n" || k === "arrowleft") mark("no");
+  else if (k === "v" || k === "arrowup") mark("ready");
+  else if (k === "u" || k === "backspace") undo();
+  else if (k === " ") video.paused ? video.play() : video.pause();
+  else if (k === "r") { video.currentTime = 0; video.play(); }
+  else if (k === "s" && current) window.open(`https://store.steampowered.com/app/${current.appid}/`, "_blank");
+  else return;
+  e.preventDefault();
+});
+
+(async () => {
+  queue = shuffle((await (await fetch("/api/review")).json()).review);
+  show(queue.shift() || null);
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,56 @@
+{
+  "steam_id": 4778330,
+  "title": "Sardoinky",
+  "release_date": "Nov 19, 2026",
+  "developers": [
+    "Red Slug Games"
+  ],
+  "publishers": [
+    "Red Slug Games"
+  ],
+  "contact": {
+    "support_email": "info@redsluggames.com",
+    "support_url": "https://redsluggames.com",
+    "website": "https://redsluggames.com"
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 499,
+    "final_price_usd_cents": 424,
+    "discount_percent": 15,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "Sardoinky is a weird, chill, hand drawn clicker about opening cans of sardines. Buy a can, crack it open and sell whatever is inside. Spend the cash on better cans and upgrades. Collect every fish and find out what the company is hiding.",
+    "about": "<h2 class=\"bb_tag\" ><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4778330/extras/71aaa8a90572697c2842bc7d47650a1f.avif?t=1795536281\" width=1170 height=224 /></span></h2><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><strong>Sardoinky</strong> is a weird, chill, hand drawn clicker about opening cans of sardines. You work for a company that opens cans of sardines. That's it... That's the whole job.</p><p class=\"bb_paragraph\" >Buy a can, SPAM THE BUTTON, peel it open and sell the nice fish inside. The cash buys more cans and upgrades. It's not really about the money, though. It's about the fish!!</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><picture><source srcset=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4778330/extras/ea1e426d89f139d67ebf1f94c08e30ce.webp?t=1795536281\"><img src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4778330/extras/ea1e426d89f139d67ebf1f94c08e30ce.poster.avif?t=1795536281\" class=\"bb_img\" width=301 height=85 /></picture></span></p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4778330/extras/86c255392e79d41db24763e6689c6662.poster.avif?t=1795536281\" width=1170 height=936 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4778330/extras/86c255392e79d41db24763e6689c6662.webm?t=1795536281\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4778330/extras/86c255392e79d41db24763e6689c6662.mp4?t=1795536281\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" >You never know what's in a can until the lid comes off. Usually it's a sardine. Sometimes it's a foiled, stickered rarity worth a hundred times what you paid. Sometimes there's nothing in it at all.</p><h2 class=\"bb_tag\" ><span class=\"bb_img_ctn\"><picture><source srcset=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4778330/extras/4e6adecd17ea31ef7a4d8349d2657cea.webp?t=1795536281\"><img src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4778330/extras/4e6adecd17ea31ef7a4d8349d2657cea.poster.avif?t=1795536281\" class=\"bb_img\" width=300 height=83 /></picture></span></h2><p class=\"bb_paragraph\" >As in any realistic gambling scenario, the odds are against you. Luckily, the company sells upgrades for that. Everything has a price. Even luck.</p><h2 class=\"bb_tag\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline crossorigin=\"anonymous\" poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4778330/extras/301822c0738e55e468d331a1072b8728.poster.avif?t=1795536281\" width=501 height=99 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4778330/extras/301822c0738e55e468d331a1072b8728.webm?t=1795536281\" type=\"video/webm; codecs=vp9\"></video></span></h2><p class=\"bb_paragraph\" >Sardines are just the start. There are weird fish, rare fish and a few things that have no business being in a can. Catch them all and fill out your collection.<br><br>What are you waiting for? Your shift starts now!</p>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4778330/609ff054b28e087502364262ff7f6ad74fd34c1a/header.jpg?t=1795536281",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4778330/944327632fb1f95bb7bcbee7ae540e0bd84d6eb7/ss_944327632fb1f95bb7bcbee7ae540e0bd84d6eb7.1920x1080.jpg?t=1795536281",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4778330/4b0d853a74b611243319eee824bd81219738fc9e/ss_4b0d853a74b611243319eee824bd81219738fc9e.1920x1080.jpg?t=1795536281",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4778330/52c7d9c29f82c099fbf266080458a82d42f587e9/ss_52c7d9c29f82c099fbf266080458a82d42f587e9.1920x1080.jpg?t=1795536281",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4778330/4aa4dc07c47cc263cf9f79947be655b18f3f6b5d/ss_4aa4dc07c47cc263cf9f79947be655b18f3f6b5d.1920x1080.jpg?t=1795536281",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4778330/165419a4b6d1f577939fd18883cbb47110278d33/ss_165419a4b6d1f577939fd18883cbb47110278d33.1920x1080.jpg?t=1795536281",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4778330/b868ac38dd44179fcf0fa4b1e18060f795670dfc/ss_b868ac38dd44179fcf0fa4b1e18060f795670dfc.1920x1080.jpg?t=1795536281",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4778330/62d79b09fba05f65c95205fccd9fd548e47d6af2/ss_62d79b09fba05f65c95205fccd9fd548e47d6af2.1920x1080.jpg?t=1795536281"
+    ],
+    "trailers": [
+      {
+        "name": "gameplay trailer",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/4778330/562540964/f6d2cbfeba6d96608881338cd4e0c23a01f77dfa/1792361012/dash_h264.mpd?t=1792361966",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257398033/49fd7762e62182461843f011580b32c75617d194/movie_600x337.jpg?t=1792361966"
+      }
+    ]
+  },
+  "genres": [
+    "Casual",
+    "Indie",
+    "Simulation"
+  ],
+  "tags": {},
+  "runtime": {
+    "steamspy": null,
+    "reviewer_playtime_proxy": null
+  }
+}

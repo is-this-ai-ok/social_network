@@ -1,0 +1,29 @@
+{
+  "steam_id": 5394070,
+  "title": "The Usual, Please",
+  "developers": [
+    "Hadwa Games"
+  ],
+  "publishers": [
+    "Hadwa Games"
+  ],
+  "self_published": true,
+  "contact": {
+    "support_email": "contact@hadwagames.com",
+    "support_url": null,
+    "website": "https://hadwagames.com"
+  },
+  "links": [],
+  "catalog": {
+    "developer: Hadwa Games": [
+      {
+        "steam_id": 5394070,
+        "title": "The Usual, Please",
+        "release_date": "Nov 12, 2026",
+        "full_price_usd": 4.99,
+        "review_count": 55,
+        "review_score_desc": "Very Positive"
+      }
+    ]
+  }
+}

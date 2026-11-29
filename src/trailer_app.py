@@ -2,7 +2,9 @@
 """Trailer triage: watch the newest <=$5 games' trailers one at a time and mark each yes / no.
 
 Usage: python3 src/trailer_app.py [--port 8765] [--ahead 40] [--workers 4] [--max-height 720]
-Then open http://localhost:8765 (keys are listed on the page).
+Then open http://localhost:8765 (keys are listed on the page); /marks lists every mark, newest
+first, to flip or clear one; /review replays the "yes" trailers in random order to settle each one
+as no, still yes, or "ready" (ready for a video).
 
 Games come from data/candidates/format1.json (refresh it first with find_new_releases.py):
 full price <=$5, released at least MIN_AGE_DAYS ago, at least one review, newest release first,
@@ -13,9 +15,9 @@ rest (a game with none is re-asked the next day), then appdetails for each game'
 playback is local and instant. Steam serves trailers as DASH; they're saved at <=--max-height (default 720p, the
 video pipeline's fetch_assets.py fetches full quality separately).
 
-Every trailer is its own item with its own mark, and a game's trailers are spaced GAP games
-apart in the queue so they never play back to back. Marking a trailer "no" deletes its file (the
-mark stays); undoing that mark downloads it again.
+Each game gets one item, its first trailer (Steam's main one); a game with any mark already
+isn't queued again. Marks are "yes", "no" or "ready". Marking a trailer "no" deletes its file (the mark stays); undoing that mark
+downloads it again.
 
 Files:
   data/trailers/index.json            appid -> trailer list from appdetails (cached; [] = none)
@@ -45,9 +47,11 @@ INDEX_PATH = TRAILERS_DIR / "index.json"
 REVIEWS_PATH = TRAILERS_DIR / "reviews.json"
 MARKS_PATH = REPO_ROOT / "data" / "trailer_marks.json"
 PAGE_PATH = Path(__file__).resolve().parent / "trailer_app.html"
+MARKS_PAGE_PATH = Path(__file__).resolve().parent / "trailer_marks.html"
+REVIEW_PAGE_PATH = Path(__file__).resolve().parent / "trailer_review.html"
+MARK_VALUES = ("yes", "no", "ready")
 
 MIN_AGE_DAYS = 7  # a game must have been out this long
-GAP = 8  # a game's next trailer comes this many games later in the queue
 APPDETAILS_DELAY_SECONDS = 1.5  # store rate limit (see SOURCING.md)
 
 MAX_HEIGHT = 720  # set from --max-height
@@ -67,13 +71,19 @@ def write_json(path, data):
     tmp.replace(path)
 
 
-def load_games(eligible_only=True):
-    """Candidates old enough for triage, newest release first, each with "reviews": its review
-    count, or None if it still needs a histogram check. eligible_only keeps reviews >= 1."""
+def covered_appids():
+    """Games that already have a videos/ folder or a featured_date in the ledger."""
     covered = {p.name.split("-")[0] for p in (REPO_ROOT / "videos").iterdir() if p.is_dir()}
     if LEDGER_PATH.exists():
         with open(LEDGER_PATH, newline="", encoding="utf-8") as f:
             covered |= {r["steam_id"] for r in csv.DictReader(f) if r.get("featured_date")}
+    return covered
+
+
+def load_games(eligible_only=True):
+    """Candidates old enough for triage, newest release first, each with "reviews": its review
+    count, or None if it still needs a histogram check. eligible_only keeps reviews >= 1."""
+    covered = covered_appids()
     cutoff = datetime.combine(date.today() - timedelta(days=MIN_AGE_DAYS), datetime.min.time())
     checked = read_json(REVIEWS_PATH, {})
     today = date.today().isoformat()
@@ -125,17 +135,9 @@ def purge_no_marks():
 
 
 def unmarked_trailers(games, index, marks):
-    """Every looked-up, unmarked trailer in watch order, as (game, k, trailer, trailer_count)."""
-    items = []
-    for i, g in enumerate(games):
-        appid = str(g["steam_id"])
-        trailers = index.get(appid) or []
-        marked = marks.get(appid, {}).get("trailers", {})
-        for k, t in enumerate(trailers):
-            if str(t["id"]) not in marked:
-                items.append(((i + k * GAP, k), (g, k, t, len(trailers))))
-    items.sort(key=lambda x: x[0])
-    return [it for _, it in items]
+    """Each looked-up, unmarked game's first trailer in watch order, as (game, trailer)."""
+    return [(g, index[str(g["steam_id"])][0]) for g in games
+            if index.get(str(g["steam_id"])) and not marks.get(str(g["steam_id"]), {}).get("trailers")]
 
 
 def build_queue(games, index, marks):
@@ -145,8 +147,6 @@ def build_queue(games, index, marks):
             "appid": str(g["steam_id"]),
             "trailer_id": str(t["id"]),
             "trailer_name": t.get("name"),
-            "trailer_number": k + 1,
-            "trailer_count": n,
             "title": g["title"],
             "release_date": g.get("release_date"),
             "full_price_usd": g.get("full_price_usd"),
@@ -154,9 +154,35 @@ def build_queue(games, index, marks):
             "review_score_desc": g.get("review_score_desc"),
             "src": f"/trailers/{g['steam_id']}/{t['id']}.mp4",
         }
-        for g, k, t, n in unmarked_trailers(games, index, marks)
+        for g, t in unmarked_trailers(games, index, marks)
         if trailer_path(g["steam_id"], t["id"]).exists()
     ]
+
+
+def build_review_list(marks):
+    """Downloaded "yes" trailers of games without a video yet, in no particular order."""
+    covered = covered_appids()
+    candidates = {str(c["steam_id"]): c for c in read_json(CANDIDATES_PATH, [])}
+    checked = read_json(REVIEWS_PATH, {})
+    items = []
+    for appid, game in marks.items():
+        if appid in covered:
+            continue
+        c = candidates.get(appid, {})
+        for mid, t in game["trailers"].items():
+            if t["mark"] == "yes" and trailer_path(appid, mid).exists():
+                items.append({
+                    "appid": appid,
+                    "trailer_id": mid,
+                    "trailer_name": t.get("name"),
+                    "title": game["title"],
+                    "release_date": c.get("release_date"),
+                    "full_price_usd": c.get("full_price_usd"),
+                    "review_count": c.get("review_count") or checked.get(appid, {}).get("count"),
+                    "review_score_desc": c.get("review_score_desc"),
+                    "src": f"/trailers/{appid}/{mid}.mp4",
+                })
+    return items
 
 
 def fetch_trailer_list(appid):
@@ -178,7 +204,8 @@ def fetch_review_count(appid):
     url = f"https://store.steampowered.com/appreviewhistogram/{appid}?l=english&review_score_preference=0"
     data = json.loads(get(url))
     time.sleep(APPDETAILS_DELAY_SECONDS)
-    return sum(r["recommendations_up"] + r["recommendations_down"] for r in data["results"]["rollups"])
+    # A game with no reviews yet has no "rollups" key at all.
+    return sum(r["recommendations_up"] + r["recommendations_down"] for r in data["results"].get("rollups", []))
 
 
 def snapshot():
@@ -231,7 +258,7 @@ def download_worker(ahead):
     """Download the next unmarked trailer in watch order whenever fewer than --ahead are ready."""
     while True:
         games, index, marks = snapshot()
-        todo = [(g, t) for g, _, t, _ in unmarked_trailers(games, index, marks)
+        todo = [(g, t) for g, t in unmarked_trailers(games, index, marks)
                 if not trailer_path(g["steam_id"], t["id"]).exists()]
         ready = len(unmarked_trailers(games, index, marks)) - len(todo)
         with lock:
@@ -272,8 +299,9 @@ class Handler(BaseHTTPRequestHandler):
         self.wfile.write(body)
 
     def do_GET(self):
-        if self.path == "/":
-            body = PAGE_PATH.read_bytes()
+        pages = {"/": PAGE_PATH, "/marks": MARKS_PAGE_PATH, "/review": REVIEW_PAGE_PATH}
+        if self.path in pages:
+            body = pages[self.path].read_bytes()
             self.send_response(200)
             self.send_header("Content-Type", "text/html; charset=utf-8")
             self.send_header("Content-Length", str(len(body)))
@@ -284,12 +312,23 @@ class Handler(BaseHTTPRequestHandler):
                 index = read_json(INDEX_PATH, {})
                 marks = read_json(MARKS_PATH, {})
             queue = build_queue(load_games(), index, marks)
-            counts = {"yes": 0, "no": 0}
+            counts = dict.fromkeys(MARK_VALUES, 0)
             for game in marks.values():
                 for t in game["trailers"].values():
                     counts[t["mark"]] += 1
             self.send_json({"queue": queue[:20], "pending": len(queue), "marked": counts,
                             "downloader": " · ".join(filter(None, [status["downloader"], status["looker"]]))})
+        elif self.path == "/api/review":
+            with lock:
+                marks = read_json(MARKS_PATH, {})
+            self.send_json({"review": build_review_list(marks)})
+        elif self.path == "/api/marks":
+            with lock:
+                marks = read_json(MARKS_PATH, {})
+            items = [{"appid": appid, "trailer_id": mid, "title": game["title"], **t}
+                     for appid, game in marks.items() for mid, t in game["trailers"].items()]
+            items.sort(key=lambda t: t["marked_at"], reverse=True)
+            self.send_json({"marks": items})
         elif m := re.fullmatch(r"/trailers/(\d+)/(\d+)\.mp4", self.path):
             self.send_video(trailer_path(*m.groups()))
         else:
@@ -334,8 +373,8 @@ class Handler(BaseHTTPRequestHandler):
             return self.send_error(404)
         req = json.loads(self.rfile.read(int(self.headers["Content-Length"])))
         appid, mid, mark = str(req["appid"]), str(req["trailer_id"]), req.get("mark")
-        if mark not in ("yes", "no", None):
-            return self.send_json({"error": "mark must be yes, no or null"}, 400)
+        if mark not in (*MARK_VALUES, None):
+            return self.send_json({"error": "mark must be yes, no, ready or null"}, 400)
         trailer = next((t for t in read_json(INDEX_PATH, {}).get(appid, []) if str(t["id"]) == mid), {})
         with lock:
             marks = read_json(MARKS_PATH, {})
@@ -350,8 +389,9 @@ class Handler(BaseHTTPRequestHandler):
             write_json(MARKS_PATH, marks)
         if mark == "no":
             remove_trailer(appid, mid)
-        elif mark is None and trailer and not trailer_path(appid, mid).exists():
-            download_trailer(appid, trailer)  # an undone "no": the page shows it again once this returns
+        elif trailer and not trailer_path(appid, mid).exists():
+            # an undone or flipped "no": the page shows it again once this returns
+            download_trailer(appid, trailer)
         self.send_json({"ok": True})
 
 

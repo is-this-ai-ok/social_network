@@ -1,0 +1,159 @@
+{
+  "steam_id": 4548830,
+  "title": "SCRAPBOX ",
+  "developers": [
+    "HFM Games"
+  ],
+  "publishers": [
+    "Kolotilov Games"
+  ],
+  "self_published": false,
+  "contact": {
+    "support_email": "hfm.games@mail.ru",
+    "support_url": null,
+    "website": null
+  },
+  "links": [],
+  "catalog": {
+    "developer: HFM Games": [
+      {
+        "steam_id": 4548830,
+        "title": "SCRAPBOX ",
+        "release_date": "Nov 3, 2026",
+        "full_price_usd": 2.0,
+        "review_count": null,
+        "review_score_desc": null
+      },
+      {
+        "steam_id": 3066260,
+        "title": "Hand Simulator: Shooter",
+        "release_date": "Feb 11, 2025",
+        "full_price_usd": 2.99,
+        "review_count": 137,
+        "review_score_desc": "Mixed"
+      },
+      {
+        "steam_id": 1978690,
+        "title": "Vojna",
+        "release_date": "Jun 25, 2024",
+        "full_price_usd": 2.99,
+        "review_count": 42,
+        "review_score_desc": "Mixed"
+      },
+      {
+        "steam_id": 2707940,
+        "title": "FPV Kamikaze Drone",
+        "release_date": "Dec 15, 2023",
+        "full_price_usd": 5.99,
+        "review_count": 2498,
+        "review_score_desc": "Very Positive"
+      },
+      {
+        "steam_id": 2216970,
+        "title": "Hand Simulator: Aliens",
+        "release_date": "Nov 17, 2023",
+        "full_price_usd": 2.99,
+        "review_count": 35,
+        "review_score_desc": "Mixed"
+      },
+      {
+        "steam_id": 1732650,
+        "title": "Fighting Robots",
+        "release_date": "Nov 21, 2021",
+        "full_price_usd": 2.99,
+        "review_count": 227,
+        "review_score_desc": "Mixed"
+      },
+      {
+        "steam_id": 1027820,
+        "title": "Hand Simulator: Horror",
+        "release_date": "Dec 22, 2020",
+        "full_price_usd": 2.99,
+        "review_count": 707,
+        "review_score_desc": "Mostly Positive"
+      },
+      {
+        "steam_id": 924140,
+        "title": "Hand Simulator: Survival",
+        "release_date": "Dec 17, 2019",
+        "full_price_usd": 2.99,
+        "review_count": 2842,
+        "review_score_desc": "Very Positive"
+      },
+      {
+        "steam_id": 657200,
+        "title": "Hand Simulator",
+        "release_date": "Jul 18, 2017",
+        "full_price_usd": 2.99,
+        "review_count": 9856,
+        "review_score_desc": "Very Positive"
+      },
+      {
+        "steam_id": 655790,
+        "title": "Fly Simulator",
+        "release_date": "Jul 16, 2017",
+        "full_price_usd": 2.99,
+        "review_count": 629,
+        "review_score_desc": "Mixed"
+      },
+      {
+        "steam_id": 587420,
+        "title": "Cart Racer",
+        "release_date": "Jun 5, 2017",
+        "full_price_usd": 1.99,
+        "review_count": 891,
+        "review_score_desc": "Mostly Positive"
+      },
+      {
+        "steam_id": 611350,
+        "title": "Evil Tag",
+        "release_date": "Apr 7, 2017",
+        "full_price_usd": 1.99,
+        "review_count": 640,
+        "review_score_desc": "Mixed"
+      },
+      {
+        "steam_id": 527450,
+        "title": "Cockroach Simulator",
+        "release_date": "Sep 16, 2016",
+        "full_price_usd": 2.99,
+        "review_count": 863,
+        "review_score_desc": "Mostly Positive"
+      },
+      {
+        "steam_id": 496650,
+        "title": "Antihorror",
+        "release_date": "Jul 27, 2016",
+        "full_price_usd": 1.99,
+        "review_count": 212,
+        "review_score_desc": "Mostly Positive"
+      },
+      {
+        "steam_id": 490990,
+        "title": "Aiball",
+        "release_date": "Jun 22, 2016",
+        "full_price_usd": 1.99,
+        "review_count": 146,
+        "review_score_desc": "Mixed"
+      },
+      {
+        "steam_id": 448020,
+        "title": "Share",
+        "release_date": "May 3, 2016",
+        "full_price_usd": 1.99,
+        "review_count": 317,
+        "review_score_desc": "Mostly Positive"
+      }
+    ],
+    "publisher: Kolotilov Games": [
+      {
+        "steam_id": 4548830,
+        "title": "SCRAPBOX ",
+        "release_date": "Nov 3, 2026",
+        "full_price_usd": 2.0,
+        "review_count": null,
+        "review_score_desc": null
+      }
+    ]
+  }
+}

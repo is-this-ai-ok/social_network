@@ -1,20 +1,60 @@
 {
  "appid": 5455960,
  "all_reviews": {
-  "desc": "Mixed",
-  "count": 20
+  "desc": "Mostly Positive",
+  "count": 103
  },
- "fetched": "2026-11-13",
+ "fetched": "2026-11-25",
  "reviews": [
   {
-   "recommended": false,
-   "hours": "0.9 hrs on record",
+   "recommended": true,
+   "hours": "0.7 hrs on record",
    "text": "Posted: November 12"
+  },
+  {
+   "recommended": false,
+   "hours": "8.0 hrs on record",
+   "text": "All of the standard upgrades are revealed to you within 10 minutes, and the rebirth upgrades are mostly uninspired. Play for 30 minutes and you've seen everything. Play another 30 minutes and you've beaten the game. The game somehow manages to feel repetetive even with only an hour of gameplay. The whole flywheel mechanic seems redundant. It doesn't push the big deliveries through, which means you still need to manually crank, and in all other cases, the automatic rotation spins the crank fast enough to overpower the flywheel anyways. The \"Navier-Stokes\" upgrade feels so out of place, an upgrade which boosts all of your gains for no reason in particular really breaks the flow of the game. The \"fling\" combo multiplier caps at 500 flings, why does it stop so early? Even in the mid-game you're able to fling 500 in a second, and the combo itself is impossible to lose. It's just visual noise. It took me way too long to figure out that the rebirth points are tied to the number of people admitted, making the \"group admission\" easily the most powerful rebirth upgrade. There is an upgrade that directly increases the amount of rebirth points earned, but the afformentioned upgrade is a full order of magnitude more powerful. The pattern I'm seeing is that many of the core mechanincs just aren't balanced. This game needs to cook a lot longer, and is just not worth $5 in its current state."
+  },
+  {
+   "recommended": false,
+   "hours": "15.4 hrs on record",
+   "text": "Intriguing concept, subjectively somewhat sluggish execution It isn't really a not-buy , but it gets tedious rather quickly, which then makes its quirkiness stand out in various places..."
+  },
+  {
+   "recommended": true,
+   "hours": "1.7 hrs on record",
+   "text": "The game can be finished quite quickly for now, I'm hoping there will be several additions to make it longer in the future. Also not really clear what \"branch 2\" is, looks like it is just restarting the game over from what the description says, but it doesn't make much sense to do that."
+  },
+  {
+   "recommended": false,
+   "hours": "6.8 hrs on record",
+   "text": "Fun game, but it ends too quickly to be worth it. Maybe around 1 hr of play time before you beat a branch. Not a lot of difference in the future branches to be worth playing."
+  },
+  {
+   "recommended": true,
+   "hours": "6.2 hrs on record",
+   "text": "I've only been playing for 30 minutes and I think this game is bloody awesome. Bit slow at the start but once the buses come in, things really kick off, and then the trains and the planes and the music gets faster and more intense. So much fun for an incremental. Discovered upon completion of my first block, that there are more upgrades and new maps when you move onto Block 2, 3, etc. Franchise points. Pretty good system."
   },
   {
    "recommended": true,
    "hours": "1.4 hrs on record",
-   "text": "It is a fun little game. Pretty fast progression. I finished it in under 1.5 hours. I kinda have an odd way of playing these games. I automated the circular mouse movement. It was more difficult to automate updates at first coz they shift as a new update is unlocked. But the game decided to do it for me at some point. Would recommend"
+   "text": "I bought it, Demo was fun, played it game was fun, requested a refund because it took about 75 minutes to play through. The game is fun, but at the length of a demo. If you are ok with that, go ahead, I'll hope for a refund so I can buy food and be busy for an hour eating for that money. Still a fun game, neat idea"
+  },
+  {
+   "recommended": true,
+   "hours": "1.0 hrs on record",
+   "text": "Completed in 56 minutes. Fun short idle game that has a very unique lookk to it."
+  },
+  {
+   "recommended": true,
+   "hours": "11.1 hrs on record",
+   "text": "10 hours, day 1. For the price I feel its worth it. Needs more upgrades if you continue past pop cap."
+  },
+  {
+   "recommended": true,
+   "hours": "0.9 hrs on record",
+   "text": "spiny wheel flingy people"
   },
   {
    "recommended": true,
@@ -23,73 +63,88 @@
   },
   {
    "recommended": false,
+   "hours": "4.4 hrs on record",
+   "text": "C'est dommage, la demo m'avait fait plutôt bonne impression et j'étais curieux des différentes méchaniques qui pourraient se mettre en place sur ce système pour faire passer une foule toujours plus grande. Finalement, rien de plus que ce qu'il y a dans la démo. En 1h de jeu, c'est terminé. Aucune surprise. Finalement l'ensemble reste assez vide. A moins que des mises à jour et davantage de contenu ne soit prévu, je déconseille ce jeu."
+  },
+  {
+   "recommended": false,
+   "hours": "1.0 hrs on record",
+   "text": "20分钟差不多就能第一次重置，手灵活一点的15分钟就够，至此你已经玩到游戏全部内容。 全人类都通过门，就是真正意义上的通关，用不上1个小时。 如果想要达成全成就，至少要5个小时（因为有个成就要求转动旋转门5小时）。 重生真的很多余，因为后面只是数值上的加速，没有新的内容和玩法了。 特殊客人真的很多余，因为我根本没法专门服务他们，一味在转门。 其实就把游戏挂在那，看着人来人往也是一种消遣，但这种消遣绝对不值得你花钱去购买。"
+  },
+  {
+   "recommended": false,
    "hours": "0.9 hrs on record",
    "text": "Just another sloppy ai game. Upgrades are dumb and hollow, game has about 1 hour of gameplay then its OVER! 5 bucks for a game that took less time to make then to play is crazy scam"
   },
   {
    "recommended": false,
-   "hours": "3.4 hrs on record",
-   "text": "C'est dommage, la demo m'avait fait plutôt bonne impression et j'étais curieux des différentes méchaniques qui pourraient se mettre en place sur ce système pour faire passer une foule toujours plus grande. Finalement, rien de plus que ce qu'il y a dans la démo. En 1h de jeu, c'est terminé. Aucune surprise. Finalement l'ensemble reste assez vide. A moins que des mises à jour et davantage de contenu ne soit prévu, je déconseille ce jeu."
-  },
-  {
-   "recommended": true,
-   "hours": "1.2 hrs on record",
-   "text": "Прошёл за час. Контента мало - жалко, а так игра очень добротная. советую к покупке."
-  },
-  {
-   "recommended": true,
    "hours": "0.9 hrs on record",
-   "text": "Bon jeu mais assez court rapide..."
+   "text": "Posted: November 15"
   },
   {
-   "recommended": true,
-   "hours": "4.2 hrs on record",
-   "text": "J'ai fini le jeu en 50min simple efficace"
+   "recommended": false,
+   "hours": "1.5 hrs on record",
+   "text": "최근 인크리멘탈 장르들을 종종 즐기고 있는데 환생시 주어지는 업그레이드나 게임진행시 주는 업글종류가 적어서인지, 후반에가면 환생요구치까지 몇초면 도착하고 게임을 하면서 무엇을 위해 문을 돌리고있는건지 모르겠음. 다회차를 할 수도 있기는 한데, 손이 안가는.. 솔직히 게임을 못만들었냐? 하면 잘만들었다 답하겠지만 이게임 추천하냐라고 하면 다른 인크리멘탈 게임을 추천할것 같음"
   },
   {
-   "recommended": true,
-   "hours": "1.0 hrs on record",
-   "text": "・宣伝通りのゲーム、楽しい ・真面目にやると一時間かからずクリアできる ・できることはほぼ無い、ひたすらにマウスを回すだけ ・マウスを回すのがだるい（クリックで良かったのでは） ・ピクトグラム１体で○人入ったことにするという能力があり、実際にピクトグラムを８０億体通すわけではない"
-  },
-  {
-   "recommended": true,
+   "recommended": false,
    "hours": "1.6 hrs on record",
-   "text": "1時間ぐらいでさっくり遊べるゲームです。 ゆったりぼーっと遊べます。"
-  },
-  {
-   "recommended": false,
-   "hours": "3.3 hrs on record",
-   "text": "1시간 정도면 엔딩 볼 수 있고 도전 과제로 다회차를 유도하는데 다회차를 해도 살짝의 버프 외에는 다른 게 없음"
-  },
-  {
-   "recommended": false,
-   "hours": "1.2 hrs on record",
-   "text": "디자인은 재밌는데 그냥 데모로 맛만 보고 하지 마셈 도전과제 올클은 너무 어려울 것으로 생각돼서 그냥 포기함"
+   "text": "This game has just about nothing to offer. the flywheel mechanic is tedious and forces you to move your hand in an uncomfortable motion, which is fine since incremental games usually have annoying starts to help make future progress feel more satisfying, but you never actually stop cranking manually. The game has a variety of upgrades, but they're all pretty worthless in the face of the one that doubles the value of each person multiplicatively. just out of morbid curiosity I went back and did a second run where all I did was get the upgrades that double the value of each person and beat it in like 20 minutes. I expected admitting all of humanity to be the end of like a phase 1, and then got a slap in the face in the form of a \"you win :D\"."
   },
   {
    "recommended": true,
-   "hours": "5.7 hrs on record",
-   "text": "とにかく音が子気味よい カリカリポコポコなんも考えたくないときにやる"
+   "hours": "16.5 hrs on record",
+   "text": "i was promised a spinny thing i got a spinny thing much more insane than i imagined"
+  },
+  {
+   "recommended": true,
+   "hours": "3.6 hrs on record",
+   "text": "GrayStillPlays brought me here."
+  },
+  {
+   "recommended": false,
+   "hours": "4.2 hrs on record",
+   "text": "While fun to play for a couple of hours at most, I do have several issues. First, the game prompters (developers is a loose term, though I do respect how transparent they are that this is pretty much all AI) made no effort to optimize the game, a game as simple as this shouldn't be stalling on any PC. Secondly, the accessibility options for the churning are not equal, as using them leads to slower progress and ultimately an inability to reach certain achievements. I had my fun with it, but I cannot in good faith recommend it."
+  },
+  {
+   "recommended": true,
+   "hours": "1.1 hrs on record",
+   "text": "Oddly addictive. Gets moving really fast the farther you level up. Well worth the cost."
+  },
+  {
+   "recommended": false,
+   "hours": "7.1 hrs on record",
+   "text": "You finish pretty much everything there is to see in the first few hours. Just long enough for the refund timer to kick over. Everything after that point is uninspired. You can open more branches and do the same thing again with a VERY MINOR static upgrade, so that you can get more minor upgrades. (Like starting with upgrades at Lv2. Wow! That sure saved me 1min of gameplay to afford.) By the 10th branch you've unlocked everything, but you've seen everything the game has to offer since the 3rd (Including the other \"maps\") I usually like to 100% these incremental games. But the final achievement is 20 branches. By the time you've seen and unlocked everything, you're being asked to do it AGAIN for nothing. Be better, dev."
+  },
+  {
+   "recommended": false,
+   "hours": "7.5 hrs on record",
+   "text": "This is half a game. I unfortunately played it past the two hour mark trying to see if there was something I was missing. I feel like the dev is doing us dirty because I cant see how to get the things they show in the store page advertisements. This is the sort of game that needs a clear path to whatever the end game is supposed to be, but there isn't one, even after multiple hours poking at it and trying to increase the amount of people going into the park with everything maxed out. I would ask for a refund, but its too late for me."
+  },
+  {
+   "recommended": true,
+   "hours": "7.2 hrs on record",
+   "text": "This passes the Funhaus Spoole rule of \"$1 per hour\". It's a fun game, too."
   },
   {
    "recommended": true,
    "hours": "1.9 hrs on record",
-   "text": "норм"
+   "text": "It's very addictive and puts you in a trance. It's quite short, but you can continue to play with a new opening, where you get extra stuff. But yeah, 4 quid, decent 2 hour or so hours if you replay."
+  },
+  {
+   "recommended": false,
+   "hours": "4.6 hrs on record",
+   "text": "作者对手动参与这个设计极度执着，而且在别的所有东西实现全自动的情况下要你用最繁琐的方式手动进行。 这个飞船手动划16圈，整整16圈，一波要划至少两次到三次，一个升级要打好几波，升级界面也就先打开一个菜单再去点，手动小操作需要几千次甚至更多。 自动升级也没有了，事件飞船一出来卡死所有收益，这逼飞船也是一定会坠毁，下一次全部重来。想一次通关玩的手腕疼。你把他之前有的东西加进来会怎样呢，比如自动购买升级，能怎样呢？"
   },
   {
    "recommended": true,
-   "hours": "0.9 hrs on record",
-   "text": "左クリック長押しでひたすらにマウスをぐーるぐる 腕が疲れます・・・ やることはひたすらに回しつづけて適度に転生みたいなので強くてニューゲーム 全人類を集めきるとクリア ぼーっとしたいか、なんだこれは・・という感じの説明が難しいけどクリアまで頑張るか！となったゲーム おすすめするかと言われたら分からない、そんなゲーム"
+   "hours": "3.0 hrs on record",
+   "text": "крутилка"
   },
   {
-   "recommended": false,
-   "hours": "0.2 hrs on record",
-   "text": "枯燥无味，不推荐，玩玩demo得了"
-  },
-  {
-   "recommended": false,
-   "hours": "0.8 hrs on record",
-   "text": "다른게임 데모분량임.. 스킬트리도 맛없고 엔딩 후 즐길 거리도 없음 기대했던 게임인데 아쉽네요"
+   "recommended": true,
+   "hours": "8.2 hrs on record",
+   "text": "Позалипать по вечерам, самое то"
   }
  ]
 }

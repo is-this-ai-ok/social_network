@@ -2,6 +2,7 @@
 # variants (re-downloadable with src/fetch_assets.py), and source clips. Too large for git.
 *.mov
 videos/**/*.mp4
+screen_recordings/
 
 # Voiceovers: the original recordings (WAV) and their trimmed/raw .m4a copies. The creator keeps
 # these locally; a fresh clone can't re-render a video without them.

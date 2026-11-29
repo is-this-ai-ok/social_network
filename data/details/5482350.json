@@ -1,0 +1,65 @@
+{
+  "steam_id": 5482350,
+  "title": "Touhou Chess",
+  "release_date": "Nov 16, 2026",
+  "developers": [
+    "Grandmaster Cirno"
+  ],
+  "publishers": [
+    "月影工房",
+    "FIVE DUCK GAMES"
+  ],
+  "contact": {
+    "support_email": "teamtouhouboard@gmail.com",
+    "support_url": null,
+    "website": null
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 299,
+    "final_price_usd_cents": 239,
+    "discount_percent": 20,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "Become Rinnosuke, owner of the Kourindou curio shop, and play chess with the Gensokyo regulars who drop by. Your guests laugh, panic and grumble as the game turns. Learn in a 9-chapter story, sharpen your play with puzzles, and battle with spell cards or play friends online.",
+    "about": "A strange game board has drifted in from the Outside World. Rinnosuke Morichika, owner of Kourindou, works out that it is called &quot;chess&quot; and starts teaching it to the customers who wander into his shop.<h2 class=\"bb_tag\" >Spell Card Matches (BETA)</h2><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5482350/extras/b2957fc37072584b19e95bff8a1a778e.poster.avif?t=1795227951\" width=1170 height=658 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5482350/extras/b2957fc37072584b19e95bff8a1a778e.webm?t=1795227951\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5482350/extras/b2957fc37072584b19e95bff8a1a778e.mp4?t=1795227951\" type=\"video/mp4\"></video></span><br>Your guests sit down at the board with their spell cards from the original games. The pieces and the board stay the same, and you still win by checkmate.<br><ul class=\"bb_ul\"><li>50 cards: 5 for each of the 9 guests, one of them their Ultimate Card, plus 5 Kourindou items.<br></li><li>Spirit builds up every turn and whenever you lose a piece. Play one card before your move: Freeze, Ward, Barrier, Leap and Summon, removing pieces, turning enemy pieces to your side, even stopping time.<br></li><li>Every card has its own spell card declaration cut-in and effect.<br></li><li>Win cards from the guests you beat and build your own 5-card deck.</li></ul><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5482350/extras/383a06edeaa9eae5bf70d7ef28fb4085.poster.avif?t=1795227951\" width=1170 height=658 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5482350/extras/383a06edeaa9eae5bf70d7ef28fb4085.webm?t=1795227951\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5482350/extras/383a06edeaa9eae5bf70d7ef28fb4085.mp4?t=1795227951\" type=\"video/mp4\"></video></span><h2 class=\"bb_tag\" >Online Play (BETA)</h2><ul class=\"bb_ul\"><li>Invite a Steam friend, or get matched with a player waiting with the same rules and time control.<br></li><li>Play normal chess or spell cards, using your own deck or the five cards of the character you pick.<br></li><li>Rapid 10+5, Blitz 3+2 or Bullet 1+0. Choose the character your opponent sees and send quick emotes during the game.</li></ul><h2 class=\"bb_tag\" >Chess with your guests</h2><ul class=\"bb_ul\"><li>Nine guests from Gensokyo visit Kourindou, from Cirno, Reimu and Marisa all the way to Yukari.<br></li><li>Every guest has their own strength and style: Cirno brings her queen out early, Reimu plays on intuition, Marisa attacks with raw firepower, Patchouli knows her opening theory, and Remilia hates draws.<br></li><li>Guests think like people and blunder like people. They take long thinks, rush, and sometimes hang a piece.<br></li><li>Their mood shifts with the position, and they react with expressions and lines of dialogue. You can talk to them, praise them, or tease them.<br></li><li>Win and a guest gets a little stronger; lose and they ease off a little. Beat a guest to bring the next group to the shop.</li></ul><h2 class=\"bb_tag\" >Story</h2>A 9-chapter story in which Rinnosuke teaches his guests chess. Learn step by step, from how the pieces move to forks, pins, endgames, sacrifices and zugzwang. Every chapter has board demonstrations, puzzles you solve yourself, and a game against that chapter's guest.<h2 class=\"bb_tag\" >Puzzles and lessons</h2><ul class=\"bb_ul\"><li>About 850 puzzles: rated puzzles, Puzzle of the Day, 3-minute Rush, themed practice and Memory mode<br></li><li>Piece guide, rules class, checkmate basics, opening practice, endgame class and coordinate training<br></li><li>Analysis board and game review: move-by-move mistake marks, accuracy and an evaluation graph</li></ul><h2 class=\"bb_tag\" >Languages</h2>English, 한국어, 日本語, 简体中文<br><br><i>This game is an unofficial fan work based on Touhou Project by Team Shanghai Alice.</i>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5482350/c469685199e7f85810473c49243630ef988e02b4/header.jpg?t=1795227951",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5482350/22b12fc041789e0800c6b3f31282f4cce449d9c4/ss_22b12fc041789e0800c6b3f31282f4cce449d9c4.1920x1080.jpg?t=1795227951",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5482350/8dcd903f24650be68547d4246a51f3cdc94f4eeb/ss_8dcd903f24650be68547d4246a51f3cdc94f4eeb.1920x1080.jpg?t=1795227951",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5482350/e4fee7bc41b6f2796bcf0f5eb31f6065abde1c7f/ss_e4fee7bc41b6f2796bcf0f5eb31f6065abde1c7f.1920x1080.jpg?t=1795227951",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5482350/9f95151e42c14b2938aa9953fb711ea657d0d945/ss_9f95151e42c14b2938aa9953fb711ea657d0d945.1920x1080.jpg?t=1795227951",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5482350/4f76016390cc9c1cf74956ba45b1c8e220277695/ss_4f76016390cc9c1cf74956ba45b1c8e220277695.1920x1080.jpg?t=1795227951",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5482350/1473549308837885f7e6d43ff729e873b3002cf2/ss_1473549308837885f7e6d43ff729e873b3002cf2.1920x1080.jpg?t=1795227951",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5482350/56d9aba7b01c9080a0f5d871ff025d1c37ec72be/ss_56d9aba7b01c9080a0f5d871ff025d1c37ec72be.1920x1080.jpg?t=1795227951",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5482350/2bbaa972b467c108bda797781654fa39cc2d556a/ss_2bbaa972b467c108bda797781654fa39cc2d556a.1920x1080.jpg?t=1795227951",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5482350/7659bd8c0aa8d80efa5e6f92630e49cd6db70285/ss_7659bd8c0aa8d80efa5e6f92630e49cd6db70285.1920x1080.jpg?t=1795227951",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5482350/e6663cf9e76bba21a7870afdf4ecc257e385f413/ss_e6663cf9e76bba21a7870afdf4ecc257e385f413.1920x1080.jpg?t=1795227951",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5482350/ed4ff59f041e69c12e7f3952f9eb19160ea60c6f/ss_ed4ff59f041e69c12e7f3952f9eb19160ea60c6f.1920x1080.jpg?t=1795227951",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5482350/7274d46fa2316b6027d2013f901cdc730059c6c6/ss_7274d46fa2316b6027d2013f901cdc730059c6c6.1920x1080.jpg?t=1795227951",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5482350/3cb760111554cc51d58c650a0e6489b9535bb05f/ss_3cb760111554cc51d58c650a0e6489b9535bb05f.1920x1080.jpg?t=1795227951",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5482350/d65d6d9abb51dcfefb71d5cffc9040747213aac1/ss_d65d6d9abb51dcfefb71d5cffc9040747213aac1.1920x1080.jpg?t=1795227951",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5482350/7461275ca952f2fce97698f885804abaacedd3a7/ss_7461275ca952f2fce97698f885804abaacedd3a7.1920x1080.jpg?t=1795227951"
+    ],
+    "trailers": [
+      {
+        "name": "TOUHOU CHESS Gameplay Trailer",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/5482350/172998430/6af6910b05ef4ccf840a6332aafe328896733acb/1795057347/dash_h264.mpd?t=1795060978",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257471907/aaa3ce4808d2241c650f0dfb54166aee9a9d9bd3/movie_600x337.jpg?t=1795060978"
+      }
+    ]
+  },
+  "genres": [
+    "Casual",
+    "Indie",
+    "Strategy"
+  ],
+  "tags": {},
+  "runtime": {
+    "steamspy": null,
+    "reviewer_playtime_proxy": null
+  }
+}

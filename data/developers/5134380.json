@@ -1,0 +1,29 @@
+{
+  "steam_id": 5134380,
+  "title": "The Hundred Days",
+  "developers": [
+    "Halcyon Redworks"
+  ],
+  "publishers": [
+    "Halcyon Redworks"
+  ],
+  "self_published": true,
+  "contact": {
+    "support_email": "support@halcyonredworks.com",
+    "support_url": "https://halcyonredworks.com/the-hundred-days/",
+    "website": null
+  },
+  "links": [],
+  "catalog": {
+    "developer: Halcyon Redworks": [
+      {
+        "steam_id": 5134380,
+        "title": "The Hundred Days",
+        "release_date": "Nov 13, 2026",
+        "full_price_usd": 4.99,
+        "review_count": 31,
+        "review_score_desc": "Positive"
+      }
+    ]
+  }
+}

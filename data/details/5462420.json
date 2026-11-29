@@ -1,0 +1,57 @@
+{
+  "steam_id": 5462420,
+  "title": "Ballpeak",
+  "release_date": "Nov 15, 2026",
+  "developers": [
+    "RawiGames"
+  ],
+  "publishers": [
+    "RawiGames"
+  ],
+  "contact": {
+    "support_email": "ebimas2025@gmail.com",
+    "support_url": null,
+    "website": null
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 299,
+    "final_price_usd_cents": 197,
+    "discount_percent": 34,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "One wrong move, and it's a long way down! Master five ball materials, each with unique handling, in Ballpeak—a physics-based 3D platformer. Balance your momentum, cross narrow bridges, and overcome tricky obstacles to reach the finish.",
+    "about": "<h2 class=\"bb_tag\" ><strong>BALLPEAK<br>Five Materials. Five Ways to Roll. One Challenging Journey</strong></h2><p class=\"bb_paragraph\" ><strong>Every move matters. Every mistake can send you falling</strong>Welcome to Ballpeak, a physics-based 3D platformer where balance, momentum, and precision are the keys to success.<br><strong></strong><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5462420/extras/168db0de29d661c8f583c401b47e868c.poster.avif?t=1794983105\" width=1170 height=426 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5462420/extras/168db0de29d661c8f583c401b47e868c.webm?t=1794983105\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5462420/extras/168db0de29d661c8f583c401b47e868c.mp4?t=1794983105\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >Roll your way through challenging courses, cross narrow bridges suspended high above the ground, and overcome obstacles that put your timing and control to the test.</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5462420/extras/4af6030b2d969397d2f9a649ac08b464.poster.avif?t=1794983105\" width=1170 height=334 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5462420/extras/4af6030b2d969397d2f9a649ac08b464.webm?t=1794983105\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5462420/extras/4af6030b2d969397d2f9a649ac08b464.mp4?t=1794983105\" type=\"video/mp4\"></video></span></p><h2 class=\"bb_tag\" >The Ball Changes Everything</h2><p class=\"bb_paragraph\" >Not all balls are created equal.</p><p class=\"bb_paragraph\" >Experience five distinct ball materials — <strong>Paper, Wood, Stone, Glass, and Thorn</strong> — each with its own physical properties and handling.</p><p class=\"bb_paragraph\" >Feel the difference, adapt your movement, and learn to master each ball as you progress.</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5462420/extras/1eb2d7bfa78f3937863c20399f082047.poster.avif?t=1794983105\" width=1170 height=426 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5462420/extras/1eb2d7bfa78f3937863c20399f082047.webm?t=1794983105\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5462420/extras/1eb2d7bfa78f3937863c20399f082047.mp4?t=1794983105\" type=\"video/mp4\"></video></span></p><h2 class=\"bb_tag\" >A World Full of Challenges</h2><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" ><strong>Master the Physics: </strong>Control your speed, momentum, and balance through every turn.</p></li><li><p class=\"bb_paragraph\" ><strong>Five Unique Ball Materials: </strong>Discover how different materials change the way you roll.</p></li><li><p class=\"bb_paragraph\" ><strong>Tricky Obstacles: </strong>Navigate moving fans, crates, narrow bridges, dangerous gaps, and jump pads.</p></li><li><p class=\"bb_paragraph\" ><strong>Precision Platforming: </strong>Carefully plan your movements and find your way through challenging 3D courses.</p></li><li><p class=\"bb_paragraph\" ><strong>Beautiful Environments: </strong>Explore atmospheric levels while testing your rolling skills.</p></li></ul><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5462420/extras/6205e1fe98d5bfd27aff838bd4485b48.poster.avif?t=1794983105\" width=1170 height=328 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5462420/extras/6205e1fe98d5bfd27aff838bd4485b48.webm?t=1794983105\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5462420/extras/6205e1fe98d5bfd27aff838bd4485b48.mp4?t=1794983105\" type=\"video/mp4\"></video></span></p><h2 class=\"bb_tag\" >Can You Keep Your Balance?</h2><p class=\"bb_paragraph\" >Some paths demand patience. Others require perfect timing.</p><p class=\"bb_paragraph\" >The world might look peaceful, but reaching the finish line takes skill.</p><p class=\"bb_paragraph\" ><strong>Choose your ball. Trust your instincts. Keep rolling.</strong><br><strong></strong></p>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5462420/7ab3f57c5f87c2ff4b357af571ac147229e7cd47/header.jpg?t=1794983105",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5462420/ff7efdbf4309d6c75282e5c41b627123476dd4b4/ss_ff7efdbf4309d6c75282e5c41b627123476dd4b4.1920x1080.jpg?t=1794983105",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5462420/feb8b98f1d03e199dc291e98ec3f4a605ea2b6b8/ss_feb8b98f1d03e199dc291e98ec3f4a605ea2b6b8.1920x1080.jpg?t=1794983105",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5462420/5a40e77fa025adff0f46f6b9d9f5bfd23c3ded31/ss_5a40e77fa025adff0f46f6b9d9f5bfd23c3ded31.1920x1080.jpg?t=1794983105",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5462420/3a71be247cdae2c73c22eff310e379b311ee52fa/ss_3a71be247cdae2c73c22eff310e379b311ee52fa.1920x1080.jpg?t=1794983105",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5462420/85f27e73cdb315edc0d11c591e8f3f6a44515af2/ss_85f27e73cdb315edc0d11c591e8f3f6a44515af2.1920x1080.jpg?t=1794983105",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5462420/9041540eb9143d6a10e72defc106853f9c3a0199/ss_9041540eb9143d6a10e72defc106853f9c3a0199.1920x1080.jpg?t=1794983105",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5462420/b0e1cd373972f58daa6b0021687fe9d68894541a/ss_b0e1cd373972f58daa6b0021687fe9d68894541a.1920x1080.jpg?t=1794983105",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5462420/bde31d8b8abbdbbdca50488b5d5de5775daba71c/ss_bde31d8b8abbdbbdca50488b5d5de5775daba71c.1920x1080.jpg?t=1794983105",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5462420/677af6adcc31fd30acec8e51a74409d7629d7a6d/ss_677af6adcc31fd30acec8e51a74409d7629d7a6d.1920x1080.jpg?t=1794983105"
+    ],
+    "trailers": [
+      {
+        "name": "Ballpeak - Main Trailer",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/5462420/981824653/ee503b03859462b1575f906bb3eea7d7ba53f64a/1792407123/dash_h264.mpd?t=1794733744",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257468687/7d7765aab7d00d2296b5505d95da6c128aa23583/movie_600x337.jpg?t=1794733744"
+      }
+    ]
+  },
+  "genres": [
+    "Casual",
+    "Indie"
+  ],
+  "tags": {},
+  "runtime": {
+    "steamspy": null,
+    "reviewer_playtime_proxy": null
+  }
+}

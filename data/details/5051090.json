@@ -1,0 +1,56 @@
+{
+  "steam_id": 5051090,
+  "title": "The Cozy Funemployment",
+  "release_date": "Nov 18, 2026",
+  "developers": [
+    "BeetleGame"
+  ],
+  "publishers": [
+    "BeetleGame"
+  ],
+  "contact": {
+    "support_email": "BeetleGame@mail.ru",
+    "support_url": null,
+    "website": null
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 299,
+    "final_price_usd_cents": 254,
+    "discount_percent": 15,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "Take a well-deserved break before searching for your next job! Spend time doing all the things you've always wanted to: cook delicious meals, relax, collect cute figurines, chat with friends, and enjoy life at your own pace. Work can wait a little longer... you've earned this vacation.",
+    "about": "<p class=\"bb_paragraph\" >Welcome to the coziest vacation of your life. Wake up whenever you want, cook your favorite meals, decorate your apartment, spend time with friends, and don't rush back to work. After all... <i>you're just taking a little break</i>. <span class=\"bb_strike\">What could possibly go wrong?</span></p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5051090/extras/f9749c6b541d59788bbcd5feaf1779ac.poster.avif?t=1795000361\" width=1170 height=500 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5051090/extras/f9749c6b541d59788bbcd5feaf1779ac.webm?t=1795000361\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5051090/extras/f9749c6b541d59788bbcd5feaf1779ac.mp4?t=1795000361\" type=\"video/mp4\"></video></span></p><h2 class=\"bb_tag\" >Plenty of Cozy Activities</h2><p class=\"bb_paragraph\" >Play the guitar, practice yoga, cook comforting meals, binge your favorite shows, sleep until noon, peek at your neighbors, <span class=\"bb_strike\">count the last few coins in your wallet...</span> and always find one more little thing to do.</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5051090/extras/a723cce9abfcb45f835c493cba9d6a71.poster.avif?t=1795000361\" width=1170 height=500 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5051090/extras/a723cce9abfcb45f835c493cba9d6a71.webm?t=1795000361\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5051090/extras/a723cce9abfcb45f835c493cba9d6a71.mp4?t=1795000361\" type=\"video/mp4\"></video></span></p><h2 class=\"bb_tag\" >A Smartphone Full of Apps</h2><p class=\"bb_paragraph\" >Chat with friends in a cozy messenger, order delicious food, collect cute figurines, take selfies, try your luck at the casino... Sometimes a little treat really does make you feel better.</p><p class=\"bb_paragraph\" >And your bank balance...? <strong>Don't worry about it.</strong> You've saved enough not to think about it.</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5051090/extras/b53e16e096eaaebad2f207c765d62ae4.poster.avif?t=1795000361\" width=1170 height=500 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5051090/extras/b53e16e096eaaebad2f207c765d62ae4.webm?t=1795000361\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5051090/extras/b53e16e096eaaebad2f207c765d62ae4.mp4?t=1795000361\" type=\"video/mp4\"></video></span></p><h2 class=\"bb_tag\" >Decorate and Dress Up</h2><p class=\"bb_paragraph\" >Buy the adorable outfits you've always wanted. Fill your apartment with shelves, fairy lights, plants, and paintings. Make it so warm and cozy that <strong>you'll never want to leave.</strong></p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5051090/extras/50dcb337051cb9b28679111ff69b57ca.poster.avif?t=1795000361\" width=1170 height=500 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5051090/extras/50dcb337051cb9b28679111ff69b57ca.webm?t=1795000361\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5051090/extras/50dcb337051cb9b28679111ff69b57ca.mp4?t=1795000361\" type=\"video/mp4\"></video></span></p><h2 class=\"bb_tag\" >Find the Job That's Right for You</h2><p class=\"bb_paragraph\" ><u>Don't rush into taking the first job you see.</u> You deserve to find the one that's truly right for you. There are plenty of opportunities out there - don't worry, the perfect one will come along. <strong>You're a valuable professional</strong>. There's <strong>no need to rush.</strong></p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><strong>Don't worry.</strong></p><p class=\"bb_paragraph\" ><strong>You'll find a job.</strong></p><p class=\"bb_paragraph\" ><strong>But first... just get some rest.</strong></p>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5051090/3cfb50537b0bf57ee89dc9a5ac4faafc62461ba9/header.jpg?t=1795000361",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5051090/534281d2f9835c02fb69498ccc2067bb80abd588/ss_534281d2f9835c02fb69498ccc2067bb80abd588.1920x1080.jpg?t=1795000361",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5051090/4774e4c9b504df3b1d44a5f1360449c7ae099fc3/ss_4774e4c9b504df3b1d44a5f1360449c7ae099fc3.1920x1080.jpg?t=1795000361",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5051090/746a4327a2ea1f65b18bcfb8328e05cd2f2f5a99/ss_746a4327a2ea1f65b18bcfb8328e05cd2f2f5a99.1920x1080.jpg?t=1795000361",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5051090/1fc1c766155397789827fd15756a84593b261ca0/ss_1fc1c766155397789827fd15756a84593b261ca0.1920x1080.jpg?t=1795000361",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5051090/b0982a74222b6e46e386d1fc0c8f8859e45d15fe/ss_b0982a74222b6e46e386d1fc0c8f8859e45d15fe.1920x1080.jpg?t=1795000361",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5051090/d89744a5412c8ecf2eb8486cc8ebbd95f8a6a09a/ss_d89744a5412c8ecf2eb8486cc8ebbd95f8a6a09a.1920x1080.jpg?t=1795000361",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5051090/cd748d0468d6ed0e5896609c45b0343d0d81b341/ss_cd748d0468d6ed0e5896609c45b0343d0d81b341.1920x1080.jpg?t=1795000361",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5051090/803ca7ede2cd20ada9837652b50686a5aea3ff2b/ss_803ca7ede2cd20ada9837652b50686a5aea3ff2b.1920x1080.jpg?t=1795000361"
+    ],
+    "trailers": [
+      {
+        "name": "CozyFunemployment_Trailer",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/5051090/1285440495/a96e00db86d36502fa81aaad3ebfc9ab14feea2c/1793156957/dash_h264.mpd?t=1793157447",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257481802/d0b60307d0918b22bc34b120b0172682ae9ad6b9/movie_600x337.jpg?t=1793157447"
+      }
+    ]
+  },
+  "genres": [
+    "Casual",
+    "Indie"
+  ],
+  "tags": {},
+  "runtime": {
+    "steamspy": null,
+    "reviewer_playtime_proxy": null
+  }
+}

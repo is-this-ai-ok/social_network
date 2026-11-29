@@ -1,0 +1,96 @@
+{
+  "steam_id": 4909330,
+  "title": "Last Bake",
+  "developers": [
+    "Peace_Studio",
+    "DonCorsaire"
+  ],
+  "publishers": [
+    "Peace_Studio"
+  ],
+  "self_published": false,
+  "contact": {
+    "support_email": "xren4ig@yandex.ru",
+    "support_url": null,
+    "website": null
+  },
+  "links": [],
+  "catalog": {
+    "developer: Peace_Studio": [
+      {
+        "steam_id": 4909330,
+        "title": "Last Bake",
+        "release_date": "Nov 20, 2026",
+        "full_price_usd": 4.99,
+        "review_count": 65,
+        "review_score_desc": "Very Positive"
+      },
+      {
+        "steam_id": 4836650,
+        "title": "Penguin Lifter",
+        "release_date": "Jul 13, 2026",
+        "full_price_usd": 4.99,
+        "review_count": 151,
+        "review_score_desc": "Very Positive"
+      },
+      {
+        "steam_id": 3177010,
+        "title": "Don't Mess With Bober",
+        "release_date": "Jul 3, 2025",
+        "full_price_usd": 4.99,
+        "review_count": 211,
+        "review_score_desc": "Very Positive"
+      },
+      {
+        "steam_id": 3168370,
+        "title": "Bring Me...",
+        "release_date": "Sep 20, 2024",
+        "full_price_usd": 3.99,
+        "review_count": 61,
+        "review_score_desc": "Mostly Positive"
+      },
+      {
+        "steam_id": 1917550,
+        "title": "The Renovator: Origins",
+        "release_date": "Jul 13, 2024",
+        "full_price_usd": 9.99,
+        "review_count": 230,
+        "review_score_desc": "Very Positive"
+      }
+    ],
+    "developer: DonCorsaire": [
+      {
+        "steam_id": 4909330,
+        "title": "Last Bake",
+        "release_date": "Nov 20, 2026",
+        "full_price_usd": 4.99,
+        "review_count": 65,
+        "review_score_desc": "Very Positive"
+      },
+      {
+        "steam_id": 4836650,
+        "title": "Penguin Lifter",
+        "release_date": "Jul 13, 2026",
+        "full_price_usd": 4.99,
+        "review_count": 151,
+        "review_score_desc": "Very Positive"
+      },
+      {
+        "steam_id": 3177010,
+        "title": "Don't Mess With Bober",
+        "release_date": "Jul 3, 2025",
+        "full_price_usd": 4.99,
+        "review_count": 211,
+        "review_score_desc": "Very Positive"
+      },
+      {
+        "steam_id": 3168370,
+        "title": "Bring Me...",
+        "release_date": "Sep 20, 2024",
+        "full_price_usd": 3.99,
+        "review_count": 61,
+        "review_score_desc": "Mostly Positive"
+      }
+    ]
+  }
+}

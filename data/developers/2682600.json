@@ -1,0 +1,29 @@
+{
+  "steam_id": 2682600,
+  "title": "Undergod",
+  "developers": [
+    "Linkas"
+  ],
+  "publishers": [
+    "Linkas"
+  ],
+  "self_published": true,
+  "contact": {
+    "support_email": "lucasairesgodinho1@gmail.com",
+    "support_url": null,
+    "website": null
+  },
+  "links": [],
+  "catalog": {
+    "developer: Linkas": [
+      {
+        "steam_id": 2682600,
+        "title": "Undergod",
+        "release_date": "Nov 20, 2026",
+        "full_price_usd": 2.99,
+        "review_count": 24,
+        "review_score_desc": "Positive"
+      }
+    ]
+  }
+}

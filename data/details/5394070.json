@@ -1,0 +1,61 @@
+{
+  "steam_id": 5394070,
+  "title": "The Usual, Please",
+  "release_date": "Nov 12, 2026",
+  "developers": [
+    "Hadwa Games"
+  ],
+  "publishers": [
+    "Hadwa Games"
+  ],
+  "contact": {
+    "support_email": "contact@hadwagames.com",
+    "support_url": null,
+    "website": "https://hadwagames.com"
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 499,
+    "final_price_usd_cents": 499,
+    "discount_percent": 0,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "A short horror cooking game. Run your dead uncle's burger cart on a foggy harbour pier in the 1970s. Cook for the locals, spot the drowned before they reach your window, and find out who really killed your uncle.",
+    "about": "<p class=\"bb_paragraph\" ><i>&quot;Welcome, lad. First night, isn't it.&quot;</i></p><p class=\"bb_paragraph\" >Your uncle Joe ran the last burger cart on the pier. Then he drowned. Now the cart is yours, and so is the light.</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5394070/extras/1f587df4ae085183c2ddcbfbc498e878.poster.avif?t=1794835648\" width=960 height=398 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5394070/extras/1f587df4ae085183c2ddcbfbc498e878.webm?t=1794835648\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5394070/extras/1f587df4ae085183c2ddcbfbc498e878.mp4?t=1794835648\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >This autumn the fog came in thicker than ever. The ferry stopped. The coast road shut. And the people who died at sea started climbing up the ladders, wet and cold and hungry, walking to the only light left on the harbour. Yours.</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5394070/extras/b7517fddc76ef8bb1d915fe419990077.poster.avif?t=1794835648\" width=960 height=398 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5394070/extras/b7517fddc76ef8bb1d915fe419990077.webm?t=1794835648\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5394070/extras/b7517fddc76ef8bb1d915fe419990077.mp4?t=1794835648\" type=\"video/mp4\"></video></span></p><p class=\"bb_paragraph\" >Cook for the town. Watch for anyone who's dripping. Pull the alarm, and the masked men of the Harbour Watch come out of the fog to take them away. Don't ask where.<br><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline crossorigin=\"anonymous\" poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5394070/extras/0e118bd00345fab09007620c3daa4ede.poster.avif?t=1794835648\" width=960 height=399 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5394070/extras/0e118bd00345fab09007620c3daa4ede.webm?t=1794835648\" type=\"video/webm; codecs=vp9\"></video></span></p><p class=\"bb_paragraph\" >Everyone blames the fog. You have five nights to find out who really killed your uncle.</p><h2 class=\"bb_tag\" >What you do</h2><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5394070/extras/8bc2ab562d7177f89cb9285bf7be7c22.poster.avif?t=1794835648\" width=960 height=398 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5394070/extras/8bc2ab562d7177f89cb9285bf7be7c22.webm?t=1794835648\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5394070/extras/8bc2ab562d7177f89cb9285bf7be7c22.mp4?t=1794835648\" type=\"video/mp4\"></video></span></p><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" ><strong>5 nights</strong> at the counter, in first person</p></li><li><p class=\"bb_paragraph\" ><strong>Cook every order by hand</strong>, one burger at a time</p></li><li><p class=\"bb_paragraph\" ><strong>Report the drowned, or feed them</strong>, and live with what happens next</p></li><li><p class=\"bb_paragraph\" ><strong>Dreams</strong> that show a little more of the night Joe died</p></li><li><p class=\"bb_paragraph\" ><strong>2 endings.</strong> You choose who takes the blame.</p></li></ul>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5394070/031d1b9d55c2b67b46a868bb9545fc2fe4c35b15/header.jpg?t=1794835648",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5394070/9b774931a5e264289805ddb1196106eea694b772/ss_9b774931a5e264289805ddb1196106eea694b772.1920x1080.jpg?t=1794835648",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5394070/77e7b056a945def3dc964f159f0973a5b11ae8ba/ss_77e7b056a945def3dc964f159f0973a5b11ae8ba.1920x1080.jpg?t=1794835648",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5394070/d2b0f90a055dbd6a86712589640654e87b10aa1f/ss_d2b0f90a055dbd6a86712589640654e87b10aa1f.1920x1080.jpg?t=1794835648",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5394070/3e69160eedfbb74b3b01ac2ca8ec1dc3ab3964e9/ss_3e69160eedfbb74b3b01ac2ca8ec1dc3ab3964e9.1920x1080.jpg?t=1794835648",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5394070/ed1ea280cdc7284fede874ea92c0f28203b92f2e/ss_ed1ea280cdc7284fede874ea92c0f28203b92f2e.1920x1080.jpg?t=1794835648",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5394070/3ae9db84652ac24b81cf81abf5ec777628324449/ss_3ae9db84652ac24b81cf81abf5ec777628324449.1920x1080.jpg?t=1794835648",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5394070/b074d1d748dd3f18fd2cf6f6b2ceaeb05a26c998/ss_b074d1d748dd3f18fd2cf6f6b2ceaeb05a26c998.1920x1080.jpg?t=1794835648"
+    ],
+    "trailers": [
+      {
+        "name": "Launch Trailer",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/5394070/1119866094/b83ef81be6c7ca1def3af90e508c146f706f1d78/1794504318/dash_h264.mpd?t=1794505146",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257503797/0a68a5fa7a295f94771a1f54827d97e261a217be/movie_600x337.jpg?t=1794505146"
+      },
+      {
+        "name": "Teaser Trailer",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/5394070/2028091405/7bc24b6a694933da80577384bef0226ed4b8b261/1791994687/dash_h264.mpd?t=1792100012",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257461194/63e2000c14723b1217eead52fe06616db52f8b10/movie_600x337.jpg?t=1792100012"
+      }
+    ]
+  },
+  "genres": [
+    "Adventure",
+    "Indie",
+    "Simulation"
+  ],
+  "tags": {},
+  "runtime": {
+    "steamspy": null,
+    "reviewer_playtime_proxy": null
+  }
+}

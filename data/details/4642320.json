@@ -1,0 +1,55 @@
+{
+  "steam_id": 4642320,
+  "title": "Dig! Dig! Dino!",
+  "release_date": "Nov 18, 2026",
+  "developers": [
+    "Dom2D ",
+    "Fáyer"
+  ],
+  "publishers": [
+    "Fáyer"
+  ],
+  "contact": {
+    "support_email": "hello@fayer.dev",
+    "support_url": "https://fayer.dev/",
+    "website": null
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 499,
+    "final_price_usd_cents": 499,
+    "discount_percent": 0,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "Dig Dig Dino! is a game about digging... For dinosaurs bones and other treasure!",
+    "about": "<p class=\"bb_paragraph\" ><i>Dig Dig Dino!</i> is a chill puzzle game about <strong>digging</strong>... for <strong>dinosaurs bones</strong> and other <strong>treasure</strong>! </p><p class=\"bb_paragraph\" >The <i>Playdate</i> hit finally comes to Steam players, in all its portable, retro-loving glory!</p><h2 class=\"bb_tag\" ><strong><i>DIG! DIG! DIG!!!!</i></strong></h2><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><picture><source srcset=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4642320/extras/db87dbf6c2f5c71f56de7d489f16c0dd.gif?t=1795022648\"><img src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4642320/extras/db87dbf6c2f5c71f56de7d489f16c0dd.poster.avif?t=1795022648\" class=\"bb_img\" /></picture></span></p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >Joining a crew of paleontologists at a new dig site, shovel your way down to many incredible discoveries. Piece together whole dino skeletons and analyze strange artifacts, uncovering lost secrets buried deep underground.  <br>Sell off coins and treasure to build an arsenal of digging tools, then upgrade them to go deeper and find even more bones and loot! Just be wary, prehistoric secrets are buried for a reason...</p><p class=\"bb_paragraph\" >This game is perfect to play while watching TV! No time pressure, no quick reflexes needed!</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4642320/extras/024399339731f4d265858792e2ec5e62.avif?t=1795022648\" width=1270 height=480 /></span></p><h2 class=\"bb_tag\" ><strong>Features:</strong> </h2><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" >Many unique dinosaurs to piece together</p></li><li><p class=\"bb_paragraph\" >Many tools to upgrade, including a drill, a radar, and a <strong>cute puppy</strong> </p></li><li><p class=\"bb_paragraph\" >Three deep dig sites full of <strong>bones</strong> and <strong>treasure</strong> </p></li><li><p class=\"bb_paragraph\" >Strange artifacts full of lore</p></li><li><p class=\"bb_paragraph\" >Surprising secrets!?</p></li></ul><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4642320/extras/3253a883e20b0f29b6c2266271328800.avif?t=1795022648\" data-big-src=https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4642320/extras_big/3253a883e20b0f29b6c2266271328800.webp?t=1795022648 width=1560 height=924 /></span></p><p class=\"bb_paragraph\" ></p>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4642320/4f09237a9c07e5deb3a8f0d3f3737ddc2efbe45b/header_alt_assets_0.jpg?t=1795022648",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4642320/b8ef65d6a2fb54c8ba3f4f6f53f54fb03e656eac/ss_b8ef65d6a2fb54c8ba3f4f6f53f54fb03e656eac.1920x1080.jpg?t=1795022648",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4642320/dd5bce72ac772f8b397bb5c1409affff2bb72895/ss_dd5bce72ac772f8b397bb5c1409affff2bb72895.1920x1080.jpg?t=1795022648",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4642320/3dac4181f8d5991d190f4dee3ffe2ae102e4d890/ss_3dac4181f8d5991d190f4dee3ffe2ae102e4d890.1920x1080.jpg?t=1795022648",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4642320/0e64a73ea0fefc424cef0cf0a5559f9b081b78b0/ss_0e64a73ea0fefc424cef0cf0a5559f9b081b78b0.1920x1080.jpg?t=1795022648",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4642320/7d452df022453eec352f36292f0f0f71694f3a79/ss_7d452df022453eec352f36292f0f0f71694f3a79.1920x1080.jpg?t=1795022648"
+    ],
+    "trailers": [
+      {
+        "name": "Dig Dig Dino Gameplay",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/4642320/1811920371/5d3af3af18f2e4b065b132906d7ab49a5b47ab7d/1783538134/dash_h264.mpd?t=1783538183",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257321714/ac3485416aa61fbfffd4e77edb5e9c9f156525db/movie_600x337.jpg?t=1783538183"
+      }
+    ]
+  },
+  "genres": [
+    "Adventure",
+    "Casual",
+    "Indie"
+  ],
+  "tags": {},
+  "runtime": {
+    "steamspy": null,
+    "reviewer_playtime_proxy": null
+  }
+}

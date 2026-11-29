@@ -1,0 +1,119 @@
+{
+  "steam_id": 5419140,
+  "title": "Ludoman",
+  "developers": [
+    "Pavlovi"
+  ],
+  "publishers": [
+    "TXC"
+  ],
+  "self_published": false,
+  "contact": {
+    "support_email": "support@toxicdev.ru",
+    "support_url": "https://club.toxicdev.ru",
+    "website": "https://toxicdev.ru/games/12"
+  },
+  "links": [],
+  "catalog": {
+    "developer: Pavlovi": [
+      {
+        "steam_id": 5419140,
+        "title": "Ludoman",
+        "release_date": "Nov 18, 2026",
+        "full_price_usd": 2.99,
+        "review_count": 23,
+        "review_score_desc": "Positive"
+      }
+    ],
+    "publisher: TXC": [
+      {
+        "steam_id": 5419140,
+        "title": "Ludoman",
+        "release_date": "Nov 18, 2026",
+        "full_price_usd": 2.99,
+        "review_count": 23,
+        "review_score_desc": "Positive"
+      },
+      {
+        "steam_id": 4555950,
+        "title": "The Office Void",
+        "release_date": "Jun 28, 2026",
+        "full_price_usd": 1.49,
+        "review_count": 52,
+        "review_score_desc": "Very Positive"
+      },
+      {
+        "steam_id": 4247310,
+        "title": "Project Liminal 2",
+        "release_date": "Mar 2, 2026",
+        "full_price_usd": 2.51,
+        "review_count": 61,
+        "review_score_desc": "Mostly Positive"
+      },
+      {
+        "steam_id": 2678060,
+        "title": "Inner Darkness",
+        "release_date": "Aug 7, 2024",
+        "full_price_usd": 1.99,
+        "review_count": 11,
+        "review_score_desc": "Mixed"
+      },
+      {
+        "steam_id": 2324230,
+        "title": "Project Liminal Redux",
+        "release_date": "Mar 23, 2023",
+        "full_price_usd": 2.51,
+        "review_count": 92,
+        "review_score_desc": "Mixed"
+      },
+      {
+        "steam_id": 2116280,
+        "title": "LoD",
+        "release_date": "Feb 15, 2023",
+        "full_price_usd": 0.0,
+        "review_count": 33,
+        "review_score_desc": "Mostly Positive"
+      },
+      {
+        "steam_id": 2104770,
+        "title": "Car Wash Simulator",
+        "release_date": "Aug 26, 2022",
+        "full_price_usd": 0.99,
+        "review_count": 35,
+        "review_score_desc": "Mostly Positive"
+      },
+      {
+        "steam_id": 2104760,
+        "title": "The Absolute Destroyer",
+        "release_date": "Aug 22, 2022",
+        "full_price_usd": 0.99,
+        "review_count": 17,
+        "review_score_desc": "Positive"
+      },
+      {
+        "steam_id": 2098280,
+        "title": "The Perfect Garden",
+        "release_date": "Aug 16, 2022",
+        "full_price_usd": 0.99,
+        "review_count": 20,
+        "review_score_desc": "Positive"
+      },
+      {
+        "steam_id": 2095230,
+        "title": "Limousine Parking Simulator",
+        "release_date": "Aug 10, 2022",
+        "full_price_usd": 0.99,
+        "review_count": 20,
+        "review_score_desc": "Positive"
+      },
+      {
+        "steam_id": 1886200,
+        "title": "Chernobyl Trap",
+        "release_date": "Feb 10, 2022",
+        "full_price_usd": 0.99,
+        "review_count": 120,
+        "review_score_desc": "Mostly Positive"
+      }
+    ]
+  }
+}

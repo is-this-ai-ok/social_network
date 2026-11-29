@@ -16,8 +16,8 @@
   "price": {
     "currency": "USD",
     "initial_price_usd_cents": 299,
-    "final_price_usd_cents": 269,
-    "discount_percent": 10,
+    "final_price_usd_cents": 299,
+    "discount_percent": 0,
     "is_full_price_under_5": true
   },
   "description": {

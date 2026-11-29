@@ -21,8 +21,8 @@
         "title": "Round and Round Inc.",
         "release_date": "Nov 12, 2026",
         "full_price_usd": 4.99,
-        "review_count": 20,
-        "review_score_desc": "Mixed"
+        "review_count": 102,
+        "review_score_desc": "Mostly Positive"
       }
     ],
     "publisher: GoldWorks": [
@@ -31,15 +31,15 @@
         "title": "Round and Round Inc.",
         "release_date": "Nov 12, 2026",
         "full_price_usd": 4.99,
-        "review_count": 20,
-        "review_score_desc": "Mixed"
+        "review_count": 103,
+        "review_score_desc": "Mostly Positive"
       },
       {
         "steam_id": 3070310,
         "title": "Tiny Fishing Club",
         "release_date": "Oct 26, 2026",
         "full_price_usd": 3.99,
-        "review_count": 21,
+        "review_count": 24,
         "review_score_desc": "Positive"
       }
     ]

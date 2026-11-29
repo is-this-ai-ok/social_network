@@ -1,0 +1,61 @@
+{
+  "steam_id": 5134380,
+  "title": "The Hundred Days",
+  "release_date": "Nov 13, 2026",
+  "developers": [
+    "Halcyon Redworks"
+  ],
+  "publishers": [
+    "Halcyon Redworks"
+  ],
+  "contact": {
+    "support_email": "support@halcyonredworks.com",
+    "support_url": "https://halcyonredworks.com/the-hundred-days/",
+    "website": null
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 499,
+    "final_price_usd_cents": 499,
+    "discount_percent": 0,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "The Eagle has landed at Golfe-Juan. Will Napoléon regain his crown or will he falter in The Hundred Days?",
+    "about": "<p class=\"bb_paragraph\" ><strong>The Hundred Days</strong> is a historical political strategy game following Napoleon's final return to power in 1815. Beginning with his escape from Elba, you must march on Paris, take account of who remains, rebuild the army, negotiate with foreign powers, and prepare for the Anglo-Allied Army gathering in the north to depose you.</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >Resuming the seat of power is only the beginning. Manage the precarious financial situation, secure support in the Chambers, and determine the fate of your political opponents. Preparations for a renewed campaign compete with the demands of responsible government, while the people you appoint influence the course of your rule.</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >Direct the war through strategic and battlefield decisions. The campaign continues beyond Waterloo, come victory or defeat, onto diplomatic conferences with the Coalition powers and political power negotiations at home. Your decisions determine the outcome.</p><p class=\"bb_paragraph\" > </p><p class=\"bb_paragraph\" ><strong>Features</strong></p><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" >A branching campaign beginning with Napoleon's escape from Elba containing approximately <strong>140,000 words of content</strong>.</p></li><li><p class=\"bb_paragraph\" >Government and military appointments, parliamentary politics, and treasury management.</p></li><li><p class=\"bb_paragraph\" >Interactive maps tracking military developments and changes in territorial control.</p></li><li><p class=\"bb_paragraph\" >Diplomacy and peace conferences.</p></li><li><p class=\"bb_paragraph\" >Dozens of endings shaped by your decisions, with epilogues that expound your legacy.</p></li></ul>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5134380/8af241286e2bbef6e91ff82eb717a574cefbddf3/header.jpg?t=1794607182",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5134380/c5ad28ec2c37c95f1e35d35cb8c8fa35bb6aaab5/ss_c5ad28ec2c37c95f1e35d35cb8c8fa35bb6aaab5.1920x1080.jpg?t=1794607182",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5134380/9390551d8e0c1fe0bf44083ee262f0efdef6e261/ss_9390551d8e0c1fe0bf44083ee262f0efdef6e261.1920x1080.jpg?t=1794607182",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5134380/ddc271cf1189f4d929b89a3f2a080998caf7ea9c/ss_ddc271cf1189f4d929b89a3f2a080998caf7ea9c.1920x1080.jpg?t=1794607182",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5134380/52555117717b9817ecfbe66fa499e7264f3e8e16/ss_52555117717b9817ecfbe66fa499e7264f3e8e16.1920x1080.jpg?t=1794607182",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5134380/833a4b30415603be47c2dbabfb0f9f83a0cb958a/ss_833a4b30415603be47c2dbabfb0f9f83a0cb958a.1920x1080.jpg?t=1794607182",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5134380/0f3c43c068ffd4e0731812cbf8f0f69d0f537d8d/ss_0f3c43c068ffd4e0731812cbf8f0f69d0f537d8d.1920x1080.jpg?t=1794607182",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5134380/328bebb8b56f8573a0908b9f1c4b38e655af56f1/ss_328bebb8b56f8573a0908b9f1c4b38e655af56f1.1920x1080.jpg?t=1794607182",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5134380/c547f7390b0d15f77d5bb279c398805e42e530bd/ss_c547f7390b0d15f77d5bb279c398805e42e530bd.1920x1080.jpg?t=1794607182",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5134380/ebd8cbce6bf3f1b08edda3fbf8f5d1ba629b5bec/ss_ebd8cbce6bf3f1b08edda3fbf8f5d1ba629b5bec.1920x1080.jpg?t=1794607182"
+    ],
+    "trailers": [
+      {
+        "name": "The Hundred Days Trailer",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/5134380/1089462216/3555e13fdb8f5573a01032bfa7f05a8b83d685e9/1791500617/dash_h264.mpd?t=1793230664",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257453316/a6ed1b740da4efcdf84811788e0f85248e0e7b02/movie_600x337.jpg?t=1793230664"
+      },
+      {
+        "name": "Hundred_Days_Active_Gameplay_Master",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/5134380/1718951104/577c528a56aba87f2c4a9d64c66797d132f85078/1792728879/dash_h264.mpd?t=1793230664",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257474973/292b354257a0d4d5ccb241d9fcf2e3349b375599/movie_600x337.jpg?t=1793230664"
+      }
+    ]
+  },
+  "genres": [
+    "Strategy"
+  ],
+  "tags": {},
+  "runtime": {
+    "steamspy": null,
+    "reviewer_playtime_proxy": null
+  }
+}

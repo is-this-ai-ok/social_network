@@ -4,8 +4,14 @@ Everything before a video exists: which new ≤$5 games are worth one, and the d
 
 ## The pipeline
 
-1. **Refresh candidates** — `python3 src/find_new_releases.py [--days N]` (full price ≤$5, released within the lookback window; pass `--days` when the creator names a time frame, see below). Prints the new/updated `steam_id` lists to stderr, plus a `Needs reviews:` line for step 2.
-2. **Pull reviews** for every ID on the `Needs reviews:` line — `python3 src/get_reviews.py <appid> [<appid> …]` → `data/reviews/<appid>.json` (every review, cursor-paginated). `python3 src/sample_reviews.py` prints 10 random reviews + stats per game in `data/reviews/`.
+Sourcing runs in two rounds, and the creator starts each one:
+
+- **Round 1, "find new candidates":** run step 1 only, then the creator triages in the trailer app. Gather nothing else: no review text, no details, no developer or personal information, even for games that look promising. The app needs only the candidate list. The `Needs reviews:` line is ignored in this round.
+- **Round 2, only when the creator asks for the next step on their "yes" or "ready" trailers** (`mark: "yes"` / `mark: "ready"` in `data/trailer_marks.json`; "ready" means the creator has picked it for a video, "yes" that it's still in the running): steps 2–6 for those games only, including the people behind them.
+
+1. **Refresh candidates** — `python3 src/find_new_releases.py [--days N]` (full price ≤$5, released within the lookback window; pass `--days` when the creator names a time frame, see below). Prints the new/updated `steam_id` lists to stderr, plus a `Needs reviews:` line (ignored in round 1).
+   - **Trailer triage** — `python3 src/trailer_app.py`, in a Supacode tab, then open http://localhost:8765 (`/marks` lists the marks so the creator can fix one; `/review` replays the "yes" trailers of games without a video, in random order, to settle each as no, yes or ready). It queues games from `format1.json` that are ≤$5 full price, out 7+ days, have 1+ review and haven't been featured yet: one trailer per game, newest release first. It looks up review counts and trailer lists itself, but it never finds new releases, so run step 1 first.
+2. **Pull reviews** (round 2: the yes-marked games) — `python3 src/get_reviews.py <appid> [<appid> …]` → `data/reviews/<appid>.json` (every review, cursor-paginated). `python3 src/sample_reviews.py` prints 10 random reviews + stats per game in `data/reviews/`.
    - **If the appreviews API is blocked** (every request 302s to the store homepage; it happened for hours after a long `find_new_releases.py` scan), use `python3 src/community_reviews.py <appid> […]`: the store page's All Reviews row plus up to ~60 reviews scraped from the community pages, into `data/reviews/community/<appid>.json`. Enough to read and quote, not every review.
 3. **Surface the reviews for the creator.** Review counts this fresh are too low for a numeric score to mean anything, and there's deliberately no threshold. Whether a game is "good" is the creator's call from reading them.
 4. **Details for the shortlist** — `python3 src/get_details.py <appid> [<appid> …]` → `data/details/<appid>.json`: price (incl. `is_full_price_under_5`), dev/publisher, contact, description, artwork (**header image, trailer URLs**), SteamSpy tags, and a runtime proxy from the reviews' logged playtime. This is the video pipeline's input (SKILL.md). It works without a reviews file (the runtime proxy is just empty).
@@ -31,7 +37,7 @@ Other flags: `--max-price` (cents), `--days` (lookback from today; see above), `
 - **Updated** — already there, and the fresh `review_count` is an actual, higher number → entry overwritten.
 - **Same** — fresh `review_count` is `null` or no higher → untouched. A `null` never overwrites a known count.
 
-**Needs reviews.** New or Updated games (count went `null` → N, or rose) whose `review_count` is 10+. `null` or under-10 counts are skipped until a later run shows 10+. Every ID on this list gets `get_reviews.py` (step 2), so a rising count always means a fresh pull.
+**Needs reviews.** New or Updated games (count went `null` → N, or rose) whose `review_count` is 10+. `null` or under-10 counts are skipped until a later run shows 10+. In round 2, a yes-marked game on this list gets a fresh `get_reviews.py` pull (step 2).
 
 `review_count` / `review_score_desc` come only from the search row's review tooltip, which Steam populates once a game has ~10+ reviews; below that both are `null` and there's no fallback call. Price and release date are the only hard filters.
 

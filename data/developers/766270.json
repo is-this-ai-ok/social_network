@@ -1,0 +1,29 @@
+{
+  "steam_id": 766270,
+  "title": "Block Garden",
+  "developers": [
+    "michael486"
+  ],
+  "publishers": [
+    "michael486"
+  ],
+  "self_published": true,
+  "contact": {
+    "support_email": "michaelle+michael486@gmail.com",
+    "support_url": null,
+    "website": null
+  },
+  "links": [],
+  "catalog": {
+    "developer: michael486": [
+      {
+        "steam_id": 766270,
+        "title": "Block Garden",
+        "release_date": "Nov 17, 2026",
+        "full_price_usd": 2.99,
+        "review_count": null,
+        "review_score_desc": null
+      }
+    ]
+  }
+}

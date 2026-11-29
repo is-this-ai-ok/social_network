@@ -1,0 +1,29 @@
+{
+  "steam_id": 5012130,
+  "title": "Pill & Chill",
+  "developers": [
+    "Quantum Vial Games"
+  ],
+  "publishers": [
+    "Quantum Vial Games"
+  ],
+  "self_published": true,
+  "contact": {
+    "support_email": "support@quantumvialgames.com",
+    "support_url": null,
+    "website": "https://www.quantumvialgames.com/pill-and-chill"
+  },
+  "links": [],
+  "catalog": {
+    "developer: Quantum Vial Games": [
+      {
+        "steam_id": 5012130,
+        "title": "Pill & Chill",
+        "release_date": "Nov 17, 2026",
+        "full_price_usd": 4.99,
+        "review_count": 27,
+        "review_score_desc": "Positive"
+      }
+    ]
+  }
+}

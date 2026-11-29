@@ -1,0 +1,69 @@
+{
+  "steam_id": 4901780,
+  "title": "Golfcremental",
+  "developers": [
+    "Phillip Hubbard"
+  ],
+  "publishers": [
+    "Phillip Hubbard"
+  ],
+  "self_published": true,
+  "contact": {
+    "support_email": "philliphubbarddesign@gmail.com",
+    "support_url": null,
+    "website": null
+  },
+  "links": [],
+  "catalog": {
+    "developer: Phillip Hubbard": [
+      {
+        "steam_id": 4901780,
+        "title": "Golfcremental",
+        "release_date": "Nov 17, 2026",
+        "full_price_usd": 2.99,
+        "review_count": null,
+        "review_score_desc": null
+      },
+      {
+        "steam_id": 4125490,
+        "title": "Teeth Cutter",
+        "release_date": "May 29, 2026",
+        "full_price_usd": 6.99,
+        "review_count": 15,
+        "review_score_desc": "Mostly Positive"
+      },
+      {
+        "steam_id": 3860340,
+        "title": "Victoriam",
+        "release_date": "Oct 24, 2025",
+        "full_price_usd": 2.99,
+        "review_count": null,
+        "review_score_desc": null
+      },
+      {
+        "steam_id": 3789560,
+        "title": "Paper Pusher",
+        "release_date": "Jun 19, 2025",
+        "full_price_usd": 0.0,
+        "review_count": 39,
+        "review_score_desc": "Positive"
+      },
+      {
+        "steam_id": 3439010,
+        "title": "Clicker Conquest",
+        "release_date": "Apr 1, 2025",
+        "full_price_usd": 4.99,
+        "review_count": 16,
+        "review_score_desc": "Mixed"
+      },
+      {
+        "steam_id": 2404970,
+        "title": "Parallel Paths",
+        "release_date": "May 18, 2023",
+        "full_price_usd": 0.99,
+        "review_count": null,
+        "review_score_desc": null
+      }
+    ]
+  }
+}

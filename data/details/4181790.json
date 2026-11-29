@@ -1,0 +1,89 @@
+{
+  "steam_id": 4181790,
+  "title": "Broken Horror Anthology",
+  "release_date": "Nov 12, 2026",
+  "developers": [
+    "SHIKAMI",
+    "EpicSUS",
+    "Basement Tapes",
+    "Neuron Activation Games"
+  ],
+  "publishers": [
+    "SHIKAMI"
+  ],
+  "contact": {
+    "support_email": "shikami.games@gmail.com",
+    "support_url": null,
+    "website": null
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 500,
+    "final_price_usd_cents": 500,
+    "discount_percent": 0,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "A collection of four atmospheric horror games about brokenness and malfunction. Inspect toys for defects, cheat on an exam, follow a radio signal, and explore the darkness by the light of matches.",
+    "about": "<p class=\"bb_paragraph\" ><strong>Broken Horror Anthology</strong> is a unique collection of horror stories featuring four games from independent developers. Each story explores the theme of brokenness through its own world, narrative, and gameplay mechanics.</p><p class=\"bb_paragraph\" ><strong>THE GAMES:</strong></p><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" ><strong>holy... XMAS!</strong> - play as a Christmas elf who does Santa’s dirty work, inspecting toys for defects. Things get complicated when Krampus appears and curses the toys, changing their appearance and turning some of them into sinister and extremely dangerous creatures.</p></li><li><p class=\"bb_paragraph\" ><strong>Artificial Selection Exam</strong> - a psychological horror game about a deadly exam in a dystopian world. Use a limited set of items to cheat, deceive your AI teacher, and survive</p></li><li><p class=\"bb_paragraph\" ><strong>MATCHLIGHT</strong> - a psychological horror game about a single father with a crippling fear of the dark. To save his son, he must confront his trauma and make his way through the darkness without losing his sanity. Explore ominous corridors by the light of matches, confront your fears, and beware of the shadows lurking in the depths.soul.</p></li><li><p class=\"bb_paragraph\" ><strong>99.9 FM </strong>-<strong> </strong>an atmospheric first-person horror game about finding your way out of looping spaces. Pick up the radio, listen closely to the signal, and decide where to go. The roads all look the same, and simply observing your surroundings isn’t enough.</p></li></ul>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4181790/589b2ac15ce705f80104145c296ccfae682959a0/header.jpg?t=1794507113",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4181790/a80f23f684144f0f988942c124cb4f936bbe5c35/ss_a80f23f684144f0f988942c124cb4f936bbe5c35.1920x1080.jpg?t=1794507113",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4181790/22d473c2a67c5f7f8091f9bb91a544e60fb8931b/ss_22d473c2a67c5f7f8091f9bb91a544e60fb8931b.1920x1080.jpg?t=1794507113",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4181790/52111ed24b62fabea7e2cceec60b1b329d45570c/ss_52111ed24b62fabea7e2cceec60b1b329d45570c.1920x1080.jpg?t=1794507113",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4181790/799891017a92856646a1c9b3b139a29636bd84fb/ss_799891017a92856646a1c9b3b139a29636bd84fb.1920x1080.jpg?t=1794507113",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4181790/4b3c6df6ad11749d6840bfcd6aa7a127c710c136/ss_4b3c6df6ad11749d6840bfcd6aa7a127c710c136.1920x1080.jpg?t=1794507113",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4181790/0c503c7323937cde5b470b5d3ad4f79d361b8363/ss_0c503c7323937cde5b470b5d3ad4f79d361b8363.1920x1080.jpg?t=1794507113",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4181790/9a828fcb03e1d1d7994d766856d2b3e67fcecd62/ss_9a828fcb03e1d1d7994d766856d2b3e67fcecd62.1920x1080.jpg?t=1794507113",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4181790/1b53016df71c908e52d0e3a3ade3e1ae26ccd0fc/ss_1b53016df71c908e52d0e3a3ade3e1ae26ccd0fc.1920x1080.jpg?t=1794507113",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4181790/563864b1d6fb6c510e1fa6e651e081d849459735/ss_563864b1d6fb6c510e1fa6e651e081d849459735.1920x1080.jpg?t=1794507113",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4181790/d8e11c6a83b6a8e42c78ec4c4bd4082dd9723bac/ss_d8e11c6a83b6a8e42c78ec4c4bd4082dd9723bac.1920x1080.jpg?t=1794507113",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4181790/bd936325736e42a8d05b1b2dc293ed1648d09126/ss_bd936325736e42a8d05b1b2dc293ed1648d09126.1920x1080.jpg?t=1794507113",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4181790/f2a9661105420aa7f566f24ab3989c2d2573983a/ss_f2a9661105420aa7f566f24ab3989c2d2573983a.1920x1080.jpg?t=1794507113",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4181790/069a9e4a3d628e90a59443193048208e86d140e6/ss_069a9e4a3d628e90a59443193048208e86d140e6.1920x1080.jpg?t=1794507113",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4181790/c775f76b9211af9e95e07adb3edb53795f14d9f1/ss_c775f76b9211af9e95e07adb3edb53795f14d9f1.1920x1080.jpg?t=1794507113",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4181790/72bb69ee4a7b601d9fdb1036e0f69e359ddcae35/ss_72bb69ee4a7b601d9fdb1036e0f69e359ddcae35.1920x1080.jpg?t=1794507113",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4181790/a462409285bb039ba277edda61ff6ba87d18f762/ss_a462409285bb039ba277edda61ff6ba87d18f762.1920x1080.jpg?t=1794507113"
+    ],
+    "trailers": [
+      {
+        "name": "Broken Horror Anthology Trailer",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/4181790/489844825/a8e83bf8de1b66a65de1d7a0634f9c0a66b0715f/1791119546/dash_h264.mpd?t=1791120601",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257445939/bc9abfbaa60a9e85f1a00969216928dd9a5b37ae/movie_600x337.jpg?t=1791120601"
+      }
+    ]
+  },
+  "genres": [
+    "Action",
+    "Indie",
+    "Simulation"
+  ],
+  "tags": {
+    "Simulation": 170,
+    "Atmospheric": 164,
+    "3D": 161,
+    "First-Person": 158,
+    "Horror": 156,
+    "Dark": 146,
+    "Action": 144,
+    "Parody ": 137,
+    "Lore-Rich": 131,
+    "Psychological Horror": 128,
+    "Satire": 126,
+    "Elves": 123,
+    "Dynamic Narration": 120,
+    "Exploration": 117,
+    "Singleplayer": 112,
+    "Pixel Graphics": 109,
+    "Psychedelic": 106,
+    "Psychological": 103,
+    "Story Rich": 99,
+    "Walking Simulator": 92
+  },
+  "runtime": {
+    "steamspy": null,
+    "reviewer_playtime_proxy": null
+  }
+}

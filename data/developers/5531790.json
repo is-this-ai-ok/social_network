@@ -1,0 +1,29 @@
+{
+  "steam_id": 5531790,
+  "title": "Desert Cleaner",
+  "developers": [
+    "Zaaif Games Studio"
+  ],
+  "publishers": [
+    "Zaaif Games Studio"
+  ],
+  "self_published": true,
+  "contact": {
+    "support_email": "zstgames95@gmail.com",
+    "support_url": null,
+    "website": null
+  },
+  "links": [],
+  "catalog": {
+    "developer: Zaaif Games Studio": [
+      {
+        "steam_id": 5531790,
+        "title": "Desert Cleaner",
+        "release_date": "Nov 20, 2026",
+        "full_price_usd": 4.99,
+        "review_count": 25,
+        "review_score_desc": "Positive"
+      }
+    ]
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "steam_id": 5447490,
+  "title": "MOST ARE MINE",
+  "developers": [
+    "caffeineZombie"
+  ],
+  "publishers": [
+    "caffeineZombie"
+  ],
+  "self_published": true,
+  "contact": {
+    "support_email": "support@caffeinezombie.com",
+    "support_url": null,
+    "website": null
+  },
+  "links": [],
+  "catalog": {
+    "developer: caffeineZombie": [
+      {
+        "steam_id": 5447490,
+        "title": "MOST ARE MINE",
+        "release_date": "Nov 17, 2026",
+        "full_price_usd": 4.99,
+        "review_count": null,
+        "review_score_desc": null
+      }
+    ]
+  }
+}

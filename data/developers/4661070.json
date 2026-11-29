@@ -1,0 +1,61 @@
+{
+  "steam_id": 4661070,
+  "title": "HANDS OVER",
+  "developers": [
+    "ArtDock"
+  ],
+  "publishers": [
+    "ArtDock"
+  ],
+  "self_published": true,
+  "contact": {
+    "support_email": "pr@games.artdock.studio",
+    "support_url": "https://games.artdock.studio/",
+    "website": "https://games.artdock.studio"
+  },
+  "links": [],
+  "catalog": {
+    "developer: ArtDock": [
+      {
+        "steam_id": 4661070,
+        "title": "HANDS OVER",
+        "release_date": "Nov 13, 2026",
+        "full_price_usd": 2.99,
+        "review_count": 373,
+        "review_score_desc": "Very Positive"
+      },
+      {
+        "steam_id": 3024130,
+        "title": "PAO PAO",
+        "release_date": "Oct 26, 2026",
+        "full_price_usd": 27.98,
+        "review_count": 1016,
+        "review_score_desc": "Very Positive"
+      },
+      {
+        "steam_id": 3091140,
+        "title": "Lootbound",
+        "release_date": "Aug 14, 2026",
+        "full_price_usd": 14.99,
+        "review_count": 1414,
+        "review_score_desc": "Mostly Positive"
+      },
+      {
+        "steam_id": 2964280,
+        "title": "Penguin Helper",
+        "release_date": "Sep 3, 2024",
+        "full_price_usd": 1.99,
+        "review_count": 472,
+        "review_score_desc": "Very Positive"
+      },
+      {
+        "steam_id": 2475460,
+        "title": "SOS OPS!",
+        "release_date": "Nov 30, 2023",
+        "full_price_usd": 4.99,
+        "review_count": 1113,
+        "review_score_desc": "Mostly Positive"
+      }
+    ]
+  }
+}

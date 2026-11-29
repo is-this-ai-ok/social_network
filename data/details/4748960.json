@@ -1,0 +1,69 @@
+{
+  "steam_id": 4748960,
+  "title": "Cube Fold",
+  "release_date": "Nov 17, 2026",
+  "developers": [
+    "Giorgi Gogeishvili"
+  ],
+  "publishers": [
+    "Giorgi Gogeishvili"
+  ],
+  "contact": {
+    "support_email": "gio.gogeishvili@gmail.com",
+    "support_url": null,
+    "website": null
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 299,
+    "final_price_usd_cents": 299,
+    "discount_percent": 0,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "Cube Fold is a relaxing minimalist puzzle game where every move unfolds the cube into new shapes. Solve handcrafted levels filled with teleporters, jump tiles, moving platforms, bridges, and clever mechanics. Easy to learn, challenging to master.",
+    "about": "<h2 class=\"bb_tag\" ><strong>Cube Fold</strong> is a relaxing minimalist puzzle game where every move matters.</h2><p class=\"bb_paragraph\" >Control a mysterious cube that unfolds into new shapes as it moves across floating puzzle structures. Plan each step carefully, adapt to changing forms, and discover the correct path through increasingly challenging handcrafted levels.</p><p class=\"bb_paragraph\" >What starts as a simple puzzle gradually evolves into a deeper experience filled with clever mechanics and satisfying solutions. Navigate teleporters, jump tiles, moving platforms, bridges, and other interactive elements that constantly introduce new ways to think about movement and space.</p><p class=\"bb_paragraph\" >Designed for players who enjoy thoughtful gameplay, clean visuals, and relaxing atmospheres, Cube Fold offers a cozy yet rewarding puzzle-solving experience.</p><h2 class=\"bb_tag\" ><strong>Features</strong></h2><p class=\"bb_paragraph\" >• Unique cube unfolding mechanics<br>• Handcrafted puzzle levels<br>• Teleporters, jump tiles, moving platforms, bridges, and more<br>• Clever logic and spatial challenges<br>• Relaxing minimalist visuals<br>• Smooth and satisfying gameplay<br>• Progressive difficulty curve<br>• Easy to learn, challenging to master</p><p class=\"bb_paragraph\" >Every level presents a new challenge that tests your logic, planning, and creativity.</p><p class=\"bb_paragraph\" >Can you unfold the perfect path?</p>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4748960/1db7a8403e9239b0747da47df944bed025cb22b4/header.jpg?t=1794902633",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4748960/c538c59bbdc0b4648c1a1c801830b96609150e4c/ss_c538c59bbdc0b4648c1a1c801830b96609150e4c.1920x1080.jpg?t=1794902633",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4748960/5dfe19b0ee81161e7a65b6dda6f2250d2472e69c/ss_5dfe19b0ee81161e7a65b6dda6f2250d2472e69c.1920x1080.jpg?t=1794902633",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4748960/efe4a30ccb7000b880b470188e2ec8f6daeb9cab/ss_efe4a30ccb7000b880b470188e2ec8f6daeb9cab.1920x1080.jpg?t=1794902633",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4748960/206dfbcb8f3bd44d933cd1d881cf8c06fa784849/ss_206dfbcb8f3bd44d933cd1d881cf8c06fa784849.1920x1080.jpg?t=1794902633",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4748960/23687da4a9b0de7f16b463edc0a5ffbff261ef60/ss_23687da4a9b0de7f16b463edc0a5ffbff261ef60.1920x1080.jpg?t=1794902633",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4748960/2d3c2d2fa995e753072e737cb7fbeff21a3ac966/ss_2d3c2d2fa995e753072e737cb7fbeff21a3ac966.1920x1080.jpg?t=1794902633",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4748960/08395f09f992cf603239943c55adbb8da29e437a/ss_08395f09f992cf603239943c55adbb8da29e437a.1920x1080.jpg?t=1794902633",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4748960/e21c625395777f5527198e647944201b2ba87404/ss_e21c625395777f5527198e647944201b2ba87404.1920x1080.jpg?t=1794902633",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4748960/95df467bd2b7ca5064691f7bdb2e0a53e96bf27f/ss_95df467bd2b7ca5064691f7bdb2e0a53e96bf27f.1920x1080.jpg?t=1794902633",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4748960/0fa6cce9e4c25403013c7636fd48050dfb7e01e7/ss_0fa6cce9e4c25403013c7636fd48050dfb7e01e7.1920x1080.jpg?t=1794902633",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4748960/4eae00a827d26fa0beeaef642d811e8b0da7ae0a/ss_4eae00a827d26fa0beeaef642d811e8b0da7ae0a.1920x1080.jpg?t=1794902633",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4748960/02c9b0b9300cac9669f42caeb56d4ee22bea68f0/ss_02c9b0b9300cac9669f42caeb56d4ee22bea68f0.1920x1080.jpg?t=1794902633",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4748960/1106aff3947551176ed69e00db2025e319944fb3/ss_1106aff3947551176ed69e00db2025e319944fb3.1920x1080.jpg?t=1794902633",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4748960/3c9c9e8c262e3cde77ae5c39142d0afc6fa09aa2/ss_3c9c9e8c262e3cde77ae5c39142d0afc6fa09aa2.1920x1080.jpg?t=1794902633",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4748960/4cd3384dd42425aea4ba93fb1fb598803b3488e8/ss_4cd3384dd42425aea4ba93fb1fb598803b3488e8.1920x1080.jpg?t=1794902633",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4748960/51f00f73d20f3c5d6a8aa63900387f72ff51a512/ss_51f00f73d20f3c5d6a8aa63900387f72ff51a512.1920x1080.jpg?t=1794902633",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4748960/68e4d91db29cef46a601ce6009c3b9aee5976340/ss_68e4d91db29cef46a601ce6009c3b9aee5976340.1920x1080.jpg?t=1794902633",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4748960/ef57584f0c8031797c9b027321b064fe349cd2ea/ss_ef57584f0c8031797c9b027321b064fe349cd2ea.1920x1080.jpg?t=1794902633",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4748960/939d0657d5262f752b94802c236814398369506a/ss_939d0657d5262f752b94802c236814398369506a.1920x1080.jpg?t=1794902633",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4748960/8cee7e3cff4163a2c9208cac180417e249c06875/ss_8cee7e3cff4163a2c9208cac180417e249c06875.1920x1080.jpg?t=1794902633"
+    ],
+    "trailers": [
+      {
+        "name": "Cube Fold",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/4748960/1499100557/38e16a508b2b7545d6d4f7d35fe7983d6c8e87df/1780508964/dash_h264.mpd?t=1780590776",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257346656/d7ce65a8be7566fc1be87100f17d31daaeaf55b4/movie_600x337.jpg?t=1780590776"
+      }
+    ]
+  },
+  "genres": [
+    "Casual",
+    "Indie",
+    "Strategy"
+  ],
+  "tags": {},
+  "runtime": {
+    "steamspy": null,
+    "reviewer_playtime_proxy": null
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "steam_id": 4450600,
+  "title": "Crackheads",
+  "developers": [
+    "ODale Studios"
+  ],
+  "publishers": [
+    "ODale Studios"
+  ],
+  "self_published": true,
+  "contact": {
+    "support_email": "sethodale@gmail.com",
+    "support_url": null,
+    "website": null
+  },
+  "links": [],
+  "catalog": {
+    "developer: ODale Studios": [
+      {
+        "steam_id": 4450600,
+        "title": "Crackheads",
+        "release_date": "Nov 18, 2026",
+        "full_price_usd": 4.99,
+        "review_count": 49,
+        "review_score_desc": "Positive"
+      },
+      {
+        "steam_id": 3305120,
+        "title": "Dead Exhale",
+        "release_date": "Oct 27, 2025",
+        "full_price_usd": 2.99,
+        "review_count": 10,
+        "review_score_desc": "Mixed"
+      },
+      {
+        "steam_id": 1480990,
+        "title": "Mother Hub",
+        "release_date": "Apr 23, 2025",
+        "full_price_usd": 9.99,
+        "review_count": 83,
+        "review_score_desc": "Mostly Positive"
+      },
+      {
+        "steam_id": 3121600,
+        "title": "Habilis",
+        "release_date": "Nov 15, 2024",
+        "full_price_usd": 2.99,
+        "review_count": 32,
+        "review_score_desc": "Positive"
+      }
+    ]
+  }
+}

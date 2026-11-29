@@ -1,0 +1,71 @@
+{
+  "steam_id": 5304140,
+  "title": "Witnesses",
+  "release_date": "Nov 3, 2026",
+  "developers": [
+    "Unexpected Cucumbers",
+    "Gamesforfarm "
+  ],
+  "publishers": [
+    "Gamesforfarm"
+  ],
+  "contact": {
+    "support_email": "ivan.zilagodin@rambler.ru",
+    "support_url": null,
+    "website": null
+  },
+  "price": {
+    "currency": "USD",
+    "initial_price_usd_cents": 199,
+    "final_price_usd_cents": 199,
+    "discount_percent": 0,
+    "is_full_price_under_5": true
+  },
+  "description": {
+    "short": "Witnesses is a detective visual novel in a grim noir style. You are a private detective assigned two strange cases.",
+    "about": "<p class=\"bb_paragraph\" ><strong>Witnesses</strong> is a detective visual novel in a grim noir style. You are a private detective assigned two strange cases. Where do you start? How do you proceed? Is there a connection between them? The choice is yours.</p><p class=\"bb_paragraph\" >Immerse yourself in the gloomy atmosphere of a small town where something is off. Listen to the whispers of suspicious cultists, gather all the evidence, and reveal the Truth to the world!</p><p class=\"bb_paragraph\" ><strong>Key Features:</strong></p><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" >Two parallel investigations that you pursue in any order</p></li><li><p class=\"bb_paragraph\" >Unusual black-and-white visuals mixed with real photographs</p></li><li><p class=\"bb_paragraph\" >Gather evidence, connect the facts – build your own version of events</p></li><li><p class=\"bb_paragraph\" >A mix of noir investigation and absurdity: disappearances, cults, mad scientists, and evil corporations! And maybe even aliens…</p></li></ul><p class=\"bb_paragraph\" >Interrogate witnesses: pressure them, empathize, eavesdrop – unravel the tangle of secrets!</p>"
+  },
+  "artwork": {
+    "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5304140/70d6630aec05cc0f14673b2aec4557e11ea75985/header.jpg?t=1793832939",
+    "screenshots": [
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5304140/e3fef8b904ad089598578df688a656f99489b507/ss_e3fef8b904ad089598578df688a656f99489b507.1920x1080.jpg?t=1793832939",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5304140/687473208627ac1a909742b62a2c7280772a50eb/ss_687473208627ac1a909742b62a2c7280772a50eb.1920x1080.jpg?t=1793832939",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5304140/a160227e789376d39e3a01e475aa691474261ee3/ss_a160227e789376d39e3a01e475aa691474261ee3.1920x1080.jpg?t=1793832939",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5304140/63a55e77052b2e855e344f473293155c47a0474d/ss_63a55e77052b2e855e344f473293155c47a0474d.1920x1080.jpg?t=1793832939",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5304140/1dcc3f8532507d2361721e0ab00a62c640f160a9/ss_1dcc3f8532507d2361721e0ab00a62c640f160a9.1920x1080.jpg?t=1793832939",
+      "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5304140/23eefae5cf2430735c3812dc98cf639b81ee6143/ss_23eefae5cf2430735c3812dc98cf639b81ee6143.1920x1080.jpg?t=1793832939"
+    ],
+    "trailers": [
+      {
+        "name": "Witnesses eng",
+        "mp4": "https://video.akamai.steamstatic.com/store_trailers/5304140/1854672358/0890c85dce094953da1c14ac40ea81751c7f78b3/1791275309/dash_h264.mpd?t=1791286761",
+        "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257448510/247c63a010b5cbdd5a321e5a32b31d1dae88aa51/movie_600x337.jpg?t=1791286761"
+      }
+    ]
+  },
+  "genres": [
+    "Casual",
+    "Indie"
+  ],
+  "tags": {
+    "Casual": 70,
+    "Visual Novel": 44,
+    "Abstract": 41,
+    "Hand-drawn": 38,
+    "Stylized": 35,
+    "Text-Based": 29,
+    "Atmospheric": 27,
+    "Detective": 25,
+    "Family Friendly": 23,
+    "Dark": 21,
+    "Indie": 20,
+    "Investigation": 19,
+    "Story Rich": 17,
+    "Choices Matter": 15,
+    "Singleplayer": 13
+  },
+  "runtime": {
+    "steamspy": null,
+    "reviewer_playtime_proxy": null
+  }
+}

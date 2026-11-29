@@ -1,0 +1,37 @@
+{
+  "steam_id": 5393710,
+  "title": "Lingering Torment",
+  "developers": [
+    "Pulse Blue"
+  ],
+  "publishers": [
+    "Pulse Blue"
+  ],
+  "self_published": true,
+  "contact": {
+    "support_email": "pulsiveblue@gmail.com",
+    "support_url": null,
+    "website": null
+  },
+  "links": [],
+  "catalog": {
+    "developer: Pulse Blue": [
+      {
+        "steam_id": 5393710,
+        "title": "Lingering Torment",
+        "release_date": "Nov 15, 2026",
+        "full_price_usd": 1.99,
+        "review_count": 25,
+        "review_score_desc": "Positive"
+      },
+      {
+        "steam_id": 3894170,
+        "title": "Trench Face",
+        "release_date": "Sep 2, 2025",
+        "full_price_usd": 2.99,
+        "review_count": 784,
+        "review_score_desc": "Very Positive"
+      }
+    ]
+  }
+}

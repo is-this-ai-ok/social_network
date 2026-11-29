@@ -1,0 +1,523 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Games Under Five</title>
+<link rel="stylesheet" href="deck.css">
+<style>
+  /* Games Under Five: the deck for every video (see the games-under-five skill). new_video.py copies
+     this page into videos/<appid>-<slug>/ as index.html; src/render_video_v2.js renders it.
+       intro  ~.7s  "GAMES UNDER $5" dialog in the centre, the money bag drops onto it, zoom out into the gameplay
+       dev intro     optional (GAME.v2.dev): the creator introduces the developer (devintro.m4a, captioned)
+                     over the trailer, heavily blurred and ducked; the blur clears into the gameplay
+       gameplay      the trailer in a 4:5 band (empty space above and below) at full volume, no text of ours
+       info          a Steam-store-style panel at the top (title, reviews, length, price), stays up; trailer ducks
+       reaction      the creator's voiceover, captioned right under the info card; trailer keeps playing
+       outro  ~.8s  a Steam browser window, the pointer clicks Add to Cart
+     Options (500 FINGER FILLET's format): no GAME.v2.info = no info card and no reaction, the trailer
+     just runs to the outro; GAME.v2.outroClick = "header" = no price or Add to Cart in the outro, a
+     smaller window, and the pointer clicks the game's header image.
+     GAME.v2.insert = { src, at, until } (Cowboy!Duel!): another clip (e.g. a film scene the dev intro
+     mentions) plays over the trailer band from `at` to `until` (video seconds) with its own audio; the
+     trailer keeps running underneath, hidden and silent.
+     Per-game values, the timeline included, live in game.js (GAME and GAME.v2); this page is the same
+     for every video.
+     Text stays inside the TikTok safe area (social_network/tiktok/safe_zones.png), in screen px
+     (135×240, 8× at 1080×1920): y 19–191, and x < 117 wherever y > 91 (the right-side buttons). */
+  #stage { --px: calc(100cqw / 135); --sp: calc(var(--px) / 2); background: #000; }
+  .px, .zoom { position: absolute; left: calc(var(--x, 0) * var(--px)); top: calc(var(--y, 0) * var(--px)); }
+  .px { width: calc(var(--w) * var(--px)); height: calc(var(--h) * var(--px)); image-rendering: pixelated; }
+  .hi2 { position: absolute; left: calc(var(--x) * var(--px)); top: calc(var(--y) * var(--px)); width: calc(var(--w) * var(--px)); height: calc(var(--h) * var(--px)); }
+  .scene > .step { position: absolute; inset: 0; }
+  @keyframes pop { from { visibility: hidden; } to { visibility: visible; } }
+  .step.on .pop { animation: pop 1ms var(--d, 0s) both; }
+
+  /* ---------- INTRO (~.7s) ---------- */
+  @keyframes pouch-in {  /* 5 held frames, lands at 80% = .24s */
+    0% { transform: translateY(calc(-40 * var(--px))); }
+    20% { transform: translateY(calc(-26 * var(--px))); }
+    40% { transform: translateY(calc(-10 * var(--px))); }
+    60% { transform: translateY(calc(-3 * var(--px))); }
+    80%, 100% { transform: none; }
+  }
+  .step.on .pouch { animation: pouch-in .3s steps(1, end) both; }
+  .zoom { box-sizing: border-box; border: var(--px) solid #fff; visibility: hidden; z-index: 3; }
+  @keyframes zoom-out {  /* System-7 zoom rects: the dialog opens out into the whole frame */
+    0%  { visibility: visible; left: calc(10 * var(--px)); top: calc(97 * var(--px)); width: calc(115 * var(--px)); height: calc(46 * var(--px)); }
+    25% { visibility: visible; left: calc(7 * var(--px)); top: calc(71 * var(--px)); width: calc(121 * var(--px)); height: calc(98 * var(--px)); }
+    50% { visibility: visible; left: calc(4 * var(--px)); top: calc(45 * var(--px)); width: calc(127 * var(--px)); height: calc(150 * var(--px)); }
+    75% { visibility: visible; left: calc(1 * var(--px)); top: calc(19 * var(--px)); width: calc(133 * var(--px)); height: calc(202 * var(--px)); }
+    100% { visibility: hidden; }
+  }
+  .step.on .zoom { animation: zoom-out .24s .42s steps(1, end) forwards; }
+
+  /* ---------- DEV INTRO (optional, GAME.v2.dev) ---------- */
+  /* the trailer runs blurred (scaled up so the blur's soft edge stays outside the band) until #unblur */
+  @keyframes unblur { from { filter: blur(calc(6 * var(--px))); transform: scale(1.15); } to { filter: none; transform: none; } }
+  #trailer.dev .band video { filter: blur(calc(6 * var(--px))); transform: scale(1.15); }
+  #trailer.dev:has(#unblur.on) .band video { animation: unblur .5s both; }
+  /* GAME.v2.insert: a clip over the trailer band, centre-cropped like the trailer */
+  .insert { position: absolute; left: 0; width: 100%; overflow: hidden; z-index: 1; top: calc(var(--top) * var(--px)); height: calc(var(--fill) * var(--px)); background: #000; }
+  .insert video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; filter: none !important; transform: none !important; animation: none !important; }
+
+  /* ---------- GAMEPLAY + INFO + REACTION ---------- */
+  .band { position: absolute; left: 0; width: 100%; top: calc(var(--top) * var(--px)); height: calc(var(--fill) * var(--px)); overflow: hidden; z-index: 1; }
+  .clip .band video { object-fit: cover; object-position: var(--focus) 50%; }
+  .clip .hi2, .panel { z-index: 2; }
+  /* the Steam-style info panel; its rows appear one after another */
+  .panel { position: absolute; left: calc(4 * var(--px)); top: calc(9 * var(--px)); width: calc(127 * var(--px)); height: calc(43 * var(--px)); background: rgba(27, 40, 56, .94); box-shadow: 0 0 calc(2 * var(--px)) rgba(0, 0, 0, .6); }
+  .clip [data-at]:not(.on) { visibility: hidden; }
+  /* optional pictures shown while they're mentioned (GAME.v2.cards), e.g. other games' Steam headers */
+  .card { position: absolute; left: calc(var(--x) * var(--px)); top: calc(var(--y) * var(--px)); width: calc(var(--w) * var(--px)); z-index: 2; box-shadow: 0 0 0 calc(var(--px) / 2) #000, 0 calc(var(--px) / 2) calc(2 * var(--px)) rgba(0, 0, 0, .7); }
+  .card img { display: block; width: 100%; }
+
+  /* ---------- OUTRO (~.8s) ---------- */
+  /* the browser: 95% of the frame's width, a white 1-px stroke all the way round, the title bar
+     sitting directly on the store page */
+  .browser { position: absolute; left: calc(3 * var(--px)); top: calc(41 * var(--px)); width: calc(129 * var(--px)); height: calc(158 * var(--px)); box-sizing: border-box; border: var(--px) solid #fff; background: #1b2838; }
+  .tbar { position: relative; height: calc(14 * var(--px)); }
+  .steam { position: relative; width: calc(127 * var(--px)); height: calc(142 * var(--px)); background: #1b2838; overflow: hidden; }
+  .cartbtn .crop { transform: translate(-50%, -50%) scale(1.25); }
+  .st, .box, .btn, .crop { position: absolute; }
+  .st { left: calc(var(--sx) * var(--sp)); top: calc(var(--sy) * var(--sp)); width: calc(var(--w) * var(--sp)); height: calc(var(--h) * var(--sp)); image-rendering: pixelated; }
+  .box { left: calc(var(--sx) * var(--sp)); top: calc(var(--sy) * var(--sp)); width: calc(var(--sw) * var(--sp)); height: calc(var(--sh) * var(--sp)); }
+  .btn { left: calc(var(--cx) * var(--sp)); top: calc(var(--cy) * var(--sp)); }
+  .crop { left: 0; top: 0; width: calc(var(--bw) * var(--sp)); height: calc(var(--bh) * var(--sp)); transform: translate(-50%, -50%); overflow: hidden; }
+  .crop img { position: absolute; left: calc(var(--x0) * var(--sp) * -1); top: calc(var(--y0) * var(--sp) * -1); width: calc(var(--iw) * var(--sp)); image-rendering: pixelated; }
+  /* search field + its magnifier button, colours from the current Steam store header */
+  .sbar { background: #36414f; border-radius: calc(3 * var(--sp)) 0 0 calc(3 * var(--sp)); }
+  .sbtn { background: #1a9fff; border-radius: 0 calc(3 * var(--sp)) calc(3 * var(--sp)) 0; }
+  .ptr { position: absolute; left: 0; top: 0; z-index: 10; }
+  .ptr .hand { left: calc(-6 * var(--px)); }
+  .crop.h, .added, .ptr .hand { visibility: hidden; }
+  @keyframes gone { from, to { visibility: hidden; } }
+  @keyframes press { from, to { transform: translateY(var(--sp)); filter: brightness(.8); } }
+  /* pointer glides to Add to Cart (.25s), hand on hover (.2s), press (.3s), "added" (.38s) */
+  #outro:has(.step.on) .cartbtn .h { animation: pop 1ms .2s both; }
+  #outro:has(.step.on) .cartbtn { animation: press .06s .3s; }
+  #outro:has(.step.on) .added { animation: pop 1ms .38s both; }
+  #outro .step.on .ptr .hand { animation: pop 1ms .2s both; }
+  #outro .step.on .ptr .arrow { animation: gone 1ms .2s both; }
+  /* outroClick: "header": search, header image and title only, in a smaller window centred in the frame;
+     the pointer clicks the header image (hover brightens it at .2s, the press lands with the click at .3s) */
+  @keyframes hover-img { from, to { filter: brightness(1.15); } }
+  #outro.header-click:has(.step.on) canvas[data-img] { animation: hover-img 1ms .2s both, press .06s .3s; }
+  #outro.header-click .browser { top: calc(62 * var(--px)); height: calc(116 * var(--px)); }
+  #outro.header-click .steam { height: calc(100 * var(--px)); }
+</style>
+</head>
+<body>
+<div id="stage">
+
+  <section class="scene" id="intro" data-cue="0">
+    <div class="step" data-cue="0">
+      <canvas class="px" data-draw="dialog" data-x="10" data-y="97"></canvas>
+      <canvas class="px pouch" data-draw="pouch" data-x="46" data-y="49"></canvas>
+      <div class="zoom"></div>
+    </div>
+  </section>
+
+  <section class="scene clip" id="trailer" data-cue="{v2.trailer}">
+    <div class="band"><video id="video" preload="auto" playsinline></video></div>
+    <div class="step" id="unblur" data-cue="{v2.dev.end}"></div>
+    <div class="step" id="info" data-cue="{v2.info}">
+      <div class="panel pop"></div>
+    </div>
+  </section>
+
+  <section class="scene" id="outro" data-cue="{v2.outro}">
+    <div class="browser">
+    <div class="tbar"></div>
+    <div class="steam">
+      <div class="box sbar" style="--sx: 8; --sy: 8; --sw: 208; --sh: 30"></div>
+      <div class="box sbtn" style="--sx: 216; --sy: 8; --sw: 30; --sh: 30"></div>
+      <canvas class="st mag" style="--sx: 216; --sy: 8; --w: 30; --h: 30" width="30" height="30"></canvas>
+      <canvas class="st" data-st="{name}" data-fs="15" data-maxw="192" data-col="#fff" data-sx="16" data-sy="15"></canvas>
+      <canvas class="st" data-img data-w="238" data-h="111" data-sx="8" data-sy="46"></canvas>
+      <canvas class="st" data-st="{storeTitle}" data-fs="18" data-fw="bold" data-lh="21" data-maxw="238" data-col="#fff" data-sx="8" data-sy="166"></canvas>
+      <canvas class="st cart-only" data-st="{price}" data-fs="18" data-col="#fff" data-sx="8" data-sy="222"></canvas>
+      <div class="btn cartbtn cart-only" style="--cx: 180; --cy: 230">
+        <span class="crop n" style="--x0: 6; --y0: 9; --bw: 110; --bh: 30; --iw: 121"><img src="../../assets/Add%20to%20Cart.png" alt=""></span>
+        <span class="crop h" style="--x0: 6; --y0: 8; --bw: 110; --bh: 30; --iw: 123"><img src="../../assets/Add%20to%20Cart%20(Mouse%20Hover).png" alt=""></span>
+      </div>
+      <canvas class="st added cart-only" data-st="✓ Added to your cart" data-fs="14" data-col="#66c0f4" data-sx="8" data-sy="258"></canvas>
+    </div>
+    </div>
+    <div class="step" data-cue="{v2.outro}">
+      <div class="ptr"><canvas class="px arrow" data-draw="arrow"></canvas><canvas class="px hand" data-draw="hand"></canvas></div>
+    </div>
+  </section>
+
+</div>
+<script src="game.js"></script>
+<script src="../../assets/money_bag.js"></script>
+<script src="../../assets/button_click.js"></script>
+<script src="../../assets/games_under_five.js"></script>
+<script>
+  (() => {
+    const game = window.GAME, v2 = game.v2, dev = v2.dev;
+    const clip = v2.outro - v2.trailer;
+    if (dev) document.getElementById("trailer").classList.add("dev");
+    else document.getElementById("unblur").remove();
+    if (!("info" in v2)) document.getElementById("info").remove();  // no info card, no reaction
+    const headerClick = v2.outroClick === "header";
+    if (headerClick) {
+      document.getElementById("outro").classList.add("header-click");
+      document.querySelectorAll("#outro .cart-only").forEach((el) => el.remove());
+    }
+    const V = { ...game, storeTitle: game.storeLines.join("|") };
+    for (const el of document.querySelectorAll("#stage *")) {
+      for (const a of el.attributes) {
+        if (!a.value.includes("{")) continue;
+        a.value = a.value.replace(/\{([\w.]+)\}/g, (_, k) => {
+          const v = k.split(".").reduce((o, p) => o?.[p], V);
+          if (v === undefined) throw new Error(`game.js is missing ${k}`);
+          return v;
+        });
+      }
+    }
+    document.title = `${game.id} · ${game.name} · v2`;
+    const band = document.querySelector(".band");
+    band.style.setProperty("--fill", v2.fill);
+    band.style.setProperty("--top", v2.top);
+    band.style.setProperty("--focus", `${v2.focus}%`);
+    const video = document.getElementById("video");
+    video.src = "trailer.mp4";
+    const insert = v2.insert && (() => {  // GAME.v2.insert: toggled like a caption (data-at / data-until, clip seconds)
+      const div = document.createElement("div");
+      div.className = "insert";
+      div.dataset.at = (v2.insert.at - v2.trailer).toFixed(2);
+      div.dataset.until = (v2.insert.until - v2.trailer).toFixed(2);
+      div.style.setProperty("--fill", v2.fill); div.style.setProperty("--top", v2.top);
+      const el = document.createElement("video");
+      el.id = "insert"; el.src = v2.insert.src; el.preload = "auto"; el.playsInline = true;
+      div.append(el);
+      document.getElementById("trailer").append(div);
+      return div;
+    })();
+    window.DECK = { clipStart: game.clipStart, clipEnd: game.clipStart + clip, volume: 1 };
+    const loads = [];
+
+    const K = "#000", WH = "#fff";
+    const F = {
+      " ": "00000 00000 00000 00000 00000 00000 00000",
+      A: "01110 10001 10001 11111 10001 10001 10001", D: "11100 10010 10001 10001 10001 10010 11100",
+      E: "11111 10000 10000 11110 10000 10000 11111", G: "01110 10001 10000 10111 10001 10001 01111",
+      M: "10001 11011 10101 10101 10001 10001 10001", N: "10001 10001 11001 10101 10011 10001 10001",
+      O: "01110 10001 10001 10001 10001 10001 01110",
+      R: "11110 10001 10001 11110 10100 10010 10001", S: "01111 10000 10000 01110 00001 00001 11110",
+      T: "11111 00100 00100 00100 00100 00100 00100", U: "10001 10001 10001 10001 10001 10001 01110",
+      5: "11111 10000 11110 00001 00001 10001 01110", $: "00100 01111 10100 01110 00101 11110 00100",
+    };
+    const G = Object.fromEntries(Object.entries(F).map(([c, s]) => [c, s.split(" ")]));
+    const tw = (s, sc = 1) => (s.length * 6 - 1) * sc;
+    const rect = (c, x, y, w, h, col = K) => { c.fillStyle = col; c.fillRect(x, y, w, h); };
+    const box = (c, x, y, w, h, col = K) => { rect(c, x, y, w, 1, col); rect(c, x, y + h - 1, w, 1, col); rect(c, x, y, 1, h, col); rect(c, x + w - 1, y, 1, h, col); };
+    const text = (c, s, x, y, col = K, sc = 1, bold = false) => {
+      c.fillStyle = col;
+      [...s].forEach((ch, i) => (G[ch] || G[" "]).forEach((row, r) => [...row].forEach((b, k) => {
+        if (b === "1") { c.fillRect(x + (i * 6 + k) * sc, y + r * sc, sc, sc); if (bold) c.fillRect(x + (i * 6 + k) * sc + 1, y + r * sc, sc, sc); }
+      })));
+    };
+    const BAYER = [[0, 8, 2, 10], [12, 4, 14, 6], [3, 11, 1, 9], [15, 7, 13, 5]];
+    const map = (c, rows, x, y) => rows.forEach((row, j) => [...row].forEach((ch, i) => {
+      if (ch === "#") rect(c, x + i, y + j, 1, 1, K); else if (ch === "o") rect(c, x + i, y + j, 1, 1, WH);
+    }));
+    const windowAt = (c, x, y, w, h, title) => {
+      rect(c, x + 1, y + 1, w, h, K); rect(c, x, y, w, h, WH); box(c, x, y, w, h);
+      rect(c, x, y + 11, w, 1);
+      for (let r = 2; r <= 9; r += 2) rect(c, x + 2, y + r, w - 4, 1);
+      rect(c, x + 6, y + 1, 11, 10, WH); box(c, x + 7, y + 2, 9, 8);
+      const t = tw(title), tx = x + Math.floor((w - t) / 2);
+      rect(c, tx - 3, y + 1, t + 6, 10, WH); text(c, title, tx, y + 3);
+    };
+
+    const D = {
+      dialog: { w: 115, h: 46, draw(c) {
+        rect(c, 0, 0, 115, 46, WH); box(c, 0, 0, 115, 46); box(c, 2, 2, 111, 42); box(c, 3, 3, 109, 40);
+        for (const [l, y] of [["GAMES", 8], ["UNDER $5", 26]]) text(c, l, Math.floor((115 - tw(l, 2)) / 2), y, K, 2, true);
+      } },
+      pouch: { w: 44, h: 48, draw(c) {  // the template's money bag
+        const cx = 22, cy = 30, r = 17.5, inside = (x, y) => {
+          const body = (x - cx) ** 2 + (y - cy) ** 2 <= r * r;
+          const neck = y >= 10 && y <= 14 && Math.abs(x - cx + .5) <= 6;
+          const top = ((x - cx + .5) / 10) ** 2 + ((y - 5.5) / 5.5) ** 2 <= 1;
+          return body || neck || top;
+        };
+        for (let y = 0; y < 48; y++) for (let x = 0; x < 44; x++) {
+          if (!inside(x, y)) continue;
+          const edge = !inside(x - 1, y) || !inside(x + 1, y) || !inside(x, y - 1) || !inside(x, y + 1);
+          let col = WH;
+          if (edge) col = K;
+          else if (y >= 11 && y <= 13) col = (x + y) % 3 ? K : WH;
+          else if ((x - cx) * .6 + (y - cy) * .8 > 9 && y > 14) col = BAYER[y & 3][x & 3] < 8 ? K : WH;
+          else if (y < 10 && (x - cx) > 4) col = BAYER[y & 3][x & 3] < 8 ? K : WH;
+          rect(c, x, y, 1, 1, col);
+        }
+        text(c, "$5", 11, 24, K, 2);
+      } },
+      arrow: { w: 11, h: 17, draw(c) {
+        map(c, ["#..........", "##.........", "#o#........", "#oo#.......", "#ooo#......", "#oooo#.....", "#ooooo#....", "#oooooo#...",
+                "#ooooooo#..", "#oooooooo#.", "#ooooo#####", "#oo#oo#....", "#o#.#oo#...", "##..#oo#...", "#....#oo#..", ".....#oo#..", "......##..."], 0, 0);
+      } },
+      hand: { w: 16, h: 16, draw(c) {
+        map(c, ["......##........", ".....#oo#.......", ".....#oo#.......", ".....#oo#.......", ".....#oo###.....", ".....#oo#oo###..",
+                ".##..#oo#oo#oo##", "#oo##oooooooooo#", "#ooo#oooooooooo#", ".#oooooooooooo#.", "..#ooooooooooo#.", "..#oooooooooo#..",
+                "...#ooooooooo#..", "...#oooooooo#...", "....#ooooooo#...", "....#########..."], 0, 0);
+      } },
+    };
+    for (const el of document.querySelectorAll("canvas.px")) {
+      const d = D[el.dataset.draw];
+      el.width = d.w; el.height = d.h;
+      d.draw(el.getContext("2d"), el);
+      for (const k of ["x", "y"]) if (el.dataset[k]) el.style.setProperty(`--${k}`, el.dataset[k]);
+      el.style.setProperty("--w", el.width); el.style.setProperty("--h", el.height);
+    }
+
+    // Hi-res canvases (8 canvas px per screen px, i.e. 1080p), placed in screen px.
+    const HI = 8, SANS = '"Motiva Sans", Arial, Helvetica, sans-serif';
+    const hiCanvas = (parent, x, y, w, h) => {
+      const el = document.createElement("canvas");
+      el.className = "hi2"; el.width = w * HI; el.height = h * HI;
+      Object.entries({ x, y, w, h }).forEach(([k, v]) => el.style.setProperty(`--${k}`, v));
+      parent.append(el);
+      return [el, el.getContext("2d")];
+    };
+    // Runs of [text, colour, size (screen px), bold] left to right, shrunk together to fit maxW.
+    const runs = (c, parts, x, y, maxW) => {
+      let k = 1;
+      const font = ([, , size, bold]) => `${bold ? "bold " : ""}${Math.round(size * HI * k)}px ${SANS}`;
+      const width = () => parts.reduce((w, p) => (c.font = font(p), w + c.measureText(p[0]).width), 0);
+      while (width() > maxW * HI) k -= .02;
+      c.textBaseline = "middle";
+      let cx = x * HI;
+      for (const p of parts) { c.font = font(p); c.fillStyle = p[1]; c.fillText(p[0], cx, y * HI); cx += c.measureText(p[0]).width; }
+      return cx / HI;
+    };
+
+    // Info panel, after the Steam store page: the app name, then rows in the details-block style
+    // (grey caps label, value): ALL REVIEWS (blue rating, grey count), LENGTH, PRICE, all one font size.
+    const info = document.getElementById("info");
+    const LBL = "#556772", LBL_W = 31, VAL = "#c7d5e0";
+    const ratingCol = !game.rating ? "#8f98a0" : /Positive/.test(game.rating.desc) ? "#66c0f4" : /Negative/.test(game.rating.desc) ? "#a34c25" : "#b9a074";
+    const row = (label, values) => (c) => {
+      runs(c, [[label, LBL, 5]], 4, 4, LBL_W - 1);
+      runs(c, values.map(([t, col]) => [t, col, 6]), 4 + LBL_W, 4, 119 - LBL_W);
+    };
+    const ROWS = [
+      [12, 13, (c) => runs(c, [[game.name, WH, 10]], 4, 6.5, 119)],
+      [26, 8, row("ALL REVIEWS:", !game.rating ? [] : game.rating.count == null ? [[game.rating.desc, "#8f98a0"]]  // e.g. "3 user reviews": too few for a score
+        : [[game.rating.desc, ratingCol], [` (${game.rating.count})`, "#8f98a0"]])],
+      [34, 8, row("LENGTH:", [[game.playtime ?? "", VAL]])],
+      [42, 8, row("PRICE:", [[game.fullPrice, VAL]])],
+    ];
+    if (info) ROWS.forEach(([y, h, draw], i) => {
+      const [el, c] = hiCanvas(info, 4, y, 127, h);
+      draw(c, el);
+      el.classList.add("pop");
+      el.style.setProperty("--d", `${(.08 + i * .1).toFixed(2)}s`);
+    });
+    // Captions: white bold with a black outline, centred full-width directly under the info card
+    // (y 55+, above y 91 where the full width is safe), so the eye stays up with the card. The dev
+    // intro's captions sit in the same place and are gone by the time the blur clears.
+    const trailer = document.getElementById("trailer");
+    const captions = (list, lastUntil) => list.forEach(([t, s], i) => {
+      const div = document.createElement("div");
+      div.dataset.at = (t - v2.trailer).toFixed(2);
+      const until = i + 1 < list.length ? list[i + 1][0] : lastUntil;
+      if (until !== undefined) div.dataset.until = (until - v2.trailer).toFixed(2);
+      const lines = s.split("|"), LH = 12, W = 127;
+      const [, c] = hiCanvas(div, 4, 55, W, lines.length * LH);
+      let fs = 9 * HI;
+      const CAP = '"Helvetica Neue", Helvetica, Arial, sans-serif';
+      c.font = `bold ${fs}px ${CAP}`;
+      while (Math.max(...lines.map((l) => c.measureText(l).width)) > (W - 4) * HI) { fs--; c.font = `bold ${fs}px ${CAP}`; }
+      c.textAlign = "center"; c.textBaseline = "middle"; c.lineJoin = "round";
+      lines.forEach((l, k) => {
+        const y = (k + .5) * LH * HI;
+        c.lineWidth = 1.6 * HI; c.strokeStyle = K; c.strokeText(l, W * HI / 2, y);
+        c.fillStyle = WH; c.fillText(l, W * HI / 2, y);
+      });
+      trailer.append(div);
+    });
+    if (dev) captions(dev.captions ?? [], dev.end);
+    captions(v2.reaction);
+    // Pictures shown while they're mentioned: GAME.v2.cards = [[second, until, "file.jpg", x, y, w], ...]
+    // (video seconds; x/y/w in screen px; files relative to this page).
+    (v2.cards ?? []).forEach(([t, until, src, x, y, w]) => {
+      const div = document.createElement("div");
+      div.className = "card";
+      div.dataset.at = (t - v2.trailer).toFixed(2);
+      div.dataset.until = (until - v2.trailer).toFixed(2);
+      Object.entries({ x, y, w }).forEach(([k, v]) => div.style.setProperty(`--${k}`, v));
+      const img = new Image();
+      loads.push(new Promise((done) => { img.onload = img.onerror = done; }));
+      img.src = src;
+      div.append(img);
+      trailer.append(div);
+    });
+
+    // Browser title bar (127×14 screen px): System-7 stripes, the Steam logo where the close box was
+    // (round, so the asset's white corners don't show), and "STEAM" as the centred title.
+    const [, tc] = hiCanvas(document.querySelector("#outro .tbar"), 0, 0, 127, 14);
+    loads.push(new Promise((done) => {
+      const img = new Image();
+      img.onload = () => {
+        const R = (x, y, w, h, col) => { tc.fillStyle = col; tc.fillRect(x * HI, y * HI, w * HI, h * HI); };
+        R(0, 0, 127, 14, WH);
+        for (let r = 3; r <= 11; r += 2) R(2, r, 123, 1, K);
+        tc.font = `bold ${9 * HI}px ${SANS}`;
+        const word = "STEAM", ww = tc.measureText(word).width / HI;
+        R((127 - ww) / 2 - 4, 0, ww + 8, 14, WH);
+        tc.fillStyle = K; tc.textAlign = "center"; tc.textBaseline = "middle"; tc.fillText(word, 127 / 2 * HI, 7.5 * HI);
+        R(2, 0, 16, 14, WH);
+        tc.save(); tc.beginPath(); tc.arc(10 * HI, 7 * HI, 5.5 * HI, 0, Math.PI * 2); tc.clip();
+        tc.imageSmoothingQuality = "high"; tc.drawImage(img, 4.5 * HI, 1.5 * HI, 11 * HI, 11 * HI); tc.restore();
+        done();
+      };
+      img.onerror = done;
+      img.src = "../../assets/Steam_icon_logo.svg.png";
+    }));
+
+    // Steam UI text (Steam 1× pixels), as in the template.
+    const setPos = (el, x, y) => { el.style.setProperty("--sx", Math.round(x)); el.style.setProperty("--sy", y); };
+    const sfont = (el, size) => `${el.dataset.fw || "normal"} ${size}px Arial, Helvetica, sans-serif`;
+    for (const el of document.querySelectorAll("canvas.st[data-st]")) {
+      const c = el.getContext("2d"), lines = el.dataset.st.split("|");
+      let size = +el.dataset.fs;
+      const widest = () => { c.font = sfont(el, size); return Math.max(...lines.map((l) => c.measureText(l).width)); };
+      while (widest() > (+el.dataset.maxw || Infinity)) size--;
+      const lh = +(el.dataset.lh || Math.round(size * 1.25));
+      el.width = Math.ceil(widest()) + 1;
+      el.height = lh * (lines.length - 1) + Math.ceil(size * 1.25);
+      c.font = sfont(el, size); c.textBaseline = "top"; c.fillStyle = el.dataset.col;
+      lines.forEach((l, i) => c.fillText(l, 0, i * lh));
+      setPos(el, +el.dataset.sx, +el.dataset.sy);
+      el.style.setProperty("--w", el.width); el.style.setProperty("--h", el.height);
+    }
+    {  // the search button's magnifying glass: white ring + handle, in Steam 1x pixels
+      const c = document.querySelector("#outro .mag").getContext("2d");
+      c.strokeStyle = WH; c.lineCap = "round";
+      c.lineWidth = 2.5; c.beginPath(); c.arc(13.5, 13.5, 6, 0, Math.PI * 2); c.stroke();
+      c.lineWidth = 3; c.beginPath(); c.moveTo(18, 18); c.lineTo(22, 22); c.stroke();
+    }
+    const thumb = document.querySelector("canvas.st[data-img]");
+    thumb.width = +thumb.dataset.w; thumb.height = +thumb.dataset.h;
+    setPos(thumb, +thumb.dataset.sx, +thumb.dataset.sy);
+    thumb.style.setProperty("--w", thumb.width); thumb.style.setProperty("--h", thumb.height);
+    loads.push(new Promise((done) => {
+      const img = new Image();
+      img.onload = () => {
+        const c = thumb.getContext("2d"), s = Math.min(img.naturalWidth / thumb.width, img.naturalHeight / thumb.height);
+        c.imageSmoothingQuality = "high";
+        c.drawImage(img, (img.naturalWidth - thumb.width * s) / 2, (img.naturalHeight - thumb.height * s) / 2, thumb.width * s, thumb.height * s, 0, 0, thumb.width, thumb.height);
+        done();
+      };
+      img.onerror = done;
+      img.src = "header.jpg";
+    }));
+    window.deckReady = Promise.all(loads);
+
+    // Outro pointer: from the lower left to Add to Cart (or the header image) in .25s, eased out, 24fps.
+    const [FROM, TO] = headerClick ? [[40, 196], [68, 128]] : [[40, 206], [92, 169]], T = .25, n = Math.round(T * 24);
+    const at = (x, y) => `translate(calc(${x} * var(--px)), calc(${y} * var(--px)))`;
+    let css = `#outro .ptr { transform: ${at(...FROM)}; } @keyframes ptr {`;
+    for (let i = 0; i <= n; i++) {
+      const u = 1 - (1 - i / n) ** 3;
+      css += ` ${((i / n) * 100).toFixed(2)}% { transform: ${at(Math.round(FROM[0] + (TO[0] - FROM[0]) * u), Math.round(FROM[1] + (TO[1] - FROM[1]) * u))}; }`;
+    }
+    css += ` }\n#outro .step.on .ptr { animation: ptr ${T}s steps(1, end) both; }\n`;
+    document.head.insertAdjacentHTML("beforeend", `<style>${css}</style>`);
+
+    // Audio: the trailer plays at full volume (at dev.duck under a dev intro, back up as the blur
+    // clears), then ducks to v2.duck as the info panel opens; the reaction voiceover starts
+    // (v2.voice - v2.info)s after that. Volume changes ramp over .3s.
+    const voice = new Audio("voiceover.m4a"), devVoice = dev && new Audio("devintro.m4a");
+    const unblur = document.getElementById("unblur");
+    // GAME.v2.gain (default 1) scales the trailer's own audio throughout: trailers come in anywhere from
+    // about -21 to -8 LUFS, so a loud one gets turned down to sit with the voice.
+    const gain = v2.gain ?? 1;
+    const level = () => insert?.classList.contains("on") ? 0
+      : gain * (info?.classList.contains("on") ? v2.duck : dev && !unblur.classList.contains("on") ? dev.duck : 1);
+    let voiceTimer, devTimer, ramping;
+    const rampTo = (to) => {
+      cancelAnimationFrame(ramping);
+      const from = video.volume, t0 = performance.now();
+      const step = () => {
+        const u = Math.min(1, (performance.now() - t0) / 300);
+        video.volume = from + (to - from) * u;
+        if (u < 1) ramping = requestAnimationFrame(step);
+      };
+      step();
+    };
+    new MutationObserver(() => {  // the clip starts (or restarts): set the level, schedule the dev intro
+      clearTimeout(devTimer); cancelAnimationFrame(ramping);
+      video.volume = level();
+      if (!devVoice) return;
+      devVoice.pause(); devVoice.currentTime = 0;
+      if (trailer.classList.contains("play")) devTimer = setTimeout(() => devVoice.play().catch(() => {}), (dev.voice - v2.trailer) * 1000);  // no devintro.m4a yet: silent
+    }).observe(trailer, { attributes: true, attributeFilter: ["class"] });
+    if (dev) new MutationObserver(() => rampTo(level())).observe(unblur, { attributes: true, attributeFilter: ["class"] });
+    if (insert) {  // the insert plays from its start while it's up; the trailer is silent under it
+      const iv = document.getElementById("insert");
+      new MutationObserver(() => {
+        if (insert.classList.contains("on")) { iv.currentTime = 0; iv.play().catch(() => {}); cancelAnimationFrame(ramping); video.volume = 0; }
+        else { iv.pause(); rampTo(level()); }
+      }).observe(insert, { attributes: true, attributeFilter: ["class"] });
+    }
+    if (info) new MutationObserver(() => {
+      clearTimeout(voiceTimer);
+      if (!info.classList.contains("on")) { voice.pause(); voice.currentTime = 0; return; }
+      voiceTimer = setTimeout(() => { voice.currentTime = 0; voice.play().catch(() => {}); }, (v2.voice - v2.info) * 1000);  // no voiceover.m4a yet: silent
+      rampTo(level());
+    }).observe(info, { attributes: true, attributeFilter: ["class"] });
+
+    // SFX (Web Audio). Recorded samples, base64 WAVs from assets/ (money_bag.js, button_click.js, games_under_five.js),
+    // decoded once: intro = the "Games under five" line + the coin bag as the bag lands; outro = the Add to Cart click.
+    let ctx;
+    // hit = seconds into the sample where the sound lands, so it starts that much before t
+    const SAMPLES = { bag: { wav: window.MONEY_BAG_WAV, hit: .25, gain: .8 }, click: { wav: window.BUTTON_CLICK_WAV, hit: .02, gain: 1 },
+      line: { wav: window.GAMES_UNDER_FIVE_WAV, hit: 0, gain: 1 } };
+    const bufs = {};
+    const load = (k) => bufs[k] ?? ctx.decodeAudioData(Uint8Array.from(atob(SAMPLES[k].wav), (ch) => ch.charCodeAt(0)).buffer).then((b) => (bufs[k] = b));
+    const sample = (k, t) => {
+      const play = (b) => {
+        const src = ctx.createBufferSource(), g = ctx.createGain();
+        src.buffer = b; g.gain.value = SAMPLES[k].gain; src.connect(g).connect(ctx.destination);
+        src.start(Math.max(ctx.currentTime, t - SAMPLES[k].hit - (ctx.baseLatency ?? 0) - (ctx.outputLatency ?? 0)));
+      };
+      bufs[k] ? play(bufs[k]) : load(k).then(play);
+    };
+    const SFX = {
+      intro: (t) => { sample("line", t); sample("bag", t + .24); },  // "Games under five" from the first frame
+      outro: (t) => sample("click", t + .3),
+    };
+    for (const [id, fn] of Object.entries(SFX)) {
+      const step = document.querySelector(`#${id} .step`);
+      new MutationObserver((muts) => {
+        if (window.sfxOff || !step.classList.contains("on") || muts.every((m) => /\bon\b/.test(m.oldValue || ""))) return;
+        ctx ??= new AudioContext();
+        Object.keys(SAMPLES).forEach(load); ctx.resume();
+        fn(ctx.currentTime + .01);
+      }).observe(step, { attributes: true, attributeFilter: ["class"], attributeOldValue: true });
+    }
+
+    // For src/render_video_v2.js: bounce the same SFX offline, each scene's at its step's data-cue
+    // (sample-accurate), and return 16-bit stereo PCM as base64. Switches the live sounds off for good.
+    window.renderSfx = async (seconds, rate = 48000) => {
+      window.sfxOff = true;
+      ctx = new OfflineAudioContext(2, Math.ceil(seconds * rate), rate);
+      await Promise.all(Object.keys(SAMPLES).map(load));
+      for (const [id, fn] of Object.entries(SFX)) fn(+document.querySelector(`#${id} .step`).dataset.cue);
+      const buf = await ctx.startRendering(), pcm = new Int16Array(buf.length * 2);
+      [0, 1].forEach((ch) => buf.getChannelData(ch).forEach((v, i) => { pcm[i * 2 + ch] = Math.max(-1, Math.min(1, v)) * 32767; }));
+      const bytes = new Uint8Array(pcm.buffer);
+      let bin = "";
+      for (let i = 0; i < bytes.length; i += 0x8000) bin += String.fromCharCode(...bytes.subarray(i, i + 0x8000));
+      return btoa(bin);
+    };
+  })();
+</script>
+<script src="deck.js"></script>
+</body>
+</html>

@@ -46,7 +46,20 @@
     "Casual",
     "Indie"
   ],
-  "tags": {},
+  "tags": {
+    "Puzzle": 78,
+    "Logic": 72,
+    "Minimalist": 69,
+    "Relaxing": 66,
+    "Atmospheric": 63,
+    "Casual": 57,
+    "Retro": 55,
+    "Arcade": 53,
+    "Old School": 51,
+    "2D": 49,
+    "Singleplayer": 47,
+    "Indie": 45
+  },
   "runtime": {
     "steamspy": null,
     "reviewer_playtime_proxy": null
