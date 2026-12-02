@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Channel art previews</title>
+<style>
+  /* Five variations per page: full banner (TV) with the safe area dashed, the phone header (safe-area crop +
+     avatar + name), and the avatar at 120 / 48 px. Reads out/NN-*.png; rendered by render.js. */
+  html, body { margin: 0; width: 1560px; background: #181818; color: #eee; font: 15px -apple-system, sans-serif; }
+  .row { display: flex; gap: 28px; align-items: center; padding: 22px 28px; border-bottom: 1px solid #333; }
+  .row > * { flex-shrink: 0; }
+  .num { width: 150px; font-size: 22px; font-weight: 700; }
+  .num small { display: block; font-size: 15px; font-weight: 400; color: #aaa; margin-top: 4px; }
+  .tv { position: relative; width: 640px; height: 360px; }
+  .tv img { width: 100%; height: 100%; display: block; }
+  .tv i { position: absolute; left: 19.8%; top: 35.3%; width: 60.4%; height: 29.4%; border: 2px dashed #fff; box-sizing: border-box; mix-blend-mode: difference; }
+  .phone { width: 390px; background: #0f0f0f; border-radius: 14px; overflow: hidden; }
+  .phone .crop { width: 390px; height: 107px; background-size: 637px 358px; background-position: -124px -126px; }
+  .phone .head { display: flex; gap: 12px; align-items: center; padding: 14px; }
+  .phone .head img { width: 72px; height: 72px; border-radius: 50%; }
+  .phone b { font-size: 19px; } .phone span { display: block; color: #aaa; font-size: 13px; margin-top: 3px; }
+  .av { display: flex; gap: 20px; align-items: center; }
+  .av img { border-radius: 50%; display: block; }
+</style>
+</head>
+<body>
+<div id="rows"></div>
+<script>
+  const TITLES = ["Split", "Typed ridge", "Map callout", "Game show", "1-bit desktop", "Keycaps", "Blueprint", "Neon", "Minimal type", "Greybox desert"];
+  const page = +new URLSearchParams(location.search).get("page") || 1, t = Date.now();
+  const rows = document.getElementById("rows");
+  for (let v = (page - 1) * 5 + 1; v <= page * 5; v++) {
+    const nn = String(v).padStart(2, "0"), b = `out/${nn}-banner.png?${t}`, a = `out/${nn}-avatar.png?${t}`;
+    rows.insertAdjacentHTML("beforeend", `<div class="row">
+      <div class="num">${v}<small>${TITLES[v - 1]}</small></div>
+      <div class="tv"><img src="${b}"><i></i></div>
+      <div class="phone"><div class="crop" style="background-image:url('${b}')"></div>
+        <div class="head"><img src="${a}"><div><b>is_this_ai_ok</b><span>@is_this_ai_ok · Shorts</span></div></div></div>
+      <div class="av"><img src="${a}" width="120" height="120"><img src="${a}" width="48" height="48"><img src="${a}" width="28" height="28"></div>
+    </div>`);
+  }
+  window.ready = Promise.all([...document.images].map((i) => i.decode().catch(() => {}))).then(() => [document.body.scrollWidth, document.body.scrollHeight]);
+</script>
+</body>
+</html>

@@ -1,0 +1,664 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Channel art v2</title>
+<style>
+  /* Channel art for the two-series channel (THE FINALS Positioning Tips + Game Made By Me), ten
+     variations. ?v=1..10&which=banner (2560×1440) or avatar (800×800, cropped to a circle on YouTube
+     and TikTok). YouTube's all-devices safe area is the centre 1546×423 (x 507–2053, y 508–931);
+     desktop shows the full width of that band, TVs show everything.
+     The hero is KEYSTROKE's cursor (game_trailers/trailers/typing-game/lib/cursor.js), redrawn here.
+     Maps: Ape Squad (apesquad.org/maps). Rendered by brand_v2/render.js. */
+  html, body { margin: 0; background: #000; overflow: hidden; }
+  canvas { display: block; }
+</style>
+</head>
+<body>
+<canvas id="out"></canvas>
+<script>
+  const W = 2560, H = 1440, SAFE = { x: 507, y: 508, w: 1546, h: 423 }, CX = W / 2, CY = H / 2;
+  const NAME = "is_this_ai_ok";
+  const ORANGE = "#ff7a1a", INK = "#2a1000", YELLOW = "#ffd400", RED = "#e8242f";
+  const MONO = 'Menlo, "SF Mono", monospace';
+  const COND = '"Avenir Next Condensed", "Futura", sans-serif';
+
+  const ASSETS = ["map_Las_Vegas.png", "map_Nozomi-Citadel.png", "map_Bernal.png", "cashout_hd.png", "cashout_station.png",
+    "ks_summit.jpg", "ks_moon.jpg", "ks_cave.jpg", "ks_mountain.jpg", "load_lv.jpg", "load_noz.png", "gb_grind.jpg", "gb_air.jpg"];
+  const IMG = {};
+  const OPTS = Object.fromEntries(new URLSearchParams(location.search));
+  OPTS.face ??= "neutral";
+  const load = (src) => new Promise((ok, no) => { const i = new Image(); i.onload = () => ok(i); i.onerror = () => no(src); i.src = src; });
+
+  // ---------- helpers ----------
+  const mk = (w, h) => { const t = document.createElement("canvas"); t.width = w; t.height = h; return t.getContext("2d", { willReadFrequently: true }); };
+  const rng = (seed) => () => { seed |= 0; seed = seed + 0x6D2B79F5 | 0; let t = Math.imul(seed ^ seed >>> 15, 1 | seed); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; };
+  const rr = (c, x, y, w, h, r) => { c.beginPath(); c.roundRect(x, y, w, h, r); };
+  const fill = (c, col, x = 0, y = 0, w = c.canvas.width, h = c.canvas.height) => { c.fillStyle = col; c.fillRect(x, y, w, h); };
+  function cover(c, im, x, y, w, h, { fx = .5, fy = .5, zoom = 1, filter = "none", alpha = 1 } = {}) {
+    const s = Math.max(w / im.width, h / im.height) * zoom, dw = im.width * s, dh = im.height * s;
+    c.save(); c.beginPath(); c.rect(x, y, w, h); c.clip();
+    c.filter = filter; c.globalAlpha *= alpha;
+    c.drawImage(im, x + (w - dw) * fx, y + (h - dh) * fy, dw, dh);
+    c.restore();
+  }
+  const contain = (c, im, cx, by, h, opts = {}) => {   // centred on cx, bottom at by
+    const w = im.width * h / im.height;
+    c.save(); if (opts.shadow) { c.shadowColor = opts.shadow; c.shadowBlur = opts.blur ?? 40; c.shadowOffsetY = opts.dy ?? 0; }
+    if (opts.angle) { c.translate(cx, by - h / 2); c.rotate(opts.angle); c.drawImage(im, -w / 2, -h / 2, w, h); }
+    else c.drawImage(im, cx - w / 2, by - h, w, h);
+    c.restore();
+  };
+  function txt(c, s, x, y, { font, color = "#fff", align = "center", base = "alphabetic", stroke, lw = 0, shadow, blur = 0, dx = 0, dy = 0, spacing = 0 }) {
+    c.save(); c.font = font; c.textAlign = align; c.textBaseline = base;
+    if (spacing) c.letterSpacing = spacing + "px";
+    if (stroke) { c.lineJoin = "round"; c.strokeStyle = stroke; c.lineWidth = lw; c.strokeText(s, x, y); }
+    if (shadow) { c.shadowColor = shadow; c.shadowBlur = blur; c.shadowOffsetX = dx; c.shadowOffsetY = dy; }
+    c.fillStyle = color; c.fillText(s, x, y);
+    c.restore();
+  }
+  const measure = (c, s, font, spacing = 0) => { c.save(); c.font = font; c.letterSpacing = spacing + "px"; const m = c.measureText(s).width; c.restore(); return m; };
+  function arrow(c, pts, { color, width = 14, dash = null, head = 44, glow = null }) {
+    c.save(); c.strokeStyle = color; c.fillStyle = color; c.lineWidth = width; c.lineCap = "round"; c.lineJoin = "round";
+    if (glow) { c.shadowColor = glow; c.shadowBlur = 24; }
+    if (dash) c.setLineDash(dash);
+    c.beginPath(); c.moveTo(...pts[0]);
+    for (let i = 1; i < pts.length - 1; i++) { const [x, y] = pts[i], [nx, ny] = pts[i + 1]; c.quadraticCurveTo(x, y, (x + nx) / 2, (y + ny) / 2); }
+    const [ex, ey] = pts[pts.length - 1], [px, py] = pts[pts.length - 2];
+    const a = Math.atan2(ey - py, ex - px);
+    c.lineTo(ex - Math.cos(a) * head * .6, ey - Math.sin(a) * head * .6); c.stroke();
+    c.setLineDash([]);
+    c.beginPath(); c.moveTo(ex, ey);
+    c.lineTo(ex - Math.cos(a - .5) * head, ey - Math.sin(a - .5) * head);
+    c.lineTo(ex - Math.cos(a + .5) * head, ey - Math.sin(a + .5) * head); c.closePath(); c.fill();
+    c.restore();
+  }
+  function stars(c, n, seed, x0, y0, w, h, col = "#fff") {
+    const r = rng(seed);
+    for (let i = 0; i < n; i++) { c.globalAlpha = .25 + r() * .75; c.fillStyle = col; const s = r() < .08 ? 3.2 : 1.4 + r(); c.beginPath(); c.arc(x0 + r() * w, y0 + r() * h, s, 0, 7); c.fill(); }
+    c.globalAlpha = 1;
+  }
+  function vignette(c, strength = .6, w = c.canvas.width, h = c.canvas.height) {
+    const g = c.createRadialGradient(w / 2, h / 2, Math.min(w, h) * .25, w / 2, h / 2, Math.max(w, h) * .75);
+    g.addColorStop(0, "rgba(0,0,0,0)"); g.addColorStop(1, `rgba(0,0,0,${strength})`);
+    fill(c, g, 0, 0, w, h);
+  }
+  // text laid along a polyline, one glyph at a time; colorAt(i) picks each glyph's colour
+  function textAlong(c, s, pts, start, font, colorAt, shadow) {
+    const L = [0]; for (let i = 1; i < pts.length; i++) L.push(L[i - 1] + Math.hypot(pts[i][0] - pts[i - 1][0], pts[i][1] - pts[i - 1][1]));
+    c.save(); c.font = font; c.textBaseline = "alphabetic";
+    let d = start, j = 1, ends = [];
+    for (let i = 0; i < s.length; i++) {
+      const cw = c.measureText(s[i]).width, mid = d + cw / 2;
+      while (j < pts.length - 1 && L[j] < mid) j++;
+      if (L[j] < mid) break;
+      const t = (mid - L[j - 1]) / (L[j] - L[j - 1]), [ax, ay] = pts[j - 1], [bx, by] = pts[j];
+      const x = ax + (bx - ax) * t, y = ay + (by - ay) * t, a = Math.atan2(by - ay, bx - ax);
+      c.save(); c.translate(x, y); c.rotate(a); c.fillStyle = colorAt(i);
+      if (shadow) { c.shadowColor = shadow; c.shadowBlur = 18; }
+      c.fillText(s[i], -cw / 2, 0); c.restore();
+      ends[i] = [x, y, a]; d += cw;
+    }
+    c.restore();
+    return ends;
+  }
+  const curve = (f, x0, x1, step = 6) => { const p = []; for (let x = x0; x <= x1; x += step) p.push([x, f(x)]); return p; };
+
+  // KEYSTROKE's hero: a block text cursor with a face. (cx, by) = bottom centre, h = height.
+  function hero(c, cx, by, h, o = {}) {
+    const { mood = OPTS.face, look = [.4, 0], color = ORANGE, glow = 1, angle = 0, helmet = false, line = null, lw = h * .06, alpha = 1 } = o;
+    const w = h * .59;
+    c.save(); c.globalAlpha *= alpha; c.translate(cx, by); c.rotate(angle); c.translate(0, -h / 2);
+    if (line) {
+      c.strokeStyle = line; c.lineWidth = lw; c.lineJoin = "round";
+      if (glow) { c.shadowColor = o.glowColor ?? line; c.shadowBlur = 40 * glow; }
+      rr(c, -w / 2, -h / 2, w, h, w * .16); c.stroke(); c.stroke();
+      c.shadowBlur = 0;
+    } else {
+      c.shadowColor = color; c.shadowBlur = h * .35 * glow;
+      c.fillStyle = color; rr(c, -w / 2, -h / 2, w, h, w * .16); c.fill(); c.shadowBlur = 0;
+      const hl = c.createLinearGradient(0, -h / 2, 0, h / 2);
+      hl.addColorStop(0, "rgba(255,255,255,0.28)"); hl.addColorStop(.5, "rgba(255,255,255,0)");
+      c.fillStyle = hl; c.fill();
+    }
+    const ink = line ?? INK;
+    const lx = look[0] * w * .1, ly = look[1] * h * .07, ex = w * .22, ey = -h * .12 + ly, ew = w * .14, eh = h * .11;
+    c.fillStyle = ink; c.strokeStyle = ink; c.lineCap = "round";
+    if (mood === "happy") {
+      c.lineWidth = w * .09;
+      for (const s of [-1, 1]) { c.beginPath(); c.arc(s * ex + lx, ey + eh * .5, ew * 1.15, Math.PI * 1.1, Math.PI * 1.9); c.stroke(); }
+      if (!line) { c.fillStyle = "rgba(255,60,90,0.45)"; for (const s of [-1, 1]) { c.beginPath(); c.ellipse(s * w * .3 + lx, ey + eh * 2.1, ew * 1.1, eh * .55, 0, 0, 7); c.fill(); } }
+    } else {
+      for (const s of [-1, 1]) {
+        c.beginPath(); c.ellipse(s * ex + lx, ey, ew, eh, 0, 0, 7); c.fill();
+        if (!line) { c.save(); c.fillStyle = "rgba(255,255,255,0.85)"; c.beginPath(); c.arc(s * ex + lx + ew * .3, ey - eh * .35, ew * .3, 0, 7); c.fill(); c.restore(); }
+      }
+      if (mood === "determined") {
+        c.lineWidth = w * .06; const byy = ey - eh * 2.1;
+        for (const s of [-1, 1]) { c.beginPath(); c.moveTo(s * ex + lx - ew * 1.1, byy + .9 * s * eh * .9); c.lineTo(s * ex + lx + ew * 1.1, byy - .9 * s * eh * .9); c.stroke(); }
+      }
+    }
+    if (helmet) {
+      c.fillStyle = "#3d5bd9"; c.beginPath(); c.ellipse(0, -h * .36, w * .62, h * .3, 0, Math.PI, 0); c.fill();
+      c.fillRect(-w * .66, -h * .38, w * 1.32, h * .07);
+      c.fillStyle = "#fff"; c.fillRect(-w * .06, -h * .64, w * .12, h * .26);
+    }
+    c.restore();
+    return w;
+  }
+  // a keycap: skirt + dished top + legend
+  function keycap(c, x, y, w, h, { top = "#ece7dc", skirt = "#b7ae9f", legend = "", ink = "#2b2925", font, shadow = true } = {}) {
+    c.save();
+    if (shadow) { c.shadowColor = "rgba(0,0,0,.55)"; c.shadowBlur = h * .25; c.shadowOffsetY = h * .12; }
+    c.fillStyle = skirt; rr(c, x, y, w, h, h * .16); c.fill(); c.shadowColor = "transparent";
+    const ix = Math.min(w, h) * .11, it = h * .05, ib = h * .2;
+    const g = c.createLinearGradient(0, y, 0, y + h); g.addColorStop(0, top); g.addColorStop(1, shade(top, -.06));
+    c.fillStyle = g; rr(c, x + ix, y + it, w - 2 * ix, h - it - ib, h * .12); c.fill();
+    if (legend) txt(c, legend, x + w / 2, y + it + (h - it - ib) / 2, { font: font ?? `bold ${h * .42}px ${MONO}`, color: ink, base: "middle" });
+    c.restore();
+    return { tx: x + ix, ty: y + it, tw: w - 2 * ix, th: h - it - ib };
+  }
+  function shade(hex, k) {
+    const n = parseInt(hex.slice(1), 16), f = (v) => Math.max(0, Math.min(255, Math.round(k < 0 ? v * (1 + k) : v + (255 - v) * k)));
+    return "#" + [n >> 16, n >> 8 & 255, n & 255].map(f).map((v) => v.toString(16).padStart(2, "0")).join("");
+  }
+  // the tag line, two series names with a separator; returns nothing
+  function tagline(c, y, { font, a = YELLOW, b = ORANGE, sep = "  ·  ", sepColor = "rgba(255,255,255,.7)", la = "THE FINALS POSITIONING TIPS", lb = "GAMES I'M MAKING", spacing = 0, shadow } = {}) {
+    const wa = measure(c, la, font, spacing), ws = measure(c, sep, font, spacing), wb = measure(c, lb, font, spacing);
+    let x = CX - (wa + ws + wb) / 2;
+    txt(c, la, x, y, { font, color: a, align: "left", spacing, shadow, blur: 16 }); x += wa;
+    txt(c, sep, x, y, { font, color: sepColor, align: "left", spacing }); x += ws;
+    txt(c, lb, x, y, { font, color: b, align: "left", spacing, shadow, blur: 16 });
+  }
+  // name + hero cursor after it, centred at (cx, base)
+  function nameWithCursor(c, cx, base, size, { color = "#fff", font = `bold ${size}px ${MONO}`, heroOpts = {}, shadow, blur = 0, stroke, lw } = {}) {
+    const w = measure(c, NAME, font), hh = size * 1.0, hw = hh * .59, gap = size * .12;
+    const x0 = cx - (w + gap + hw) / 2;
+    txt(c, NAME, x0, base, { font, color, align: "left", shadow, blur, stroke, lw });
+    hero(c, x0 + w + gap + hw / 2, base + size * .2, hh, heroOpts);
+    return { x0, x1: x0 + w + gap + hw };
+  }
+  const circleClip = (c, S) => { c.beginPath(); c.arc(S / 2, S / 2, S / 2, 0, 7); c.clip(); };
+
+  // ---------- 1-bit (variation 5) ----------
+  const F5 = {
+    " ": "00000 00000 00000 00000 00000 00000 00000", _: "00000 00000 00000 00000 00000 00000 11111",
+    A: "01110 10001 10001 11111 10001 10001 10001", B: "11110 10001 10001 11110 10001 10001 11110", C: "01110 10001 10000 10000 10000 10001 01110",
+    D: "11100 10010 10001 10001 10001 10010 11100", E: "11111 10000 10000 11110 10000 10000 11111", F: "11111 10000 10000 11110 10000 10000 10000",
+    G: "01110 10001 10000 10111 10001 10001 01111", H: "10001 10001 10001 11111 10001 10001 10001", I: "01110 00100 00100 00100 00100 00100 01110",
+    J: "00111 00010 00010 00010 00010 10010 01100", K: "10001 10010 10100 11000 10100 10010 10001", L: "10000 10000 10000 10000 10000 10000 11111",
+    M: "10001 11011 10101 10101 10001 10001 10001", N: "10001 10001 11001 10101 10011 10001 10001", O: "01110 10001 10001 10001 10001 10001 01110",
+    P: "11110 10001 10001 11110 10000 10000 10000", Q: "01110 10001 10001 10001 10101 10010 01101", R: "11110 10001 10001 11110 10100 10010 10001",
+    S: "01111 10000 10000 01110 00001 00001 11110", T: "11111 00100 00100 00100 00100 00100 00100", U: "10001 10001 10001 10001 10001 10001 01110",
+    V: "10001 10001 10001 10001 10001 01010 00100", W: "10001 10001 10001 10101 10101 10101 01010", X: "10001 10001 01010 00100 01010 10001 10001",
+    Y: "10001 10001 01010 00100 00100 00100 00100", Z: "11111 00001 00010 00100 01000 10000 11111", "'": "01100 00100 01000 00000 00000 00000 00000",
+    ".": "00000 00000 00000 00000 00000 01100 01100", "+": "00000 00100 00100 11111 00100 00100 00000", "/": "00000 00001 00010 00100 01000 10000 00000",
+    "-": "00000 00000 00000 11111 00000 00000 00000", "?": "01110 10001 00001 00010 00100 00000 00100", $: "00100 01111 10100 01110 00101 11110 00100", "!": "00100 00100 00100 00100 00100 00000 00100",
+  };
+  const G5 = Object.fromEntries(Object.entries(F5).map(([k, s]) => [k, s.split(" ")]));
+  const K1 = "#000", W1 = "#fff";
+  const ptw = (s, sc = 1) => (s.length * 6 - 1) * sc;
+  const prect = (c, x, y, w, h, col = K1) => { c.fillStyle = col; c.fillRect(x, y, w, h); };
+  const pbox = (c, x, y, w, h, col = K1) => { prect(c, x, y, w, 1, col); prect(c, x, y + h - 1, w, 1, col); prect(c, x, y, 1, h, col); prect(c, x + w - 1, y, 1, h, col); };
+  const ptext = (c, s, x, y, col = K1, sc = 1) => { c.fillStyle = col; [...s.toUpperCase()].forEach((ch, i) => (G5[ch] || G5["?"]).forEach((row, r) => [...row].forEach((b, k) => { if (b === "1") c.fillRect(x + (i * 6 + k) * sc, y + r * sc, sc, sc); }))); };
+  const BAYER = [[0, 8, 2, 10], [12, 4, 14, 6], [3, 11, 1, 9], [15, 7, 13, 5]];
+  const pdither = (c, x, y, w, h, level, col = K1) => { c.fillStyle = col; for (let j = y; j < y + h; j++) for (let i = x; i < x + w; i++) if (BAYER[j & 3][i & 3] < level) c.fillRect(i, j, 1, 1); };
+  function pwindow(c, x, y, w, h, title) {
+    prect(c, x + 1, y + 1, w, h); prect(c, x, y, w, h, W1); pbox(c, x, y, w, h); prect(c, x, y + 11, w, 1);
+    for (let r = 2; r <= 9; r += 2) prect(c, x + 2, y + r, w - 4, 1);
+    prect(c, x + 6, y + 1, 11, 10, W1); pbox(c, x + 7, y + 2, 9, 8);
+    const t = ptw(title), tx = x + Math.floor((w - t) / 2); prect(c, tx - 3, y + 1, t + 6, 10, W1); ptext(c, title, tx, y + 3);
+  }
+  function atkinson(img, w, h, { fx = .5, fy = .5, zoom = 1, gamma = .8 } = {}) {
+    const tc = mk(w, h); tc.imageSmoothingQuality = "high";
+    const s = Math.max(w / img.width, h / img.height) * zoom, dw = img.width * s, dh = img.height * s;
+    tc.drawImage(img, (w - dw) * fx, (h - dh) * fy, dw, dh);
+    const d = tc.getImageData(0, 0, w, h), px = d.data, L = new Float32Array(w * h);
+    for (let i = 0; i < w * h; i++) L[i] = .299 * px[i * 4] + .587 * px[i * 4 + 1] + .114 * px[i * 4 + 2];
+    let lo = 255, hi = 0; for (const v of L) { lo = Math.min(lo, v); hi = Math.max(hi, v); }
+    for (let i = 0; i < L.length; i++) L[i] = ((L[i] - lo) / Math.max(1, hi - lo)) ** gamma * 255;
+    for (let y = 0; y < h; y++) for (let x = 0; x < w; x++) {
+      const i = y * w + x, o = L[i] < 128 ? 0 : 255, e = (L[i] - o) / 8; L[i] = o;
+      for (const [dx, dy] of [[1, 0], [2, 0], [-1, 1], [0, 1], [1, 1], [0, 2]]) { const X = x + dx, Y = y + dy; if (X >= 0 && X < w && Y < h) L[Y * w + X] += e; }
+    }
+    for (let i = 0; i < w * h; i++) { px[i * 4] = px[i * 4 + 1] = px[i * 4 + 2] = L[i]; px[i * 4 + 3] = 255; }
+    tc.putImageData(d, 0, 0); return tc.canvas;
+  }
+  // 1-bit hero, 10×16 px body at scale s
+  function phero(c, x, y, s = 1) {
+    const w = 10 * s, h = 16 * s;
+    prect(c, x + s, y + s, w, h); prect(c, x, y, w, h, W1); pbox(c, x, y, w, h);
+    prect(c, x, y, 1, 1, W1); prect(c, x + w - 1, y, 1, 1, W1); prect(c, x, y + h - 1, 1, 1, W1); prect(c, x + w - 1, y + h - 1, 1, 1, W1);
+    pdither(c, x + w - 3 * s, y + 2 * s, 2 * s, h - 3 * s, 8);
+    // eyes with a catch-light, then thin brows slanting down to the middle
+    prect(c, x + 2 * s, y + 6 * s, 2 * s, 3 * s); prect(c, x + 6 * s, y + 6 * s, 2 * s, 3 * s);
+    if (s >= 3) { prect(c, x + 3 * s, y + 6 * s, 1, 1, W1); prect(c, x + 7 * s, y + 6 * s, 1, 1, W1); }
+    const t = Math.max(1, Math.round(s / 2));
+    for (let k = 0; k < 3 * s; k++) { const d = Math.floor(k * 1.5 / 3); prect(c, x + s + k, y + 3 * s + d, 1, t); prect(c, x + w - s - 1 - k, y + 3 * s + d, 1, t); }
+  }
+  // 1-bit cashout box, 12×20 at scale s
+  function pcashout(c, x, y, s = 1) {
+    const w = 12 * s, h = 20 * s;
+    prect(c, x + s, y + s, w, h); prect(c, x, y, w, h, W1); pbox(c, x, y, w, h);
+    prect(c, x, y + 4 * s, w, s); pbox(c, x + 2 * s, y + 6 * s, w - 4 * s, 6 * s); pdither(c, x + s, y + 13 * s, w - 2 * s, h - 14 * s, 6);
+    ptext(c, "$", x + 4 * s, y - 0, K1, 1);
+  }
+
+  // ---------- the ten variations ----------
+  const V = {};
+
+  // 1. SPLIT: the map with enemy routes on the left, KEYSTROKE's night mountain on the right, one series per side.
+  //    ?face=neutral|happy (the hero), ?bg=red|map (the avatar's cashout half)
+  V[1] = {
+    title: "Split",
+    banner(c) {
+      const seamTop = 1420, seamBot = 1140, seamX = (y) => seamTop + (seamBot - seamTop) * y / H;
+      c.save(); c.beginPath(); c.moveTo(0, 0); c.lineTo(seamTop, 0); c.lineTo(seamBot, H); c.lineTo(0, H); c.clip();
+      cover(c, IMG["map_Las_Vegas.png"], 0, 0, W, H, { zoom: 1.25, fx: .62, fy: .45, filter: "saturate(1.1) brightness(.62)" });
+      routeArrow(c, [[150, 1060], [470, 1060], [790, 880]]);
+      routeArrow(c, [[1160, 1340], [1160, 1020], [960, 900]]);
+      cashoutIcon(c, 880, 850, 58);
+      c.restore();
+      c.save(); c.beginPath(); c.moveTo(seamTop, 0); c.lineTo(W, 0); c.lineTo(W, H); c.lineTo(seamBot, H); c.clip();
+      const g = c.createLinearGradient(0, 0, 0, H); g.addColorStop(0, "#060b1f"); g.addColorStop(.55, "#1a1c44"); g.addColorStop(1, "#3a2a55"); fill(c, g);
+      stars(c, 320, 7, 1100, 0, W - 1100, 1000);
+      const mx = 2230, my = 380, mg = c.createRadialGradient(mx, my, 60, mx, my, 330); mg.addColorStop(0, "rgba(255,200,140,.35)"); mg.addColorStop(1, "rgba(255,200,140,0)"); fill(c, mg);
+      c.fillStyle = "#f7d9a8"; c.beginPath(); c.arc(mx, my, 100, 0, 7); c.fill();
+      const ridge = (x) => 1010 - 190 * Math.exp(-(((x - 1950) / 420) ** 2)) - 14 * Math.sin(x / 110);
+      const sg = c.createLinearGradient(0, 780, 0, H); sg.addColorStop(0, "#eef4ff"); sg.addColorStop(1, "#9db4d6");
+      c.fillStyle = sg; c.beginPath(); c.moveTo(1000, H); for (let x = 1000; x <= W; x += 6) c.lineTo(x, ridge(x)); c.lineTo(W, H); c.fill();
+      const pts = curve((x) => ridge(x) - 12, 1180, W + 40, 4), f = `bold 40px ${MONO}`, typed = "type to move · type to";
+      const ends = textAlong(c, typed, pts, 0, f, () => "#fff", "rgba(10,20,60,.8)");
+      textAlong(c, " survive · one key, then another", pts, measure(c, typed, f) + 78, f, () => "rgba(120,140,175,.75)");
+      const [hx, hy, ha] = ends[ends.length - 1];
+      hero(c, hx + 44 * Math.cos(ha), hy + 44 * Math.sin(ha) + 10, 110, { angle: ha, look: [.5, -.2] });
+      c.restore();
+      c.save(); c.strokeStyle = "#fff"; c.lineWidth = 10; c.beginPath(); c.moveTo(seamTop, 0); c.lineTo(seamBot, H); c.stroke(); c.restore();
+      // one series per side, inside the safe area
+      const block = (cx, y, small, big, col) => {
+        const fs = `italic 800 54px ${COND}`, fb = `italic 900 86px ${COND}`, w = Math.max(measure(c, small, fs, 3), measure(c, big, fb)) + 80;
+        c.save(); c.fillStyle = "rgba(8,10,20,.78)"; c.shadowColor = "rgba(0,0,0,.6)"; c.shadowBlur = 30; rr(c, cx - w / 2, y - 64, w, 178, 16); c.fill(); c.restore();
+        fill(c, col, cx - w / 2, y - 64, w, 8);
+        txt(c, small, cx, y, { font: fs, color: col, spacing: 3 });
+        txt(c, big, cx, y + 90, { font: fb, color: "#fff" });
+      };
+      block(895, 655, "THE FINALS", "POSITIONING TIPS", YELLOW);
+      block(1650, 655, "MY OWN GAMES", "GAME MADE BY ME", ORANGE);
+    },
+    avatar(c, S) {
+      circleClip(c, S);
+      c.save(); c.beginPath(); c.moveTo(0, 0); c.lineTo(S * .62, 0); c.lineTo(S * .38, S); c.lineTo(0, S); c.clip();
+      if (OPTS.bg === "map") { cover(c, IMG["map_Las_Vegas.png"], 0, 0, S, S, { zoom: 3, fx: .3, fy: .55, filter: "brightness(.5) saturate(.9)" }); }
+      else { const rg = c.createRadialGradient(S * .3, S * .5, 30, S * .3, S * .5, S * .7); rg.addColorStop(0, "#d4202b"); rg.addColorStop(1, "#5a050b"); fill(c, rg); }
+      c.restore();
+      c.save(); c.beginPath(); c.moveTo(S * .62, 0); c.lineTo(S, 0); c.lineTo(S, S); c.lineTo(S * .38, S); c.clip();
+      const g = c.createLinearGradient(0, 0, 0, S); g.addColorStop(0, "#0b1430"); g.addColorStop(1, "#2b2552"); fill(c, g); stars(c, 40, 3, S * .4, 0, S * .6, S * .6); c.restore();
+      c.save(); c.strokeStyle = "#fff"; c.lineWidth = 12; c.beginPath(); c.moveTo(S * .62, 0); c.lineTo(S * .38, S); c.stroke(); c.restore();
+      contain(c, IMG["cashout_hd.png"], S * .3, S * .82, S * .58, { shadow: "rgba(0,0,0,.55)", blur: 40, dy: 10 });
+      hero(c, S * .7, S * .76, S * .4, { look: [-.6, 0] });
+    },
+  };
+  // The Shorts' route arrow (tools/shorts/mapframes.js), scaled up: a solid enemy-pink line with a dark
+  // outline through the corners, and a filled, outlined head.
+  function routeArrow(c, pts, { color = "#ff6b81", width = 22, head = 62 } = {}) {
+    const [ex, ey] = pts[pts.length - 1], [px, py] = pts[pts.length - 2], a = Math.atan2(ey - py, ex - px);
+    const neck = [ex - Math.cos(a) * head * .8, ey - Math.sin(a) * head * .8];
+    c.save(); c.lineCap = "round"; c.lineJoin = "round";
+    for (const [lw, col] of [[width + 12, "rgba(17,19,23,0.9)"], [width, color]]) {
+      c.beginPath(); c.moveTo(...pts[0]); for (const q of pts.slice(1, -1)) c.lineTo(...q); c.lineTo(...neck);
+      c.lineWidth = lw; c.strokeStyle = col; c.stroke();
+    }
+    c.beginPath(); c.moveTo(ex, ey);
+    for (const s of [1, -1]) { const t = a + Math.PI - s * .5; c.lineTo(ex + Math.cos(t) * head * 1.15, ey + Math.sin(t) * head * 1.15); }
+    c.closePath(); c.fillStyle = color; c.lineWidth = 7; c.strokeStyle = "rgba(17,19,23,0.9)"; c.stroke(); c.fill();
+    c.restore();
+  }
+  // The Shorts' cashout marker: the station icon in a yellow-ringed dark disc
+  function cashoutIcon(c, x, y, r) {
+    c.save(); c.shadowColor = "rgba(245,197,24,.7)"; c.shadowBlur = 30;
+    c.fillStyle = "rgba(17,19,23,.9)"; c.beginPath(); c.arc(x, y, r, 0, 7); c.fill(); c.shadowBlur = 0;
+    c.strokeStyle = "#f5c518"; c.lineWidth = r * .14; c.stroke();
+    const im = IMG["cashout_station.png"], s = r * 1.5; c.drawImage(im, x - s / 2, y - s / 2, s, s);
+    c.restore();
+  }
+
+  // 2. TYPED RIDGE: KEYSTROKE's night mountain, the series names typed along the ridge
+  V[2] = {
+    title: "Typed ridge",
+    banner(c) {
+      const g = c.createLinearGradient(0, 0, 0, H); g.addColorStop(0, "#060b1f"); g.addColorStop(.55, "#1a1c44"); g.addColorStop(1, "#3a2a55"); fill(c, g);
+      stars(c, 520, 7, 0, 0, W, H * .8);
+      const mx = 2050, my = 590; const mg = c.createRadialGradient(mx, my, 60, mx, my, 360); mg.addColorStop(0, "rgba(255,200,140,.35)"); mg.addColorStop(1, "rgba(255,200,140,0)"); fill(c, mg);
+      c.fillStyle = "#f7d9a8"; c.beginPath(); c.arc(mx, my, 105, 0, 7); c.fill();
+      // far hills
+      c.fillStyle = "#2b2a57"; c.beginPath(); c.moveTo(0, H); for (let x = 0; x <= W; x += 20) c.lineTo(x, 960 + Math.sin(x / 260) * 40 + Math.sin(x / 90) * 10); c.lineTo(W, H); c.fill();
+      const ridge = (x) => 905 - 120 * Math.exp(-(((x - 1330) / 520) ** 2)) - 26 * Math.sin(x / 140) + 60 * Math.exp(-(((x - 2350) / 300) ** 2)) * 0;
+      const sg = c.createLinearGradient(0, 700, 0, H); sg.addColorStop(0, "#eef4ff"); sg.addColorStop(1, "#9db4d6");
+      c.fillStyle = sg; c.beginPath(); c.moveTo(0, H); for (let x = 0; x <= W; x += 6) c.lineTo(x, ridge(x)); c.lineTo(W, H); c.fill();
+      const pts = curve((x) => ridge(x) - 14, -40, W + 40, 4);
+      const line = "the finals positioning tips · games i'm making · type to move · ";
+      const s = (line + line + line).slice(0, 150), heroAt = 70;
+      const f = `bold 46px ${MONO}`, typed = s.slice(0, heroAt), tw = measure(c, typed, f);
+      const ends = textAlong(c, typed, pts, 30, f, () => "#ffffff", "rgba(10,20,60,.8)");
+      textAlong(c, s.slice(heroAt), pts, 30 + tw + 70, f, () => "rgba(120,140,175,.75)");
+      const [hx, hy, ha] = ends[heroAt - 1];
+      hero(c, hx + 48 * Math.cos(ha), hy + 48 * Math.sin(ha) + 8, 78, { angle: ha, look: [.8, -.3] });
+      txt(c, NAME, CX, 690, { font: `bold 150px ${MONO}`, color: "#fff", shadow: "rgba(0,0,0,.6)", blur: 20 });
+    },
+    avatar(c, S) {
+      const g = c.createLinearGradient(0, 0, 0, S); g.addColorStop(0, "#060b1f"); g.addColorStop(1, "#30285a"); fill(c, g);
+      stars(c, 70, 11, 0, 0, S, S * .7);
+      c.fillStyle = "#f7d9a8"; c.beginPath(); c.arc(S * .73, S * .28, S * .11, 0, 7); c.fill();
+      const ridge = (x) => S * .82 - S * .16 * Math.exp(-(((x - S * .5) / (S * .35)) ** 2));
+      c.fillStyle = "#e9f1ff"; c.beginPath(); c.moveTo(0, S); for (let x = 0; x <= S; x += 4) c.lineTo(x, ridge(x)); c.lineTo(S, S); c.fill();
+      hero(c, S * .5, ridge(S * .5) + 4, S * .46, { look: [.3, -.2] });
+    },
+  };
+
+  // 3. MAP CALLOUT: full-bleed Las Vegas map with routes, the name as a map callout
+  V[3] = {
+    title: "Map callout",
+    banner(c) {
+      cover(c, IMG["map_Las_Vegas.png"], 0, 0, W, H, { zoom: 1.35, fx: .45, fy: .4, filter: "brightness(.55) saturate(1.05)" });
+      c.save(); c.strokeStyle = "rgba(255,255,255,.07)"; c.lineWidth = 2;
+      for (let x = 0; x < W; x += 80) { c.beginPath(); c.moveTo(x, 0); c.lineTo(x, H); c.stroke(); }
+      for (let y = 0; y < H; y += 80) { c.beginPath(); c.moveTo(0, y); c.lineTo(W, y); c.stroke(); }
+      c.restore();
+      vignette(c, .75);
+      arrow(c, [[120, 420], [330, 560], [480, 690]], { color: "#ff3b3b", width: 18, dash: [40, 26], head: 54 });
+      arrow(c, [[2440, 1180], [2250, 980], [2140, 860]], { color: "#ff3b3b", width: 18, dash: [40, 26], head: 54 });
+      arrow(c, [[640, 1240], [700, 1060], [760, 950]], { color: "#3be0ff", width: 14, head: 44 });
+      // callout box
+      const bx = 620, by = 560, bw = 1320, bh = 320;
+      c.save(); c.shadowColor = "rgba(0,0,0,.7)"; c.shadowBlur = 40; c.fillStyle = "rgba(12,14,22,.86)"; rr(c, bx, by, bw, bh, 18); c.fill(); c.restore();
+      fill(c, YELLOW, bx, by, 16, bh);
+      txt(c, "ZONE 01", bx + 60, by + 70, { font: `bold 34px ${MONO}`, color: YELLOW, align: "left", spacing: 6 });
+      txt(c, NAME, bx + 60, by + 190, { font: `bold 128px ${MONO}`, color: "#fff", align: "left" });
+      txt(c, "THE FINALS POSITIONING TIPS + GAMES I'M MAKING", bx + 62, by + 268, { font: `italic 800 46px ${COND}`, color: "rgba(255,255,255,.85)", align: "left", spacing: 1 });
+      contain(c, IMG["cashout_station.png"], bx + bw - 120, by + 120, 130, { shadow: "#000", blur: 20 });
+      // the hero on a rooftop, with his own tag
+      hero(c, 2150, 800, 120, { look: [-.8, 0] });
+      c.save(); c.fillStyle = ORANGE; rr(c, 2040, 820, 230, 62, 10); c.fill(); c.restore();
+      txt(c, "KEYSTROKE", 2155, 862, { font: `bold 30px ${MONO}`, color: INK });
+      txt(c, "map: apesquad.org/maps", SAFE.x + SAFE.w - 10, SAFE.y + SAFE.h - 4, { font: `24px ${MONO}`, color: "rgba(255,255,255,.55)", align: "right" });
+    },
+    avatar(c, S) {
+      circleClip(c, S);
+      cover(c, IMG["map_Las_Vegas.png"], 0, 0, S, S, { zoom: 3.2, fx: .42, fy: .45, filter: "brightness(.5)" });
+      c.save(); c.strokeStyle = YELLOW; c.lineWidth = 16; c.setLineDash([46, 22]); c.beginPath(); c.arc(S / 2, S / 2, S * .36, 0, 7); c.stroke(); c.restore();
+      hero(c, S / 2, S * .76, S * .5, { look: [.3, 0] });
+    },
+  };
+
+  // 4. GAME SHOW: THE FINALS' arena-broadcast look, the cashout and the hero as the two contestants
+  V[4] = {
+    title: "Game show",
+    banner(c) {
+      const g = c.createRadialGradient(CX, CY, 100, CX, CY, 1500); g.addColorStop(0, "#b3121c"); g.addColorStop(.6, "#4a0408"); g.addColorStop(1, "#120102"); fill(c, g);
+      c.save(); c.globalAlpha = .12; c.fillStyle = "#000"; for (let x = -H; x < W; x += 120) { c.beginPath(); c.moveTo(x, 0); c.lineTo(x + 60, 0); c.lineTo(x + 60 + H * .5, H); c.lineTo(x + H * .5, H); c.fill(); } c.restore();
+      c.save(); c.globalCompositeOperation = "screen";
+      for (const [x, a] of [[500, .25], [1280, .18], [2060, .25]]) { const lg = c.createLinearGradient(x, 0, x, H); lg.addColorStop(0, `rgba(255,240,200,${a})`); lg.addColorStop(1, "rgba(255,240,200,0)"); c.fillStyle = lg; c.beginPath(); c.moveTo(x - 40, 0); c.lineTo(x + 40, 0); c.lineTo(x + 340, H); c.lineTo(x - 340, H); c.fill(); }
+      c.restore();
+      // floor stripes (TV only)
+      fill(c, "rgba(0,0,0,.35)", 0, 1040, W, 400);
+      for (let i = 0; i < 3; i++) fill(c, i % 2 ? YELLOW : "#fff", 0, 1060 + i * 26, W, 8);
+      contain(c, IMG["cashout_hd.png"], 640, 940, 420, { shadow: "rgba(255,200,0,.55)", blur: 70 });
+      hero(c, 1960, 900, 320, { look: [-.5, 0], glow: 1.4 });
+      c.save(); c.translate(1280, 740); c.transform(1, 0, -.18, 1, 0, 0);
+      txt(c, "IS_THIS_AI_OK", 0, 0, { font: `italic 900 164px ${COND}`, color: YELLOW, stroke: "#000", lw: 22, shadow: "rgba(0,0,0,.6)", blur: 0, dx: 10, dy: 12 });
+      c.restore();
+      const plate = (s, x, y, bg, fg) => { const f = `italic 800 48px ${COND}`, w = measure(c, s, f) + 60; c.save(); c.translate(x, y); c.transform(1, 0, -.18, 1, 0, 0); c.fillStyle = bg; c.fillRect(-w / 2, -50, w, 68); c.restore(); txt(c, s, x, y, { font: f, color: fg }); };
+      plate("POSITIONING TIPS", 1090, 862, "#000", YELLOW);
+      plate("GAME MADE BY ME", 1480, 862, "#000", ORANGE);
+    },
+    avatar(c, S) {
+      const g = c.createRadialGradient(S / 2, S / 2, 40, S / 2, S / 2, S * .7); g.addColorStop(0, "#c1141f"); g.addColorStop(1, "#3a0306"); fill(c, g);
+      c.save(); c.globalAlpha = .14; c.fillStyle = "#000"; for (let x = -S; x < S * 2; x += 70) { c.beginPath(); c.moveTo(x, 0); c.lineTo(x + 35, 0); c.lineTo(x + 35 + S * .5, S); c.lineTo(x + S * .5, S); c.fill(); } c.restore();
+      contain(c, IMG["cashout_hd.png"], S * .38, S * .86, S * .66, { shadow: "rgba(255,200,0,.5)", blur: 50 });
+      hero(c, S * .64, S * .84, S * .4, { look: [-.5, 0], glow: 1.3 });
+    },
+  };
+
+  // 5. 1-BIT DESKTOP: the old channel art's classic-Mac look, now with the two series' windows
+  V[5] = {
+    title: "1-bit desktop",
+    scale: 4,
+    banner(c) {
+      // drawn at 640×360, scaled 4× (safe area ≈ x 127–513, y 127–233)
+      const w = 640, h = 360;
+      prect(c, 0, 0, w, h, W1); pdither(c, 0, 0, w, h, 8);
+      prect(c, 0, 0, w, 11, W1); prect(c, 0, 11, w, 1); ptext(c, "FILE EDIT VIEW SPECIAL", 8, 2); ptext(c, "IS_THIS_AI_OK", w - 8 - ptw("IS_THIS_AI_OK"), 2);
+      const win = (x, y, tw, th, title, im, o) => { pwindow(c, x, y, tw + 4, th + 15, title); c.drawImage(atkinson(im, tw, th, o), x + 2, y + 13); };
+      win(20, 24, 120, 66, "LAS VEGAS", IMG["map_Las_Vegas.png"], { zoom: 1.4 });
+      win(170, 20, 120, 66, "KEYSTROKE", IMG["ks_mountain.jpg"]);
+      win(330, 26, 120, 66, "NOZOMI", IMG["map_Nozomi-Citadel.png"], { zoom: 1.5 });
+      win(486, 22, 120, 66, "AIR!", IMG["gb_air.jpg"], { fy: .4 });
+      win(-40, 136, 120, 66, "BERNAL", IMG["map_Bernal.png"], { zoom: 1.4 });
+      win(540, 142, 120, 66, "SUMMIT", IMG["ks_summit.jpg"]);
+      win(30, 262, 120, 66, "CASHOUT", IMG["load_lv.jpg"]);
+      win(186, 270, 120, 66, "BOOST ZONE", IMG["gb_grind.jpg"], { fy: .45 });
+      win(344, 260, 120, 66, "SPAWN", IMG["load_noz.png"]);
+      win(500, 268, 120, 66, "TYPO", IMG["ks_moon.jpg"]);
+      // centre dialog
+      const X = 132, Y = 126, DW = 376, DH = 104;
+      pwindow(c, X, Y, DW, DH, "IS_THIS_AI_OK");
+      pcashout(c, X + 14, Y + 34, 3);
+      phero(c, X + DW - 50, Y + 36, 3);
+      ptext(c, "IS_THIS_AI_OK", X + 62, Y + 28, K1, 3);
+      ptext(c, "THE FINALS POSITIONING TIPS", X + 63, Y + 64);
+      ptext(c, "+ GAMES I'M MAKING", X + 63, Y + 76);
+      prect(c, X + 62, Y + 90, 72, 1); pdither(c, X + 62, Y + 91, 72, 4, 4);
+    },
+    avatar(c) {
+      // 80×80 at 10×
+      prect(c, 0, 0, 80, 80); pdither(c, 0, 0, 80, 80, 3, W1);
+      phero(c, 20, 12, 4);
+    },
+  };
+
+  // 6. KEYCAPS: the name spelled on keycaps, the hero standing on the last key
+  V[6] = {
+    title: "Keycaps",
+    banner(c) {
+      const g = c.createLinearGradient(0, 0, 0, H); g.addColorStop(0, "#22252c"); g.addColorStop(1, "#0e0f12"); fill(c, g);
+      const lg = c.createRadialGradient(CX, 700, 50, CX, 700, 1300); lg.addColorStop(0, "rgba(255,180,110,.18)"); lg.addColorStop(1, "rgba(0,0,0,0)"); fill(c, lg);
+      // out-of-focus keycaps for TV
+      const r = rng(5);
+      c.save(); c.filter = "blur(10px)"; c.globalAlpha = .55;
+      for (let i = 0; i < 46; i++) { const x = r() * W, y = r() < .5 ? r() * 400 : 1040 + r() * 400, s = 110 + r() * 70; keycap(c, x - s / 2, y - s / 2, s, s, { top: r() < .15 ? ORANGE : r() < .2 ? YELLOW : "#3a3e48", skirt: "#262930", legend: "", shadow: false }); }
+      c.restore();
+      const keys = [..."IS_THIS_AI_OK"], ks = 104, gap = 10, total = keys.length * ks + (keys.length - 1) * gap;
+      let x = CX - total / 2; const y = 600;
+      keys.forEach((k, i) => {
+        const under = k === "_";
+        keycap(c, x, y, ks, ks, under ? { top: "#3a3e48", skirt: "#262930", legend: "_", ink: "#fff" } : { legend: k });
+        if (i === keys.length - 1) hero(c, x + ks / 2, y + 6, 92, { look: [-.7, .2] });
+        x += ks + gap;
+      });
+      const w2 = (total - gap) / 2, y2 = y + ks + 22, h2 = 92;
+      keycap(c, CX - total / 2, y2, w2, h2, { top: YELLOW, skirt: "#b89800", legend: "THE FINALS POSITIONING TIPS", ink: "#1b1600", font: `bold 34px ${MONO}` });
+      keycap(c, CX + gap / 2, y2, w2, h2, { top: ORANGE, skirt: "#b9520c", legend: "GAMES I'M MAKING", ink: INK, font: `bold 34px ${MONO}` });
+    },
+    avatar(c, S) {
+      const g = c.createLinearGradient(0, 0, 0, S); g.addColorStop(0, "#2a2d35"); g.addColorStop(1, "#111216"); fill(c, g);
+      const k = keycap(c, S * .14, S * .2, S * .72, S * .66, { legend: "" });
+      hero(c, S / 2, k.ty + k.th * .9, k.th * .78, { look: [.2, 0], glow: .6 });
+    },
+  };
+
+  // 7. BLUEPRINT: a design sheet, a map plan on the left and a level sketch on the right
+  V[7] = {
+    title: "Blueprint",
+    banner(c) {
+      fill(c, "#174a86");
+      c.save(); c.globalAlpha = .35; c.globalCompositeOperation = "luminosity";
+      cover(c, IMG["map_Las_Vegas.png"], 0, 0, 1150, H, { zoom: 1.5, fx: .5, fy: .45, filter: "grayscale(1) contrast(1.6) brightness(1.1)" });
+      c.restore();
+      const lg = c.createLinearGradient(700, 0, 1250, 0); lg.addColorStop(0, "rgba(23,74,134,0)"); lg.addColorStop(1, "rgba(23,74,134,1)"); fill(c, lg, 700, 0, 560, H);
+      c.save(); c.strokeStyle = "rgba(255,255,255,.08)"; c.lineWidth = 1.5;
+      for (let x = 0; x < W; x += 40) { c.beginPath(); c.moveTo(x, 0); c.lineTo(x, H); c.stroke(); }
+      for (let y = 0; y < H; y += 40) { c.beginPath(); c.moveTo(0, y); c.lineTo(W, y); c.stroke(); }
+      c.strokeStyle = "rgba(255,255,255,.18)"; c.lineWidth = 2;
+      for (let x = 0; x < W; x += 200) { c.beginPath(); c.moveTo(x, 0); c.lineTo(x, H); c.stroke(); }
+      for (let y = 0; y < H; y += 200) { c.beginPath(); c.moveTo(0, y); c.lineTo(W, y); c.stroke(); }
+      c.restore();
+      const hand = `40px "Marker Felt", "Chalkboard SE", sans-serif`;
+      arrow(c, [[160, 560], [330, 640], [470, 740]], { color: "#fff", width: 7, head: 30 });
+      arrow(c, [[260, 1020], [390, 900], [500, 800]], { color: "#fff", width: 7, head: 30 });
+      c.save(); c.strokeStyle = YELLOW; c.lineWidth = 7; c.beginPath(); c.arc(560, 740, 46, 0, 7); c.stroke(); c.restore();
+      txt(c, "hold high ground", 470, 660, { font: hand, color: YELLOW });
+      txt(c, "they push from here", 210, 520, { font: hand, color: "#fff" });
+      // level sketch: slope, gap, jump arc, the hero in outline
+      c.save(); c.strokeStyle = "#fff"; c.lineWidth = 6; c.lineJoin = "round"; c.beginPath();
+      c.moveTo(1900, 940); c.lineTo(2080, 900); c.lineTo(2140, 900); c.moveTo(2250, 900); c.lineTo(2420, 820); c.lineTo(2560, 790); c.stroke();
+      c.setLineDash([16, 14]); c.beginPath(); c.moveTo(2130, 860); c.quadraticCurveTo(2200, 720, 2290, 850); c.stroke(); c.restore();
+      hero(c, 2100, 898, 96, { line: "#fff", lw: 6, glow: 0, mood: "determined" });
+      txt(c, "typo = fall", 2200, 980, { font: hand, color: ORANGE });
+      txt(c, "jump!", 2210, 700, { font: hand, color: "#fff" });
+      // title block
+      const bx = 660, by = 560, bw = 1240, bh = 330;
+      c.save(); c.fillStyle = "rgba(23,74,134,.92)"; c.fillRect(bx, by, bw, bh); c.strokeStyle = "#fff"; c.lineWidth = 5; c.strokeRect(bx, by, bw, bh);
+      c.lineWidth = 2.5; c.beginPath(); c.moveTo(bx, by + 200); c.lineTo(bx + bw, by + 200); c.moveTo(bx + bw / 2, by + 200); c.lineTo(bx + bw / 2, by + bh); c.stroke(); c.restore();
+      txt(c, "PROJECT", bx + 26, by + 46, { font: `bold 24px ${MONO}`, color: "rgba(255,255,255,.7)", align: "left", spacing: 4 });
+      txt(c, NAME, bx + bw / 2, by + 158, { font: `bold 112px ${MONO}`, color: "#fff" });
+      txt(c, "SHEET A", bx + 26, by + 240, { font: `bold 22px ${MONO}`, color: "rgba(255,255,255,.7)", align: "left", spacing: 4 });
+      txt(c, "THE FINALS POSITIONING TIPS", bx + 26, by + 296, { font: `bold 32px ${MONO}`, color: YELLOW, align: "left" });
+      txt(c, "SHEET B", bx + bw / 2 + 26, by + 240, { font: `bold 22px ${MONO}`, color: "rgba(255,255,255,.7)", align: "left", spacing: 4 });
+      txt(c, "GAMES I'M MAKING", bx + bw / 2 + 26, by + 296, { font: `bold 32px ${MONO}`, color: ORANGE, align: "left" });
+    },
+    avatar(c, S) {
+      fill(c, "#174a86");
+      c.save(); c.strokeStyle = "rgba(255,255,255,.12)"; c.lineWidth = 2;
+      for (let x = 0; x < S; x += 50) { c.beginPath(); c.moveTo(x, 0); c.lineTo(x, S); c.stroke(); c.beginPath(); c.moveTo(0, x); c.lineTo(S, x); c.stroke(); }
+      c.restore();
+      c.save(); c.strokeStyle = "#fff"; c.lineWidth = 8; c.beginPath(); c.moveTo(S * .1, S * .8); c.lineTo(S * .9, S * .8); c.stroke(); c.restore();
+      hero(c, S / 2, S * .8, S * .52, { line: "#fff", lw: 14, glow: 0 });
+      c.save(); c.strokeStyle = ORANGE; c.lineWidth = 8; c.setLineDash([22, 16]); c.beginPath(); c.arc(S / 2, S / 2, S * .44, 0, 7); c.stroke(); c.restore();
+    },
+  };
+
+  // 8. NEON: dark arcade, neon-tube name, a yellow cashout and the orange hero in outline
+  V[8] = {
+    title: "Neon",
+    banner(c) {
+      fill(c, "#07060d");
+      const hz = 980;
+      const sky = c.createLinearGradient(0, 0, 0, hz); sky.addColorStop(0, "#07060d"); sky.addColorStop(1, "#2a0a3a"); fill(c, sky, 0, 0, W, hz);
+      stars(c, 220, 21, 0, 0, W, hz - 100, "#c9b8ff");
+      c.save(); c.strokeStyle = "#ff2bd6"; c.shadowColor = "#ff2bd6"; c.shadowBlur = 16; c.lineWidth = 3; c.globalAlpha = .7;
+      for (let i = -24; i <= 24; i++) { c.beginPath(); c.moveTo(CX + i * 40, hz); c.lineTo(CX + i * 260, H); c.stroke(); }
+      for (let k = 0; k < 12; k++) { const y = hz + (H - hz) * (k / 12) ** 1.8; c.beginPath(); c.moveTo(0, y); c.lineTo(W, y); c.stroke(); }
+      c.restore();
+      fill(c, "#07060d", 0, hz - 4, W, 0);
+      const neon = (s, x, y, font, col) => { for (const b of [60, 30, 12]) txt(c, s, x, y, { font, color: col, shadow: col, blur: b }); txt(c, s, x, y, { font, color: "#fff" }); };
+      neon(NAME, CX, 740, `bold 140px ${MONO}`, "#2be7ff");
+      const tf = `italic 800 52px ${COND}`, la = "THE FINALS POSITIONING TIPS", lb = "GAMES I'M MAKING", gap = 90;
+      const wa = measure(c, la, tf), wb = measure(c, lb, tf), x0 = CX - (wa + gap + wb) / 2;
+      neon(la, x0 + wa / 2, 880, tf, YELLOW); neon(lb, x0 + wa + gap + wb / 2, 880, tf, ORANGE);
+      // neon cashout box outline
+      c.save(); c.strokeStyle = YELLOW; c.lineWidth = 8; c.shadowColor = YELLOW; c.shadowBlur = 40; c.lineJoin = "round";
+      const bx = 520, by = 570, bw = 120, bh = 230;
+      for (let k = 0; k < 2; k++) { c.strokeRect(bx, by, bw, bh); c.beginPath(); c.moveTo(bx, by + 50); c.lineTo(bx + bw, by + 50); c.stroke(); c.strokeRect(bx + 22, by + 76, bw - 44, 70); }
+      c.restore();
+      hero(c, 1980, 800, 230, { line: ORANGE, lw: 9, glow: 1.2, look: [-.6, 0] });
+    },
+    avatar(c, S) {
+      fill(c, "#07060d");
+      const sky = c.createLinearGradient(0, 0, 0, S); sky.addColorStop(0, "#07060d"); sky.addColorStop(1, "#2a0a3a"); fill(c, sky);
+      c.save(); c.strokeStyle = "#ff2bd6"; c.shadowColor = "#ff2bd6"; c.shadowBlur = 12; c.lineWidth = 3; c.globalAlpha = .6; const hz = S * .7;
+      for (let i = -8; i <= 8; i++) { c.beginPath(); c.moveTo(S / 2 + i * 30, hz); c.lineTo(S / 2 + i * 140, S); c.stroke(); }
+      for (let k = 0; k < 6; k++) { const y = hz + (S - hz) * (k / 6) ** 1.8; c.beginPath(); c.moveTo(0, y); c.lineTo(S, y); c.stroke(); }
+      c.restore();
+      hero(c, S / 2, S * .72, S * .5, { line: ORANGE, lw: 16, glow: 1.4 });
+    },
+  };
+
+  // 9. MINIMAL: paper, the name in black, yellow underscores, the hero as the cursor
+  V[9] = {
+    title: "Minimal type",
+    banner(c) {
+      fill(c, "#efe6cf");
+      const r = rng(9); c.save(); c.globalAlpha = .05; for (let i = 0; i < 9000; i++) { c.fillStyle = r() < .5 ? "#000" : "#fff"; c.fillRect(r() * W, r() * H, 2, 2); } c.restore();
+      const size = 172, font = `bold ${size}px ${MONO}`, base = 735, cw = measure(c, "M", font);
+      const total = cw * NAME.length + size * .12 + size * .59;
+      let x = CX - total / 2;
+      for (const ch of NAME) {
+        if (ch === "_") { fill(c, YELLOW, x + 6, base + 6, cw - 12, 26); fill(c, "rgba(0,0,0,.85)", x + 6, base + 32, cw - 12, 4); }
+        else txt(c, ch, x, base, { font, color: "#1b1a17", align: "left" });
+        x += cw;
+      }
+      hero(c, x + size * .12 + size * .59 / 2, base + size * .2, size, { glow: .5, look: [-.3, 0] });
+      fill(c, "#1b1a17", CX - 520, 800, 1040, 3);
+      txt(c, "THE FINALS positioning tips   /   games I'm making", CX, 868, { font: `44px ${MONO}`, color: "#55524a" });
+    },
+    avatar(c, S) {
+      fill(c, "#efe6cf");
+      hero(c, S / 2, S * .7, S * .5, { glow: .5 });
+      fill(c, YELLOW, S * .26, S * .74, S * .48, S * .07);
+    },
+  };
+
+  // 10. GREYBOX DESERT: the boost-zones Short's paper world, the name as the key row
+  V[10] = {
+    title: "Greybox desert",
+    banner(c) {
+      const g = c.createLinearGradient(0, 0, 0, H); g.addColorStop(0, "#f4ecd8"); g.addColorStop(1, "#e8dcc0"); fill(c, g);
+      const hills = (base, amp, col, seed) => { const r = rng(seed), ph = r() * 9; c.fillStyle = col; c.beginPath(); c.moveTo(0, H); for (let x = 0; x <= W; x += 10) c.lineTo(x, base + Math.sin(x / 300 + ph) * amp + Math.sin(x / 120 + ph * 2) * amp * .3); c.lineTo(W, H); c.fill(); };
+      hills(560, 50, "#b9afd3", 1); hills(660, 40, "#9c8fc4", 2);
+      // little houses on the hills
+      const house = (x, y, s) => { c.fillStyle = "#f2f0f5"; c.fillRect(x - s / 2, y - s * .7, s, s * .7); c.fillStyle = "#5d5a7a"; c.beginPath(); c.moveTo(x - s * .65, y - s * .65); c.lineTo(x, y - s * 1.1); c.lineTo(x + s * .65, y - s * .65); c.fill(); };
+      house(340, 640, 60); house(980, 700, 50); house(2200, 690, 56); house(2420, 610, 46);
+      contain(c, IMG["cashout_hd.png"], 1960, 780, 230, { shadow: "rgba(60,40,0,.25)", blur: 20, dy: 8 });
+      // sand
+      c.fillStyle = "#d8b46b"; c.fillRect(0, 760, W, H - 760);
+      const r = rng(4); c.save(); c.globalAlpha = .18; for (let i = 0; i < 6000; i++) { c.fillStyle = r() < .5 ? "#8a6a2a" : "#fff3d0"; c.fillRect(r() * W, 760 + r() * (H - 760), 3, 3); } c.restore();
+      // boost-zone chevrons
+      const cols = ["#e8473c", "#f39b2b", "#f2d33a", "#5cc46a", "#3fa7e0", "#7a5cd6"];
+      for (let i = 0; i < 40; i++) { const x = i * 64 + 10; c.fillStyle = cols[i % 6]; c.beginPath(); c.moveTo(x, 760); c.lineTo(x + 30, 760); c.lineTo(x + 52, 786); c.lineTo(x + 30, 812); c.lineTo(x, 812); c.lineTo(x + 22, 786); c.fill(); }
+      fill(c, "#2c3560", 0, 754, W, 6);
+      // key row: the name
+      const keys = [..."is_this_ai_ok"], ks = 104, gap = 10, total = keys.length * ks + (keys.length - 1) * gap;
+      let x = CX - total / 2;
+      keys.forEach((k) => { keycap(c, x, 838, ks, ks * .82, { top: "#3a4478", skirt: "#232a52", legend: k, ink: "#f4efe6" }); x += ks + gap; });
+      // hero on a skateboard, grinding the edge
+      const hx = 1500, hy = 740;
+      c.save(); c.strokeStyle = "rgba(90,70,40,.5)"; c.lineWidth = 6; c.lineCap = "round"; for (let i = 0; i < 4; i++) { c.beginPath(); c.moveTo(hx - 110 - i * 20, hy - 30 - i * 26); c.lineTo(hx - 220 - i * 30, hy - 30 - i * 26); c.stroke(); } c.restore();
+      c.fillStyle = "#2c2c2c"; rr(c, hx - 70, hy - 4, 140, 14, 7); c.fill();
+      c.fillStyle = "#fff"; for (const d of [-44, 44]) { c.beginPath(); c.arc(hx + d, hy + 16, 9, 0, 7); c.fill(); }
+      hero(c, hx, hy - 6, 120, { helmet: true, glow: .2, angle: -.08, look: [.8, 0] });
+      txt(c, "GRIND!", hx + 20, hy - 170, { font: `bold 46px Georgia, serif`, color: "#e3b03a", stroke: "#7a4c12", lw: 6 });
+      // pink score card = the tag line
+      const px = 640, py = 548, pw = 560, ph = 170;
+      c.save(); c.shadowColor = "rgba(0,0,0,.2)"; c.shadowBlur = 16; c.shadowOffsetY = 6; c.fillStyle = "#f2aab3"; c.fillRect(px, py, pw, ph); c.restore();
+      c.save(); c.strokeStyle = "#b65d6b"; c.lineWidth = 3; c.strokeRect(px + 10, py + 10, pw - 20, ph - 20); c.restore();
+      txt(c, "NOW SHOWING", px + pw / 2, py + 50, { font: `bold 22px Georgia, serif`, color: "#7a2c3a", spacing: 4 });
+      txt(c, "THE FINALS positioning tips", px + pw / 2, py + 98, { font: `bold 34px Georgia, serif`, color: "#3a1018" });
+      txt(c, "+ games I'm making", px + pw / 2, py + 142, { font: `italic 32px Georgia, serif`, color: "#3a1018" });
+    },
+    avatar(c, S) {
+      const g = c.createLinearGradient(0, 0, 0, S); g.addColorStop(0, "#f4ecd8"); g.addColorStop(1, "#e8dcc0"); fill(c, g);
+      c.fillStyle = "#9c8fc4"; c.beginPath(); c.moveTo(0, S); for (let x = 0; x <= S; x += 8) c.lineTo(x, S * .55 + Math.sin(x / 90) * 18); c.lineTo(S, S); c.fill();
+      c.fillStyle = "#d8b46b"; c.fillRect(0, S * .74, S, S * .26);
+      hero(c, S / 2, S * .76, S * .48, { helmet: true, glow: .2, look: [.4, 0] });
+    },
+  };
+
+  window.VARIATIONS = Object.fromEntries(Object.entries(V).map(([k, v]) => [k, v.title]));
+
+  window.ready = (async () => {
+    const q = new URLSearchParams(location.search), v = V[q.get("v") ?? "1"], which = q.get("which") ?? "banner";
+    await Promise.all(ASSETS.map(async (a) => { IMG[a] = await load(`assets/${a}`); }));
+    const out = document.getElementById("out"), o = out.getContext("2d");
+    if (v.scale) {   // pixel-art variation: draw small, scale up pixelated
+      const [w, h] = which === "banner" ? [W / v.scale, H / v.scale] : [80, 80], s = which === "banner" ? v.scale : 10;
+      const c = mk(w, h); v[which](c, w);
+      out.width = w * s; out.height = h * s; o.imageSmoothingEnabled = false; o.drawImage(c.canvas, 0, 0, out.width, out.height);
+    } else {
+      const S = 800; [out.width, out.height] = which === "banner" ? [W, H] : [S, S];
+      v[which](o, S);
+    }
+    return [out.width, out.height];
+  })();
+</script>
+</body>
+</html>
