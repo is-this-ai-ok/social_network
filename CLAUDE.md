@@ -35,6 +35,7 @@ A rule for every format: its sound effects never change from video to video, bec
 - `data/` — sourcing only: `candidates/format1.json` (the running candidate list; the name is historical), `reviews/` (+ `reviews/community/` when the review API is blocked), `details/` (the per-game record a video starts from), `developers/` (who made it, and their other Steam games), `games/`, `ledger.csv`.
 - `src/` — all code: sourcing scripts, the video pipeline, the deck template (`src/template/`).
 - `assets/` — Steam button art and logo, and the recorded sounds every video shares (coin bag, button click, the "Games under five" line).
+- `docs/` — the repo's GitHub Pages site, for Steam/game side projects that aren't videos. `docs/game-slots/` is the friend group's slot machine for picking what to play next (its own `README.md` covers the game list and odds).
 - `analysis/` — side research outside the video formats (e.g. player-count drop-off after launch for AAA live-service games).
 - `social_network/` — channel art and per-platform metadata, including the YouTube and TikTok upload schedules.
 - `videos/<appid>-<slug>/` — everything for one video: `script.md`, the reaction recording (`voiceover.wav` → `voiceover.m4a`), `trailer.mp4`, `header.jpg`, the deck (`index.html` + `game.js`) and the rendered `<appid>.mp4`.

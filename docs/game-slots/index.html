@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Game Night Jackpot</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <linearGradient id="cartGrey" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#9a9ca2"/>
+      <stop offset="1" stop-color="#5b5d63"/>
+    </linearGradient>
+  </defs>
+</svg>
+
+<div id="wrap">
+<div id="stage">
+  <div class="machine" id="machine">
+    <div class="topper">
+      <div class="bulbs top"></div>
+      <h1>GAME NIGHT<span>JACKPOT</span></h1>
+      <div class="bulbs bottom"></div>
+    </div>
+
+    <div class="reel-bay">
+      <div class="reels">
+        <div class="reel"><div class="reel-inner"><div class="drum"></div></div></div>
+        <div class="reel"><div class="reel-inner"><div class="drum"></div></div></div>
+        <div class="reel"><div class="reel-inner"><div class="drum"></div></div></div>
+      </div>
+      <div class="payline"></div>
+    </div>
+
+    <div class="panel">
+      <div class="display">
+        <div id="msg">INSERT TOKEN</div>
+        <div class="luck">LUCK <span id="luck"><i></i><i></i><i></i><i></i><i></i></span></div>
+      </div>
+      <div class="slot-plate" id="slot">
+        <div class="slot-arrow">&#9660;</div>
+        <div class="slot"></div>
+        <div class="slot-label">INSERT<br>TOKEN</div>
+      </div>
+    </div>
+
+    <div class="paytable">3 IN A ROW = TONIGHT'S GAME</div>
+
+    <div class="tray"><div class="tray-mouth" id="trayMouth"></div></div>
+  </div>
+
+  <div class="lever" id="lever">
+    <div class="rod"></div>
+    <div class="knob"></div>
+    <div class="lever-base"></div>
+  </div>
+
+  <div class="cup">
+    <div class="cup-tokens">
+      <div class="token still" style="left:14px;top:22px;transform:rotate(-24deg)"></div>
+      <div class="token still" style="left:58px;top:18px;transform:rotate(18deg)"></div>
+      <div class="token still" style="left:36px;top:30px;transform:rotate(4deg)"></div>
+    </div>
+    <div class="token" id="token"></div>
+    <div class="cup-body"><span>TOKENS</span></div>
+    <div class="hint" id="hint">drag a token<br>into the slot &#8599;</div>
+  </div>
+</div>
+</div>
+
+<div id="dim"></div>
+<canvas id="coins"></canvas>
+
+<div id="prize">
+  <a class="holo" id="holo" target="_blank" rel="noopener">
+    <div class="holo-head"><img src="img/steam.png" alt=""><span>STEAM</span></div>
+    <img class="holo-poster" id="holoPoster" alt="">
+    <div class="holo-title" id="holoTitle"></div>
+    <div class="holo-note" id="holoNote"></div>
+    <div class="holo-cta">CLICK TO OPEN STEAM PAGE</div>
+  </a>
+  <div class="beam" id="beam"></div>
+  <div class="cart" id="cart">
+    <div class="core"></div>
+    <div class="half l"><div class="face"></div></div>
+    <div class="half r"><div class="face"></div></div>
+  </div>
+  <button id="again">PLAY AGAIN</button>
+</div>
+
+<template id="cartFace">
+  <svg class="shell" viewBox="0 0 220 160">
+    <path d="M14 0H206Q220 0 220 14V138Q220 146 212 148L196 152V160H24V152L8 148Q0 146 0 138V14Q0 0 14 0Z" fill="url(#cartGrey)" stroke="#3a3b3f" stroke-width="2"/>
+    <g stroke="#4a4b50" stroke-width="2.5" stroke-linecap="round">
+      <path d="M9 14H29M9 21H29M9 28H29M9 35H29M9 42H29"/>
+      <path d="M191 14H211M191 21H211M191 28H211M191 35H211M191 42H211"/>
+    </g>
+    <rect x="37" y="9" width="146" height="104" rx="5" fill="#2b2c30"/>
+    <path d="M97 122L110 136L123 122" fill="none" stroke="#4a4b50" stroke-width="5" stroke-linejoin="round"/>
+  </svg>
+  <div class="label"><img alt=""><span></span></div>
+</template>
+
+<button id="mute" title="Sound on/off">&#128266;</button>
+
+<script src="games.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
